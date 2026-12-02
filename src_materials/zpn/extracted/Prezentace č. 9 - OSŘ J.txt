@@ -1,0 +1,533 @@
+=== SLIDE 1 ===
+
+Přednáška
+Občanský soudní řád, zákon o zvláštním řízením soudním
+JUDr. Ing. Eva Daniela Cvik, Ph.D. et. Ph.D. 
+
+=== SLIDE 2 ===
+
+Procesní řízení před soudy v civilním řízení probíhá dle:
+zák. č. 99/1963 Sb., občanský soudní řád v platném znění ( sporné řízení ) 
+zák. č. 292/2013 Sb., o zvláštních řízení soudních 
+ ( nesporné řízení  ) 
+
+=== SLIDE 3 ===
+
+OBSAH
+ 
+Pojem občanského práva procesního 
+Prameny právní úpravy 
+Občanské soudní řízení, 
+Základní zásady sporného řízení 
+Pravomoc a příslušnost soudů
+Podmínky řízení 
+Druhy žalob 
+Průběh řízení 
+Opravné prostředky
+Vykonávací řízení 
+Zvláštní řízení soudní 
+Zvláštní druhy řízení 
+
+=== SLIDE 4 ===
+
+I. Pojem občanského práva procesního 
+Občanské právo procesní je soubor právních norem upravující postup soudů a účastníků, příp. jiných osob účastnících se na řízení v procesu, jehož cílem je ochrana porušených či ohrožených subjektivních práv. 
+
+V řízení se rozhoduje o věcech týkajících se práva hmotného a to soukromého (v odvětví občanského, obchodního, rodinného a pracovního práva, pokud je podle zákona neprojednávají a nerozhodují o nich jiné orgány dle části V. zák. č. 99/1963 Sb. občanského soudního řádu, jako jsou např. pravomocná rozhodnutí profesních komor, katastrálních úřadů aj.). 
+
+Občanské soudní řízení je jednou ze záruk zákonnosti a slouží jejímu upevňování a rozvíjení. Každý má právo domáhat se ochrany u soudu. 
+
+=== SLIDE 5 ===
+
+ II. Prameny právní úpravy 
+Ústava ČR ( čl. 81 an.)
+Listina základních práv a svobod ( čl. 36 an.)
+Občanský soudní řád  (zákon č. 99/1963 Sb.)
+Soudní řád správní ( zákon č. 150/2002 Sb.)
+Zákon  o  soudech, soudcích ( zákon č. 6/2002 Sb.)
+Zákon o znalcích a tlumočnících ( zákon č. 36/1967 Sb.)
+Zákon o soudních poplatcích ( zákon č. 549/1991 Sb.)
+Exekuční řád ( zákon 120/2001 Sb.)
+Insolvenční zákon ( zákon č. 182/2006 Sb.)
+Zákon o rozhodčím řízení ( zákon č. 216/1994 Sb.)
+Zákon o mezinárodním právu soukromém ( zákon  č. 91/2012 Sb.)
+Zákon o zvláštních řízeních soudních (zák.292/2013 Sb.) 
+
+=== SLIDE 6 ===
+
+III. Občanské soudní řízení 
+Procesní postupy uplatňují orgány, např. subjekty, jímž je svěřena pravomoc rozhodovat ve sporech vzniklých na základě existujících (či vznikajících) právních vztahů. 
+Tato pravomoc může vyplývat: 
+		ze zákona - rozhodování soudy, výjimečně rozhodčími	komisemi v pracovně právních sporech; 
+		z úpravy mezi stranami sporu - (smluvní) mimosoudní rozhodování sporu rozhodčími, popř. smírčími orgány či subjekty. 
+Ve sporech vznikajících z občanskoprávních vztahů rozhodují zpravidla soudy. Tato část procesního práva je upravena normami, které tvoří tzv. občanské právo procesní a jim upravená procedura se nazývá občanské soudní řízení.
+
+=== SLIDE 7 ===
+
+   Občanské soudní řízení se uskutečňuje před obecnými soudy, jejichž soustavu tvoří: 
+Nejvyšší soud v Brně a Nejvyšší správní soud v Brně, 
+Vrchní soudy v Praze a v Olomouci, 
+Krajské soudy (v Praze vykonává působnost krajského soudu Městský soud ve Slezské ul. čp. 9, Praha 2 pro věci obchodního charakteru a Městský soud ve Spálené ul.čp. 4, Praha 2 pro věci osobnostního charakteru), 
+Okresní soudy (v Praze vykonávají působnost okresních soudů obvodní soudy a v obvodu města Brna vykonává působnost okresního soudu Městský soud v Brně)
+
+=== SLIDE 8 ===
+
+ Další příslušnost obecných soudů
+Obvodní soud pro Prahu 2 je nad rámec své působnosti příslušný k řízením v trestních věcech proti pachatelům trestných činů spáchaných porušením právních předpisů silničního, železničního, leteckého a plavebního provozu a provozu podzemní dráhy, včetně trestného činu ohrožení pod vlivem návykové látky.
+Obvodní soud pro Prahu 6 je příslušný místo okresních soudů, Městského soudu v Brně a obvodních soudů v Praze k řízení v trestních věcech, týkajících se občanů České republiky, jde-li o výkon rozhodnutí cizozemského soudu podle mezinárodní smlouvy.
+
+=== SLIDE 9 ===
+
+Řízení před soudy 
+
+=== SLIDE 10 ===
+
+Postup řešení sporu 
+
+=== SLIDE 11 ===
+
+Občanské soudní řízení se dělí na: 
+  Řízení nalézací 
+  Řízení zajišťovací 
+  Řízení vykonávací 
+
+=== SLIDE 12 ===
+
+A) Řízení nalézací 
+Řízení nalézací je řízení, v němž soud zjišťuje (nalézá) co právem nebo povinností je nebo co právo tvoří. Výsledkem je autoritativní rozhodnutí soudu, kterým může být 
+rozsudek 
+usnesení 
+rozhodnutí ve zkráceném řízení soudním (platební rozkaz, směnečný a šekový platební rozkaz)
+
+=== SLIDE 13 ===
+
+Řízení nalézací se dělí: 
+řízení sporné
+jedná se o řízení o dvoustranných právních vztazích. 
+stranami tohoto řízení jsou žalobce a žalovaný. 
+sporné řízení je řízením kontradiktorním jehož se účastní strany, žalobce a žalovaný, a soud mezi těmito stranami rozhoduje jako nestranný „rozhodčí“. 
+sporné řízení se zahajuje se vždy na návrh žalobce (navrhovatele) podáním příslušné žaloby. 
+platí zde zásada dispoziční, projednací a formální pravdy (např. žaloba o náhradu škody). 
+
+=== SLIDE 14 ===
+
+ řízení nesporné,  zák. 292/2013 Sb., ( ZŘS ) 
+nesporné řízení je vedle řízení sporného  druhou základní formou občanského soudního řízení
+jeho podstatným znakem je, že proti sobě nestojí žalobce a žalovaný, ale okruh účastníků řízení závisí na druhu řízení a může být značně různorodý. Soud musí být sám aktivní a jednat tak, aby bylo dosaženo účelu řízení a byl naplněn veřejný zájem. (  např. adopci, vyřešení dědictví, prohlášení za mrtvého, zápis do obchodního rejstříku aj.)
+nesporné řízení lze zahájit na návrh některého z účastníků, ale i bez návrhu, tedy z vlastního podnětu soudu. 
+účastníky řízení jsou ti, které ZŘS nebo OSŘ za účastníky prohlašuje, respektive ti, o jejichž právech nebo povinnostech má být v řízení jednáno. Účastníci nejsou v postavení odpůrců. V tomto řízení může být pouze jeden účastník.
+řízení je ovládáno zásadou oficiality, zásadou vyhledávací a materiální pravdy (např. dědické řízení, řízení ve věcech obchodního rejstříku). 
+
+=== SLIDE 15 ===
+
+Druhy nesporného řízení 
+obsahuje řízení 
+a) o podpůrných opatřeních a ve věcech svéprávnosti,
+b) ve věcech nezvěstnosti a smrti, 
+c) o přivolení k zásahu do integrity,
+d) ve věcech přípustnosti převzetí nebo držení v ústavech, 
+e) o některých otázkách týkajících se právnických osob a svěřenského fondu,
+f) o pozůstalosti, 
+g) o úschovách,
+h) o umoření listin, 
+i) ve věcech kapitálového trhu 
+j) o předběžném souhlasu s provedením šetření ve věcech ochrany hospodářské soutěže,
+k) o nahrazení souhlasu zástupce samosprávné komory k seznámení se s obsahem listin
+
+=== SLIDE 16 ===
+
+Druhy nesporného řízení 
+
+l)o plnění povinností z předběžného opatření Evropského soudu pro lidská práva,
+m) ve věcech voleb zaměstnanců 
+n) o soudním prodeji zástavy,
+o) o zákazu výkonu práv spojených s účastnickými cennými papíry, 
+p) ve věcech manželských a partnerských, 
+q) ve věci ochrany proti domácímu násilí, 
+r) o určení a popření rodičovství, 
+s) ve věcech osvojení, 
+t) ve věcech péče soudu o nezletilé,
+u) v některých věcech výkonu rozhodnutí.
+
+=== SLIDE 17 ===
+
+Subjekty řízení v nalézacím řízení sporném
+soud, nadaný rozhodovací pravomocí, kterému proto náleží nadřazené postavení, 
+účastníci řízení (žalobce a žalovaný, nebo navrhovatel a odpůrce), kteří jsou sice v postavení k soudu podřazeném, avšak na jejich vůli záleží, zda a jak bude proces postupovat. Tyto subjekty jsou obligatorní v každém jednotlivém řízení. 
+
+Dále je třeba odlišit osoby zúčastněné na řízení, které nejsou obligatorní, vystupují v řízení, resp. v jeho některých částech a mají procesní povinnosti eventuelně i práva. Jejich postavení je různé, jsou to např. svědci, znalci. 
+
+Způsobilost být účastníkem řízení má ten, kdo má právní osobnost, jinak jen ten, komu ji zákon přiznává.  Nelze ji zaměňovat s procesní způsobilostí, tj. vlastním jménem před soudem samostatně právně jednat v tom rozsahu, v jakém je svéprávný. Ten, kdo ji nemá, musí být zastoupen zákonným zástupcem (rodičem, opatrovníkem). Účastníci se mohou nechat zastupovat i smluvně, na základě plné moci (obecný zmocněnec, advokát, komerční právník). 
+
+=== SLIDE 18 ===
+
+B) Řízení zajišťovací 
+Jde o zvláštní druh civilního řízení, v jehož rámci soud poskytuje předběžně ochranu porušeným nebo ohroženým zájmům. 
+O právu však, jemuž je taková ochrana poskytnuta rozhodnuto není. – jde o prozatímní rozhodnutí 
+Cílem zajišťovacího řízení je dosáhnout smírného řešení sporu před zahájením řízení ve věci samé.
+Řadí se sem  předběžná opatření (obecná a zvláštní – ve věcech nezletilých dětí, domácího násilí), prétorský smír (smírčí řízení), určení otcovství souhlasným prohlášením rodičů, zajištění důkazů, zřízení soudcovského zástavního práva na nemovitostech a zřízení exekutorského zástavního práva na nemovitostech (která jsou v českém civilním procesu nesprávně řazena mezi způsoby výkonu rozhodnutí) a ochrana pokojného stavu . 
+
+=== SLIDE 19 ===
+
+Předběžné opatření ( § 74-77a OSŘ)
+                             Předběžné opatření ( § 74-77a OSŘ), ZŘS 
+soud může před vydáním rozhodnutí  ve věci a po zahájení řízení  formou předběžného opatření  dočasně upravit poměry účastníků do doby rozhodnutí soudu ve věci samé
+důvodem vydání předběžného opatření  je zejména hrozba poškození subjektivních práv a oprávněných zájmů
+ o návrhu na předběžné opatření rozhodne předseda senátu bezodkladně, nejpozději do 7  dnů ode dne podání návrhu, a to bez slyšení účastníků, 
+soud může účastníku v předběžném opatření uložit, aby nenakládal s určitými právy, aby něco vykonal, zdržel se něčeho, něco snášel, nebo složil finanční částku nebo věc do úschovy, 
+k zajištění náhrady škody nebo jiné újmy, která by mohla vzniknout  předběžným opatřením je navrhovatel  povinen složit nejpozději ve stejný den, kdy podal soudu návrh na nařízení předběžného opatření, jistotu ve výši 10 000,- Kč a ve věcech vztahů mezi podnikateli vyplývajících z podnikatelské činnosti  ve výši 50 000,- Kč. 
+soud rozhoduje usnesením, které je vykonatelné jeho vyhlášením, nedošlo-li k vyhlášení, tak dnem jeho doručení tomu, komu ukládá povinnost. 
+Děti: předb. opatření 24 hodin, případně 3 dny
+
+=== SLIDE 20 ===
+
+C) Řízené vykonávací 
+Pokud žalovaný po stanoveném termínu dobrovolně nesplní svoji povinnost uloženou vykonatelným soudním rozhodnutím( EXEKUČNÍ  TITUL ) , může být ke splnění přinucen v řízení o výkon rozhodnutí.   
+Ve většině případů je samotné rozhodnutí o zahájení vykonávacího řízení v dispozici  oprávněného. Vykonávací řízení však v žádném případě není další fází nalézacího řízení.
+ Rozlišuje se výkon rozhodnutí soudem podle části šesté OSŘ a výkon rozhodnutí   soudními  exekutory podle exekučního řádu. 
+
+=== SLIDE 21 ===
+
+IV. Základní zásady řízení 
+Pro sporné řízení: 
+zásada rovnosti účastníků (účastníci mají před soudem rovná práva), 
+zásada dispoziční (procesní iniciativa je dána do rukou účastníků), 
+zásada projednací (povinnost účastníků poskytnout soudu všechny potřebné údaje), 
+zásada volného hodnocení důkazů (soud hodnotí důkazy dle svého vnitřního přesvědčení), 
+zásada veřejnosti, ústnosti a přímosti (veřejnost procesu s možnou výjimkou vyloučení veřejnosti ve zvláštních případech jako např. u státního tajemství, možnost ústního přednesu s přímým jednáním před soudem), 
+zásada jednotnosti řízení (řízení od zahájení až po konec tvoří jeden celek), 
+zásada rychlosti a hospodárnosti řízení (co nejdříve věc soudy projednají a rozhodují), 
+zásada formální (procesní) pravdy (soud rozhoduje podle tvrzení a důkazů, daných mu účastníky). 
+Zásada in dubio pro reo (tzn. v pochybnostech ve prospěch žalovaného) znamená, že dospěje-li soud k závěru, že z provedeného dokazování nelze zjistit, je-li žaloba po právu, musí žalobu zamítnout. 
+
+=== SLIDE 22 ===
+
+Pro nesporné řízení : 
+   V nesporném řízení se uplatňují zčásti odlišné zásady řízení, než jsou zásady typické pro řízení sporné:
+Zásada oficiality (oproti zásadě dispositivní) soud jedná z úřední povinnosti. Řízení musí zahájit i bez návrhu, jestliže se hodnověrně dozví, že vznikla jeho potřeba. 
+Zásada vyhledávací (neboli zásada inkvisiční, oproti zásadě projednací) znamená, že soud může provádět takové důkazy, které uzná za potřebné. Není při tom vázán návrhy účastníků.
+Zásada materiální pravdy (oproti zásadě formální pravdy) znamená, že soud se musí snažit o přesné a úplné zjištění skutkového stavu. Nesmí se spokojit s tvrzeními účastníků, byť by i byla shodná.
+
+=== SLIDE 23 ===
+
+V. Pravomoc a příslušnost soudů
+Pravomoc ( § 7 OSŘ)
+V občanském soudním řízení  projednávají a rozhodují  soudy spory a jiné právní věci, které vyplývají z poměrů  soukromého práva ( pokud dle zákona je neprojednávají a nerozhodují jiné orgány) .
+
+=== SLIDE 24 ===
+
+Příslušnost 
+Věcná  příslušnost ( § 9-12 OSŘ) 
+určuje, který soud je příslušný v řízení v prvním stupni. 
+těmito soudy jsou ve většině případů okresní (obvodní) soudy. 
+krajské soudy rozhodují jako soud prvního stupně v případech uvedených v § 9, odst. 2 OSŘ . 
+ 
+Místní příslušnost ( § 84-89a OSŘ)
+určuje,  který z místně příslušných soudů bude věc řešit. Rozlišuje se příslušnost: 
+ obecná, kterou je vždy bydliště či sídlo žalovaného, 
+ na výběr daná v OSŘ, kterou si může navrhovatel vybrat, jde např. o místo pracoviště odpůrce nebo místo, kde došlo k újmě, 
+ výlučná, kterou OSŘ určuje taxativně a potom předchozí dvě nelze použít (§ 88 OSŘ)
+Ve věcech týkajících se vztahů mezi podnikateli vyplívajících z podnikatelské činnosti se mohou účastnící písemně dohodnout o tom, který soud bude jako místně příslušný jejich spor projednávat 
+
+=== SLIDE 25 ===
+
+VI. Podmínky řízení, procesní úkony v soudním řízení 
+     Podmínky, které musí být splněny, aby civilní soudní řízení mohlo vůbec proběhnout: 
+pravomoc a příslušnost soudu o věci jednat, 
+způsobilost být účastníkem, popřípadě zastoupení např. u nezletilého, 
+aktivní legitimace (možnost být žalobcem-mít právo žalovat) a pasivní legitimace (možnost být žalovaným-mít povinnost), 
+musí být podána žaloba (podnět) a je splněna poplatková povinnost, 
+není zde překážka rei iudicatae (o stejném předmětu mezi stejnými účastníky již bylo 
+pravomocně rozhodnuto), 
+není zde překážka litispendence (tatáž věc byla již zahájena v jiném řízení). 
+
+=== SLIDE 26 ===
+
+Řízení v prvním stupni 
+Řízení je zahájeno, když došel soudu návrh na zahájení řízení. 
+Návrh na zahájení řízení musí obsahovat: 
+Obecné náležitosti dle § 42 odst.4 OSŘ , z návrhu musí být patrno: 
+kterému soudu je určeno 
+kdo je činí 
+které věci se týká a co sleduje
+musí být podepsáno a datováno
+Vedle obecných náležitostí musí každá žaloba  dále obsahovat 
+    ( § 79 OSŘ)
+přesné označení účastníků ( jméno, příjmení, bydliště, popř. rodná čísla či identifikační čísla účastníků ( obchodní firmu nebo název a sídlo právnické osoby, identifikační číslo… ), popř. jejich zástupců 
+vylíčení rozhodných skutečností s označením důkazů, jichž se navrhovatel dovolává, žalobce je povinen  k návrhu připojit písemné důkazy v listinné nebo elektronické podobě
+žalobní petit (petit je znění de facto rozsudku, který je uveden v závěru žaloby a z kterého vyplývá, jak požadujeme, aby soud rozhodl 
+
+=== SLIDE 27 ===
+
+Po zahájení řízení by soud měl připravit jednání tak, aby bylo možno rozhodnout při jediném jednání. 
+Při přípravě řízení soud vyzve žalovaného, aby se vyjádřil, ustanoví znalce, zajistí důkazy. 
+Zákon vychází z tzv. zákonné koncentrace řízení, tj. zákonné povinnosti předložit všechny důkazy tvrzené stranami řízení do určitého stadia řízení. 
+Tato povinnost se váže: 
+k okamžiku ukončení přípravného jednání (pokud se koná), 
+ke konci prvního jednání ve věci. 
+Výjimečně může být stanovena lhůta pro předložení důkazních návrhů po konání jednání, a to nejdéle do 30 dnů.
+
+=== SLIDE 28 ===
+
+VII. Druhy žalob 
+Žaloba na plnění
+o splnění určité povinnosti, která vyplývá ze zákona nebo z právního vztahu, a to klasicky buď jako povinnost:
+něco dát (dare),
+něco konat (facere),
+něčeho se zdržet (omittere) nebo
+něco strpět (pati)
+ROZSUDEK má reparační povahu, je exekučním titulem, protože povinnost v něm uložená je vynutitelná některým ze způsobů nuceného výkonu rozhodnutí. 
+Rozhodnutí mají deklaratorní účinek (osvědčují určitý právní stav věci, např. žaloba o plnění ve výši 50.000,--Kč). 
+Typickou žalobou je žaloba na vydání věci (reivindikační žaloba), 
+
+=== SLIDE 29 ===
+
+Žaloba určovací
+vyslovuje existenci či neexistenci oprávnění nebo právního vztahu. 
+Rozhodnutí mají deklaratorní účinky. (např. žaloba o neplatnost uzavřené kupní smlouvy). 
+Žaloba negatorní, jejímž cílem je zdržení se určité činnosti-např. při rušení sousedských práv (hlukem, popílkem nad míru přiměřenou poměrům), 
+Žaloba statusová
+taxativně určeny jako žaloby o rozvod, o neplatnost manželství, o určení, zda tu manželství je či není, o zrušení, neplatnost nebo neexistenci partnerství a o určení otcovství  
+
+=== SLIDE 30 ===
+
+Žaloba právotvorná 
+zakládá, ruší nebo mění právní vztah (např. žaloba u zrušení podílového spoluvlastnictví, která zrušuje a vypořádává podílové spoluvlastnictví). 
+
+Procesněprávní účinek podání žaloby: 
+ dnem zahájení řízení vzniká překážka věci zahájené (litispendence) a v téže věci se stejnými účastníky již nelze zahájit řízení jiné, respektive druhé v pořadí, 
+
+Hmotněprávní účinky podání žaloby: 
+nemůže dojít k prekluzi (zánik práva) ani k promlčení (zánik vymahatelnosti) žalovaného nároku, tedy dochází k zastavení běhu lhůt, 
+
+=== SLIDE 31 ===
+
+Vzor žaloby 
+
+=== SLIDE 32 ===
+
+Vzor žaloby 
+
+=== SLIDE 33 ===
+
+VIII. Průběh řízení  
+Soud nařídí jednání, které je vždy ústní a jehož účelem je prokázat tvrzené skutečnosti 
+v rámci tzv. DOKAZOVÁNÍ. ( §120-136 OSŘ)
+Důkazními prostředky jsou: 
+listinné důkazy, 
+svědecké výpovědi, 
+ohledání místa
+zprávy a vyjádření orgánů fyzických a právnických osob
+znalecké posudky,notářské zápisy  i jiné důkazní prostředky, které soud připustí.
+
+Soud hodnotí  provedené důkazy podle své úvahy , a to každý důkaz jednotlivě a všechny důkazy ve vzájemné souvislosti, přitom pečlivě přihlíží  ke všemu, co vyšlo za řízení najevo, včetně toho,co uvedli účastníci. 
+Po provedení dokazování prohlásí soud tuto část řízení za skončenou a vyzve účastníky k závěrečným návrhům. Žalobce i žalovaný shrnou své návrhy, vyjádří se k dokazování a ke skutkové a právní stránce věci. 
+Poté se soud odebere k poradě. Po jejím skončení je rozhodnutí soudu vyhlašováno veřejně.
+
+=== SLIDE 34 ===
+
+Rozhodnutí ( § 152-175 OSŘ)
+Rozlišujeme : 
+rozsudek
+usnesení
+rozhodnutí ve zkráceném řízení 
+
+=== SLIDE 35 ===
+
+Rozsudek
+
+Rozsudek, který je rozhodnutím o věci samé obsahuje: 
+určení soudu, 
+určení účastníků, 
+označení projednávané věci ( č.j., sp.zn.)
+vlastní rozhodnutím, které se označuje jako výrok, 
+odůvodnění rozhodnutí, 
+poučení o opravném prostředku
+poučení o možnosti výkonu rozhodnutí . 
+
+V soudním řízení nalézacím sporném je soud vázán návrhy účastníků. 
+Jestliže proti  rozhodnutí nelze podat řádný opravný prostředek, říkáme, že je rozhodnutí v právní moci. Uplyne-li lhůta ve které mělo být podle rozsudku plněno marně a povinný svou povinnost nesplní, stává se rozsudek rovněž vykonatelným, jinými slovy rozsudek je  v PRÁVNÍ MOCI.
+
+=== SLIDE 36 ===
+
+Druhy rozsudků 
+1) podle účinků dělíme rozsudky na: 
+konstitutivní (tento rozsudek zakládá, mění, ruší právní vztah), 
+deklaratorní (tento rozsudek deklaruje - potvrzuje existenci, či neexistenci určitého práva nebo určité povinnosti), 
+2) podle vztahu rozsudku k žalobě dělíme rozsudky na: 
+rozsudky na plnění, 
+rozsudky určovací, 
+rozsudky o osobním vztahu, 
+rozsudky na založení, změnu nebo zrušení právního vztahu. 
+3) podle vztahu k předmětu řízení dělíme rozsudky na: 
+částečný rozsudek (obsahuje výrok pouze o části předmětu řízení), 
+mezitímní rozsudek (obsahuje výrok pouze o základu věci, např. o tom, zda 
+ škoda vznikla či nikoliv), 
+ rozsudek pro uznání 
+ rozsudek pro zmeškání
+
+=== SLIDE 37 ===
+
+Usnesení 
+Usnesením rozhoduje soud tam, kde nerozhoduje rozsudkem. 
+Jde především  o rozhodnutí v procesních záležitostech, jako je zahájení řízení, podmínky řízení, odmítnutí, změna nebo zpětvzetí návrhu účastníka řízení, přerušení i zastavení řízení, či náklady řízení.
+ Také se jím ale schvaluje soudní smír nebo nařizuje exekuce
+
+=== SLIDE 38 ===
+
+Rozhodnutí ve zkráceném řízení 
+Platební rozkaz:
+Jde o samostatnou formu rozhodnutí, které soud vydává v tzv. zkráceném řízení bez jednání na základě návrhu žalobce a bez slyšení žalovaného. 
+K jeho vydání musí být splněny následující podmínky: 
+- musí jít o žalobu na peněžité plnění a 
+- žaloba musí obsahovat všechny náležitosti, včetně doložení tvrzených skutečností. 
+Je zcela na soudu, zda platební rozkaz vydá, či nikoliv.
+ Proti platebnímu rozkazu, který se doručuje žalovanému do vlastních rukou, může tento podat, pokud s tímto nesouhlasí do 15 dnů od jeho doručení odpor. 
+Podáním odporu se platební rozkaz ruší a soud nařizuje jednání o věci. 
+
+Směnečný a šekový platební rozkaz: Jde o obdobu platebního rozkazu s následujícími odlišnostmi: 
+k žalobě musí být připojen prvopis (originál) směnky a žalobce musí navrhnout jeho vydání, 
+soud je povinen tento vydat a poučit žalovaného, že může podat proti tomuto do 3 dnů ode dne doručení, přičemž se nevylučuje náhradní doručení, tzv. námitky, 
+podáním námitek se platební rozkaz neruší, ale soud o těchto nařídí jednání, kde o nich věcně rozhodne. 
+
+=== SLIDE 39 ===
+
+IX.  Opravné prostředky
+A) řádné opravné prostředky - které lze podat jen do rozhodnutí, které ještě nenabylo 
+právní moci. Jedná se  o: 
+odvolání – směřuje proti usnesení nebo rozsudku
+odpor – směřuje proti platebnímu rozkazu 
+námitka – směřuje proti směnečnému platebnímu rozkazu
+stížnost – směřuje proti usnesení soudu
+
+B) mimořádné opravné prostředky - které lze podat jen do rozhodnutí, která již nabyla 
+právní moci. V našem právním řádu jde o : DOVOLÁNÍ, OBNOVU ŘÍZENÍ a ŽALOBU O ZMATEČNOST 
+
+=== SLIDE 40 ===
+
+Odvolání ( § 201-226 OSŘ)
+Odvolání je možné podat v odvolací lhůtě, která je 15 dnů od doručení rozhodnutí.  ( fikce doručení, datové schránky, ) 
+Odvolání má odkladný účinek,
+Odvolání se podává soudu druhého stupně (druhé instanci) a to prostřednictvím soudu, který rozhodoval v prvním stupni.
+V odvolání musí být uvedeno v jakém rozsahu účastník rozhodnutí napadá, v čem je spatřována nesprávnost tohoto rozhodnutí nebo postupu soudu ( tedy tzv. odvolací důvod) a čeho se dovolává (petit) a také to, jak má být rozhodnuto o nákladech řízení.
+
+ Soud druhého stupně rozhoduje tak, že: 
+odvolání zamítne a rozhodnutí soudu prvního stupně potvrdí, nebo, 
+rozhodnutí soudu prvního stupně změní nebo, 
+rozhodnutí soudu prvního stupně zruší a po právní moci rozhodnutí se věc přikazuje soudu prvního stupně k dalšímu řízení, přičemž soud je vázán odůvodněním uvedeným v rozhodnutí soudu druhého stupně. 
+Do rozhodnutí soudu druhého stupně nelze podat odvolání, je tedy konečné. 
+
+=== SLIDE 41 ===
+
+DOVOLÁNÍ ( § 236-243g OSŘ)
+je přípustné proti každému rozhodnutí odvolacího soudu, kterým se odvolací řízení končí, jestliže se v něm odvolací soud  odchýlil od ustálené rozhodovací praxe nebo se jedná o věc, která dosud nebyla vyřešena
+lze podat do dvou měsíců od doručení rozhodnutí odvolacího soudu prvního stupně. 
+Nelze uplatnit nové skutečnosti.
+ Dovolání projednává a o tomto rozhoduje Nejvyšší soud ČR.
+ Dovolání nemá vliv na právní moc a vykonatelnost).
+Je nutné zastoupení advokátem. 
+
+Lze ho podat jen v případech, kdy je: 
+řízení postiženo vadou, která mohla mít za následek nesprávné rozhodnutí 
+rozhodnutí spočívá na nesprávné, právním posouzení věci 
+rozhodnutí vychází ze skutkových zjištění, která nemají oporu v dokazování
+
+=== SLIDE 42 ===
+
+Žaloba na OBNOVU ŘÍZENÍ  a PRO ZMATEČNOST ( § 228-235i OSŘ)
+Žaloba na obnovu řízení:
+účastník původního občanského soudního řízení napadá pravomocné rozhodnutí ve věci samé, jestliže vyjdou najevo nové skutečnosti, rozhodnutí či důkazy, které mu mohou přivodit příznivější rozhodnutí. 
+subjektivní lhůta k podání žaloby činí tři měsíce od okamžiku, kdy se účastník o důvodech obnovy dozvěděl, objektivní lhůta je v zásadě tříletá. 
+obnově řízení rozhoduje v první fázi soud v prvním stupni, který vydal napadené rozhodnutí a svým rozhodnutím buď obnovu povolí, či zamítne a následně v druhé fázi tentýž soud věc znovu projedná a rozhodne 
+
+Obnovu lze podat v případech: 
+jsou-li tu nové skutečnosti, důkazy, které nemohl účastník bez své viny použít v původním řízení 
+lze-li provést důkazy, které nemohly být provedeny v původním řízení, mohou-li přivodit pro účastníka příznivější rozhodnutí
+
+=== SLIDE 43 ===
+
+Žaloba pro zmatečnost: 
+žalobou pro zmatečnost účastník napadá pravomocné rozhodnutí soudu, která trpí takovými vadami (zmatečností), jež představují porušení základních principů (např. není dána pravomoc soudu, způsobilost být účastníkem, rozhodoval vyloučený soudce, účastníku bylo odňato právo jednat před soudem aj.). 
+Podává se u soudu ve lhůtě do tří měsíců od doručení napadeného rozhodnutí a o této rozhoduje soud, který rozhodoval v prvním stupni
+ Soud rozhoduje usnesením a pokud napadené rozhodnutí zruší, tak buď původní řízení rovnou zastaví, nebo soud, jehož rozhodnutí bylo zrušeno, o věci rozhodne znovu a je přitom vázán právním názorem soudu, který napadené rozhodnutí zrušil
+
+=== SLIDE 44 ===
+
+X. Řízení vykonávací
+Řízení vykonávací je řízení, ve kterém lze vykonat rozhodnutí vydané v řízení nalézacím, jestliže povinný nesplnil mu uloženou povinnost ve stanovené lhůtě dobrovolně. Zahajuje se vždy na návrh oprávněného. Dokládá se stejnopisem (originálem-ověřenou kopií) rozhodnutí opatřeného doložkou vykonatelnosti. Formou nařízení výkonu rozhodnutí soudem je usnesení. 
+   Dle současné právní úpravy je možné se domáhat splnění povinnosti: 
+prostřednictvím soudů, 
+prostřednictvím exekutorů. 
+
+=== SLIDE 45 ===
+
+    Novelou OSŘ k 1. lednu 2013 došlo k podstatným změnám. Nově  se  při výkonu rozhodnutí upřednostňují exekutoři. Dochází ke zrušení rozhodování soudů o nařízení exekuce a o pověření soudního exekutora jejím provedením. 
+Nařizování exekuce je svěřeno přímo exekutorům, oprávněné osoby se obracejí přímo na ně. 
+Exekutorům byla odebrána možnost sepisovat exekutorské zápisy se svolením vykonatelnosti
+Zavedení autoremedury, tedy možnosti exekutora plně vyhovět odvolání účastníka
+Zavedení  některých nových způsobů výkonu rozhodnutí a exekuce  u správy nemovitostí, správy podniku, pozastavení řidičského  oprávnění, postižení specifických peněžních účtů
+
+=== SLIDE 46 ===
+
+Soud nařizuje a provádí výkon rozhodnutí: 
+ve věcech týkajících se výchovy nezletilých dětí, 
+je-li podán návrh na vyklizení bytu nebo místnosti se zajištěním bytové náhrady, 
+o vykázání ze společného obydlí, 
+o nenavazování kontaktů s oprávněným, 
+rozhodnutí orgánů EU, 
+jde-li o cizí rozhodnutí. 
+V ostatních případech, je-li k soudu podán návrh na výkon rozhodnutí v jiné věci než uvedené výše, soud návrh odmítne a oprávněný se musí obrátit na exekutora
+
+=== SLIDE 47 ===
+
+Exekuční tituly
+jde-li o plnění peněžitá (§ 258 o.s.ř.): 
+srážky ze mzdy a jiných příjmů  ( §267-302 OSŘ)l
+přikázáním pohledávky  (§303-230ab OSŘ)
+správou nemovité věci  (§320b – 320j OSŘ)
+prodej movitých věcí (§ 321-334 a) 
+prodej nemovitých věcí (§ 335-337h) 
+postižením závodu (§338f-338zr)
+zřízením soudcovského zástavního práva k nemovitým věcem (§338b-338e)
+
+=== SLIDE 48 ===
+
+jde-li o nepeněžitá plnění: (§ 339-351a)
+
+způsoby provádění výkonu  rozhodnutí u nepeněžitých plnění mají mnohem variabilnější  možnosti a řídí se povahou  a rozsahem uložené povinnosti
+vyklizení nemovitosti nebo místnosti bez náhrady (provedení výkonu vyklizením 
+se oznamuje nejméně 5 dnů předem povinnému a orgánu příslušné obce), 
+vyklizení bytu se zajištěním náhrady nebo přístřeší, 
+odebrání věci (věc se odebere povinnému, kterému se usnesení o tomto způsobu nařízení výkonu rozhodnutí nedoručuje), 
+rozdělení společné věci (použije se v případech vypořádání spoluvlastnictví k určité věci), 
+provedení prací a výkonů (soud může při tomto výkonu rozhodnutí, kdy povinný 
+nespolupracuje uložit pokutu až do výše 100.000,- Kč). 
+
+=== SLIDE 49 ===
+
+Výkon rozhodnutí cizozemských exekučních titulů
+
+     Jedná se o případy, kdy český občan má zájem na výkonu rozhodnutí,které bylo  vydané v jiném státě či vztahujícího se vůči povinnému (žalovanému), který má pobyt (sídlo) v cizím státě. 
+Tyto případy můžeme rozdělit do několika skupin: 
+
+rozhodnutí přímo vykonatelná -  jsou rozhodnutí, která jsou přímo vykonavatelná a mohou jít rovnou do exekuce. Exekutor pouze zjišťuje, zda evropský exekuční titul má doložku, pak je nutno k takovému titulu se chovat jako k ostatním vnitrostátním rozhodnutím. Jedná se o rozhodnutí: 
+			evropský platební rozkaz, 
+			evropské řízení o drobných nárocích (podle 
+            nařízení EU rozsudek s právní mocí).
+
+=== SLIDE 50 ===
+
+Rozhodnutí vykonávající se dle nařízení EU -  evropská rozhodnutí, která se vykonávají podle nařízení EU, označované jako Brusel 1. Nařízení se týká výkonu rozhodnutí vydaných v jiném členském státě EU. Oprávněný si musí předem požádat o prohlášení vykonatelnosti, soud vydá usnesení (příslušnost podle bydliště) a oprávněný s tímto usnesením a exekučním titulem žádá exekutora o exekuci. Podle nové právní úpravy soud již nenařizuje exekuci, pouze pověřuje exekutora. 
+rozhodnutí vydaná před vstupem do EU a rozhodnutí jiných soudů - v těchto případech nelze rozhodnutí vykonat exekucí. Postupovat lze jen soudním výkonem rozhodnutí o jeho nařízeni. 
+
+=== SLIDE 51 ===
+
+Předvolání k soudnímu jednání 
+
+=== SLIDE 52 ===
+
+Rozsudek soudu I. stupně 
+
+=== SLIDE 53 ===
+
+Děkuji za pozornost

@@ -1,0 +1,447 @@
+=== SLIDE 1 ===
+
+Základy právní nauk 
+JUDr. Ing. Eva Daniela Cvik, Ph.D. et. Ph.D. 
+tel: +420 775 274 168, email: cvik@pef.czu.cz 
+
+10/12/25
+Mezinárodní právo veřejné a soukromé, právo EU, procesní předpisy – soudní řízení 
+
+=== SLIDE 2 ===
+
+Občanské právo procesní
+soubor právních norem upravujících postup soudů a účastníků, příp. jiných osob účastnících se na řízení v procesu, jehož cílem je ochrana porušených či ohrožených subjektivních práv
+v řízení se rozhoduje o věcech týkajících se práva hmotného a to soukromého (v odvětví občanského, obchodního, rodinného a pracovního práva, pokud je podle zákona neprojednávají a nerozhodují o nich jiné orgány dle části V. zák. č. 99/1963 Sb. občanského soudního řádu, jak jsou např. pravomocná rozhodnutí profesních komor, katastrálních úřadů aj.)
+Občanské soudní řízení je jednou ze záruk zákonnosti a slouží jejímu upevňování a rozvíjení. 
+Každý má právo domáhat se ochrany u soudu. – upraveno Listinou základních práv a svobod zákon č. 2/1993 Sb. 
+Základním pramenem procesního práva je zákon č. 99/1963 Sb. ve znění pozdějších předpisů, občanský soudní řád (dále jen OSŘ) a dále zákon č. 
+
+=== SLIDE 3 ===
+
+Soustava soudů
+Občanské soudní řízení se uskutečňuje před obecnými soudy, jejichž soustavu tvoří:
+
+=== SLIDE 4 ===
+
+Nejvyšší soud v Brně, Nejvyšší správní soud v Brně 
+Vrchní soudy v Praze a v Olomouci,
+Krajské soudy (v Praze vykonává působnost krajského soudu Městský soud ve Slezské ul. čp. 9, Praha 2 pro věci obchodního charakteru a Městský soud ve Spálené ul.čp. 4, Praha 2 pro věci osobnostního charakteru), 
+Okresní soudy (v Praze vykonávají působnost okresních soudů obvodní soudy a v obvodu města Brna vykonává působnost okresního soudu Městský soud v Brně)
+Obvodní soud pro Prahu 2 je nad rámec své působnosti příslušný k řízením v trestních věcech proti pachatelům trestných činů spáchaných porušením právních předpisů silničního, železničního, leteckého a plavebního provozu a provozu podzemní dráhy, včetně trestného činu ohrožení pod vlivem návykové látky.
+Obvodní soud pro Prahu 6 je příslušný místo okresních soudů, Městského soudu v Brně a obvodních soudů v Praze k řízení v trestních věcech, týkajících se občanů České republiky, jde-li o výkon rozhodnutí cizozemského soudu podle mezinárodní smlouvy.
+
+=== SLIDE 5 ===
+
+Druhy občanského soudního řízení
+Průběh sporného řízení před soudem 
+
+=== SLIDE 6 ===
+
+Subjekty řízení v nalézacím řízení
+2 základní skupiny:
+soud
+účastníci řízení 
+
+Jejich vzájemné postavení 
+v procesněprávním vztahu se liší.
+
+=== SLIDE 7 ===
+
+Subjekty ve sporném řízení  
+Subjekty řízení v nalézacím řízení sporném:
+
+tvoří 2 skupiny, jejichž postavení v procesněprávním vztahu se liší, jde o : 
+soud, nadaný rozhodovací pravomocí, kterému proto náleží nadřazené postavení,
+účastníci řízení (žalobce a žalovaný, nebo navrhovatel a odpůrce), kteří jsou sice v postavení k soudu podřazeném, avšak na jejich vůli záleží, zda a jak bude proces postupovat. Tyto subjekty jsou obligatorní v každém jednotlivém řízení.
+
+=== SLIDE 8 ===
+
+osoby zúčastněné na řízení - nejsou obligatorní, vystupují v řízení, resp. v jeho některých částech a mají procesní povinnosti eventuelně i práva 
+postavení je různé, jsou to např. svědci, znalci
+Způsobilost být účastníkem řízení znamená způsobilost být nositelem procesních práv a povinností. 
+Nelze ji zaměňovat s procesně právní způsobilostí, tj. vlastním jménem před soudem samostatně jednat. 
+Ten, kdo ji nemá, musí být zastoupen zákonným zástupcem (rodičem, opatrovníkem). 
+Účastníci se mohou nechat zastupovat i smluvně, na základě plné moci (obecný zmocněnec, advokát).
+
+=== SLIDE 9 ===
+
+Základní zásady sporného řízení
+
+zásada rovnosti účastníků (účastníci mají před soudem rovná práva),
+zásada dispoziční (procesní iniciativa je dána do rukou účastníků),
+zásada projednací (povinnost účastníků poskytnout soudu všechny potřebné údaje),
+zásada volného hodnocení důkazů (soud hodnotí důkazy dle svého vnitřního přesvědčení),   
+zásada veřejnosti, ústnosti a přímosti (veřejnost procesu s možnou výjimkou vyloučení veřejnosti ve zvláštních případech jako např. u státního tajemství, možnost ústního přednesu s přímým jednáním před soudem),
+zásada jednotnosti řízení (řízení od zahájení až po konec tvoří jeden celek), 
+zásada rychlosti a hospodárnosti řízení (co nejdříve věc soudy projednají a rozhodují),
+zásada formální (procesní) pravdy (soud rozhoduje podle tvrzení a důkazů, daných mu účastníky).
+
+=== SLIDE 10 ===
+
+Zvláštní řízení soudní
+
+zákon o zvláštních řízeních soudních upravuje nesporná řízení a jiná zvláštní řízení (druhá a třetí definice účastníků řízení). 
+Občanský soudní řád upravuje pouze řízení sporná (první definice účastníků řízení) a v ostatních případech se použije subsidiárně 
+taxativní výčet všech nesporných a jiných zvláštních řízení (např. též řízení o rozvod manželství, které bývá považováno za sporné, ale platí pro něj výjimky).
+Důvodová zpráva vyzdvihuje čtyři nové instituty, které musely být nově procesně upraveny:
+podpůrná opatření při narušení schopnosti zletilého právně jednat (nový občanský zákoník rozšiřuje možnosti ukládaných opatření oproti současným institutům omezení a zbavení způsobilosti k právním úkonům),
+nezvěstnost (nový občanský zákoník zavádí institut prohlášení za nezvěstného),
+zásah do integrity (nový občanský zákoník upravuje právo na duševní a tělesnou integritu),
+svěřenský fond (jde o zvláštní druh správy cizího majetku podle nového občanského zákoníku).
+
+=== SLIDE 11 ===
+
+Zákon o zvláštních řízeních soudních
+Zákon o zvláštních řízeních soudních č. 292/2013 Sb. a nabyl účinnosti v souvislosti s rekodifikací českého soukromého práva k 1. lednu 2014. 
+Upravuje nesporná řízení, která byla vyčleněna z občanského soudního řádu.
+Na českém území platil v letech 1855-1950 obdobný zákon č. 208/1854 ř. z., o soudním řízení v nesporných věcech právních, doplněný roku 1931 zákonem č. 100/1931 Sb. z. a n., o základních ustanoveních soudního řízení nesporného.
+Různost účelu sporného a nesporného řízení – ve sporném řízení jde o ochranu porušeného nebo ohroženého subjektivního práva. 
+V nesporném řízení jde o úpravu právních vztahů mezi účastníky pro budoucnost. 
+
+=== SLIDE 12 ===
+
+nesporné řízení má funkci preventivní, kdežto řízení sporné funkci reparační
+téměř všechna meritorní rozhodnutí vydávaná v nesporném řízení mají konstitutivní charakter, takže z hlediska hmotného práva jsou právní skutečností. 
+Zákon je systematicky rozvržen do tří částí.
+Samotná systematika zákona vychází ze systematiky nového občanského zákoníku a tuto kopíruje. 
+V případě obecné části zákona pak byla zvolena systematika institutů kopírující systematiku občanského soudního řádu – opět zejména s ohledem na komfort při jejím užívání. 
+Podle legislativních zvyklostí se jednotlivé části zákonů dělí na hlavy, díly a oddíly. 
+Příbuzné nebo tmaticky spjaté instituty jsou řazeny od jednodušších ke složitějším a od obecných ke zvláštním. 
+
+=== SLIDE 13 ===
+
+Zákon začíná obecnou částí, kde jsou především vymezena obecná ustanovení, která jsou všem řízením upraveným v zákoně společná.
+vymezení příslušnosti soudů, účastníků řízení, zahájení řízení, specifika průběhu řízení (průběh soudního řízení je upraven způsobem reflektujícím povahu řízení, kdy způsob úpravy počítá se subsidiárním užitím občanského soudního řádu na průběh řízení, když specifika pro nesporná a jiná zvláštní řízení jsou výslovně upravena v tomto zákoně), rozhodování, užití opravných prostředků atd. 
+Část druhá - nesporná řízením a jiná zvláštní řízení 
+Část druhá je členěna do několika hlav, které upravují řízení shodné problematiky. 
+
+=== SLIDE 14 ===
+
+Hlava I. - řízení o některých otázkách týkajících se fyzických osob. Hlava je dále členěna na jednotlivé díly a oddíly, které upravují druhově stejná řízení
+Hlava II. - řízení o některých otázkách týkajících se právnických osob a ve věcech svěřenského fondu. 
+Hlava III. - upravuje komplexně řízení o pozůstalosti, a to včetně likvidace - Nově soud bude muset zjišťovat, zda zůstavitel část pozůstalosti neodkázal, následně bude soud zjišťovat, zda nebyla uzavřena dědická smlouva, a až poté bude soud zkoumat existenci a případný obsah závěti. Teprve poté, co soud zjistí všechny výše uvedené skutečnosti a ani jedna z těchto situací nenastane, bude připadat v úvahu rozhodování o dědictví ze zákona. Podrobnější úpravu bude vyžadovat např. postavení správců dědictví tak, aby bylo možno pohotověji řešit situace vzniklé po úmrtí podnikatelů a lépe tak zajistit plynulý chod jejich 
+
+=== SLIDE 15 ===
+
+Hlava IV. - nesporná a jiná zvláštní řízení, která se tematicky nevešla do žádné z předchozích hlav; (řízení o úschovách, o soudním prodeji zástav, o umoření listin)
+Hlava V. - řízení ve věcech rodinněprávních. V této hlavě jsou upravena všechna řízení týkající se rodinného práva (s výjimkou řízení ve věcech manželského majetkového práva a výživného mezi zletilými osobami, která probíhají čistě podle pravidel soudního řízení sporného). 
+Část třetí zákona - závěrečná ustanovení
+
+=== SLIDE 16 ===
+
+Rekodifikace přinesla mimo jiné tyto terminologické změny
+právní osobnost – dříve způsobilost k právům a povinnostem,
+svéprávnost – dříve způsobilost k právním úkonům,
+právní jednání – dříve právní úkon,
+pozůstalost – souhrnný pojem pro dědictví a odkaz,
+obchodní korporace – souhrnný pojem pro obchodní společnosti a družstva,
+veřejný rejstřík právnických osob – souhrnný pojem pro obchodní rejstřík, nadační rejstřík a rejstřík obecně prospěšných společností.
+
+=== SLIDE 17 ===
+
+Občanský soudní řád
+Občanské soudní řízení (včetně zákona o zvláštních řízení soudních) se dělí na:
+Řízení nalézací 
+Řízení zajišťovací
+I. Řízení nalézací
+Řízení nalézací je řízení, v němž soud zjišťuje (nalézá) co právem nebo povinností je nebo co právo tvoří. Výsledkem je autoritativní rozhodnutí soudu, kterým může být: a) rozsudek, b) usnesení, c) platební rozkaz ve zkráceném řízení soudním
+
+=== SLIDE 18 ===
+
+Řízení nalézací se dělí na:
+
+řízení sporné, o které jde tam, kde v řízení vystupuje žalobce (navrhovatel) a žalovaný (odpůrce). Zahajuje se vždy na návrh žalobce (navrhovatele) podáním příslušné žaloby. Platí zde zásada dispoziční, projednací a formální pravdy (např.žaloba o náhradu škody).
+řízení nesporné, zde chybí některý ze znaků sporného řízení a jde především o účelné vyřešení věci, např. adopci, vyřešení dědictví, prohlášení za mrtvého, zápis do obchodního rejstříku aj. Nesporné řízení lze zahájit na návrh některého z účastníků, ale i bez návrhu, tedy z vlastního podnětu soudu. 
+
+=== SLIDE 19 ===
+
+Pravomoc a příslušnost soudů
+Pravomoc a příslušnost soudu =  který konkrétní soud je oprávněn případ rozhodovat
+Pravomoc soudů Pravomoc soudů rozhodovat obchodní spory vyplývá z občanského soudního řádu (§ 7 občanského soudního řádu, dále jen OSŘ).
+Příslušnost soudů:
+věcná, která určuje, který soud je příslušný v řízení v prvním stupni. Těmito soudy jsou ve většině případů okresní (obvodní) soudy. Krajské soudy rozhodují jako soudy prvního stupně v případech uvedených v § 9, odst. 2, 3 OSŘ
+místní, která určuje který z místně příslušných soudů bude věc řešit. Rozlišuje se příslušnost:
+obecná, kterou je vždy bydliště či sídlo žalovaného,
+na výběr daná v OSŘ, kterou si může navrhovatel vybrat, jde např. o místo pracoviště odpůrce nebo místo, kde došlo ke škodě,
+výlučná, kterou OSŘ určuje taxativně a potom předchozí dvě nelze použít (poslední společné bydliště manželů před rozvodem).
+
+=== SLIDE 20 ===
+
+Řízení před soudem v prvním stupni
+Zahájení řízení: 
+řízení je zahájeno, když došel soudu návrh na zahájení řízení (žaloba) 
+Žaloba – musí splňovat obecné náležitosti podání (kdo podává, kterému soudu směřuje, které věci se týká, co je cílem a datum a podpis - žaloba
+Vedle obecných náležitostí musí každá žaloba obsahovat: 
+přesné označení účastníků, čímž je u obchodní společnosti název dle obchodního rejstříku, sídlo, IČ a u fyzické osoby její jméno, příjmení, bydliště, při možné záměně osob (např. stejné jméno a příjmení u otce a syna) se uvede i datum narození, případně se uvádí jméno zástupce, advokáta,
+
+=== SLIDE 21 ===
+
+vylíčení rozhodných skutečností s označením důkazů, které musí být k žalobě (nejpozději při dokazování) předloženy soudu
+žalobní petit (petit je znění de facto rozsudku, který je uveden v závěru žaloby a z kterého vyplývá, jak požadujeme, aby soud rozhodl (např.: Žalovaný je povinen zaplatit žalobci částku ve výši 1,000.000,-Kč s úroky z prodlení od (data splatnosti) do dne uhrazení spolu s náklady soudního řízení a právního zastupování (pokud vznikly). To vše do tří dnů ode právní moci rozsudku).
+uhrazení soudního poplatku na základě výzvy soudu k jeho uhrazení
+Podavatel může požádat o prominutí nebo snížení platby soudního poplatku, o kterém rozhoduje soud usnesením.
+
+=== SLIDE 22 ===
+
+Druhy žalob
+žaloba na plnění – reparační povaha, rozhodnutí má deklaratorní účinek (osvědčují určitý právní stav věci, např. žaloba o plnění ve výši 50.000,--Kč). Typickou žalobou je žaloba na zaplacení, 
+žaloba určovací – vyslovuje existenci či neexistenci oprávnění nebo právního vztahu. Rozhodnutí mají deklaratorní účinky (např. žaloba o neplatnost uzavřené kupní smlouvy). Typickou žalobou je žaloba negatorní, jejímž cílem je zdržení se určité činnosti - např. při rušení sousedských práv (hlukem, popílkem nad míru přiměřenou poměrům),
+žaloba pravotvorná – zakládá, ruší nebo mění právní vztah (např. žaloba u zrušení podílového spoluvlastnictví)
+
+=== SLIDE 23 ===
+
+Průběh řízení
+Pokud bylo zahájení řízení na základě žalobního návrhu, postupuje v něm soud i bez dalších návrhů tak, aby věc byla v co nejkratší době projednána a následně rozhodnuta. Přitom se má soud vždy pokusit (po poučení účastníků) spor vyřešit smírně.
+Soud nařídí jednání, které je vždy ústní a jehož účelem je prokázat tvrzené skutečnosti v rámci tzv. DOKAZOVÁNÍ. 
+Důkazními prostředky jsou listinné důkazy, svědecké výpovědi, znalecké posudky, i jiné důkazní prostředky, které soud připustí. 
+Výsledkem řízení je autoritativní soudní rozhodnutí - rozsudek, jestliže soud rozhodne ve věci samé (v meritu věci). 
+
+=== SLIDE 24 ===
+
+V soudním řízení nalézacím sporném je soud vázán návrhy účastníků.
+Uplyne-li lhůta ve které mělo být podle rozsudku plněno marně a povinný svou povinnost nesplní (a nepodal řádný opravný prostředek), stává se rozsudek rovněž vykonatelným, jinými slovy rozsudek je v PRÁVNÍ MOCI. 
+Rozsudek, který je rozhodnutím o věci samé obsahuje:
+určení soudu, 
+určení účastníků,
+vlastní rozhodnutí, které se označuje jako výrok,
+odůvodnění rozhodnutí,
+poučení o odvolání.
+
+=== SLIDE 25 ===
+
+Druhy rozsudků:
+podle účinků dělíme rozsudky na:
+konstitutivní (tento rozsudek zakládá, mění, ruší právní vztah),
+deklaratorní (tento rozsudek deklaruje – potvrzuje existenci, či neexistenci určitého práva nebo určité povinnosti),
+podle vztahu rozsudku k žalobě dělíme rozsudky na:
+rozsudky na plnění,
+rozsudky určovací,
+rozsudky o osobním vztahu,
+rozsudky na založení, změnu nebo zrušení právního vztahu.
+
+=== SLIDE 26 ===
+
+podle vztahu k předmětu řízení:
+
+částečný rozsudek (obsahuje výrok pouze o části předmětu řízení),
+mezitímní rozsudek (obsahuje výrok pouze o základu věci, např. o tom, zda škoda vznikla či nikoliv),
+rozsudek pro uznání (vydává soud v případě, když dojde k uznání nároku žalovanou stranou), tento rozsudek lze vydat, když se žalovaný nevyjádřil na písemnou výzvu soudu ve stanovené lhůtě (bez vážného důvodu),
+rozsudek pro zmeškání - kontumační, vydává soud v případě návrhu žalobce, řádného předvolání žalovaného s poučením o možnosti vydat tento rozsudek, bezdůvodné a neomluvené nedostavení se na první jednání ze strany žalovaného. Je nutná účast žalobce. Jde o kumulativní podmínky. Rozsudek nelze vydat v případech, kdy nelze uzavřít smír.
+
+=== SLIDE 27 ===
+
+Opravné prostředky  
+Rozlišujeme:
+Opravné prostředky řádné které lze podat jen do rozhodnutí, které ještě nenabylo právní moci. V našem právním řádu, kde je soudnictví dvouinstanční je to pouze odvolání.
+Opravné prostředky mimořádné
+
+=== SLIDE 28 ===
+
+Odvolání
+Odvolání je možné podat v odvolací lhůtě, která je 15 dnů od doručení rozhodnutí. 
+v poslední den lhůty poště k přepravě.
+ Odvolání má odkladný účinek, tj. že rozhodnutí nenabývá právní moci a nestává se vykonatelným. 
+ Výjimky pokud se týká vykonatelnosti může stanovit v závažných případech soud. 
+
+=== SLIDE 29 ===
+
+Odvolání se podává soudu druhého stupně (druhé instanci) a to prostřednictvím soudu, který rozhodoval v prvním stupni. Soud druhého stupně rozhoduje tak, že:
+Odvolání odmítne (odvolání podáno po lhůtě)
+Rozhodnutí soudu I. stupně potvrdí,
+Rozhodnutí soudu I. stupně zruší a vrátí k soudu I. stupně
+Rozhodnutí soudu I. stupně změní a rozhodne v rámci své rohodovací činnosti
+
+=== SLIDE 30 ===
+
+Mimořádné opravné prostředky
+které lze podat jen do rozhodnutí, která již nabyla právní moci. V našem právním řádu jde o:
+
+dovolání (podat do dvou měsíců od doručení rozhodnutí odvolacího soudu prvního stupně.
+Nelze uplatnit nové skutečnosti.
+Dovolání projednává a o tomto rozhoduje Nejvyšší soud ČR. Dovolání nemá vliv na právní moc a vykonatelnost). J
+Je nutné zastoupení advokátem. 
+Lze ho podat jen v případech, kdy je:
+řízení postiženo vadou, která mohla mít za následek nesprávné rozhodnutí
+rozhodnutí spočívá na nesprávné, právním posouzení věci
+rozhodnutí vychází ze skutkových zjištění, která nemají oporu v dokazování
+
+=== SLIDE 31 ===
+
+Rozhodčí řízení
+Rozhodčí řízení (někdy též arbitráž) je mimosoudní způsob řešení sporů nezávislými a nestrannými rozhodci, který bývá využíván jako alternativa civilního procesu při řešení majetkových sporů. 
+Rozhodčí řízení je neveřejné, což je spolu s jeho rychlostí a často i nižšími náklady ve srovnání s běžným soudním řízením považováno za jeho největší výhody.
+Rozhodčí řízení v České republice je upraveno zákonem č. 216/1994 Sb., o rozhodčím řízení a o výkonu rozhodčích nálezů, ve znění pozdějších předpisů, který nabyl účinnosti dnem 1.1.1995. 
+
+=== SLIDE 32 ===
+
+S účinností od 1.12.2016 nelze uzavřít platnou rozhodčí smlouvu v obchodním styku se spotřebitelem. 
+Výhody rozhodčího řízení:
+je jednoinstanční, rychlé a méně formální. Od podání žaloby do vydání rozhodčího nálezu uběhne často pouze několik měsíců nebo dokonce několik týdnů; doručením stranám sporu nabývá rozhodčí nález právní moci a stává se vykonatelným. Přezkum je možný pouze tehdy pokud je to sjednáno v rozhodčí doložce.
+Dobrá vykonatelnost rozhodčích nálezů.
+
+=== SLIDE 33 ===
+
+výběr rozhodců – na seznamu rozhodců je zapsáno mnoho odborníků ze všech oblastí práva a ekonomiky České republiky i zahraničí rozumné náklady na vedení sporu; poplatek za rozhodčí řízení u tuzemských sporů s předmětem sporu do 50.000.000,- Kč činí 5% z hodnoty sporu, minimálně však 11.000,- Kč; 
+Rozhodčí smlouva: 
+smluvní strany se mohou již při uzavírání smlouvy dohodnout, že případné spory mezi nimi budou vyňaty z pravomoci obecných soudů a budou řešeny buď v rozhodčím řízením u stálého rozhodčího soudu nebo rozhodčím řízením ad hoc.
+Taková dohoda se nazývá rozhodčí smlouva a pokud je součástí hlavní smlouvy, označuje se jako rozhodčí doložka. 
+Strany mohou také rozhodnutí svěřit spor do rozhodčího řízení učinit až po vzniku sporu a uzavřít samostatnou smlouvu o rozhodci. 
+V obou případech půjde o platnou rozhodčí smlouvu jen tehdy, bude-li uzavřena písemně
+
+=== SLIDE 34 ===
+
+Obsah 
+Pojem, prameny a subjekty mezinárodního práva veřejného (MPV).
+Základní instituty MPV: mezinárodní smlouvy, obyčej, jus cogens, odpovědnost států, prosazování závazků.
+Mezinárodní právo soukromé (MPS): příslušnost soudů, rozhodné právo, uznání a výkon cizích rozhodnutí.
+EU kolizní a procesní rámec: Brusel I bis (1215/2012), Řím I (593/2008), Řím II (864/2007).
+Právo EU: prameny, zásady (přednost, přímý účinek, loajalita, efektivita).
+Soudní ochrana v EU: předběžné otázky (čl. 267), žaloby (čl. 258–260, 263, 265, 268/340 SFEU).
+Příklady a dopady pro veřejnou správu a samosprávu.
+
+Mezinárodní právo veřejné a soukromé, právo Evropské unie (včetně soudní ochrany)
+
+=== SLIDE 35 ===
+
+Pojem, funkce a prameny
+Mezinárodní právo veřejné (MPV) je soubor právních norem upravujících vztahy mezi státy a dalšími subjekty mezinárodního práva.
+Jeho cílem je mírové soužití, spolupráce, ochrana lidských práv a řešení sporů.
+Prameny podle čl. 38 Statutu Mezinárodního soudního dvora (MSD):
+Mezinárodní smlouvy (např. Vídeňská úmluva o smluvním právu z roku 1969),
+Mezinárodní obyčej – ustálená praxe států doprovázená přesvědčením, že jde o právní povinnost (opinio iuris),
+Obecné právní zásady uznávané civilizovanými národy,
+Pomocné prameny – soudní rozhodnutí a nauka (doktrína).
+
+Jus cogens jsou kogentní, tedy nepřekročitelné normy MPV, od nichž se nelze odchýlit.
+Patří sem například zákaz agrese, genocidy, otroctví nebo mučení.
+
+Mezinárodní právo veřejné (MPV)
+
+=== SLIDE 36 ===
+
+Subjekty mezinárodního práva veřejného
+Státy – mají plnou mezinárodněprávní subjektivitu, tj. způsobilost mít práva a povinnosti podle MPV.
+Mezinárodní organizace – subjektivitu odvozenou (např. OSN, Rada Evropy, Evropská unie).
+Jednotlivci a právnické osoby – pouze v omezeném rozsahu, zejména v oblasti mezinárodního trestního práva (např. odpovědnost za válečné zločiny) nebo mezinárodní ochrany lidských práv (např. možnost podávat stížnosti k mezinárodním orgánům).
+
+=== SLIDE 37 ===
+
+Odpovědnost států a prosazování MPV
+Porušení mezinárodního závazku zakládá odpovědnost státu za protiprávní čin.
+Následky zahrnují:
+ukončení protiprávního jednání,
+reparace (restituce, náhrada škody, satisfakce).
+Prosazování norem MPV probíhá prostřednictvím:
+diplomatických jednání,
+mediace, smírčího řízení,
+arbitráže,
+řízení před Mezinárodním soudním dvorem,
+sankcí Rady bezpečnosti OSN,
+a krajně – protiopatření (countermeasures) v mezích mezinárodního práva.
+Příklad
+Pokud stát jednostranně znárodní majetek zahraničního investora bez náhrady, vzniká odpovědnost za protiprávní čin a investor může žalovat stát před rozhodčím soudem (např. ICSID).
+
+=== SLIDE 38 ===
+
+Pojem a funkce
+Mezinárodní právo soukromé upravuje soukromoprávní vztahy s mezinárodním prvkem, tj. takové, kde je alespoň jeden cizí prvek –
+např. odlišná státní příslušnost účastníků, místo uzavření smlouvy, výkonu závazku nebo vznik škody v jiném státě.
+MPS určuje:
+mezinárodní příslušnost soudů,
+rozhodné právo,
+uznání a výkon cizích soudních rozhodnutí.
+
+Základní úpravu v České republice obsahuje zákon č. 91/2012 Sb., o mezinárodním právu soukromém (ZMPS),
+který je doplňován přímo použitelnými nařízeními EU.
+
+Mezinárodní právo soukromé (MPS)
+
+=== SLIDE 39 ===
+
+Příslušnost soudů – Brusel I bis (EU) č. 1215/2012
+Nařízení stanoví, že:
+základním pravidlem je příslušnost soudu místa bydliště žalovaného,
+existují i zvláštní příslušnosti – např. místo plnění smlouvy, místo vzniku škody,
+spotřebitelé a zaměstnanci požívají zvláštní ochranu,
+prorogační doložky umožňují smluvní volbu soudu.
+Rozsudky vydané v jednom členském státě EU se automaticky uznávají a vykonávají v jiném státě EU bez nutnosti zvláštního řízení (exequatur).
+
+=== SLIDE 40 ===
+
+Rozhodné právo – Řím I a Řím II
+Řím I (ES) č. 593/2008 – upravuje smluvní závazky, přičemž prioritu má volba práva.
+Pokud chybí, použije se právo obvyklého bydliště strany, která poskytuje charakteristické plnění.
+Řím II (ES) č. 864/2007 – řeší mimosmluvní závazky, obvykle podle práva místa, kde vznikla škoda (lex loci damni), s možností výjimek.
+
+Příklad
+Český spotřebitel uzavře smlouvu s německým e-shopem – příslušnost podle Brusel I bis má soud v ČR, rozhodné právo podle Řím I může být české, pokud jde o ochranu spotřebitele.
+
+=== SLIDE 41 ===
+
+Prameny a struktura
+Primární právo: Smlouva o EU (SEU), Smlouva o fungování EU (SFEU), Listina základních práv EU, přístupové smlouvy.
+Sekundární právo: nařízení (přímo použitelná), směrnice (vyžadují transpozici), rozhodnutí, doporučení a stanoviska.
+Základní zásady: přednost (primacy), přímý účinek (direct effect), loajalita, ekvivalence a efektivita.
+
+Právo Evropské unie
+
+=== SLIDE 42 ===
+
+Soudní ochrana v EU
+Soudní ochrana v EU má dva pilíře:
+vnitrostátní soudy – aplikují unijní právo,
+Soudní dvůr EU (SDEU) – zajišťuje jednotný výklad a platnost práva EU.
+a) Předběžné otázky (čl. 267 SFEU)
+Národní soud může (a soud poslední instance musí) požádat SDEU o výklad nebo posouzení platnosti unijních aktů.
+Rozhodnutí SDEU je závazné a zajišťuje jednotný výklad práva EU.
+b) Žaloba pro nesplnění povinnosti (čl. 258–260 SFEU)
+Komise nebo jiný členský stát může žalovat stát, který porušil právo EU.
+SDEU určí porušení, a pokud stát nevyhoví, může mu být uložena pokuta nebo penále.
+c) Žaloba na neplatnost (čl. 263 SFEU)
+Slouží ke kontrole legality aktů EU. Privilegovaní žalobci (státy, Parlament, Rada, Komise) mají plnou legitimaci.
+Jednotlivci musí prokázat, že jsou aktem přímo a osobně dotčeni.
+
+=== SLIDE 43 ===
+
+d) Žaloba na nečinnost (čl. 265 SFEU)
+Lze ji podat, pokud orgán EU nekoná tam, kde měl povinnost jednat.
+e) Odpovědnost EU za škodu (čl. 268/340 SFEU)
+Unie odpovídá za škodu způsobenou jejími orgány – musí jít o porušení právní normy přiznávající práva jednotlivcům,
+porušení musí být dostatečně závažné a musí existovat příčinná souvislost.
+f) Státní odpovědnost za porušení práva EU (Francovich, Brasserie)
+Pokud stát poruší právo EU (např. neprovedl směrnici), nahradí škodu jednotlivcům.
+Podmínky: norma přiznává práva, porušení je závažné, a existuje kauzalita
+
+=== SLIDE 44 ===
+
+Příklady
+Obecní úřad musí aplikovat nařízení EU i proti rozpornému českému zákonu – zásada přednosti.
+Spotřebitel se může dovolávat jasných ustanovení směrnice vůči státu (vertikální přímý účinek).
+Pokud soud pochybuje o výkladu směrnice, může položit předběžnou otázku SDEU.
+
+=== SLIDE 45 ===
+
+Orgány veřejné správy (včetně obcí a krajů) jsou povinny:
+zajistit plnou účinnost a přednost unijního práva,
+vykládat vnitrostátní předpisy eurokonformně,
+respektovat judikaturu SDEU,
+předcházet nesprávnému úřednímu postupu, který by mohl založit odpovědnost státu nebo obce za škodu.
+
+Dopady na veřejnou správu a samosprávu
+
+=== SLIDE 46 ===
+
+Jaké jsou hlavní prameny mezinárodního práva veřejného podle čl. 38 Statutu MSD?
+Co je mezinárodní obyčej a jak se prokazuje opinio iuris?
+Vysvětlete rozdíl mezi MPV a MPS na praktickém příkladu.
+Jak se určuje mezinárodní příslušnost soudů v EU podle nařízení Brusel I bis?
+Kdy se použije Řím I a kdy Řím II?
+Co znamená zásada přednosti a přímého účinku práva EU?
+Jak funguje řízení o předběžné otázce podle čl. 267 SFEU?
+Jaké žaloby lze podat u soudů EU podle SFEU?
+Za jakých podmínek vzniká státní odpovědnost za porušení práva EU?
+Jaké povinnosti mají správní orgány a samosprávy při aplikaci práva EU?
+
+Kontrolní otázky
+
+=== SLIDE 47 ===

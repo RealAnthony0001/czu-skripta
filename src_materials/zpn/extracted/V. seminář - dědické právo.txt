@@ -1,0 +1,168 @@
+=== SLIDE 1 ===
+*
+Základy právních naukDědické právo
+JUDr. Ing. Eva Daniela Cvik, Ph.D. et. Ph.D.
+email: Cvik@pef.czu.cz
+=== SLIDE 2 ===
+Dědické právo
+Smyslem a účelem nového občanského zákoníku (NOZ) je – až na výjimky – upravit veškeré soukromoprávní vztahy v jednom kodexu. 
+Nový zákoník klade důraz na naše demokratické právní tradice, jakož i na principy a standardy soukromého práva v Evropě.
+Základním obecným ideovým zdrojem rekodifikace je vládní návrh občanského zákoníku bývalého Československa z r. 1937, který nebyl jako zákon přijat kvůli událostem následujícím po Mnichovské dohodě.
+Důvodem je především to, že tento vládní návrh sledoval modernizační revizi rakouského Obecného zákoníku občanského (ABGB) z r. 1811 v jeho konfrontaci s novějšími evropskými zákoníky, zejména německým a švýcarským. 
+Nový občanský zákoník však hledal inspiraci i v současných aplikovaných zahraničních úpravách, a to především v zákoníku německém, švýcarském, rakouském, italském a nizozemském.
+*
+=== SLIDE 3 ===
+Dědické právo
+Základní informace o dědickém právu: 
+Právní úprava zakotvena v občanském zákoníku
+ Smrt - právní událost
+ K označení zemřelého užívá občanský zákoník pojmu ZŮSTAVITEL
+PŘEDPOKLADY DĚDĚNÍ
+SMRT FYZICKÉ OSOBY (popřípadě prohlášení za mrtvého) 
+důkazem je úmrtní list, rozhodnutí soudu
+EXISTENCE POZŮSTALOSTI
+-     existence souboru práv a povinností, které jsou předmětem dědického řízení 
+EXISTENCE DĚDICE A JEHO ZPŮSOBILOST
+-     dědic musí existovat (fyzická nebo právnická osoba)
+     dědic musí být způsobilý dědictví přijmout (dědic je nezpůsobilý např. pokud   
+       spáchá trestný čin proti zůstaviteli, jeho dětem či manželovi..)
+
+
+=== SLIDE 4 ===
+Dědické právo
+PRÁVNÍ DŮVOD DĚDĚNÍ
+ZÁVĚŤ
+ZÁKON 
+DĚDICKÁ SMLOUVA (nově dle NOZ)
+
+Základní názvosloví
+Dědické právo - právvo na pozůstalost nebo na poměrný podíl z ní
+Pozůstalost - veškeré jmění zůstavitele k okamžiku jeho smrti, které je způsobilé přejít na právní nástupce, do pozůstalosti nespadají práva a povinnosti, jež jsou vázána výlučně na osobu zůstavitele
+     Dědictví -  pozůstalost, která náleží dědici
+
+*
+=== SLIDE 5 ===
+Dědické právo
+Závěť:
+ZÁVĚŤ je jednostranný projev vůle zůstavitele, kterým rozhoduje o nakládání s vlastním majetkem pro případ smrti
+Forma závěti MUSÍ BÝT PÍSEMNÁ, NOZ připouští i ÚSTNÍ – tzv. privilegovaná závěť (učiněná před starostou, na palubě letadla, lodi nebo ve válečném konfliktu) pořízená za mimořádných situací- např. při bezprostředním ohrožení života
+NOZ upravuje zcela nový institut, kterým je dědická substituce - zůstavitel může stanovit náhradníka pro svého dědice, který dědictví nenabyde
+DLE NOZ  je nově v závěti možno připojit i tzv. vedlejší doložky, kterými jsou: 
+podmínka – její splnění musí nastat až po zůstavitelově smrti (např. podmínkou může být vystudování vysoké školy
+doložka času – váže se k určité události, která v budoucnu nastat musí
+Příkaz – zůstavitel může přikázat v závěti, aby určitým způsobem dědic konal
+
+*
+=== SLIDE 6 ===
+Dědické právo
+Změny v dědickém právu jsou především v těchto oblastech:
+Dědické tituly, 
+Dědické smlouvy, 
+Závěť, 
+Náhradní dědic, 
+Přechod dluhů, 
+Zřeknutí se dědického práva,
+Právo na povinný podíl a neopomenutelný dědic,
+Odkaz 
+
+
+
+=== SLIDE 7 ===
+Dědické právo
+Dědické tituly: 
+Dnešní právní úprava rozlišuje dva právní tituly, na jejichž základě může být osoba povolána za dědice. 
+Současný Občanský zákoník nově upravuje v § 1476, že dědickými tituly jsou závěť, zákon a dědická smlouva.
+dědická smlouva, vychází z úpravy obvyklé v  kontinentální Evropě.
+ Co do právní síly je dědická smlouva nejsilnější dědický titul.
+Zbylé dva dědické tituly zůstávají zachovány, ale dochází k posílení poslední vůle zůstavitele, a proto je závěť více preferována před děděním ze zákona, k němuž by mělo dojít pouze ve výjimečných případech.
+=== SLIDE 8 ===
+Dědické právo
+Dědická smlouva
+Vzor pro návrh úpravy dědické smlouvy poskytly právní řády Švýcarska, Rakouska a Německa. 
+Na rozdíl od závěti, která je jednostranným právním jednáním zůstavitele, se v případě dědické smlouvy jedná o dohodu dvou stran, kterou zůstavitel povolává k pozůstalosti nebo její části druhou osobu, a to buď bezúplatně nebo za úplatu, či jiný majetkový prospěch, který bude zůstaviteli poskytnut za jeho života. 
+Jelikož je dědická smlouva dvoustranným právním jednáním, není možné ji jednostranně zrušit, což dává předpokládaným dědicům vyšší jistotu, že se skutečně jednou stanou vlastníky. Nicméně dědická smlouva nijak neomezuje zůstavitele v nakládání s majetkem za jeho života. 
+Dědickou smlouvou nelze pořídit o celé pozůstalosti. 
+Čtvrtina pozůstalosti musí zůstat volná, aby o ní zůstavitel mohl pořídit podle své zvlášť projevené vůle. 
+Chce-li zůstavitel zanechat smluvnímu dědici i tuto čtvrtinu, může tak učinit závětí.
+=== SLIDE 9 ===
+Dědické právo
+Závěť 
+opět v souladu s převažující kontinentální právní úpravou (např. Polsko, Německo, Rakousko, Litva atd.) zavádí i možnost pořídit závěť s úlevami. 
+Tato nová forma závěti, je určena pro osoby, které se díky nečekané události, např. živelná pohromy tzv. privilegovaná závět ma, válka apod. nacházejí v situaci, kdy jsou v ohrožení života a nemohou využít tradiční formy pro pořízení závěti.
+Závěť ústní před třemi svědky (omezená platnost závěti na dva týdny).
+Závěť zaznamenaná starostou obce, na jejímž území se zůstavitel nalézá (omezená platnost závěti na tři měsíce).
+Závěť pořízená na palubě námořního plavidla, letadla, ve válce před velitelem vojenské jednotky ČR (omezená platnost závěti na tři měsíce).
+
+
+
+=== SLIDE 10 ===
+Dědické právo
+Náhradní dědic :
+Zůstavitel může pro případ, že dědictví nenabude osoba, kterou povolal za dědice, povolat této osobě náhradníka
+také náhradníkům může povolat postupně další náhradníky. 
+Povolá-li zůstavitel takto několik náhradníků, dědí ten, který je ve výčtu nejbližší osobě, která dědictví nenabyla.
+Dědická nezpůsobilost:
+Z dědického práva je vyloučen, kdo se dopustil činu povahy úmyslného trestného činu proti zůstaviteli, jeho předku, potomku nebo manželu nebo zavrženíhodného činu proti zůstavitelově poslední vůli, zejména tím, že zůstavitele k projevu poslední vůle donutil nebo lstivě svedl, projev poslední vůle zůstaviteli překazil nebo jeho poslední pořízení zatajil, zfalšoval, podvrhl nebo úmyslně zničil, ledaže mu zůstavitel tento čin výslovně prominul.
+
+
+
+*
+=== SLIDE 11 ===
+Dědické právo
+Přechod dluhů:
+Nová úprava občanského zákona posiluje pozici věřitelů tím, že primárně dochází k přechodu povinnosti k úhradě dluhů v plném rozsahu. 
+Dědic musí uhradit zůstavitelovy dluhy i nad rozsah nabytého dědictví, případně ze svého výlučného majetku. 
+Jistě není v určitých případech vhodné, aby dědic byl povinen k úhradě dluhů nad rozsah nabytého majetku. Je mu proto zákonem poskytnuta ochrana, spočívající v možnosti ohraničení rozsahu povinnosti k úhradě zůstavitelových dluhů – Soupis majetku.
+Dědic může požádat o vyhotovení soupisu pozůstalosti, který zpravidla vyhotoví notář. 
+V jednoduchých případech může být soupis pozůstalosti nahrazen společným prohlášením dědiců o majetku 
+
+=== SLIDE 12 ===
+Dědické právo
+Zřeknutí se dědického práva:
+Dědici je umožněno se svého dědické práva zřeknout ve smlouvě se zůstavitelem. 
+Pro tuto smlouvu se navrhuje forma veřejné listiny. 
+Zavedení zřeknutí se dědictví je velmi kladně vnímáno i odbornou veřejností, jelikož povede k vypořádání případných dědických sporů již za zůstavitelova života.
+Zřeknutí se dědictví je praktické v případech, kdy zůstavitel za svého života zvýhodní nějakého z případných dědiců.  
+Dědického práva se lze předem zříci smlouvou se zůstavitelem
+není-li jinak ujednáno, působí zřeknutí i proti potomkům. 
+Kdo se zřekne dědického práva, zříká se tím i práva na povinný díl, kdo se však zřekne jen práva na povinný díl, nezříká se tím práva z dědické posloupnosti.
+Smlouva vyžaduje formu veřejné listiny, práva a povinnosti z ní však mohou být zrušeny, pokud strany dodrží písemnou formu.
+
+
+
+
+=== SLIDE 13 ===
+Dědické právo
+Právo na povinný podíl a neopomenutelný dědic
+Nový občanský zákoník zůstal pouze u potomků, jakožto nepominutelných dědiců.
+Dochází však k posílení pořizovací svobody zůstavitele, jelikož se snižuje rozsah práva nepominutelných dědiců na jejich zákonný dědický podíl. 
+V případě nezletilého potomka jsou to 3/4 jeho zákonného dědického podílu a v případě zletilého potomka pak 1/4 zákonného dědického podílu.  
+Nová úprava především posiluje pořizovací svobodu zůstavitele a do jisté míry též předchází problémům se vznikem nechtěných podílových spoluvlastnictví. 
+Dále již pominutí nepominutelného dědice v závěti nezpůsobuje její neplatnost, byť relativní, ale pouze zakládá právo nepominutelného dědice požadovat vyplacení svého povinného dílu.
+
+
+
+=== SLIDE 14 ===
+Dědické právo
+Odkaz
+Osoba, které přísluší právo z odkazu je odkazovníkem, nikoliv dědicem. 
+Odkazovníkem je ten, kdo má na základě zůstavitelova příkazu obdržet od dědice jednotlivou věc, případně několik věcí určitého druhu. 
+Odkazovník není dědicem a není ani povinen k úhradě zůstavitelových dluhů. 
+Odkazovník má právo požadovat vydání předmětu odkazu po dědici nebo jiném odkazovníkovi. 
+Zřízení odkazu je praktické zejména pro případy, kdy zůstavitel chce určité osobě zanechat jen určitou věc na památku.  
+odkaz zůstavitel zřídí tak, že v pořízení pro případ smrti nařídí určité osobě, aby odkazovníku vydala předmět odkazu. 
+Odkazovníkem může být jen osoba způsobilá dědit.
+Povolá-li zůstavitel dědice s určením, že ten určitou věc dědit nemá, považuje se to za zřízení odkazu zákonným dědicům.
+
+=== SLIDE 15 ===
+Dědické právo
+Odkazy připadají k tíži všem dědicům podle poměru jejich podílů, a to i tehdy, byla-li odkázána věc náležející jednomu ze spoludědiců.
+Má se za to, že odkaz byl odvolán, jestliže zůstavitelodkázanou věc zničí, nebo ji zcizí a znovu nenabude,odkázanou věc změní takovým způsobem, že to je již věc jiná, neboodkázanou pohledávku vymůže a vybere.
+Odkazovník nabývá právo na odkaz pro sebe a pro své nástupce smrtí zůstavitele.
+Odkázanou věc nabývá odkazovník způsobem, jakým se nabývá vlastnické právo.
+Dospěje-li právo na odkaz, může se odkazovník domáhat vydání odkázané věci. 
+Zapisuje-li se odkázaná věc do veřejného seznamu, nahradí vydání věci prohlášení vykonavatele závěti, jinak obtížené osoby, s úředně ověřeným podpisem.
+*
+=== SLIDE 16 ===
+Děkuji za pozornost …..
+

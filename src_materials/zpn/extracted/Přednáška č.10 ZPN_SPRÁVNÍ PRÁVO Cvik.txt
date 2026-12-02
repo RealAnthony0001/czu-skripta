@@ -1,0 +1,587 @@
+=== SLIDE 1 ===
+
+Základ právních nauk
+JUDr. Ing. Eva Daniela Cvik, Ph.D. et. Ph.D. 
+tel: +420 775 274 168, email: cvik@pef.czu.cz 
+
+10/12/25
+Správní právo
+
+=== SLIDE 2 ===
+
+Pojem správa 
+Správa – vedení, ekonomické řízení, resp. péče o nějaké záležitosti , správa = administrativa 
+Za správu (administrativu)lze  v obecném chápání považovat záměrnou činnost sledující dosažení určitého cíle. 
+Rozlišujeme správu 
+Soukromou
+Veřejnou 
+
+=== SLIDE 3 ===
+
+Veřejná správa 
+Veřejná správa
+„Veřejná správa je správou veřejných záležitostí, která je uskutečňována ve veřejném zájmu, jakožto projev, resp. součást výkonné moci. 
+Vzhledem k tomu, že jde o organizovanou činnost, musí být svěřena určitému subjektu, který zaručuje, že bude vykonávána. 
+Tímto subjektem je v první řadě stát a dále jiné subjekty, které k tomu byly státem zákonem zmocněny…
+ Veřejná správa je tvořena dvěma subsystémy, a to státní správou a samosprávou.“ (Mates, Wokoun: str.135).	
+
+=== SLIDE 4 ===
+
+Správa -  činnost sledující záměrně krátkodobé či dlouhodobé tvůrčí úkoly a udržuje určitý pořádek ve společnosti.
+druh záměrné a uvědomělé činnosti, jejím smyslem a cílem je uspořádání určitých záležitostí
+výkon určitého oprávnění, obstarávání, řízení určitých záležitostí
+Klasické dělení správy: zejm. podle toho, v jakém zájmu je vykonávána
+veřejná – správa věcí veřejných ve veřejném zájmu
+státní moc může být uplatňována jen v případech a v mezích stanovených zákonem, a to způsobem, který stanoví zákon
+soukromá – vykonávaná v soukromém zájmu, spojena zejm. s hospodářskou činností osob (PO, FO)
+probíhá prakticky v každé PO soukromého práva a je ve své činnosti méně svázána právními předpisy, než správa veřejná
+co není zákonem zakázáno, je dovoleno
+
+=== SLIDE 5 ===
+
+Dělení správy 
+
+=== SLIDE 6 ===
+
+Veřejné a soukromé právo 
+Správní právo – veřejné právo: 
+
+Vztah nadřízenosti a podřízenosti 
+Má blízko k právu ústavnímu 
+
+=== SLIDE 7 ===
+
+Správní právo 
+ SP upravuje vztahy vznikající při uskutečňování výkonné moci v oblasti veřejné správy.
+Místem výkonné moci v systému vycházejícím z dělby moci ve státě se zabývá právo ústavní. 
+Správní právo je  právním řádem veřejné správy.
+ Je součástí práva veřejného.
+
+=== SLIDE 8 ===
+
+Správní právo 
+Správní právo je odvětví práva, jehož právní normy upravují společenské vztahy vznikající v oblasti veřejné správy. Řadí se do práva veřejného.
+Předmětem správního práva je úprava společenských vztahů v oblasti školství, zdravotnictví, kultuře, bezpečnosti, vnitřních věcí, životního prostředí atd.
+
+=== SLIDE 9 ===
+
+Správní právo 
+Správní právo bývá vymezováno jako právní odvětví, které se vztahuje na určitý okruh společenských vztahů vznikajících v oblasti veřejné správy, příp. jako odvětví platného práva upravující vztahy, které se realizují při výkonu veřejné správy. 
+
+Znaky SP:
+ochrana veřejného zájmu
+nerovné postavení subjektů
+možnost správního donucení
+konkrétní obsah určen úřední mocí
+
+=== SLIDE 10 ===
+
+Subjekty správního práva 
+Správní orgány veřejné správy - správní úřady
+osoby fyzické i právnické
+
+=== SLIDE 11 ===
+
+Správní právo 
+Dělí se na část 
+Obecnou - zabývá se tím, co je jednotlivým oblastem VS společné
+Zvláštní – ta  specifikuje úpravu jednotlivých oblastí (živností, životního prostředí, atd.).
+
+=== SLIDE 12 ===
+
+Správněprávní (administrativněprávní) vztahy 
+ vznikají při výkonu VS mezi  uvedenými subjekty.
+Náplň (obsah) těchto vztahů je určována převážně jednostranně orgánem VS jako nositelem veřejné moci. 
+To nazýváme administrativněprávní metodou regulace společenských vztahů. (Správněprávní vztahy vznikají např. mezi stavebním úřadem a stavebníkem při vydávání stavebního povolení nebo mezi obcí a podnikatelem při udělování pokuty za znečišťování prostředí atd.).
+
+=== SLIDE 13 ===
+
+Veřejná správa
+Je nejdůležitějším pojmem správního práva. Je realizována:
+1. formou státní správy (vláda, ministerstva, FÚ, policie, aj.)
+2. činností samosprávy veřejnoprávními korporacemi, které členíme na:
+        a) územní (obce, kraje)
+        b) zájmové (svazy, společenstva)
+        c) profesní (profesní komory jako např. Česká lékařská komora, Česká advokátní   komora, Agrární komora)
+Vždy zde vystupuje subjekt jako nositel veřejné moci. Platí zde zásada nerovnosti.
+Je  vykonávána na základě zákonů a dalších právních norem.
+     činnost podzákonná 
+
+=== SLIDE 14 ===
+
+Funkce veřejné správy 
+Prakticky uskutečňuje funkce státu (úzká návaznost na ústavní právo) 
+Funkce organizující - regulativní (uspořádání subjektů VS a vztahů mezi nimi )
+Funkce mocenské ochrany – zajištění bezporuchovosti fungování státu, náprava tam kde ochrana selhala
+Vykonávání činnosti ve veřejném zájmu – konkrétní činnosti – tzv. dílčí správa
+
+=== SLIDE 15 ===
+
+Úloha státu 
+Stát 
+tvoří veřejné úřady a instituce zohledňující veřejné zájmy, je vybaven zákonodárnou a výkonnou mocí, reprezentován státní správou.
+ V užším pojetí jde  o  souhrn ústředních institucí.
+V širším pojetí jde o veřejnou správu, která se člení na:
+a) státní správu
+b) územní samosprávu
+
+=== SLIDE 16 ===
+
+Státní správa 
+ jako jedna z forem činnosti státu je:
+           1. Podzákonnou činností (povinnost řídit se zákony)
+           2. Výkonnou činností (subjekty veřejné správy zákony uskutečňují různými formami)
+           3. Nařizovací činností (vyhláška ministerstva, individuální správní rozhodnutí)
+           4. Organizátorskou činností (každodenní nenařizovací činnost – vydávání osvědčení, 
+                 informace)
+
+=== SLIDE 17 ===
+
+Veřejný sektor 
+zahrnuje vztahy mezi subjekty z nichž jedním je stát, město nebo obec. 
+Stát představuje určitou formu organizace lidské společnosti, která je budována na politickém základě a uplatňuje svoji suverenitu na určitém území.
+
+=== SLIDE 18 ===
+
+Stát a veřejná správa 
+Stát je ve veřejné správě zastupován:
+          a) vládou – vrcholný orgán výkonné moci
+          b) ministerstvy – včele stojí člen vlády (financí; zahraničních věcí; školství, mládeže a tělovýchovy; práce a sociálních věcí; zdravotnictví; spravedlnosti; vnitra; průmyslu a obchodu; pro místní rozvoj; zemědělství; obrany; dopravy; životního prostředí; kultury
+          c) jinými ústředními správními úřady – v čele stojí osoba jmenovaná vládou (Český statistický úřad; Český úřad zeměměřický a katastrální; Český báňský úřad; Úřad průmyslového vlastnictví; Úřad pro ochranu hospodářské soutěže; Správa státních hmotných rezerv; Státní úřad pro jadernou bezpečnost; Komise pro cenné papíry; Národní bezpečnostní úřad; Energetický regulační úřad; Úřad vlády ČR)
+          d) správní úřady s celostátní působností – Česká energetická inspekce; Česká obchodní inspekce ČOI
+          e) specializované územní, správní úřady – úřady práce, finanční úřady, správy policie.
+
+=== SLIDE 19 ===
+
+Územní samospráva 
+Obec – zák. 128/2000 Sb., kraje zák.129/2000 Sb.
+ základním principem demokratického společenského systému, 
+ představuje svobodnou účast všech občanů státu na správě veřejných záležitostí,
+ konkrétní podoba je závislá na dané politické a ekonomické situaci,
+ je chápána jako forma veřejné vlády a správy na základě ekonomických podmínek.
+
+=== SLIDE 20 ===
+
+Samospráva 
+Ústava rozlišuje dva stupně samosprávy. 
+Základními územními samosprávnými celky jsou obce 
+ vyššími územními samosprávnými celky jsou kraje
+
+=== SLIDE 21 ===
+
+Obec – základ územní samosprávy 
+Charakteristika obce: 
+
+-  územní základ (vlastní vymezené katastrální území);
+-  personální základ (obyvatelstvo obce);
+-  právní základ (právní subjektivita obce);
+-  ekonomický základ ( vlastní majetek a hospodaří dle vlastního rozpočtu.
+
+=== SLIDE 22 ===
+
+Působnost obcí 
+samostatná – pravomoc vymezená zákonem ( hospodaření obce) – správa školních zařízení, požární ochrany v obci, místní poplatky, ochrana zdraví (např. vydávání obecně závazných vyhlášek, hospodaření s majetkem obce, zakládání a zřizování právnických osob)
+přenesená – vykonávána orgány obcí jež jsou v této činnosti podřízeny a kontrolovány orgány státní správy (např. úsek živnostenské správy, evidence obyvatel, matriky, územní a stavební řízení)
+
+=== SLIDE 23 ===
+
+Majetek obcí 
+hmotný majetek ( nemovitosti – pozemky, budovy, komunikace);
+movité věci ( vnitřní zařízení budov),
+majetková práva a pohledávky,
+peněžní prostředky ( hotovost, zůstatky na účtech v bankách); cenné papíry;
+nehmotná aktiva
+
+=== SLIDE 24 ===
+
+Orgány obcí 
+       a) Volené (zastupitelstvo - počet členů dle počtu obyvatel obce a velikosti územního obvodu; schvaluje program rozvoje obce, územní plán, rozpočet; zřizuje peněžní fondy; zřizuje a ruší příspěvk. organizace; vydává obecné vyhlášky; zřizuje a ruší  obecní policii; volí starostu, místostarostu a radu obce …).
+ 
+       b) Výkonné (rada obce – počet je lichý min. 5 a max. 11; tvoří ji starosta, místostarosta a členové rady; nevolí se v obcích, kde zastupitelstvo má méně než 15 členů; starosta – zastupuje obec navenek a je volen i s místostarostou z řad zastupitelstva; 
+ 
+        c) Poradní a kontrolní 
+             - výbor finanční a kontrolní se zřizuje vždy (tříčlenné)
+             - výbor pro národnostní menšiny (pokud zde žije alespoň 10 % občanů  hlásících se                  
+                k národnosti jiné než české 
+
+=== SLIDE 25 ===
+
+=== SLIDE 26 ===
+
+Kraj – vyšší územní samosprávný celek
+Kraj  - je jeden z používaných názvů obvykle pro územněsprávní jednotku vyššího řádu. zák č. 129/2000 b., 
+Je  to územní společenství občanů, kterému náleží právo na samosprávu. 
+Je  veřejnoprávní korporací, tj. právnickou osobou veřejného práva… 
+Kraj je vyšším územně samosprávným celkem, vytvořit nebo zrušit jej lze jen ústavním  zákonem. 
+Územní obvod kraje je vymezen územím okresů vypočten v ústavním zákonu o vytvoření vyšších územních samosprávných celků.
+ Hranice  kraje lze měnit pouze zákonem.
+
+=== SLIDE 27 ===
+
+Kraj
+Kraj vykonává právo na samosprávu :
+v rozsahu stanoveném zákonem a v souladu s potřebami kraje   (samostatná působnost),
+na svém území kraj vykonává též přenesenou působnost, tj. státní správu ve věcech, které stanoví zákon
+V současnosti existuje v ČR 13 krajů: + postavení kraje má též hlavní město Praha.
+
+=== SLIDE 28 ===
+
+Orgány kraje 
+ a) Zastupitelstvo - rozhoduje v klíčových samosprávných otázkách kraje. V přenesené  působnosti rozhoduje jen na základě zvláštního zákona.
+vydává obecně závazné vyhlášky
+volební období je čtyřleté
+zřizuje jako své iniciativní a kontrolní orgány výbory (vždy finanční a kontrolní, pro výchovu, vzdělání a zaměstnanost)
+max. 65 členů, aspoň 1x za 3 měsíce, aspoň nadpoloviční většina ke schválení
+b) Rada kraje - výkonným orgánem kraje především pro oblast samostatné působnosti, max.   11 členů
+Radu tvoří hejtman, náměstek, náměstci hejtmana a další členové. Z hlediska velikosti krajů rozlišuje zákon devítičlennou radu v krajích do 600 tis. obyvatel a jedenáctičlennou radu v krajích nad 600 tis. obyvatel.Vydává nařízení,může jako své iniciativní a poradní orgány komise (žádné nejsou povinné)
+c) Hejtman - monokratickým představitelem, zastupujícím kraj navenek 
+volen zastupitelstvem z řad jeho členů a jemu je odpovědný. Svolává a řídí jednání   zastupitelstva. Úkony, které vyžadují schválení Zastupitelstvem či Radou, může starosta provést jen po jejich předchozím schválení, jinak jsou od počátku neplatné. Hejtman a jeho zástupce musí být občané ČR. Je předsedou bezpečnostní  rady kraje .
+Výbory, komise 
+
+=== SLIDE 29 ===
+
+Orgány kraje 
+d) Krajský úřad - orgán úředního typu. 
+zabezpečuje veškerou úřední agendu kraje jak v oblasti samostatné, tak zejména v oblasti přenesené působnosti
+člení se na odbory a oddělení, jeho součástí je sekretariát ředitele krajského úřadu a sekretariát hejtmana a  zaměstnance kraje
+e) Ředitel krajského úřadu je zaměstnancem kraje, jmenovaný hejtmanem po předchozím  souhlasu   ministerstva vnitra
+f)  Poradní a kontrolní 
+výbor finanční a kontrolní se zřizuje vždy (tříčlenné)
+výbor pro národnostní menšiny (pokud zde žije alespoň 5 % občanů  hlásících se k národnosti jiné než české               
+
+=== SLIDE 30 ===
+
+Systém správního práva 
+SP organizační – upravuje organizaci VS (zákon o obcích, krajích).
+SP hmotné v užším slova smyslu – upravuje práva a povinnosti adresátů v jednotlivých oblastech VS a je těžištěm SP (zákon o vysokých školách).
+SP procesní – viz. samostatná kapitola – více pak skripta (správní řád Pikola, Hájková).
+SP trestní – úprava odpovědnosti za správní delikty (zákon o přestupcích).
+
+=== SLIDE 31 ===
+
+Prameny správního práva 
+Rozsáhlost a rozmanitost úpravy znemožňuje kodifikaci správního práva (a to ani do několika základních předpisů). 
+
+Prameny správního práva jsou obecně závazné normativní akty, včetně řady právních aktů nižšího stupně právní síly (vládní nařízení, vyhlášky správních orgánů, obcí, krajů)
+Obecně závazné právní předpisy (kromě vyhlášek a nařízení obcí a krajů) se vyhlašují ve sbírce zákonů.
+Obce své obecné vyhlášky a nařízení vyhlašují vyvěšením na úřední desce pod dobu      15 dnů. 
+	            PLATNOST nastává   vyvěšením.
+   		   ÚČINNOST nastává  zpravidla 15. den po jejich    vyhlášení.
+
+=== SLIDE 32 ===
+
+Normy správního práva 
+ Normy SP lze členit na:
+zavazující (přikazující a zakazující) a 
+zmocňující.
+Podle obsahu je lze členit (srovnej se systémem SP) na kompetenční, organizačněprávní, hmotněprávní a procesněprávní.
+
+=== SLIDE 33 ===
+
+Působnost norem správního práva 
+místní – ohraničuje nejčastěji území:
+celého státu
+okresu nebo
+obce
+časová – časový úsek od nabytí účinnosti do dne stanoveného v předpise či do dne zrušení předpisem pozdějším
+osobní – norma se může vztahovat na:
+všechny občany ČR
+na některé občany ČR (např. služba v ozbrojených silách)
+na všechny osoby, které pobývají na území ČR nebo obce (přestupky)
+věcná – školství, zemědělství, velmi členitá je oblast vnitra, atd.
+Prostřednictvím těchto norem jsou regulovány společenské vztahy, které jsou předmětem SP – správněprávní 
+
+=== SLIDE 34 ===
+
+Formy realizace veřejné správy
+Znamenají konečný výraz činnosti správních orgánů. Rozlišujeme:
+Vnější formy směřují navenek VS (např. povolávací rozkaz)
+Vnitřní formy, kdy adresát je uvnitř systému VS, jako podpůrné – doplňující k vnějším (např. pokyn přednosty okr. úřadu vedoucímu referátu přijmout nového zaměstnance)
+
+=== SLIDE 35 ===
+
+ Podle právní formy má činnost správních orgánů podobu  těchto aktů:
+normativní správní akty
+individuální správní akty
+interní normativní akty
+individuální služební akty
+veřejnoprávní dohody
+Těžiště realizačních forem je ve správních aktech . Ty jsou výsledkem normotvorné činnosti i výsledkem aplikace práva a jsou směřovány jak navenek tak dovnitř systému VS.
+
+Formy realizace veřejné správy
+
+=== SLIDE 36 ===
+
+ Záruky zákonnosti ve veřejné správě
+Jsou právní prostředky k zajištění splnění cílů a úkolů VS. Jsou určeny k zabezpečení dodržování práva, i pro případy jeho porušení a to samotnými správními orgány i adresáty stanovených povinností.
+ 
+Zákonnost ve VS znamená:
+dodržování právních norem subjekty SP
+uskutečňování funkce VS zákonnými metodami a formami
+právní ochranu subjektů SP
+
+=== SLIDE 37 ===
+
+Záruky zákonnosti ve veřejné správě
+kontrola VS (správní kontrola)
+soudy
+Nejvyšším kontrolním úřadem (NKÚ)
+správními orgány
+na základě podnětů, stížnosti a peticí občanů – samotnými občany – tedy adresáty VS
+zrušení, změna a sistace (pozastavení výkonu) správních aktů a jiných opatření
+uplatňování odpovědnosti za porušení právních povinností
+Odpovědnost za škodu způsobenou nezákonným rozhodnutím 
+Přímé donucení – bezprostřední zákrok a výkon spr. Řízení 
+
+=== SLIDE 38 ===
+
+Správní řízení 
+Znaky správního řízení
+týká se konkrétní věci (např. stavby, přestupku)
+týká se individuálně určených osob fyzických i právnických (vlastníka lesa J.P., podnikatele K.K.)
+je upraveno správním řádem a dalšími zákony, které se aplikují na daný případ a které stanoví subjektům jejich práva a povinnosti (právo účastníka nahlížet do spisu, povinnost správního orgánu postupovat hospodárně)
+výsledkem je správní rozhodnutí – individuální správní akt (rozhodnutí o uložení pokuty, stavební povolení)
+
+=== SLIDE 39 ===
+
+Správní řízení 
+Správní řízení lze vymezit jako postup, při němž vykonavatelé veřejné správy(různé správní úřady - obecní, krajské, stavební, živnostenské, vodoprávní, katastrální, vojenské, celní, inspekční, policejní, finanční, ale třeba i vysoké školy) rozhodují o právních poměrech (právech nebo povinnostech) adresátů veřejné správy (fyzických a právnických osob).
+
+=== SLIDE 40 ===
+
+Správní řízení 
+obecné – zákon č. 500/2004 Sb., správní řád  jako právní předpis subsidiární 
+zvláštní – velký počet právních předpisů upravujících zpravidla současně hmotné správně právní vztahy (zákony vodohospodářské, celní)
+SŘ se použije u všech otázek speciálními předpisy neupravených. 
+ 
+Působnost (použitelnost) SŘ je v něm vymezena
+pozitivně (viz pojem správní řízení)
+Negativně výčtem případů, na které se nevztahuje, např. na vyřizování stížností)
+
+=== SLIDE 41 ===
+
+Základní zásady správního řízení
+zákonnosti
+součinnosti správního orgánu s dalšími subjekty
+materiální (objektivní) pravdy
+aktivní účasti účastníků na řízení
+rovnosti účastníků
+rychlosti a hospodárnosti
+volného hodnocení důkazů
+dvojinstančnosti
+jednotnosti řízení
+oficiality, modifikovaná zásadou dispoziční
+písemnosti, modifikovaná zásadou ústnosti
+neveřejnosti, modifikovaná zásadou veřejnosti
+
+=== SLIDE 42 ===
+
+Účastníci správního řízení 
+osoby o jejichž právech, právem chráněných zájmech nebo povinnostech má být  v řízení jednáno, 
+osoby jejichž práva, chráněné zájmy nebo povinnosti mohou být rozhodnutím dotčeny   
+osoby, které tvrdí, že se jich rozhodnutí může dotknout (do té doby než se prokáže opak)
+osoby, jimž postavení účastníka přiznává zvláštní předpis (např. stavební zákon)
+Účastníkem může být osoba fyzická i právnická ,někdy i subjekt veřejné správy (obec v řízení o umístění stavby).
+ Způsobilost k právním úkonům – úprava různorodá 
+
+=== SLIDE 43 ===
+
+Stádia správního řízení
+1. Zahájení správního řízení
+2. Zjišťování podkladů, zajištění průběhu a účelu řízení
+3. Vydání správního rozhodnutí
+4. Přezkoumání správního rozhodnutí
+   - řádné opravné prostředky
+   - mimořádné opravné prostředky
+5. Výkon správního rozhodnutí
+
+=== SLIDE 44 ===
+
+Zahájení správního řízení 
+1. Na návrh účastníka – zásada dispoziční (např. žádost o přijetí na školu)
+    -  návrh musí obsahovat náležitosti dané správním řádem ( údaje o osobě, věci a to co    účastník řízení požaduje)
+   -  pro posouzení podání není rozhodující jeho forma, nýbrž obsah ( kdo je činí, čeho se týká  a co se navrhuje)
+    -   pokud podání nemá náležitosti je řízení přerušeno a vyzvou se účastníci k odstranění nedostatků, přičemž správní orgán je povinen účastníkům pomoc při odstranění závad.
+2. Z podnětu správního orgánu – zásada oficiality (zastavení provozu  restaurace, provedení nezbytných úprav).
+3. Oběma způsoby (např. pozemkové úpravy).
+
+=== SLIDE 45 ===
+
+Zajištění průběhu a účelu řízení
+ústní jednání – není pravidlem, povinnost správního orgánu pozvat všechny účastníky a sepsat protokol. Někdy spojeno s místním šetřením.
+právo účastníků nahlížet do spisů 
+úprava počítání lhůt a prominutí zmeškání lhůt
+doručování - též do vlastních rukou poštou 
+                           - veřejnou vyhláškou
+                           -  náhradní
+zajišťování podkladů rozhodnutí, kterými jsou zejména:
+      - podání, návrhy a vyjádření účastníků
+      - důkazy a čestná prohlášení
+      - skutečnosti všeobecně známé nebo 
+         známé správnímu orgánu z jeho úřední činnosti
+
+=== SLIDE 46 ===
+
+Zajištění průběhu a účelu řízení
+předvolání
+předvedení
+předběžná opatření
+dožádání
+pořádková opatření
+
+=== SLIDE 47 ===
+
+Správní rozhodnutí 
+Znaky správního rozhodnutí
+individuální správní akt
+závaznost
+vynutitelnost
+Náležitosti
+formální (označení orgánu, datum, příslušnost a další)
+obsahové - výrok
+                       - odůvodnění (nemusí být, vyhovuje-li se plně všem účastníkům)
+                       - poučení o opravném prostředku ( odvolací lhůta 15 dnů ) 
+
+=== SLIDE 48 ===
+
+Opravné prostředky ve správním řízení 
+víceinstanční princip: vykonávají jej instančně vyšší orgány vůči instančně nižším
+správní činnost, v rámci které dochází k přezkoumání správního aktu
+
+              řádné
+a)opravné prostředky
+               mimořádné
+
+b) dozorčí prostředky
+
+=== SLIDE 49 ===
+
+Opravné prostředky 
+Opravné prostředky
+dispoziční úkony účastníka /dispoziční = účastník s ním může disponovat, tedy nakládat = může využít možnosti podat opravný prostředek/
+= podání účastníků, směřující ke zrušení nebo ke změně napadeného rozhodnutí
+řádné a mimořádné
+řádné = směřující proti nepravomocnému rozhodnutí (odvolání, rozklad, odpor)
+mimořádné = směřující proti pravomocnému rozhodnutí (obnova řízení navržená účastníkem)
+Dozorčí prostředky
+úkony správního orgánu z moci úřední = ex offo
+účastník může podat podnět
+přezkumné řízení, obnova řízení zahájená správním orgánem
+
+=== SLIDE 50 ===
+
+Přezkoumávání správních rozhodnutí 
+řádné opravné prostředky, není-li rozhodnutí pravomocné:
+odvolání ( proti správnímu rozhodnutí ) 
+odpor ( proti platebnímu příkazu ) 
+rozklad, rozhodoval-li v prvním stupni ústřední orgán (např. při určení osoby povinné k vydání zemědělského inventáře v restituci rozhoduje územní odbor ministerstva zemědělství a o rozkladu ministr)
+Námitky proti exekuci 
+Mimořádné opravné prostředky :
+obnova řízení
+přezkoumání rozhodnutí mimo odvolací řízení
+přezkoumání rozhodnutí soudem
+
+=== SLIDE 51 ===
+
+Opravné prostředky 
+   Autoremedura  ust. 87 zák. 500/2004 Sb. Správní řád
+SO, který rozhodnutí vydal, je může změnit nebo zrušit, jestliže
+
+tím plně vyhoví odvolání 
+a nemůže tím být způsobena újma žádnému z účastníků (ledaže by všichni účastníci vyslovili souhlas)
+proti rozhodnutí vydanému v autoremeduře lze podat odvolání (není to tedy odvolací řízení!)
+
+=== SLIDE 52 ===
+
+Správní exekuce  - výkon rozhodnutí
+uložené povinnosti je třeba plnit řádně a včas
+existují zákonné způsoby vymožení plnění povinností (donucení) – nejsou-li plněny povinnosti dobrovolně
+
+další procesní stadium správního řízení – nemusí k němu dojít, pokud je plněno dobrovolně
+
+k exekuci nemůže dojít: 
+	1) obsahuje-li rozhodnutí pouze práva (stavební povolení, rozhodnutí o 	přijetí na školu)
+	2) pokud byla povinnost dobrovolně splněna
+
+=== SLIDE 53 ===
+
+Exekuce 
+Obecné způsoby vymožení rozhodnutí:
+soudní exekuce – občanský soudní řád
+soudní exekutor – exekuční řád, usnesením pověřen soudem
+správní exekuce – správní řád, daňový řád
+Exekuční řízení - samostatné nové řízení, směřující k provedení faktických donucovacích úkonů, nikoli k vydání správního rozhodnutí
+
+=== SLIDE 54 ===
+
+Správní exekuce 
+podnět k zahájení exekuce:
+správní orgán, který vydal rozhodnutí v 1. stupni nebo schválil smír
+osoba oprávněná z exekučního titulu
+podmínky: povinný v určené lhůtě nesplní dobrovolně povinnost
+exekuční správní orgán = správní orgán, který je oprávněn k exekuci
+exekuční titul =  je pravomocné a vykonatelné rozhodnutí nebo jiná listina, vydaná k tomu oprávněným orgánem, sloužící jako podklad pro exekuci, pokud není dobrovolně splněna povinnost v něm obsažená.
+        -    na jeho základě  se vydává exekuční výzva/ exekuční příkaz
+= vykonatelné rozhodnutí/ příkaz/ vykonatelný schválený smír (pravomocné + uplynula lhůta k plnění) pravomocné 
+po marném uplynutí lhůty k plnění 
+musí být oprávněným uplatněn u exekučního správního orgánu
+
+=== SLIDE 55 ===
+
+Výkon správního rozhodnutí
+výkon rozhodnutí lze  realizovat jak správním orgánem, tak soudní cestou
+           a) za návrh účastníka
+           b) z podnětu správního orgánu, který vydal rozhodnutí v prvním stupni, nebo schválil smír, 
+exekuční správní orgán může exekuci na nepeněžité plnění nařídit nejpozději do 5 let a provádět ji nejpozději do 10 let poté, co měla být povinnost splněna dobrovolně,
+speciální opravný prostředek proti jednotlivým úkonům jsou námitky,
+k výkonu rozhodnutí lze použít jen prostředků uvedených v zákoně,
+SŘ rozlišuje vymáhání peněžitých a nepeněžitých plnění.
+
+=== SLIDE 56 ===
+
+Vymožení peněžitých plnění 
+způsoby vymožení peněžitého plnění:
+srážkami ze mzdy a jiných příjmů
+přikázáním pohledávky z účtu u poskytovatele platebních služeb
+prodej movitých a nemovitých věcí pomocí dražby
+
+=== SLIDE 57 ===
+
+Vymožení nepeněžitých plnění 
+způsob provedení exekuce na nepeněžité plnění:
+náhradním výkonem (u zastupitelných plnění)
+práci/ výkon může vykonat i někdo jiný, v exekučním příkazu bude tato osoba pověřena, provádí se na náklad a nebezpečí povinného
+přímým vynucením (i. vyklizením, ii. odejmutím věci, iii. předvedením)
+oznámeno 5 dní předem
+za přítomnosti nestranné osoby
+postupným ukládáním donucovacích pokut
+do výše nákladů na náhradní výkon (jinak až do výše 100 000 Kč), ukládají se rozhodnutím
+
+=== SLIDE 58 ===
+
+Exekuce na nepeněžité plnění 
+exekuční správní orgán = orgán, který vydal rozhodnutí v 1. stupni (případně schválil smír) a je orgánem moci výkonné
+obecní úřad (rozhodnutí vydal orgán obce)
+krajský úřad (rozhodnutí vydal orgán kraje)
+obecní úřad obce s rozšířenou působnosti (také tehdy pokud o exekuci požádá správní orgán v jeho obvodu, který není ani OÚ/ KÚ)
+
+lhůty: 
+lze nařídit nejpozději do 5 let po uplynutí lhůty k plnění
+ ukončit do 10 let
+
+=== SLIDE 59 ===
+
+Exekuce na nepeněžité plnění 
+Exekuce na nepeněžité plnění postup: 
+exekuční titul       ( podklad pro zahájení exekuce )                                                                   
+vykonatelné rozhodnutí
+vykonatelný smír
+exekuční výzva = výzva k plnění, obsahuje náhradní lhůtu k plnění, právní forma: usnesení – nelze se proti ní odvolat ( možnost dát ještě náhradní lhůtu k dodatečnému splnění ) 
+lze vydat jen nehrozí-li, že bude účel exekuce zmařen
+exekuční příkaz = nařizuje se jím exekuce, 
+obsahuje označení povinného, exekučního titulu 
+obsahuje způsob exekuce
+právní forma: usnesení – nelze se proti němu odvolat
+( již se nařizuje exekuce ) 
+
+=== SLIDE 60 ===

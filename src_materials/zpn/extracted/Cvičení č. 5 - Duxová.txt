@@ -1,0 +1,510 @@
+=== SLIDE 1 ===
+
+1
+
+Právní úprava podnikání, základní pojmy a  formy podnikání. Živnostenské podnikání, druhy živností.
+
+Základy právních nauk
+Mgr. et Mgr. Rudolfína Duxová, PhDC.
+
+=== SLIDE 2 ===
+
+Pojmy
+Podnikání - činnost vymezená zákonem vedoucí k dosažení zisku
+Podnikatel
+§ 420 (1) Kdo samostatně vykonává na vlastní účet a odpovědnost výdělečnou činnost živnostenským nebo obdobným způsobem se záměrem činit tak soustavně za účelem dosažení zisku, je považován se zřetelem k této činnosti za podnikatele.
+§ 421  1) Za podnikatele se považuje osoba zapsaná v obchodním rejstříku. Za jakých podmínek se osoby zapisují do obchodního rejstříku, stanoví jiný zákon. (2) Má se za to, že podnikatelem je osoba, která má k podnikání živnostenské nebo jiné oprávnění podle jiného zákona.
+OSVČ
+Osoba samostatně výdělečně činná (OSVČ) je termín používaný v českých zákonech o dani z příjmů, o sociálním zabezpečení a zdravotním pojištění pro takovou fyzickou osobu, která má příjmy z podnikání nebo z jiné samostatně výdělečné činnosti. Typicky je OSVČ například živnostník, samostatný zemědělec, samostatně výdělečný umělec, soudní znalec a podobně.
+
+2
+
+=== SLIDE 3 ===
+
+Pojmy
+Neoprávněné podnikání je přestupek proti živnostenskému zákonu popřípadě trestný čin, kterého se dopustí ten, kdo bez příslušného oprávnění soustavně provozuje výdělečnou činnost.
+3
+
+=== SLIDE 4 ===
+
+Pojmy
+Živnost (živnostenské podnikání)
+Živnostenské podnikání, zkráceně živnost je soustavná podnikatelská činnost provozovaná samostatně, vlastním jménem a na vlastní odpovědnost za účelem dosažení zisku. V Česku provozování živností upravuje zákon č. 455/1991 Sb., o živnostenském podnikání (tzv. živnostenský zákon).
+Obchodní korporace
+Pod pojem obchodní korporace zákon o obchodních korporacích (č. 90/2012 Sb.) zahrnuje všechny formy obchodních společností (veřejnou obchodní společnost, komanditní společnost, společnost s ručením omezeným, akciovou společnost, evropskou společnost a evropské hospodářské zájmové sdružení) i družstev, nicméně jeho úprava dopadá především na české formy těchto korporací, jelikož ty evropské jsou primárně upraveny zvláštními předpisy EU.
+Obchodní firma (obchodní firma je jméno, pod kterým je podnikatel zapsán do obchodního rejstříku. § 424 Obchodní firma nesmí být zaměnitelná s jinou obchodní firmou ani nesmí působit klamavě.
+
+4
+
+=== SLIDE 5 ===
+
+Právní formy podnikání
+V ČR jsou běžné následující právní formy podnikání: 
+OSVČ - osoba samostatně výdělečně činná, tedy tzv. fyzická osoba podnikající na vlastní účet a zodpovědnost (živnostník, samostatně výdělečný umělec apod.)
+sdružení podnikatelů 
+sdružení několika OSVČ fakturujících pod jedním jménem, jinak převážně samostatných
+Zájmové sdružení právnických osob (evropské hospodářské zájmové sdružení na úrovni EU)
+obchodní společnost 
+v. o. s. - veřejná obchodní společnost, sdružení několika OSVČ vystupujících pod jedním jménem
+k. s. - komanditní společnost, dva druhy společníků (komandisté a komplementáři)
+s. r. o., někdy též spol. s r.o. - společnost s ručením omezeným, právnická osoba ručící určitou upsanou částkou
+a. s. - akciová společnost, je vedena správní radou, nejvyšším orgánem je valná hromada akcionářů (evropská (akciová) společnost
+5
+
+=== SLIDE 6 ===
+
+Právní formy podnikání
+družstvo - sdružení fyzických i právnických osob ručící členskými podíly a vystupující převážně jako právnická osoba, vedeno je předsednictvem, nejvyšším orgánem je členská schůze. (Evropská družstevní společnost na úrovni EU)
+nadace, neziskové organizace apod. - zvláštní typy podnikatelských subjektů, zpravidla definované zvláštními zákony, často plnící sociální a humanitární funkce.
+Definice právnických osob a jejich vztahů jsou uvedeny zejména v občanském zákoníku. Ne všechny právnické osoby musí být podnikatelským subjektem, ale mohou být například akcionáři, členy družstev atp. 
+
+6
+
+=== SLIDE 7 ===
+
+Živnostenské podnikání
+Živnostenské podnikání představuje specifickou oblast podnikání v oblasti výroby, obchodu a poskytování služeb. 
+Živností se rozumí soustavná činnost provozovaná samostatně, vlastním jménem, na vlastní odpovědnost, za účelem dosažení zisku a za podmínek stanovených živnostenským zákonem. 
+Provozovat živnost, lze pouze na základě živnostenského oprávnění.
+Základní právní předpis – zákon č. 455/1991 Sb., živnostenský zákon
+K tomu, aby mohla fyzická osoba provozovat živnost, je nutné, aby byla plně svéprávná a bezúhonná. 
+Živnosti jsou rozděleny do 2 základních skupin - koncesované a ohlašovací. 
+Skupina živností ohlašovacích je obsáhlejší a dělí se tak na 3 druhy (řemeslné, vázané a volné). 
+Živnosti volné, jsou u podnikatelů nejrozšířenějším druhem živností a není k jejich provozování nutná odborná způsobilost, tak jako u ostatních, které podléhají regulaci státu
+
+7
+
+=== SLIDE 8 ===
+
+Živnostenské podnikání
+Koncesované živnosti: Musíme splňovat odbornou způsobilost. O koncesovanou živnost požádáme na živnostenském úřadě a doložíme splnění všeobecných podmínek a odborné způsobilosti. O udělení živnosti rozhodne příslušný úřad.
+Koncesované živnosti smějí být provozovány na základě koncese. 
+Je tedy nutné povolení k provozování vyjmenovaných činností (například provozování taxislužby, prodej zbraní a střeliva, pyrotechnika a podobně).
+Živnosti ohlašovací:
+Všechny živnosti, které spadají do skupiny takzvaně ohlašovacích jsou k provozování podmíněny odbornou způsobilostí (vyjma živností volných) a nepodléhají udělení povolení, resp. regulaci ze strany státu, jako koncesované, které se týkají například prodeje zbraní a střeliva či provozování taxislužby. 
+Ohlašovací živnosti dělíme na 3 druhy:
+živnosti řemeslné, podmínkou provozování živnosti je odborná způsobilost,
+živnosti vázané, podmínkou provozování živnosti je  odborná způsobilost,
+živnosti volné, podmínkou není odborná způsobilost k provozování živnosti stanovena.
+ 
+
+8
+
+=== SLIDE 9 ===
+
+Živnostenské podnikání
+Podmínky pro získání živnostenského oprávnění:
+Fyzická osoba, která chce získat živnostenské oprávnění, musí splnit všeobecné a někdy i zvláštní podmínky. Všeobecnými podmínkami jsou: 
+plná svéprávnost, kterou lze nahradit přivolením soudu k souhlasu zákonného zástupce nezletilého k samostatnému provozování podnikatelské činnosti, a
+bezúhonnost (za bezúhonnou se pro účely živnostenského zákona nepovažuje osoba, která byla pravomocně odsouzena pro trestný čin spáchaný úmyslně, jestliže byl tento trestný čin spáchán v souvislosti s podnikáním, anebo s předmětem podnikání, o který žádá nebo který ohlašuje, pokud se na ni nehledí, jako by nebyla odsouzena).
+ - podmínky bezúhonnosti v právní úpravě (spolek, nadace, fundace, korporace – viz. zákon)
+Zvláštní podmínky představuje odborná a jiná způsobilost, vyžaduje-li to živnostenský zákon nebo zvláštní právní předpisy. 
+
+9
+
+=== SLIDE 10 ===
+
+Živnostenské podnikání - omezení
+Provozovat živnost nemůže fyzická nebo právnická osoba, na jejíž majetek byl prohlášen konkurz. 
+Živnost nemůže provozovat fyzická nebo právnická osoba, a to po dobu 3 let od právní moci rozhodnutí o zamítnutí insolvenčního návrhu proto, že majetek dlužníka nepostačoval k úhradě nákladů insolvenčního řízení, nebo od právní moci rozhodnutí o zastavení insolvenčního řízení z důvodu, že pro uspokojení věřitelů byl majetek nedostačující. 
+Živnost dále nemůže provozovat fyzická nebo právnická osoba, a to po dobu 3 let od právní moci rozhodnutí o zrušení konkursu proto, že majetek dlužníka byl zcela nedostačující pro uspokojení věřitelů.
+Konkurz  X Úpadek 
+Konkurz: Proces, který se týká zejména podnikatelů a obchodních společností, kdy se majetek dlužníka prodává za účelem uspokojení věřitelů. Je to formální insolvenční řízení, kdy soud rozhoduje o prodeji majetku a rozdělení výnosů mezi věřitele.
+Úpadek: Širší pojem, který zahrnuje nejen konkurz, ale také ochranné řízení jako např. oddlužení, které se týká fyzických osob. Úpadek nastává, když je dlužník v platební neschopnosti, tj. nemůže splácet své závazky.
+Živnostenský úřad může prominout uvedené překážky, jestliže dlužník prokáže, že u něho jsou splněny předpoklady pro řádné plnění povinností při podnikání a pro řádné plnění finančních závazků.
+
+10
+
+=== SLIDE 11 ===
+
+Podnikání mimo režim živnosti
+Živnostenské oprávnění pro některé samostatné činnosti vůbec nepotřebujeme, i tak se ale musíme chovat jako OSVČ
+Pokud nám začaly plynout příjmy z nějaké samostatné činnosti, musíme provést úkony jako na začátku každého podnikání, tedy zajít na živnostenský úřad a provést tam veškeré registrace jako kdybychom začínali podnikat. Dále si začneme schovávat veškeré příjmové a výdajové doklady a faktury a zjistíme, zda ve své situaci musíme začít platit zálohy na sociální a zdravotní pojištění 
+Pro jaké činnosti nepotřebujeme živnost?
+- zemědělská výroba, lesní a vodní hospodářství (ale je třeba se zaregistrovat na obecním úřadě, viz níže)
+- činnost autorů,
+- nezávislá povolání, která nejsou živností ani podnikáním podle zvláštních předpisů (př. spisovatel, herec, hudebník, ...)
+- činnosti a podnikání podle zvláštních předpisů, ke kterým je většinou třeba státní zkouška: daňoví poradci, advokáti, soudní exekutoři, makléři, správci konkursní podstaty, znalci, tlumočníci, psychoterapeuti, přírodní léčitelé...
+
+11
+
+=== SLIDE 12 ===
+
+Svobodná povolání
+Jako svobodné povolání je označováno podnikání fyzické osoby, pokud podniká na základě jiného než živnostenského zákona. 
+Nejčastěji to bývají osoby, které mají příjmy na základě autorského zákona nebo zvláštních předpisů (advokáti, notáři) 
+Tato povolání mohou vykonávat pouze fyzické osoby, a to přímo. 
+Pokud chtějí vykonávat tato povolání formou právnických osob (což původně nebylo možné), pak pouze za stanovených podmínek, kdy řídící je vždy původní výkon fyzické osoby (např. výkon advokacie ve formě obchodní společnosti). 
+Zákony upravující tato povolání pak jsou ve věcech, jež se jich týkají, vždy upřednostněny a působí jako lex specialis vůči ostatním zákonům upravujících podnikání (např. živnostenský zákon). 
+Pro výkon většiny povolání, která jsou pojímána jako svobodná, jsou zákonem a na základě ústavního zmocnění (čl. 26 odst. 2 Listiny základních práv a svobod) zřízeny komory, jež jsou veřejnoprávními korporacemi, podobně jako obce. 
+12
+
+=== SLIDE 13 ===
+
+Zemědělské podnikání
+Evidence zemědělských podnikatelů je vedena na základě ustanovení §2e až § 2ha zákona č. 252/1997 Sb., o zemědělství obecními úřady obcí s rozšířenou působností.
+Fyzická nebo právnická osoba, která hodlá podnikat v zemědělství, tedy která hodlá provozovat zemědělskou výrobu jako soustavnou a samostatnou činnost vlastním jménem, na vlastní odpovědnost, za účelem dosažení zisku, je povinna se zaevidovat jako zemědělský podnikatel na jakémkoliv obecním úřadu obce s rozšířenou působností.
+Ministerstvo zemědělství je správcem informačního systému evidence zemědělského podnikatele, provozovateli jsou obecní úřady obcí s rozšířenou působností.
+Evidence zemědělského podnikatele je veřejná v části, v níž se u fyzické osoby zapisuje osobní jméno a příjmení, popřípadě obchodní firma, trvalý pobyt nebo sídlo, u zahraniční fyzické osoby též bydliště mimo Českou republiku, identifikační číslo, datum zápisu do evidence zemědělského podnikatele, a v části, v níž se u právnické osoby zapisuje obchodní firma nebo název, sídlo, identifikační číslo a datum zápisu do evidence zemědělského podnikatele. 
+
+13
+
+=== SLIDE 14 ===
+
+Základní vymezení a prameny obchodního práva
+Zákon o obchodních korporacích je zkrácený název zákona č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích). Jde o zákon, který zčásti nahradil dosavadní obchodní zákoník. Věnuje se především úpravě obchodních společností a družstev, obchodní závazkové právo je obsaženo v novém občanském zákoníku. 
+Prameny obchodního práva: 
+prameny obchodního práva v českém právním systému a obecně i o celém kontinentálním právu lze říci, že se jedná o psané právo, protože za prameny práva považuje (na rozdíl od angloamerického právního systému) téměř výhradně psané právní normy – tedy obecně závazné právní normy (zákony), 
+Obchodní právo však za prameny práva považuje i normy vzniklé živelně, nezávisle na orgánech státu (obchodní zvyklosti, dobré mravy hospodářské soutěže). 
+14
+
+=== SLIDE 15 ===
+
+Základní vymezení a prameny obchodního práva
+Prameny obchodního práva: 
+Zákon o obchodních korporacích (90/2012 Sb.,), občanský zákoník (89/2012 Sb., )
+Další speciální právní předpisy doplňující obchodní zákoník
+Živnostenský zákon (č. 455/1991 Sb.) 
+Zákon o ochraně hospodářské soutěže (č. 143/2001 Sb. – nahradil původní č. 63/1991 Sb.) 
+Zákon o účetnictví (č. 563/1991 Sb.) 
+3) Obchodní zvyklosti a dobré mravy hospodářské soutěže 
+4) Obecné právní zásady – zásady na kterých spočívá Obchodní zákoník 
+5) Právo Evropských společenství – na základě vstupu do EU u nás bude evropské právo přímo aplikovatelné 
+15
+
+=== SLIDE 16 ===
+
+ZÁKON O OBCHODNÍCH KORPORACÍCH
+Zákon se člení na tři části s celkem osmi hlavami:
+  1. Obchodní korporace 
+hlava I – obecná ustanovení (např. založení korporace, vklady, základní kapitál, podíly, orgány korporace, koncerny, zrušení a zánik korporace)
+hlava II – veřejná obchodní společnost
+hlava III – komanditní společnost
+hlava IV – společnost s ručením omezeným
+hlava V – akciová společnost
+hlava VI – družstvo (obsahuje jak obecná ustanovení, tak zvláštní úpravu bytového družstva a tzv. sociálního družstva, zaměřeného na obecně prospěšnou činnost)
+2. Ustanovení závěrečná a přechodná 
+hlava I – odkaz na zapracované předpisy EU
+hlava II – ustanovení přechodná
+3. Účinnost
+
+16
+
+=== SLIDE 17 ===
+
+Úvod do obchodních korporacích
+Obchodní zákoník  - přechozí právní úprava - byl přijat v roce 1991. 
+Jeho tvůrci se při práci inspirovali především zákoníkem mezinárodního obchodu, prvorepublikovou a německou právní úpravou, přičemž výsledkem byla nesourodá směsice pravidel, která si již záhy po své účinnosti vyžádala řadu novelizací.
+S častými změnami se zákoník potýkal v celé době své existence. Důvodem byly nejenom potřeby transformující se ekonomiky, ale i nutnost harmonizace s právem Evropské unie. 
+Vzhledem k tomu, že většina právních norem byla zastaralá, přistoupili zákonodárci k poměrně zásadnímu kroku, a to k rekodifikaci celého soukromého práva, která bude mít vliv nejen na Občanské právo, ale i právo Obchodní. „2014“
+17
+
+=== SLIDE 18 ===
+
+Úvod do obchodních korporacích
+Na základě provedené rekodifikace vznikl zákon č. 89/2012 Sb., Občanský zákoník, s účinností od 1.1.2014 
+Na základě takto provedené rekodifikace došlo k tomu, že podstatná část ustanovení Obchodního zákona byla zrušena spolu s tímto předpisem, část ustanovení však byla přenesena do Nového Občanského zákoníku (např. obecná ustanovení o obchodním tajemství, firmě či ustanovení o některých smluvních typech a zajištění závazků). 
+Pouze pro právní úpravu obchodních společností a družstev, která je dnes obsažena v druhé části Obchodního zákoníku, bude vyhrazen nový zvláštní zákon, a sice zákon č. 90/2012 Sb. o obchodních korporacích. 
+Zákon o obchodních korporacích (ZOK) představuje druhou část rekodifikace soukromého práva, která úzce navazuje na Nový Občanský zákoník. Zákon o obchodních korporacích nemé tedy pokračovatelem Obchodního zákoníku, nýbrž pouze právním předpisem, který se  zabývá obchodními korporacemi. 
+
+18
+
+=== SLIDE 19 ===
+
+Úvod do obchodních korporací
+Pod pojem obchodní korporace zákon o obchodních korporacích zahrnuje všechny formy obchodních společností (spol. s ručením omezeným, akciovou spol., komanditní spol., veřejnou obchodní spol., evropskou spol. a evropské hospodářské zájmové sdružení) i družstev (tedy družstvo v užším smyslu, bytové družstvo, sociální družstvo a evropské družstvo).
+Zákon o obchodních korporacích upravuje základní podmínky fungování obch. korporací - od jejich založení, přes rozložení vnitřní struktury orgánů, odpovědnosti členů těchto orgánů, činnosti v rámci koncernů až po jejich zrušení. 
+
+19
+
+=== SLIDE 20 ===
+
+ZÁKON O OBCHODNÍCH KORPORACÍCH
+Zákon o obchodních korporacích nabyl platnosti pod č. 90/2012 Sb., a nabude platnosti 1. 1. 2014. 
+Podrobněji se věnuje výkonu funkce, otázkám odměňování, kontrole procesu rozhodování manažerů a jejich odpovědnosti za škodu, stejně jako otázkám družstev. 
+Právní úprava je rozdělena do několika úrovní podle míry své obecnosti. Na vrcholu hierarchie stojí obecná ustanovení občanského zákoníku o právnických osobách (§§ 118 - 209) a korporacích (§§ 210 - 213), následuje obecná úprava obchodních korporací (§§ 1 - 94) a jejich konkrétních forem (např. s.r.o. - §§ 132 - 242) v ZOK. 
+
+20
+
+=== SLIDE 21 ===
+
+Obecná ustanovení o kapitálových a obchodních společnostech
+V současné době jsou obchodní společnosti (založené za účelem podnikání) upraveny zákonem č. 90/2012 Sb., zákon o obchodních korporacích:
+veřejnou obchodní společnost
+komanditní společnost
+společnost s ručením omezeným
+akciovou společnost 
+dále rozeznáváme právnické osoby:
+Evropské hospodářská zájmové sdružení (zákon č. 360/2004 Sb., o Evropském hospodářském zájmovém  sdružení), 
+Evropskou společnost (zákon č. 627/2004 Sb., o evropské společnosti  v novelizovaných zněních),
+
+=== SLIDE 22 ===
+
+Veřejná obchodní společnost (v.o.s.)
+společnost alespoň dvou osob, které se účastní na jejím podnikání nebo správě jejího majetku a ručí za její dluhy společně a nerozdílně (§ 95 odst. 1)
+ upravuje § 95 – 117 ZOK
+charakteristické znaky
+minimálně dvě osoby 
+společná firma 
+osobní společnost => může být založena jen za účelem podnikatelským nebo správy vlastního majetku
+osobní přínos (schopnost, znalosti, účast na řízení)
+neomezené a solidární ručení společníků 
+výhody - jednoduchá org. strukt., zdanění, vysoký stupeň dispozitivnost, není vkladová povinnost
+nevýhody - neomezené a solidární ručení společníků (předpoklad důvěry mezi nimi)
+ firma  musí obsahovat – „veřejná obchodní společnost“ nebo „veř. obch. spol.“  nebo „v. o. s.“, pokud obsahuje jméno aspoň jednoho ze společníků
+ 
+
+22
+
+=== SLIDE 23 ===
+
+Veřejná obchodní společnost (v.o.s.)
+statutární orgán
+všichni společníci, kteří splňují podmínky v § 46 (bezúhonný, není překážka provoz. živnosti)
+SS může určit, že jen někteří, kteří splňují podmínky v § 46 nebo jeden z nich – pokud neodvolatelné určení – možnost společníka podat návrh na zrušení (pro zvlášť závažné poruš. povinností)
+pozn. opouští se rozdělené chápání obchodního vedení a statut. orgánu – oboje se spojuje v rukou statut. orgánu (princip jednotného chápání pravidel správy obchodních korporací
+Práva a povinnosti společníků…	stanoví zákon nebo SS
+majetková PaP:
+vkladová povinnost (VP)  
+dispozitivní - má-li jí společník podle SS, splní ji způsobem dle SS, jinak v penězích po vzniku své účasti ve společnosti – prodlení=>	
+možnost společníka domáhat se za společnost u soudu splnění vkladové povinnosti (nepodá-li společnost sama)
+možnost splnění VP provedením/prováděním práce nebo poskytnutím/ poskytováním služby (připouští-li to SS a za podmínek zde stanovených + se souhlasem všech společníků 
+23
+
+=== SLIDE 24 ===
+
+Komanditní společnost (k.s.)
+§ 118 - § 131 zákona o obchodních korporacích
+posun k osobní obchodní společnosti od dnešního chápání jakožto společnosti smíšené
+Komanditní společnost je společnost, v níž alespoň jeden společník ručí za dluhy společnosti omezeně (komanditista) a alespoň jeden společník neomezeně (komplementář)
+firma komanditní společnosti obsahuje dodatek komanditní společnost, k.s., nebo kom. Spol.,
+je-li ve firmě obsaženo jméno komanditisty, ručí tento za dluhy společnosti jako komplementář
+komanditista ručí za dluhy společnosti ze zákona s ostatními společníky společně a nerozdílně do výše svého nesplaceného vkladu podle stavu v zápisu v obchodním rejstříku. 
+společenská smlouva může určit, že komanditista ručí za dluhy společnosti do výše určené částky – tato částka se nazývá  komanditní suma  
+ komanditní suma je konkrétní částka, která se zapisuje do obchodního rejstříku a do které konkrétní komanditista ručí za dluhy společnosti 
+ komanditní suma se realizuje mimo vkladovou povinnost
+
+24
+
+=== SLIDE 25 ===
+
+Komanditní společnost (k.s.)
+Založení 
+společenskou smlouvou, která obsahuje kromě obecných náležitostí i určení, který ze společníků je komplementář a který komanditista, dále výši vkladu každého komanditisty
+Podíly
+podíly komanditistů se určují podle jejich vkladů – komanditista může držet více podílů
+převoditelnost – dle ustanovení o s.r.o.
+Řízení
+statutárním orgánem jsou komplementáři, společenská smlouva může určit, že pouze někteří (musí splňovat požadavky § 46 – bezúhonný ve smyslu živnostenského zákona, nesmí být dána překážka provozování živnosti, pokud byl ohledně jeho majetku nebo majetku obchodní korporace, v níž působil v posledních 3 letech jako statutární orgán, vedeno insolvenční řízení, nebo je dána jiná překážka funkce, musí předem informovat)
+statutární orgán rozhoduje zejména ve věcech  obchodního vedení společnosti
+
+25
+
+=== SLIDE 26 ===
+
+Společnost s ručením omezeným (s.r.o.)
+§132/1 ZOK - Společnost s ručením omezeným je společnost, za jejíž dluhy ručí společníci společně a nerozdílně do výše, v jaké nesplnili vkladové povinnosti podle stavu zapsaného v obchodním rejstříku v době, kdy byli věřitelem vyzváni k plnění.
+Koncept SRO byl vytvořen nikoli postupným ekonomickým vývojem, ale uměle doktrinálně na konci 19. století v Německu za účelem spojení výhod osobních a kapitálových společností. 
+SRO sloužila k podpoře malého a středního podnikání, kterou je ostatně dodnes. 
+Oblíbená je pro variabilitu vnitřního uspořádání společnosti a variabilitu práv a povinností společníků (dispozitivní úpravy), ale její nevýhoda spočívá v tom, že bývá užívána k podvodným jednáním  (mateřské a dceřiné společnosti, které se na sobě podílí vzájemně).
+nová úprava vychází z potřeby volnějšího a modernějšího upravení s.r.o. po vzoru EU (Německo, Rakousko, Švýcarsko), kde se to osvědčilo (snaha vyjít vstříc investorům,…)
+
+26
+
+=== SLIDE 27 ===
+
+Společnost s ručením omezeným (s.r.o.)
+základní charakteristiky:
+kapitálová společnost s některými prvky osobní společnosti (ke změně SS souhlas všech společníků)
+omezené ručení – společně a nerozdílně do výše celkové nesplněné vkladové povinnosti podle stavu v OR (tj. omezení co do výše, omezení co do času) X zpřísněna odpovědnost jednatelů v případě, že svým rozhodnutím přivodí společnosti insolvenci nebo nepodají včas insolvenční návrh
+vklady společníků  – minimální výše vkladu 1 Kč (dříve 200.000,- Kč), možný i nepeněžitý vklad (jeho hodnota určena znalcem – urči při zakládání zakladatelé, jinak jednatel X dříve znalec určený soudem)
+podíl – nestanoví-li SS jinak, je to podíl vkladu na základním kapitálu, nově mohou existovat různé druhy podílu (podobně jako u a.s.), tj. např. s prioritním právem na zisk ale bez hlasovacího práva,…, společník může také vlastnit více podílů, před zápisem do OR je třeba zaplatit celé vkladové ážio (rozdíl mezi cenou nepeněžitého vkladu určenou znalcem a výší vkladu společníka) a na každý peněžitý vklad nejméně 30%
+
+27
+
+=== SLIDE 28 ===
+
+Společnost s ručením omezeným (s.r.o.)
+základní kapitál – nyní je určen počtem společníků – jedinou podmínkou je minimální vklad 1 Kč (při jednom společníkovi je minimální základní kapitál 1 Kč) – ZK tak definitivně ztratil funkci minimální garance solventnosti
+kmenový list – SS může určit, že je podíl společníka určen kmenovým listem (cenným papírem) – tento cenný papír je neomezeně převoditelný, vždy na řad, může mít pouze listinnou podobu a nemůže být obchodován na veřejném trhu s cennými papíry (= kótován) – to jej odlišuje od a.s.
+společenská smlouva / zakladatelská listina – (firma, předmět podnikání, určení společníků, určení druhů podílů a stanovení práv a povinností s nimi spojených, výše vkladu a podíly, základní kapitál, počet jednatelů a způsob jejich jednání, vkladová povinnost, určení prvních jednatelů a jiných orgánů volených VH, určení správce vkladu, ocenění nepeněžitého vkladu)
+změna SS – dohodou všech společníků (primárně) nebo rozhodnutím VH; jestliže podle zákona třeba schválení 2/3 většinou VH nebo dohodou všech společníků, je pro rozhodnutí třeba forma veřejné listiny
+
+28
+
+=== SLIDE 29 ===
+
+Společnost s ručením omezeným (s.r.o.)
+orgány společnosti:
+valná hromada – nejvyšší orgán společnosti (koncepce v zásadě nezměněna, pouze zapracována část směrnice o výkonu přeshraničních  hlasovacích  práv)
+obecně VH usnášeníschopná při účasti společníků s alespoň polovinou hlasů a rozhodují prostou většinou (2/3 většina buď zákonem nebo v SS) x společník nemůže vykonávat, pokud se rozhoduje o jeho nepeněžitém vkladu, prominutí jeho povinností, jeho vyloučení, je v prodlení s úhradou vkladu nebo příplatku
+hlasování per rollam  - hlasování písemně mimo jednání VH – osoba oprávněná svolat VH zašle návrh všem společníkům se lhůtou k vyjádření a relevantními podklady (musí být schváleno většinou všech, nereagování znamená nesouhlas)
+kumulativní hlasování (nově umožněno) – při volbě do orgánů -  počet hlasů společníka se vynásobí počtem volených členů - své hlasy společník rozdělí pro jednotlivé kandidáty (pokud dá minoritní společník všechny hlasy jednomu, má výraznou šanci volbu ovlivnit)
+29
+
+=== SLIDE 30 ===
+
+Společnost s ručením omezeným (s.r.o.)
+svolání – jednatel aspoň jednou za účetní období (účetní závěrku schválí VH do 6 měsíců od konce účetního obd.)
+jednatel není nebo fci neplní – svolá jakýkoliv společník
+termín a program oznámen alespoň 15 dní předem
+společník s 10+% může požádat jednatele, aby VH svolal (pokud nesvolá do jednoho měsíce, může sám)
+průběh – rozhoduje usnesením
+změna SS, změny ZK, volba jednatele a likvidátora, udělení prokury, zrušení s likvidací, účetní závěrka, rozhodnutí o přeměně společnosti,…
+VH si může vyhradit rozhodování případů, které v kompetenci jiného orgánu (atrakce)
+společník, jednatel, člen dozorčí rady a likvidátor se může dovolávat neplatnosti usnesení jen pokud proti němu na valné hromadě podal protest (výjimky při nepřítomnosti,…)
+
+30
+
+=== SLIDE 31 ===
+
+Společnost s ručením omezeným (s.r.o.)
+jednatelé – statutární orgán, obchodní vedení (k rozhodnutí o obchodním vedení většina, pokud SS nestanoví jinak), vedení evidence a účetnictví, aktualizuje znění SS v OR
+v případě smrti nebo odstoupení zvolí VH nového
+zákaz konkurence – jednatel nesmí bez svolení všech společníků ve stejném předmětu podnikání: podnikat, být členem statutárního orgánu, účastnit se podnikání jako společník s neomezeným ručením
+dozorčí rada – fakultativní orgán
+dohlíží na činnosti jednatelů, kontroluje účetnictví, zpráva o činnosti valné hromadě
+finanční asistence – možná pokud jednatel zpracuje písemnou zprávu, ve které poskytnutí zdůvodní, musí být za spravedlivých podmínek (zejména úrok,…)
+
+31
+
+=== SLIDE 32 ===
+
+Společnost s ručením omezeným (s.r.o.)
+Povinnosti společníků
+Vkladová povinnost
+Zákon stanoví min 1 Kč
+Nepeněžitý vklad nutno splatit před zápisem společnosti do OR
+Musí být znalecky oceněny
+§148 ZOK  - každý peněžitý vklad musí být splacen nejméně ve výši 30% před vznikem společnosti; nepeněžité splaceny před vznikem všechny
+Zbytek peněžitých vkladů nutno splatit nejpozději do 5 let od vzniku společnosti
+SS toto může zpřísnit, nemůže změkčit
+Na splnění vkladové povinnosti váže zákon přísné důsledky
+Úhrada úroku z prodlení 
+Kaduční řízení (pojem není uveden v ZOK)
+Postup, na jehož základě společnost může společníka dle rozhodnutí VH vyloučit, 
+32
+
+=== SLIDE 33 ===
+
+AKCIOVÁ SPOLEČNOST (a.s.)
+Akciová společnost (a.s.) je typickým představitelem kapitálové obchodní společnosti. Společníci, resp. akcionáři se na ní podílejí poskytnutým kapitálem, přičemž samotný chod řídí profesionální management. 
+firma obsahuje označení \"akciová společnost\", případně zkratku \"akc. spol.\" nebo \"a.s.\"
+akciovou společností je taková společnost, jejíž základní kapitál je rozvržen na určitý počet akcií. Základní kapitál akciové společnosti je vyjádřen v českých korunách. V případě, že akciová společnost vede podle zvláštního zákona účetnictví v eurech, může vyjádřit základní kapitál v eurech.
+Dalšími atributy je i nemožnost ručení akcionářů za závazky společnosti či téměř neomezená převoditelnost podílů (resp. akcií). Co do využití je akciová společnost vhodná především pro správu a provoz větších podniků, u kterých je potřeba velká kumulace kapitálu.
+
+33
+
+=== SLIDE 34 ===
+
+AKCIOVÁ SPOLEČNOST (a.s.)
+je zcela na společnosti, aby si ve svých stanovách určila, jaké druhy akcií vydá (§ 276 a násl. ZOK). 
+Kromě kmenových (tedy běžných) akcií tak může vydat i akcie se zvláštními právy, které spočívají například v rozdílném podílu na zisku či váze hlasů. Tato variabilita však není bezmezná, neboť určitá omezení vyplývají například ze zásad stejného zacházení či dobrých mravů. 
+Tzv. kusové akcie – nemají jmenovitou hodnotu (ta se odvíjí od toho, kolik jich bylo reálně vydaných (§ 257 ZOK).
+ZOK stanovuje možnost, aby si zakladatelé vybrali, zda má mít jejich společnost dualistickou či monistickou strukturu řídících orgánů. Zatímco v rámci prvně jmenované je vedle valné hromady nutné zřídit představenstvo a dozorčí radu (§ 435 a násl. ZOK), v rámci druhé se namísto těchto dvou orgánů zřizuje správní rada doplněná o statutárního ředitele (§ 456 a násl. ZOK).
+nejdůležitějším orgánem každé akciové společnosti její valná hromada, jejímž prostřednictvím akcionáři především vykonávají své právo podílet se na řízení společnosti.
+
+34
+
+=== SLIDE 35 ===
+
+AKCIOVÁ SPOLEČNOST (a.s.)
+výše základního kapitálu akciové společnosti je alespoň 2 000 000 Kč, nebo 80 000 EUR
+Akciovou společnost zakládají její zakladatelé přijetím stanov a podílem na úpisu akcií.
+Stanovy zakládané akciové společnosti obsahují firmu a předmět podnikání nebo činnosti, výši základního kapitálu, počet emitovaných akcií, jejich jmenovitou hodnotu, určení, zda a kolik akcií bude znít na jméno nebo na majitele, anebo zda budou vydány jako zaknihované cenné papíry, popřípadě údaj o omezení převoditelnosti akcií, popřípadě údaj, zda jsou akcie imobilizovány, mají-li být vydány akcie různých druhů, jejich název a popis práv s nimi spojených, počet hlasů spojených s jednou akcií a způsob hlasování na valné hromadě. V případě vydání akcií o různé jmenovité hodnotě je ve stanovách uveden také počet hlasů vztahujících se k té které výši jmenovité hodnoty akcií a celkový počet hlasů ve společnosti.
+
+35
+
+=== SLIDE 36 ===
+
+AKCIOVÁ SPOLEČNOST (a.s.)
+stanovy dále obsahují údaje o tom, kolik akcií který zakladatel upisuje, za jaký emisní kurs, způsob a lhůtu pro splácení emisního kursu a jakým vkladem bude emisní kurs splacen, v jaké výši musí být splacen základní kapitál k okamžiku vzniku společnosti, určení ceny nepeněžitých vkladů při založení společnosti, údaj o členech orgánů společnosti, kteří mají být podle stanov voleni valnou hromadou a určení správce vkladů
+36
+
+=== SLIDE 37 ===
+
+DRUŽSTVO
+Družstvo je založené (primárně) za účelem vzájemné podpory, zdůrazňuje se sociální funkce družstva, která je nejvýznamnějším rysem družstva jako specifické právnické osoby. I když družstvo není typickým podnikatelským subjektem, zákon dále připouští, aby bylo založeno i za účelem podnikání.
+Družstvo má nejméně 3 členy.
+Firma obsahuje označení „družstvo“
+Družstvo se zakládá prostřednictvím společenské smlouvy (STANOVY), uzavřené na ustavující schůzi družstva, vzniká zápisem do obchodního rejstříku. Družstvo lze založit i dohodou zakladatelů na obsahu stanov; stanovy vyžadují formu veřejné listiny
+
+37
+
+=== SLIDE 38 ===
+
+DRUŽSTVO
+Od obchodních společností se družstvo liší tím, že počet jeho členů není uzavřen. To znamená, že během jeho trvání do něj mohou vstupovat další členové nebo jeho členové z něho odcházet, aniž by kvůli tomu musely být měněny stanovy družstva nebo zápis družstva v obchodním rejstříku.
+Každý člen se podílí na základním kapitálu družstva základním členským vkladem. Určí-li tak stanovy, může se člen podílet na základním kapitálu jedním nebo více dalšími členskými vklady. Výše dalších členských vkladů může být pro jednotlivé členy různá. Členský vklad je tvořen součtem základního členského vkladu a všech dalších členských vkladů. Podmínkou vzniku členství je písemné prohlášení člena a splnění vkladové povinnosti k základnímu členskému vkladu. Tyto (základní členské) vklady jsou pak po dobu trvání družstva jeho základním kapitálem. 
+
+38
+
+=== SLIDE 39 ===
+
+DRUŽSTVO
+Družstvo povinně zřizuje tři orgány:
+nejvyšším orgánem družstva je členská schůze
+kontrolním orgánem je kontrolní komise 
+statutárním orgánem družstva je představenstvo
+Kromě zřízení tří obligatorních orgánů zákon umožňuje i vytvoření dalších orgánů podle potřeb každého konkrétního družstva
+
+39
+
+=== SLIDE 40 ===
+
+DRUŽSTVO
+Bytové družstvo
+ je společenstvím neuzavřeného počtu osob, které je založeno za účelem vzájemné podpory (zejména) svých členů. Jde o specifickou formu obchodní korporace s osobním (uspokojení bytové potřeby) i kapitálovým (podílení se na zajištění bydlení členským vkladem) prvkem.
+Sociální družstvo
+je družstvo, které soustavně vyvíjí obecně prospěšné činnosti směřující na podporu sociální soudržnosti za účelem pracovní a sociální integrace znevýhodněných osob do společnosti s přednostním uspokojováním místních potřeb a využíváním místních zdrojů podle místa sídla a působnosti sociálního družstva, zejména v oblasti vytváření pracovních příležitostí, sociálních služeb a zdravotní péče, vzdělávání, bydlení a trvale udržitelného rozvoje.
+
+40
+
+=== SLIDE 41 ===
+
+VEŘEJNÝ REJSTŘÍK
+Právní úprava je primárně zakotvena v zákoně č. 304/2013Sb., o veřejných rejstřících právnických a fyzických osob
+Veřejné rejstříky představují jednotící evidenci osob soukromého práva
+Jedná se o informační systém veřejné správy
+Veřejnými rejstříky právnických a fyzických osob se podle výše uvedeného zákona rozumí:
+spolkový rejstřík, 
+nadační rejstřík, 
+rejstřík ústavů, 
+rejstřík společenství vlastníků jednotek, 
+obchodní rejstřík 
+rejstřík obecně prospěšných společností.
+Do veřejného rejstříku se zapisují zákonem stanovené údaje o právnických a fyzických osobách 
+
+Veřejný rejstřík je veden v elektronické podobě. Veřejný rejstřík vede rejstříkový soud
+
+41
+
+=== SLIDE 42 ===
+
+Princip materiální a formální publicity
+Princip formální publicity
+Rejstříkový soud uveřejní údaje o zapsané osobě a listiny uložené ve sbírce listin způsobem umožňujícím dálkový přístup a umožní získat úředně ověřený elektronický opis.
+
+Princip materiální publicity
+Skutečnosti zapsané ve VR jsou účinné vůči třetím osobám ode dne jejich zveřejnění (pozitivní stránka materiální publicity).
+Proti tomu, kdo jedná v dobré víře ve veřejný rejstřík, nemůže namítat ten, jehož se zápis týká, že zápis neodpovídá skutečnosti (negativní stránka materiální publicity)
+
+42
+
+=== SLIDE 43 ===
+
+Veřejné rejstříky
+https://justice.cz/
+
+https://www.rzp.cz/
+
+https://eagri.cz/public/app/SZR/EZP
+
+https://wwwinfo.mfcr.cz/ares/ares_es.html.cz
+
+43
+
+=== SLIDE 44 ===
+
+Děkuji za pozornost.
+44
