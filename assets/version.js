@@ -1,6 +1,6 @@
 // Generuje tools/version.sh při každém commitu – neupravovat ručně.
 (() => {
-  const V = { n: 48, h: 'b416269', t: 1796211222 };
+  const V = { n: 49, h: '57eb1e7', t: 1796211222 };
   const d = new Date(V.t * 1000).toLocaleString('cs-CZ', { dateStyle: 'medium', timeStyle: 'short' });
   const el = Object.assign(document.createElement('span'), { className: 'ver', textContent: `v${V.n} · ${d}`, title: `Commit č. ${V.n} (po ${V.h}), ${d}` });
   document.querySelector('.top #theme').before(el);

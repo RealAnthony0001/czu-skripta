@@ -1,133 +1,287 @@
 registerTopic({
-  id: 'civilni-proces', order: 15, icon: '🧑‍⚖️', title: 'Procesní předpisy, občanské soudní řízení', src: 'doplneno', lec: [10], where: 'Přednáška 10 (sylabus – doplněno ze znalostí)',
-  summary: 'Vztah hmotného a procesního práva, soustava soudů, strany a příslušnost, žaloba, průběh sporného řízení, rozsudek a usnesení, právní moc, opravné prostředky a výkon rozhodnutí.',
+  id: 'civilni-proces', order: 15, icon: '🧑‍⚖️', title: 'Procesní předpisy, občanské soudní řízení', src: 'podklady', lec: [10], where: 'Přednáška „Občanský soudní řád, zákon o zvláštních řízeních soudních“ (Prezentace č. 9 – OSŘ, JUDr. Cvik) + přednáška 10. 12. 2025 (OSR – procesní předpisy, rozhodčí řízení)',
+  summary: 'Pojem a prameny občanského práva procesního, soustava soudů, nalézací (sporné × nesporné), zajišťovací a vykonávací řízení, zásady, pravomoc a příslušnost, podmínky řízení, žaloba a její druhy, průběh řízení a dokazování, rozsudek, usnesení a platební rozkaz, opravné prostředky, výkon rozhodnutí a exekuce, rozhodčí řízení.',
   vocab: [
-    { w: 'Sb. (Sbírka zákonů)', x: 'Úřední věstník, v němž se vyhlašují zákony; „č. 99/1963 Sb.“ = zákon číslo 99 z roku 1963.' },
-    { w: 'Soud prvního stupně / odvolací soud', x: 'První stupeň věc projedná poprvé, odvolací (vyšší) soud přezkoumává jeho rozhodnutí.' },
-    { w: 'Důkaz', x: 'Cokoli, čím strana prokazuje svá tvrzení před soudem: listina, svědek, znalecký posudek, ohledání.' },
-    { w: 'Lhůta', x: 'Zákonem nebo soudem stanovená doba, do které je nutné něco udělat; po jejím zmeškání právo zpravidla zaniká.' },
-    { w: 'Věřitel a dlužník', x: 'Věřitel má právo žádat plnění (např. peníze), dlužník je povinen splnit; v řízení jde o žalobce a žalovaného.' },
-    { w: 'Doručení', x: 'Formální předání písemnosti adresátovi (datová schránka, pošta); od doručení obvykle běží lhůty.' },
-    { w: 'Senát × samosoudce', x: 'Senát je skupina soudců (zpravidla tři), samosoudce rozhoduje sám.' },
-    { w: 'Nemo iudex sine actore', x: 'Latinsky „žádný soudce bez žalobce“: soud ve sporu jedná jen na podnět (žalobu) strany.' }
+    { w: 'Sb. (Sbírka zákonů)', x: 'Úřední sbírka, v níž se vyhlašují zákony; „č. 99/1963 Sb.“ = zákon číslo 99 z roku 1963.' },
+    { w: 'OSŘ × ZŘS', x: 'Občanský soudní řád (99/1963 Sb.) upravuje sporná řízení; zákon o zvláštních řízeních soudních (292/2013 Sb.) nesporná a jiná zvláštní řízení.' },
+    { w: 'Žalobce × žalovaný', x: 'Strany sporného řízení: kdo žalobu podal a proti komu směřuje (u návrhů navrhovatel a odpůrce).' },
+    { w: 'Petit', x: 'Žalobní návrh na konci žaloby – „znění rozsudku“, jak má soud podle žalobce rozhodnout.' },
+    { w: 'Meritum', x: 'Věc sama (předmět sporu); rozhodnutí ve věci samé = meritorní rozhodnutí (rozsudek).' },
+    { w: 'Právní moc', x: 'Stav, kdy rozhodnutí už nelze napadnout řádným opravným prostředkem; je závazné a nezměnitelné.' },
+    { w: 'Exekuční titul', x: 'Vykonatelné rozhodnutí (např. rozsudek), na jehož základě lze povinnost vymáhat.' },
+    { w: 'Litispendence × res iudicata', x: 'Překážka věci zahájené (o téže věci už běží řízení) × překážka věci rozhodnuté (o téže věci mezi týmiž účastníky už bylo pravomocně rozhodnuto).' }
   ],
   key: [
-    '<b>Hmotné právo</b> (občanský zákoník) určuje <i>co</i> komu patří; <b>procesní právo</b> (OSŘ) určuje <i>jak</i> se práva domoci před soudem.',
-    'Základní předpisy: <b>OSŘ – zákon č. 99/1963 Sb.</b> (sporná řízení) a <b>zákon o zvláštních řízeních soudních – č. 292/2013 Sb.</b> (nesporná řízení: rodinná, osobní stav, pozůstalost, opatrovnická, rejstříková aj.).',
-    'Řízení se zahajuje <b>žalobou</b> (návrhem) – zásada dispoziční: <i>nemo iudex sine actore</i>. Strany: žalobce a žalovaný.',
-    '<b>Žaloba</b> musí obsahovat označení soudu a účastníků, <b>vylíčení rozhodných skutečností</b>, <b>označení důkazů</b>, <b>žalobní petit</b> (čeho se žalobce domáhá), podpis a datum.',
-    '<b>Rozsudek</b> rozhoduje o věci samé; <b>usnesení</b> o ostatním (procesní otázky). Rozhodnutí se vyhlašuje, později písemně doručuje.',
-    '<b>Právní moc</b> = nastává, když nelze rozhodnutí napadnout řádným opravným prostředkem (odvoláním). Formální právní moc → <b>vykonatelnost</b> po uplynutí plnící lhůty (zpravidla 3 dny od právní moci).',
-    '<b>Odvolání</b> do 15 dnů od doručení rozsudku (řádný opravný prostředek); <b>dovolání</b>, obnova řízení a žaloba pro zmatečnost jsou mimořádné opravné prostředky.',
-    'Nesplní-li povinný dobrovolně, nastupuje <b>výkon rozhodnutí</b> (soudní) nebo <b>exekuce</b> (soudní exekutor, zákon č. 120/2001 Sb.).'
+    '<b>Občanské právo procesní</b> = normy upravující postup soudů a účastníků; cílem je <b>ochrana porušených či ohrožených subjektivních práv</b>. Každý má právo domáhat se ochrany u soudu (LZPS čl. 36).',
+    'Prameny: <b>OSŘ – zákon č. 99/1963 Sb.</b> (sporné řízení) a <b>ZŘS – zákon č. 292/2013 Sb.</b> (nesporné řízení, účinný od 1. 1. 2014); dále Ústava čl. 81 an., LZPS čl. 36 an., exekuční řád 120/2001 Sb., zákon o rozhodčím řízení 216/1994 Sb. aj.',
+    'Druhy řízení: <b>nalézací</b> (sporné × nesporné), <b>zajišťovací</b> (předběžné opatření…) a <b>vykonávací</b> (výkon rozhodnutí, exekuce).',
+    '<b>Sporné</b>: zásada dispoziční, projednací, formální pravdy; zahajuje se vždy návrhem. <b>Nesporné</b>: oficialita, vyhledávací zásada, materiální pravda; lze zahájit i bez návrhu.',
+    '<b>Příslušnost</b>: věcná (zpravidla okresní soud v 1. stupni) a místní – obecná (bydliště/sídlo žalovaného), na výběr, výlučná.',
+    '<b>Žaloba</b>: obecné náležitosti (soud, kdo, věc, co sleduje, podpis, datum) + označení účastníků, vylíčení skutečností s důkazy, <b>petit</b>. Druhy: na plnění, určovací, právotvorná.',
+    '<b>Rozhodnutí</b>: rozsudek (věc sama), usnesení (procesní otázky), rozhodnutí ve zkráceném řízení (<b>platební rozkaz</b> – odpor do 15 dnů).',
+    '<b>Odvolání do 15 dnů</b> od doručení (odkladný účinek); mimořádné: <b>dovolání</b> (2 měsíce, NS, advokát), <b>obnova řízení</b>, <b>žaloba pro zmatečnost</b>.',
+    '<b>Výkon rozhodnutí</b> jen na návrh oprávněného na základě exekučního titulu; od 2013 se upřednostňují <b>soudní exekutoři</b>.'
   ],
   sections: [
-    { title: 'Hmotné a procesní právo, prameny', blocks: [
-      { t: 'table', head: ['', 'Hmotné právo', 'Procesní právo'], rows: [
-        ['Obsah', 'práva a povinnosti subjektů (co)', 'postup před soudy a jinými orgány (jak)'],
-        ['Příklady', 'občanský zákoník, zákoník práce, obchodní korporace', 'občanský soudní řád, trestní řád, správní řád'],
-        ['Vzájemný vztah', 'procesní právo slouží k <b>realizaci</b> hmotných práv zprostředkovaně – umožňuje domáhat se jich nebo vynucovat plnění povinností', 'normy jsou převážně kogentní (strany se nemohou odchýlit od zákonného postupu)']
+    { title: 'Pojem a prameny občanského práva procesního', blocks: [
+      { t: 'def', term: 'Občanské právo procesní', x: 'Soubor právních norem upravujících postup soudů a účastníků, příp. jiných osob v řízení.', items: [
+        'cílem je <b>ochrana porušených či ohrožených subjektivních práv</b>',
+        'rozhoduje se o věcech <b>soukromého</b> hmotného práva – občanského, obchodního, rodinného a pracovního – pokud je podle zákona neprojednávají jiné orgány',
+        'občanské soudní řízení je jednou ze <b>záruk zákonnosti</b>; každý má právo domáhat se ochrany u soudu (LZPS)'
       ] },
-      { t: 'p', x: '<b>Základní procesní předpisy civilního procesu</b>:' },
-      { t: 'ul', items: [
-        '<b>zákon č. 99/1963 Sb., občanský soudní řád</b> (OSŘ) – obecná úprava soudního řízení ve sporných věcech soukromého práva (spor o plnění, určení, změnu právního poměru);',
-        '<b>zákon č. 292/2013 Sb., o zvláštních řízeních soudních</b> (ZŘS) – tzv. nesporná řízení: věci rodiny a dětí (např. rozvod, úprava poměrů dítěte), osobní stav a svéprávnost, opatrovnictví, pozůstalostní řízení (dědické; často vede notář jako soudní komisař), soudní řízení o schválení právního jednání aj.; podpůrně se použije OSŘ;',
-        '<b>zákon č. 120/2001 Sb., exekuční řád</b> a <b>zákon č. 549/1991 Sb., o soudních poplatcích</b>; dále zákon o soudech a soudcích (č. 6/2002 Sb.); alternativy: rozhodčí řízení (zákon č. 216/1994 Sb.), mediace (zákon č. 202/2012 Sb.).'
-      ] },
-      { t: 'tip', x: '<b>Sporné řízení</b> (OSŘ): dva subjekty s protichůdnými zájmy, soud rozhoduje o jejich sporu; platí zásada dispoziční a projednací (strany tvrdí a dokazují). <b>Nesporné řízení</b> (ZŘS): často lze zahájit i bez návrhu, soud sám zjišťuje skutkový stav (vyšetřovací zásada) – typicky péče o děti, svéprávnost, dědictví.' }
+      { t: 'p', x: 'Pravomoc rozhodovat spory může vyplývat <b>ze zákona</b> (soudy, výjimečně rozhodčí komise v pracovněprávních sporech) nebo z <b>dohody stran</b> (mimosoudní rozhodování rozhodci, smírčími orgány). Spory z občanskoprávních vztahů rozhodují zpravidla soudy.' },
+      { t: 'table', head: ['Předpis', 'Co upravuje'], rows: [
+        ['Ústava ČR (čl. 81 an.), LZPS (čl. 36 an.)', 'soudní moc, právo na soudní ochranu'],
+        ['<b>Občanský soudní řád</b> – zákon č. 99/1963 Sb.', 'sporné řízení; ostatním řízením slouží subsidiárně'],
+        ['<b>Zákon o zvláštních řízeních soudních</b> – č. 292/2013 Sb.', 'nesporná a jiná zvláštní řízení (taxativní výčet)'],
+        ['Soudní řád správní – č. 150/2002 Sb.', 'správní soudnictví'],
+        ['Zákon o soudech a soudcích – č. 6/2002 Sb.', 'organizace soudů'],
+        ['Zákon o soudních poplatcích – č. 549/1991 Sb.', 'poplatky za řízení'],
+        ['Exekuční řád – č. 120/2001 Sb.', 'exekuce soudními exekutory'],
+        ['Insolvenční zákon – č. 182/2006 Sb.', 'úpadek a jeho řešení'],
+        ['Zákon o rozhodčím řízení – č. 216/1994 Sb.', 'rozhodčí řízení a výkon rozhodčích nálezů'],
+        ['Zákon o mezinárodním právu soukromém – č. 91/2012 Sb.', 'vztahy s cizím prvkem'],
+        ['Zákon o znalcích a tlumočnících – č. 36/1967 Sb.', 'znalci a tlumočníci v řízení']
+      ] }
     ] },
-    { title: 'Soustava soudů, účastníci a příslušnost', blocks: [
+    { title: 'Soustava soudů', blocks: [
+      { t: 'svg', title: 'Soustava soudů ČR', x: ZPN.soustavaSoudu(), cap: 'Vlevo obecné soudy od nejnižšího (okresní, modře) po Nejvyšší soud; vpravo správní soudnictví. Šipky ukazují, kam míří opravný prostředek proti rozhodnutí nižšího soudu. Text vedle krajských a okresních soudů říká, kdy rozhodují v 1. stupni.' },
       { t: 'ul', items: [
-        '<b>Soustava soudů</b>: okresní soudy (v Praze obvodní, v Brně Městský soud) – krajské soudy (Městský soud v Praze) – vrchní soudy (Praha, Olomouc) – Nejvyšší soud (Brno). Správní soudnictví: krajské soudy a Nejvyšší správní soud. Ústavní soud mimo soustavu.',
-        'Civilní věci rozhodují zpravidla <b>okresní soudy</b> jako soudy prvního stupně; krajský soud je prvoinstančním soudem jen u vybraných věcí vymezených zákonem (např. ochrana osobnosti, nekalá soutěž, autorské právo apod.); odvolacím soudem je zpravidla nadřízený soud.',
-        'Soudci jsou nezávislí, jednají jako samosoudce nebo v senátu; ve vybraných věcech se účastní přísedící.'
-      ] },
-      { t: 'table', head: ['Pojem', 'Obsah'], rows: [
-        ['<b>Účastníci řízení</b>', 've sporném řízení <b>žalobce</b> (navrhovatel) a <b>žalovaný</b>; v nesporném navrhovatel a ostatní účastníci. Dále vedlejší účastník (intervenient), společenství účastníků.'],
-        ['<b>Způsobilost být účastníkem</b>', 'právní osobnost (fyzická osoba – narozením, právnická osoba – vznikem).'],
-        ['<b>Procesní způsobilost</b>', 'způsobilost samostatně jednat před soudem – odpovídá svéprávnosti; jinak za účastníka jedná zákonný zástupce nebo opatrovník. Strana se může nechat zastoupit (např. advokátem – plná moc).'],
-        ['<b>Věcná příslušnost</b>', 'který soud (okresní × krajský) rozhoduje jako soud prvního stupně.'],
-        ['<b>Místní příslušnost</b>', 'obecný soud žalovaného: u fyzické osoby podle bydliště, u právnické osoby podle sídla; výlučná příslušnost např. u sporů o nemovitosti (soud, v jehož obvodu leží).'],
-        ['<b>Funkční příslušnost</b>', 'např. o odvolání rozhoduje odvolací soud.']
-      ] },
-      { t: 'warn', x: 'Řízení se nemůže konat před soudem, který není věcně, místně nebo funkčně příslušný – soud postoupí věc příslušnému soudu, případně řízení zastaví. Příslušnost soud zkoumá z úřední povinnosti.' }
+        '<b>Nejvyšší soud</b> a <b>Nejvyšší správní soud</b> – oba v Brně.',
+        '<b>Vrchní soudy</b> – v Praze a v Olomouci.',
+        '<b>Krajské soudy</b> – v Praze působnost krajského soudu vykonává <b>Městský soud v Praze</b>.',
+        '<b>Okresní soudy</b> – v Praze <b>obvodní soudy</b>, v Brně <b>Městský soud v Brně</b>.',
+        'Zvláštní příslušnost: <b>Obvodní soud pro Prahu 2</b> – trestné činy v dopravě (silniční, železniční, letecký, plavební provoz, metro) vč. ohrožení pod vlivem návykové látky; <b>Obvodní soud pro Prahu 6</b> – výkon rozhodnutí cizozemského soudu podle mezinárodní smlouvy v trestních věcech občanů ČR.'
+      ] }
     ] },
-    { title: 'Žaloba a průběh řízení', blocks: [
-      { t: 'def', term: 'Žaloba (návrh na zahájení řízení)', x: 'Procesní úkon, kterým se žalobce obrací na soud a domáhá se ochrany svého práva.', items: ['řízení je zahájeno dnem, kdy žaloba došla příslušnému soudu'] },
+    { title: 'Druhy řízení: nalézací, zajišťovací, vykonávací', blocks: [
+      { t: 'svg', title: 'Druhy občanského soudního řízení', x: ZPN.druhyRizeni(), cap: 'Horní box je celé občanské soudní řízení (OSŘ + ZŘS). Dělí se na tři druhy: nalézací (modře, soud zjišťuje, co je právem), zajišťovací (oranžově, prozatímní ochrana) a vykonávací (červeně, vynucení). Nalézací se dál dělí na sporné a nesporné; pod boxy jsou jejich typické znaky.' },
+      { t: 'def', term: 'Řízení nalézací', x: 'Řízení, v němž soud zjišťuje (nalézá), co je právem nebo povinností, nebo co právo tvoří.', items: [
+        'výsledkem je autoritativní rozhodnutí: <b>rozsudek</b>, <b>usnesení</b>, nebo rozhodnutí ve zkráceném řízení (<b>platební rozkaz</b>, směnečný a šekový platební rozkaz)'
+      ] },
+      { t: 'versus', title: 'Sporné × nesporné řízení', x: 'Ve sporném řízení stojí proti sobě žalobce a žalovaný a soud mezi nimi rozhoduje jako nestranný „rozhodčí“ – jde o ochranu už porušeného nebo ohroženého práva (funkce reparační). Řízení vždy zahajuje žalobce a soud vychází z toho, co strany tvrdí a dokážou. V nesporném řízení nejde o spor dvou stran, ale o úpravu poměrů do budoucna (funkce preventivní); soud je sám aktivní, může řízení zahájit i bez návrhu a musí zjistit skutečný stav. Když Pepa žaluje souseda o náhradu škody, jde o sporné řízení; když zemře jeho babička, soud sám zahájí řízení o pozůstalosti, které je nesporné.', cols: [
+        { h: 'Sporné (OSŘ)', items: ['žalobce × žalovaný (kontradiktorní)', 'zahajuje se vždy návrhem – žalobou', 'zásada dispoziční, projednací, formální pravdy', 'ochrana porušeného práva – <b>reparační</b>', 'např. žaloba o náhradu škody'] },
+        { h: 'Nesporné (ZŘS)', items: ['okruh účastníků podle druhu řízení, i jen jeden', 'na návrh i bez návrhu (z podnětu soudu)', 'oficialita, vyhledávací zásada, materiální pravda', 'úprava vztahů do budoucna – <b>preventivní</b>', 'např. osvojení, dědictví, prohlášení za mrtvého, zápis do OR'] }
+      ] },
+      { t: 'p', x: '<b>ZŘS</b> nabyl účinnosti s rekodifikací soukromého práva <b>1. 1. 2014</b> a nesporná řízení vyčlenil z OSŘ (na našem území platil obdobný zákon už v letech 1855–1950). Téměř všechna meritorní rozhodnutí v nesporném řízení jsou <b>konstitutivní</b>. Zákon má tři části: obecnou, druhou s nespornými řízeními v hlavách I–V (fyzické osoby; právnické osoby a svěřenský fond; <b>pozůstalost</b>; úschovy, soudní prodej zástav, umoření listin; <b>rodinněprávní věci</b>) a závěrečnou.' },
       { t: 'ul', items: [
-        '<b>Obecné náležitosti podání</b>: kdo je činí, které věci se týká a co sleduje; podpis a datum.',
-        '<b>Náležitosti žaloby</b> (§ 79 OSŘ): označení soudu, účastníků (jméno, bydliště, rodné číslo nebo datum narození, u PO název, sídlo, IČO), <b>vylíčení rozhodujících skutečností</b> (skutkové tvrzení), <b>označení důkazů</b>, <b>žalobní návrh – petit</b> (čeho se domáhá).',
-        '<b>Druhy žalob</b> podle obsahu: <b>na plnění</b> (zaplatit, vydat, konat, zdržet se), <b>určovací</b> (určení práva nebo právního vztahu – vyžaduje naléhavý právní zájem), <b>změnová</b> (konstitutivní – např. zrušení spoluvlastnictví, rozvod).',
-        '<b>Soudní poplatek</b>: za žalobu o peněžité plnění obecně 5 % z hodnoty (min. 1 000 Kč) podle zákona o soudních poplatcích; poplatek se platí při podání.'
+        '<b>Druhy nesporných řízení</b> (výběr): o podpůrných opatřeních a ve věcech svéprávnosti; nezvěstnosti a smrti; přivolení k zásahu do integrity; přípustnosti převzetí nebo držení v ústavech; právnické osoby a svěřenský fond; <b>pozůstalost</b>; úschovy; umoření listin; soudní prodej zástavy; věci manželské a partnerské; ochrana proti domácímu násilí; určení a popření rodičovství; <b>osvojení</b>; péče soudu o nezletilé.',
+        'Nové instituty NOZ, které musely dostat procesní úpravu: <b>podpůrná opatření</b> při narušení schopnosti zletilého právně jednat, <b>nezvěstnost</b>, <b>zásah do integrity</b>, <b>svěřenský fond</b>.',
+        'Řízení o rozvod manželství bývá považováno za sporné, ale ZŘS je upravuje s výjimkami. Věci manželského majetkového práva a výživného mezi zletilými probíhají čistě sporně.'
       ] },
-      { t: 'ol', items: [
-        '<b>Podání žaloby</b> – soud zkoumá náležitosti (vadu žaloby vyzve odstranit), příslušnost a poplatek.',
-        '<b>Doručení žaloby</b> žalovanému a výzva k vyjádření; případně <b>platební rozkaz</b> při peněžitém plnění (odpor do 15 dnů ho zruší).',
-        '<b>Nařízení jednání</b> (zpravidla ústní a veřejné) – strany tvrdí skutečnosti a navrhují důkazy.',
-        '<b>Dokazování</b> – listiny, výslech svědků, znalecký posudek, ohledání, výslech účastníků; důkazy hodnotí soud podle volného hodnocení (§ 132 OSŘ). Platí: kdo tvrdí, ten dokazuje (<b>břemeno tvrzení a důkazní břemeno</b>).',
-        '<b>Rozhodnutí</b> – rozsudek se vyhlašuje veřejně; následuje písemné vyhotovení a doručení.',
-        '<b>Opravné prostředky</b>, <b>právní moc</b>, případně <b>výkon rozhodnutí</b>.'
+      { t: 'def', term: 'Řízení zajišťovací', x: 'Zvláštní druh civilního řízení, v němž soud <b>předběžně</b> chrání porušené nebo ohrožené zájmy – o samotném právu ale nerozhoduje (prozatímní rozhodnutí).', items: [
+        '<b>předběžná opatření</b> (obecná a zvláštní – ve věcech nezletilých dětí, domácího násilí)',
+        '<b>prétorský smír</b> (smírčí řízení), určení otcovství souhlasným prohlášením rodičů',
+        '<b>zajištění důkazů</b>, zřízení soudcovského a exekutorského zástavního práva na nemovitostech, <b>ochrana pokojného stavu</b>'
       ] },
-      { t: 'p', x: '<b>Zásady civilního procesu</b>: dispoziční (strany disponují předmětem řízení), projednací (shromažďují skutečnosti a důkazy), rovnost účastníků, ústnost, veřejnost, přímost, nestrannost a nezávislost soudu, hospodárnost řízení a právo na spravedlivý proces (čl. 36 Listiny).' },
-      { t: 'warn', x: 'Kdo hmotné právo nemá, nemůže žalobou uspět, ale kdo jej má a nic neudělá (nepodá žalobu, nenamítne promlčení), o něj může přijít. <b>Promlčení</b> soud zohlední jen na <b>námitku</b> dlužníka (§ 609 OZ), <b>prekluzi</b> zkoumá z úřední povinnosti.' }
+      { t: 'nums', title: 'Předběžné opatření (§ 74–77a OSŘ)', items: [
+        { n: '7', u: 'dnů', x: 'soud (předseda senátu) rozhodne o návrhu bezodkladně, nejpozději do 7 dnů, bez slyšení účastníků' },
+        { n: '10 000', u: 'Kč', x: 'jistota, kterou navrhovatel složí nejpozději v den podání návrhu' },
+        { n: '50 000', u: 'Kč', x: 'jistota ve věcech mezi podnikateli z podnikatelské činnosti' },
+        { n: '24 h', u: '/ 3 dny', x: 'lhůta u předběžných opatření týkajících se dětí' }
+      ] },
+      { t: 'p', x: 'Předběžným opatřením soud <b>dočasně upraví poměry účastníků</b> do rozhodnutí ve věci samé, hrozí-li poškození práv. Může uložit, aby účastník nenakládal s určitými právy, něco vykonal, něčeho se zdržel, něco snášel nebo složil peníze či věc do úschovy. Rozhoduje <b>usnesením</b>, vykonatelným vyhlášením (jinak doručením povinnému).' },
+      { t: 'def', term: 'Řízení vykonávací', x: 'Řízení, ve kterém se vynucuje povinnost z vykonatelného rozhodnutí (<b>exekučního titulu</b>), kterou povinný nesplnil dobrovolně.', items: [
+        'zahajuje se <b>vždy na návrh oprávněného</b>; <b>není další fází nalézacího řízení</b>',
+        'výkon rozhodnutí <b>soudem</b> (část šestá OSŘ) nebo <b>soudními exekutory</b> (exekuční řád) – podrobně níže'
+      ] }
     ] },
-    { title: 'Rozhodnutí – rozsudek a usnesení, právní moc', blocks: [
-      { t: 'table', head: ['', 'Rozsudek', 'Usnesení'], rows: [
-        ['Význam', 'rozhoduje o <b>věci samé</b> (o žalobním návrhu)', 'rozhoduje o ostatních otázkách (procesní vedení, zastavení řízení, náklady, příslušnost…)'],
-        ['Podoba', 'výrok, odůvodnění, poučení o opravném prostředku', 'výrok a odůvodnění (někdy se odůvodnění neuvádí)'],
-        ['Druhy', 'rozsudek na plnění / určovací / konstitutivní; <b>pro uznání</b> (žalovaný nárok uznal), <b>pro zmeškání</b> (žalovaný se nedostavil), <b>částečný</b>, <b>mezitímní</b>', 'vedle rozsudku a usnesení existují zvláštní druhy rozhodnutí, např. <b>platební rozkaz</b> (zjednodušené rozhodnutí o peněžitém nároku)'],
-        ['Vyhlášení', 'vždy veřejně', 'může být doručeno bez vyhlášení']
+    { title: 'Subjekty řízení a zásady', blocks: [
+      { t: 'table', head: ['Subjekt', 'Postavení'], rows: [
+        ['<b>Soud</b>', 'nadán rozhodovací pravomocí → <b>nadřazené</b> postavení'],
+        ['<b>Účastníci</b> (žalobce a žalovaný / navrhovatel a odpůrce)', 'k soudu podřazení, ale na jejich vůli záleží, zda a jak proces postupuje; <b>obligatorní</b> v každém řízení'],
+        ['<b>Osoby zúčastněné na řízení</b> (svědci, znalci)', 'nejsou obligatorní; vystupují jen v části řízení, mají procesní povinnosti, příp. práva']
       ] },
-      { t: 'ul', items: [
-        '<b>Výrok rozsudku</b>: o věci samé (zamítnutí / vyhovění žalobě), o povinnosti splnit ve lhůtě (zpravidla 3 dny od právní moci), o nákladech řízení (úspěšná strana má právo na náhradu).',
-        '<b>Odůvodnění</b>: skutkový stav, hodnocení důkazů, právní posouzení (aplikace normy).',
-        '<b>Formální právní moc</b> – rozhodnutí nelze napadnout řádným opravným prostředkem (uplynula lhůta k odvolání nebo bylo rozhodnuto o odvolání). <b>Materiální právní moc</b> – závaznost a nezměnitelnost; o téže věci nelze znovu řízení vést (<i>res iudicata</i>, překážka věci rozsouzené).',
-        '<b>Vykonatelnost</b> – rozhodnutí je vykonatelné uplynutím lhůty k plnění; je-li pravomocné a vykonatelné, je <b>exekučním titulem</b>.'
+      { t: 'versus', title: 'Způsobilost být účastníkem × procesní způsobilost', x: 'Způsobilost být účastníkem znamená, že někdo vůbec může mít v řízení procesní práva a povinnosti – má ji každý, kdo má právní osobnost, jinak jen ten, komu ji přizná zákon. Procesní způsobilost je schopnost před soudem samostatně jednat vlastním jménem, a to v rozsahu svéprávnosti. Kdo ji nemá, jedná za něj zákonný zástupce. Desetileté dítě tak může být žalobcem (je účastníkem), ale žalobu za něj podává a v řízení jedná rodič.', cols: [
+        { h: 'Způsobilost být účastníkem', items: ['být nositelem procesních práv a povinností', 'má ji, kdo má <b>právní osobnost</b>', 'jinak jen komu ji přizná zákon'] },
+        { h: 'Procesní způsobilost', items: ['samostatně jednat před soudem vlastním jménem', 'v rozsahu <b>svéprávnosti</b>', 'kdo ji nemá → zákonný zástupce (rodič, opatrovník)'] }
       ] },
-      { t: 'tip', x: 'Řetěz pojmů: rozsudek → (odvolání?) → <b>právní moc</b> → <b>vykonatelnost</b> → výkon rozhodnutí / exekuce. Rozsudek bývá závazný pro strany, a pokud jde o osobní stav, i vůči všem.' }
+      { t: 'p', x: 'Účastníci se mohou nechat zastoupit i <b>smluvně na základě plné moci</b> (obecný zmocněnec, advokát, komerční právník).' },
+      { t: 'versus', title: 'Zásady sporného × nesporného řízení', x: 'Ve sporném řízení nese odpovědnost za průběh hlavně strany: samy rozhodnou, zda řízení zahájí (dispoziční zásada), musí soudu dodat skutečnosti a důkazy (projednací) a soud rozhodne podle toho, co prokázaly (formální pravda). V nesporném řízení jde o veřejný zájem, a proto je aktivní soud: zahájí řízení i bez návrhu (oficialita), provádí důkazy, které uzná za potřebné (vyhledávací zásada), a nesmí se spokojit ani se shodnými tvrzeními účastníků (materiální pravda). Ve sporu o dluh soud nehledá důkazy za věřitele; v řízení o osvojení si soud sám ověří, zda je to v zájmu dítěte.', cols: [
+        { h: 'Sporné řízení', items: ['<b>dispoziční</b> – iniciativa v rukou účastníků', '<b>projednací</b> – účastníci dodají údaje a důkazy', '<b>formální (procesní) pravda</b> – podle tvrzení a důkazů stran', 'rovnost účastníků, volné hodnocení důkazů', 'veřejnost, ústnost, přímost; jednotnost; rychlost a hospodárnost'] },
+        { h: 'Nesporné řízení', items: ['<b>oficialita</b> – soud jedná z úřední povinnosti', '<b>vyhledávací (inkviziční)</b> – soud provádí důkazy, které uzná za potřebné', '<b>materiální pravda</b> – přesné a úplné zjištění skutkového stavu'] }
+      ] },
+      { t: 'tip', x: '<b>In dubio pro reo</b> (v pochybnostech ve prospěch žalovaného): nelze-li z dokazování zjistit, zda je žaloba po právu, soud ji musí <b>zamítnout</b>.' }
     ] },
-    { title: 'Opravné prostředky a výkon rozhodnutí', blocks: [
-      { t: 'table', head: ['Prostředek', 'Lhůta / podmínky', 'Kdo rozhoduje'], rows: [
-        ['<b>Odvolání</b> (řádný)', '<b>15 dnů</b> od doručení písemného vyhotovení rozsudku; podává se u soudu, který rozhodoval; odkladný účinek na právní moc', 'odvolací (nadřízený) soud'],
-        ['<b>Dovolání</b> (mimořádný)', '<b>2 měsíce</b> od doručení rozhodnutí odvolacího soudu; musí být zastoupen advokátem; přípustné jen pro zásadní právní význam; ve věcech peněžitého plnění do 50 000 Kč nepřípustné', 'Nejvyšší soud'],
-        ['<b>Obnova řízení</b>', 'nové skutečnosti nebo důkazy, které strana nemohla uplatnit; lhůty 3 měsíce od zjištění důvodu, max. 3 roky', 'soud, který rozhodoval v 1. stupni'],
-        ['<b>Žaloba pro zmatečnost</b>', 'vady řízení (např. nepříslušný soud, nezpůsobilost strany)', 'soud, který rozhodoval v 1. stupni'],
-        ['<b>Ústavní stížnost</b>', 'po vyčerpání prostředků, 30 dnů; porušení základních práv a svobod', 'Ústavní soud']
+    { title: 'Pravomoc, příslušnost a podmínky řízení', blocks: [
+      { t: 'p', x: '<b>Pravomoc</b> (§ 7 OSŘ): soudy v občanském soudním řízení projednávají a rozhodují spory a jiné právní věci z poměrů <b>soukromého práva</b>, pokud je podle zákona nerozhodují jiné orgány. <b>Příslušnost</b> pak určuje, který konkrétní soud věc rozhodne.' },
+      { t: 'table', head: ['Příslušnost', 'Co určuje'], rows: [
+        ['<b>Věcná</b> (§ 9–12 OSŘ)', 'který soud rozhoduje v <b>prvním stupni</b>: ve většině případů <b>okresní (obvodní)</b> soud; krajský soud jen v případech § 9 odst. 2 OSŘ'],
+        ['<b>Místní – obecná</b> (§ 84 an.)', 'vždy <b>bydliště či sídlo žalovaného</b>'],
+        ['<b>Místní – na výběr</b>', 'navrhovatel si může vybrat jiný soud dle OSŘ, např. místo pracoviště odpůrce nebo místo, kde došlo k újmě'],
+        ['<b>Místní – výlučná</b> (§ 88)', 'určena taxativně; předchozí dvě pak použít nelze (např. poslední společné bydliště manželů u rozvodu)'],
+        ['<b>Dohoda o příslušnosti</b>', 'podnikatelé se ve sporech z podnikání mohou <b>písemně</b> dohodnout, který soud bude místně příslušný']
       ] },
-      { t: 'p', x: '<b>Výkon rozhodnutí a exekuce</b>: nesplní-li povinný dobrovolně vykonatelné rozhodnutí, může oprávněný podat návrh na nařízení výkonu rozhodnutí (soudní výkon podle OSŘ – soud) nebo na pověření <b>soudního exekutora</b> (exekuce podle exekučního řádu). Je potřeba <b>exekuční titul</b> (např. pravomocný a vykonatelný rozsudek).' },
+      { t: 'def', term: 'Podmínky řízení', x: 'Podmínky, které musí být splněny, aby civilní řízení vůbec mohlo proběhnout:', items: [
+        '<b>pravomoc a příslušnost</b> soudu',
+        '<b>způsobilost být účastníkem</b>, popřípadě zastoupení (např. nezletilého)',
+        '<b>aktivní legitimace</b> (právo žalovat) a <b>pasivní legitimace</b> (povinnost být žalován)',
+        'podaná <b>žaloba</b> (podnět) a splněná <b>poplatková povinnost</b>',
+        'není překážka <b>věci rozhodnuté</b> (<i>rei iudicatae</i>) – o stejném předmětu mezi stejnými účastníky už bylo pravomocně rozhodnuto',
+        'není překážka <b>věci zahájené</b> (<i>litispendence</i>) – tatáž věc už probíhá v jiném řízení'
+      ] }
+    ] },
+    { title: 'Žaloba a její druhy', blocks: [
+      { t: 'p', x: 'Řízení je <b>zahájeno dnem, kdy soudu došel návrh</b> na zahájení řízení (žaloba).' },
+      { t: 'versus', title: 'Obecné náležitosti podání × náležitosti žaloby', x: 'Každé podání soudu musí obsahovat základní údaje, aby bylo jasné, komu je určeno, od koho je a o co jde. Žaloba k nim přidává to, co soud potřebuje k rozhodnutí sporu: přesně označené strany, popis rozhodných skutečností s důkazy a petit – přesnou formulaci toho, co má soud výrokem rozhodnout. Žaloba „ať soused zaplatí, co dluží“ nestačí; petit musí znít např. „Žalovaný je povinen zaplatit žalobci 50 000 Kč do tří dnů od právní moci rozsudku“.', cols: [
+        { h: 'Obecné (§ 42 odst. 4 OSŘ)', items: ['kterému soudu je určeno', 'kdo je činí', 'které věci se týká a co sleduje', 'podpis a datum'] },
+        { h: 'Navíc u žaloby (§ 79 OSŘ)', items: ['přesné označení účastníků (jméno, bydliště, popř. RČ / IČ; u PO firma, sídlo, IČ), příp. zástupců', 'vylíčení rozhodných skutečností s označením <b>důkazů</b> (připojit písemné důkazy)', '<b>žalobní petit</b>', 'soudní poplatek (na výzvu soudu; lze žádat o prominutí či snížení)'] }
+      ] },
+      { t: 'ex', x: '<b>Petit</b> ze slajdů: „Žalovaný je povinen zaplatit žalobci částku ve výši 1 000 000 Kč s úroky z prodlení od (data splatnosti) do dne úhrady spolu s náklady soudního řízení a právního zastoupení. To vše do tří dnů od právní moci rozsudku.“ U osob se stejným jménem (otec a syn) se uvede i datum narození.' },
+      { t: 'table', head: ['Druh žaloby', 'Obsah', 'Příklad'], rows: [
+        ['<b>Na plnění</b>', 'splnění povinnosti ze zákona nebo právního vztahu: <b>dát</b> (dare), <b>konat</b> (facere), <b>zdržet se</b> (omittere), <b>strpět</b> (pati); rozsudek má reparační povahu a je <b>exekučním titulem</b>', 'žaloba na zaplacení 50 000 Kč; <b>reivindikační</b> žaloba na vydání věci'],
+        ['<b>Určovací</b>', 'vyslovuje existenci či neexistenci práva nebo právního vztahu; rozhodnutí <b>deklaratorní</b>', 'určení neplatnosti kupní smlouvy'],
+        ['<b>Negatorní</b>', 'zdržení se určité činnosti', 'rušení sousedských práv hlukem, popílkem nad míru přiměřenou poměrům'],
+        ['<b>Statusová</b>', 'taxativně určené žaloby o osobním stavu', 'rozvod, neplatnost manželství, určení otcovství, zrušení partnerství'],
+        ['<b>Právotvorná</b>', '<b>zakládá, mění nebo ruší</b> právní vztah', 'zrušení a vypořádání podílového spoluvlastnictví']
+      ] },
+      { t: 'warn', x: 'Slajdy řadí <b>negatorní žalobu</b> k určovacím; svým obsahem (zdržet se rušení) je to ale žaloba na <b>plnění</b> – soud žalovanému ukládá povinnost <i>omittere</i>. U žaloby na plnění slajd uvádí „deklaratorní účinek“ – rozsudek osvědčuje stav, ale hlavně ukládá vymahatelnou povinnost.' },
+      { t: 'versus', title: 'Procesní × hmotněprávní účinky podání žaloby', x: 'Podání žaloby má důsledky jak pro samotné řízení, tak pro hmotné právo. Procesně vzniká překážka věci zahájené: o téže věci mezi týmiž účastníky nelze zahájit druhé řízení. Hmotněprávně se zastaví běh lhůt, takže nárok během řízení nezanikne prekluzí ani se nepromlčí. Kdo žalobu podá den před koncem promlčecí lhůty, je v bezpečí, i když soud rozhodne až za dva roky.', cols: [
+        { h: 'Procesní účinek', items: ['vzniká <b>litispendence</b> – překážka věci zahájené', 'v téže věci se stejnými účastníky nelze zahájit jiné řízení'] },
+        { h: 'Hmotněprávní účinek', items: ['nemůže dojít k <b>prekluzi</b> (zánik práva)', 'ani k <b>promlčení</b> (zánik vymahatelnosti)', 'běh lhůt se zastaví'] }
+      ] }
+    ] },
+    { title: 'Průběh řízení v prvním stupni a dokazování', blocks: [
+      { t: 'flow', title: 'Sporné řízení krok za krokem', steps: [
+        { h: 'Žaloba', x: 'řízení je zahájeno dnem, kdy žaloba došla soudu' },
+        { h: 'Příprava jednání', x: 'soud vyzve žalovaného k vyjádření, ustanoví znalce, zajistí důkazy – aby šlo rozhodnout při jediném jednání; vždy se pokusí o smírné řešení' },
+        { h: 'Jednání a dokazování', x: 'jednání je vždy ústní; dokazováním se prokazují tvrzené skutečnosti (§ 120–136 OSŘ)' },
+        { h: 'Závěrečné návrhy', x: 'po skončení dokazování shrnou žalobce i žalovaný své návrhy a vyjádří se ke skutkové a právní stránce' },
+        { h: 'Porada a vyhlášení', x: 'soud se odebere k poradě; rozhodnutí se vyhlašuje veřejně' }
+      ] },
+      { t: 'def', term: 'Koncentrace řízení', x: 'Zákonná povinnost předložit všechny důkazy k tvrzeným skutečnostem do určitého stadia řízení.', items: [
+        'do skončení <b>přípravného jednání</b> (koná-li se)',
+        'jinak do <b>konce prvního jednání</b> ve věci',
+        'výjimečně lze stanovit lhůtu po jednání, nejdéle <b>30 dnů</b>'
+      ] },
+      { t: 'icons', title: 'Důkazní prostředky', items: [
+        { i: '📄', h: 'Listiny', x: 'listinné důkazy' },
+        { i: '🗣️', h: 'Svědci', x: 'svědecké výpovědi' },
+        { i: '🔍', h: 'Ohledání', x: 'ohledání místa' },
+        { i: '🏢', h: 'Zprávy', x: 'zprávy a vyjádření orgánů, FO a PO' },
+        { i: '🧪', h: 'Znalci', x: 'znalecké posudky' },
+        { i: '✍️', h: 'Notářské zápisy', x: 'a jiné prostředky, které soud připustí' }
+      ] },
+      { t: 'p', x: 'Soud hodnotí důkazy <b>podle své úvahy</b> – každý jednotlivě i všechny ve vzájemné souvislosti a přihlíží ke všemu, co vyšlo za řízení najevo (zásada volného hodnocení důkazů). Ve sporném nalézacím řízení je soud <b>vázán návrhy účastníků</b>.' }
+    ] },
+    { title: 'Rozhodnutí: rozsudek, usnesení, platební rozkaz', blocks: [
+      { t: 'def', term: 'Rozsudek', x: 'Rozhodnutí <b>ve věci samé</b> (v meritu).', items: [
+        'obsahuje: určení soudu, účastníků, označení věci (č. j., sp. zn.), <b>výrok</b>, <b>odůvodnění</b>, <b>poučení o opravném prostředku</b> a o možnosti výkonu rozhodnutí',
+        'nelze-li jej napadnout řádným opravným prostředkem, je v <b>právní moci</b>; uplyne-li marně lhůta k plnění, je i <b>vykonatelný</b>'
+      ] },
+      { t: 'warn', x: 'Slajd uvádí, že když uplyne lhůta k plnění, „stává se rozsudek vykonatelným, jinými slovy je v právní moci“. To jsou <b>dva různé okamžiky</b>: <b>právní moc</b> nastává, když už nelze podat odvolání (např. marným uplynutím 15denní lhůty); <b>vykonatelnost</b> až poté, co marně uplyne lhůta k plnění (v petitu typicky 3 dny od právní moci).' },
+      { t: 'table', head: ['Hledisko', 'Druhy rozsudků'], rows: [
+        ['<b>Podle účinků</b>', '<b>konstitutivní</b> – zakládá, mění, ruší právní vztah; <b>deklaratorní</b> – potvrzuje existenci či neexistenci práva nebo povinnosti'],
+        ['<b>Podle vztahu k žalobě</b>', 'na plnění; určovací; o osobním stavu; na založení, změnu nebo zrušení právního vztahu'],
+        ['<b>Podle vztahu k předmětu řízení</b>', '<b>částečný</b> (jen o části předmětu); <b>mezitímní</b> (jen o základu věci – např. zda škoda vznikla); <b>pro uznání</b> (žalovaný nárok uznal, nebo se bez vážného důvodu nevyjádřil na písemnou výzvu soudu ve lhůtě); <b>pro zmeškání</b> (kontumační)']
+      ] },
+      { t: 'p', x: '<b>Rozsudek pro zmeškání</b> lze vydat jen při splnění všech podmínek současně: návrh žalobce, řádné předvolání žalovaného s poučením o tomto následku, jeho bezdůvodné a neomluvené nedostavení se k <b>prvnímu jednání</b> a účast žalobce. Nelze jej vydat ve věcech, kde nelze uzavřít smír.' },
+      { t: 'p', x: '<b>Usnesením</b> soud rozhoduje tam, kde nerozhoduje rozsudkem – hlavně v procesních otázkách (zahájení řízení, podmínky řízení, odmítnutí, změna nebo zpětvzetí návrhu, přerušení a zastavení řízení, náklady řízení). Usnesením se také schvaluje soudní smír nebo nařizuje exekuce.' },
+      { t: 'versus', title: 'Platební rozkaz × směnečný (šekový) platební rozkaz', x: 'Obojí jsou rozhodnutí ve zkráceném řízení – soud je vydá bez jednání a bez slyšení žalovaného, jen na základě žaloby. Běžný platební rozkaz soud vydat může, ale nemusí, a když se žalovaný do 15 dnů ozve odporem, rozkaz padá a koná se normální jednání. U směnky je postavení věřitele silnější: soud rozkaz vydat musí, žalovaný má na námitky jen 3 dny a podáním námitek se rozkaz neruší – soud o nich jen nařídí jednání. Kdo dluží z faktury, zruší platební rozkaz jediným odporem; kdo podepsal směnku, musí námitky věcně obhájit.', cols: [
+        { h: 'Platební rozkaz', items: ['žaloba na <b>peněžité plnění</b> se všemi náležitostmi a doložením', 'vydání je na úvaze soudu', 'doručuje se do vlastních rukou', '<b>odpor do 15 dnů</b> → rozkaz se ruší, soud nařídí jednání'] },
+        { h: 'Směnečný a šekový', items: ['k žalobě se připojí <b>originál směnky</b> (šeku)', 'soud ho <b>vydat musí</b>', '<b>námitky do 3 dnů</b> (náhradní doručení se nevylučuje)', 'námitkami se rozkaz <b>neruší</b> – soud o nich jedná'] }
+      ] }
+    ] },
+    { title: 'Opravné prostředky', blocks: [
+      { t: 'svg', title: 'Řádné × mimořádné opravné prostředky', x: ZPN.opravneCivil(), cap: 'Časová osa od doručení rozhodnutí: oranžový úsek je 15denní lhůta k odvolání, po ní nastává právní moc (červeně), růžový úsek je lhůta k plnění a po ní vykonatelnost. Dole: řádné prostředky míří proti nepravomocnému rozhodnutí, mimořádné proti pravomocnému.' },
+      { t: 'table', head: ['Řádný prostředek', 'Proti čemu'], rows: [
+        ['<b>Odvolání</b>', 'proti rozsudku nebo usnesení'],
+        ['<b>Odpor</b>', 'proti platebnímu rozkazu'],
+        ['<b>Námitky</b>', 'proti směnečnému (šekovému) platebnímu rozkazu'],
+        ['<b>Stížnost</b>', 'proti usnesení soudu']
+      ] },
+      { t: 'def', term: 'Odvolání (§ 201–226 OSŘ)', x: 'Řádný opravný prostředek proti nepravomocnému rozhodnutí soudu prvního stupně.', items: [
+        'lhůta <b>15 dnů od doručení</b> rozhodnutí (fikce doručení, datové schránky); lhůta je zachována i podáním na poštu v poslední den',
+        '<b>odkladný účinek</b> – rozhodnutí nenabude právní moci ani vykonatelnosti (výjimky z vykonatelnosti může v závažných případech stanovit soud)',
+        'podává se soudu druhého stupně <b>prostřednictvím soudu, který rozhodoval v prvním stupni</b>',
+        'obsah: v jakém rozsahu se rozhodnutí napadá, v čem je nesprávné (<b>odvolací důvod</b>), čeho se odvolatel domáhá (petit) a jak rozhodnout o nákladech'
+      ] },
       { t: 'ul', items: [
-        '<b>Způsoby výkonu</b>: srážky ze mzdy, přikázání pohledávky (např. z účtu), prodej movitých věcí a nemovitostí, zřízení soudcovského zástavního práva, vyklizení.',
-        'Výkon rozhodnutí nelze provést u vybraných věcí a příjmů (existenční minimum, nezabavitelné částky).',
-        'Soudní exekutor je nezávislý subjekt pověřený státem; náklady exekuce nese povinný.'
+        'Odvolací soud: odvolání <b>odmítne</b> (opožděné), <b>potvrdí</b> rozhodnutí, <b>změní</b> ho, nebo ho <b>zruší</b> a vrátí soudu 1. stupně (ten je vázán jeho právním názorem).',
+        'Proti rozhodnutí odvolacího soudu už odvolání podat nelze – soudnictví je <b>dvouinstanční</b>.'
       ] },
-      { t: 'ex', x: 'Pepa žaluje Járu o zaplacení 120 000 Kč z kupní smlouvy. Podá <b>žalobu na plnění</b> u soudu Járova bydliště. Soud nařídí jednání, provede důkazy a vydá <b>rozsudek</b>. Jára se do 15 dnů neodvolá → <b>právní moc</b>, 3 dny na plnění → <b>vykonatelnost</b>. Jára neplatí → Pepa podá <b>návrh na exekuci</b> (exekutor) nebo návrh na výkon rozhodnutí.' },
-      { t: 'tip', x: 'V pracovněprávních, rodinných a statusových věcech se uplatňují zvláštní pravidla (nesporné řízení, vyšetřovací zásada, ochrana slabší strany).' }
+      { t: 'table', head: ['Mimořádný prostředek', 'Kdy a lhůta', 'Kdo rozhoduje'], rows: [
+        ['<b>Dovolání</b> (§ 236–243g)', 'proti rozhodnutí odvolacího soudu, které se odchýlilo od ustálené praxe nebo řeší dosud nevyřešenou otázku; <b>2 měsíce</b> od doručení; nutné <b>zastoupení advokátem</b>; nelze uplatnit nové skutečnosti; důvody: vada řízení, nesprávné právní posouzení, skutková zjištění bez opory v dokazování', '<b>Nejvyšší soud</b>; nemá vliv na právní moc a vykonatelnost'],
+        ['<b>Žaloba na obnovu řízení</b> (§ 228 an.)', 'nové skutečnosti, rozhodnutí či důkazy, které účastník bez své viny nemohl použít a které mohou přivodit příznivější rozhodnutí; <b>3 měsíce</b> od zjištění (subjektivní), objektivně zásadně <b>3 roky</b>', 'soud 1. stupně – nejprve povolí obnovu, pak věc znovu projedná'],
+        ['<b>Žaloba pro zmatečnost</b>', 'vady porušující základní principy (chybí pravomoc soudu či způsobilost být účastníkem, rozhodoval vyloučený soudce, účastníku bylo odňato právo jednat před soudem); <b>3 měsíce</b> od doručení', 'soud 1. stupně, usnesením']
+      ] },
+      { t: 'warn', x: 'Slajd o dovolání uvádí lhůtu „od doručení rozhodnutí odvolacího soudu prvního stupně“ – správně běží <b>2 měsíce od doručení rozhodnutí odvolacího soudu</b> (soudu druhého stupně).' }
+    ] },
+    { title: 'Výkon rozhodnutí a exekuce', blocks: [
+      { t: 'p', x: 'Řízení vykonávací se zahajuje <b>vždy na návrh oprávněného</b>, který doloží stejnopis rozhodnutí s <b>doložkou vykonatelnosti</b>. Výkon rozhodnutí soudem se nařizuje <b>usnesením</b>. Splnění povinnosti lze vymáhat prostřednictvím <b>soudů</b> nebo <b>soudních exekutorů</b>.' },
+      { t: 'versus', title: 'Soudní výkon rozhodnutí × exekuce exekutorem', x: 'Od novely OSŘ k 1. 1. 2013 je pravidlem exekuce: oprávněný se obrací přímo na soudního exekutora, který exekuci sám nařídí a provede, a soud už ho nepověřuje. Soud výkon rozhodnutí nařizuje a provádí jen ve vyjmenovaných citlivých věcech – hlavně kolem dětí, vyklizení bytu s bytovou náhradou, domácího násilí a cizích či unijních rozhodnutí. Podá-li věřitel k soudu návrh na výkon rozsudku o zaplacení dluhu, soud ho odmítne a věřitel musí jít k exekutorovi.', cols: [
+        { h: 'Soud nařizuje a provádí', items: ['výchova nezletilých dětí', 'vyklizení bytu se zajištěním bytové náhrady', 'vykázání ze společného obydlí, zákaz kontaktu', 'rozhodnutí orgánů EU, cizí rozhodnutí'] },
+        { h: 'Soudní exekutor (od 2013 přednostně)', items: ['všechny ostatní případy', 'exekuci nařizuje sám exekutor', 'autoremedura – může plně vyhovět odvolání', 'nové způsoby: správa nemovitosti, správa podniku, pozastavení řidičského oprávnění'] }
+      ] },
+      { t: 'table', head: ['Plnění', 'Způsoby výkonu'], rows: [
+        ['<b>Peněžité</b> (§ 258 OSŘ)', 'srážky ze mzdy a jiných příjmů; přikázání pohledávky; správa nemovité věci; prodej movitých věcí; prodej nemovitých věcí; postižení závodu; zřízení soudcovského zástavního práva k nemovitostem'],
+        ['<b>Nepeněžité</b> (§ 339–351a)', 'vyklizení nemovitosti bez náhrady (oznámí se povinnému a obci nejméně <b>5 dnů</b> předem); vyklizení bytu s náhradou nebo přístřeším; odebrání věci; rozdělení společné věci; provedení prací a výkonů (pokuta až <b>100 000 Kč</b> při nespolupráci)']
+      ] },
+      { t: 'ul', items: [
+        '<b>Cizozemské exekuční tituly</b>: přímo vykonatelné (evropský platební rozkaz, evropské řízení o drobných nárocích) – exekutor jen ověří doložku a postupuje jako u tuzemského rozhodnutí.',
+        'Rozhodnutí podle nařízení <b>Brusel I</b>: oprávněný si nejprve vyžádá prohlášení vykonatelnosti (usnesení soudu), pak žádá exekutora.',
+        'Rozhodnutí vydaná před vstupem do EU a rozhodnutí jiných soudů – jen soudním výkonem rozhodnutí, ne exekucí.'
+      ] },
+      { t: 'ex', x: 'Pepa žaluje Járu o zaplacení 120 000 Kč z kupní smlouvy u okresního soudu podle Járova bydliště (<b>obecná místní příslušnost</b>). Soud vydá <b>rozsudek</b> „zaplatit do 3 dnů od právní moci“. Rozsudek je Járovi doručen; Jára se do <b>15 dnů</b> neodvolá → <b>právní moc</b>. Za další 3 dny bez platby → <b>vykonatelnost</b>. Pepa podá návrh <b>soudnímu exekutorovi</b>, který exekuci sám nařídí (např. srážky ze mzdy).' }
+    ] },
+    { title: 'Rozhodčí řízení', blocks: [
+      { t: 'def', term: 'Rozhodčí řízení (arbitráž)', x: 'Mimosoudní způsob řešení <b>majetkových sporů</b> nezávislými a nestrannými rozhodci jako alternativa civilního procesu.', items: [
+        'upraveno zákonem č. <b>216/1994 Sb.</b>, o rozhodčím řízení a o výkonu rozhodčích nálezů (účinnost 1. 1. 1995)',
+        'je <b>neveřejné</b>, rychlé, často levnější; <b>jednoinstanční</b> a méně formální',
+        'rozhodčí nález nabývá doručením stranám <b>právní moci a vykonatelnosti</b>; přezkum jen, je-li sjednán v rozhodčí doložce',
+        'od <b>1. 12. 2016</b> nelze uzavřít platnou rozhodčí smlouvu ve sporech ze smluv <b>se spotřebitelem</b>'
+      ] },
+      { t: 'versus', title: 'Rozhodčí doložka × smlouva o rozhodci', x: 'Obě jsou druhem rozhodčí smlouvy, kterou strany vyjímají spor z pravomoci obecných soudů. Rozhodčí doložka je součástí hlavní smlouvy a strany ji sjednávají dopředu „pro případ sporu“. Smlouvu o rozhodci uzavírají samostatně až ve chvíli, kdy spor už vznikl. V obou případech je platná jen v písemné formě. Dva podnikatelé tak mohou rozhodčí doložku vložit rovnou do kupní smlouvy, nebo se na rozhodce dohodnout až po sporu o vady zboží.', cols: [
+        { h: 'Rozhodčí doložka', items: ['součást hlavní smlouvy', 'sjednává se předem, pro budoucí spory', 'stálý rozhodčí soud nebo rozhodci ad hoc'] },
+        { h: 'Smlouva o rozhodci', items: ['samostatná smlouva', 'uzavírá se po vzniku sporu', 'obojí jen <b>písemně</b>'] }
+      ] },
+      { t: 'p', x: 'Poplatek za rozhodčí řízení u tuzemských sporů s předmětem do 50 000 000 Kč činí podle slajdů <b>5 % z hodnoty sporu</b>, minimálně <b>11 000 Kč</b>; na seznamu rozhodců jsou odborníci z práva a ekonomiky.' }
+    ] },
+    { title: 'Terminologie po rekodifikaci', blocks: [
+      { t: 'table', head: ['Nový pojem (NOZ)', 'Dříve'], rows: [
+        ['<b>právní osobnost</b>', 'způsobilost k právům a povinnostem'],
+        ['<b>svéprávnost</b>', 'způsobilost k právním úkonům'],
+        ['<b>právní jednání</b>', 'právní úkon'],
+        ['<b>pozůstalost</b>', 'souhrnný pojem pro dědictví a odkaz'],
+        ['<b>obchodní korporace</b>', 'obchodní společnosti a družstva'],
+        ['<b>veřejný rejstřík</b>', 'obchodní, nadační rejstřík a rejstřík obecně prospěšných společností']
+      ] }
     ] }
   ],
   mistakes: [
-    'Zaměnit <b>hmotné</b> a <b>procesní</b> právo – OZ říká, kdo má co dát, OSŘ určuje, jak se toho domoci.',
-    'Zaměnit <b>rozsudek</b> (o věci samé) a <b>usnesení</b> (procesní rozhodnutí) a lhůty pro odvolání (15 dnů) a dovolání (2 měsíce).',
-    'Zaměnit <b>právní moc</b> (už nelze odvolat) a <b>vykonatelnost</b> (po uplynutí lhůty k plnění lze vymáhat); rozsudek může být pravomocný, ale ještě nevykonatelný.',
-    'Zaměnit sporné řízení (OSŘ, 99/1963 Sb.) a nesporné/zvláštní (292/2013 Sb.).',
-    'Soud k <b>promlčení</b> nepřihlédne bez námitky dlužníka; k <b>prekluzi</b> přihlédne vždy.',
-    'Myslet si, že žaloba stačí jen „obecná“ – musí obsahovat skutková tvrzení, důkazy a určitý petit; jinak soud vyzve k odstranění vad.',
-    'Zaměnit exekutora (soukromá osoba pověřená státem) a soudní výkon rozhodnutí (provádí soud); oba vychází z exekučního titulu.',
-    'Zaměnit místní příslušnost (obecný soud žalovaného) a věcnou příslušnost (okresní × krajský soud).'
+    'Zaměnit <b>OSŘ</b> (99/1963 Sb., sporné řízení) a <b>ZŘS</b> (292/2013 Sb., nesporné řízení); OSŘ se na nesporná řízení použije jen subsidiárně.',
+    'Přiřadit nespornému řízení zásadu dispoziční a projednací – tam platí <b>oficialita, vyhledávací zásada a materiální pravda</b>.',
+    'Myslet si, že vykonávací řízení je pokračováním nalézacího – je to <b>samostatné</b> řízení a zahajuje se jen na návrh oprávněného.',
+    'Zaměnit <b>právní moc</b> (nelze podat odvolání) a <b>vykonatelnost</b> (marně uplynula lhůta k plnění).',
+    'Odvolání se nepodává přímo odvolacímu soudu, ale <b>prostřednictvím soudu prvního stupně</b>.',
+    'Lhůty: odvolání a odpor <b>15 dnů</b>, námitky proti směnečnému platebnímu rozkazu <b>3 dny</b>, dovolání <b>2 měsíce</b>, obnova a zmatečnost <b>3 měsíce</b>.',
+    'Odpor platební rozkaz <b>ruší</b>, námitky směnečný platební rozkaz <b>neruší</b>.',
+    'Obecná místní příslušnost se řídí bydlištěm/sídlem <b>žalovaného</b>, ne žalobce.',
+    'Dovolání nemá odkladný účinek na právní moc a vykonatelnost a vyžaduje advokáta.',
+    'Rozhodčí smlouvu se spotřebitelem nelze od 1. 12. 2016 platně uzavřít.'
   ],
   qa: [
-    { q: 'Jaký je vztah hmotného a procesního práva?', a: 'Hmotné právo stanoví práva a povinnosti (co), procesní právo upravuje postup před soudy a orgány při jejich uplatnění a vynucení (jak). Procesní právo slouží k naplnění hmotného zprostředkovaně; příklad: OZ × OSŘ.' },
-    { q: 'Které předpisy tvoří základ občanského soudního řízení v ČR?', a: 'Zákon č. 99/1963 Sb., občanský soudní řád (sporná řízení), zákon č. 292/2013 Sb., o zvláštních řízeních soudních (nesporná řízení – rodina, osobní stav, pozůstalost…), dále exekuční řád (120/2001 Sb.) a zákon o soudních poplatcích (549/1991 Sb.).' },
-    { q: 'Jaká je soustava obecných soudů ČR?', a: 'Okresní soudy (v Praze obvodní), krajské soudy (v Praze Městský soud), vrchní soudy (Praha, Olomouc) a Nejvyšší soud (Brno); správní soudnictví – krajské soudy a Nejvyšší správní soud. Ústavní soud není součástí soustavy.' },
-    { q: 'Co je žaloba a jaké musí mít náležitosti?', a: 'Návrh na zahájení řízení, jímž se žalobce domáhá ochrany práva. Obsahuje označení soudu a účastníků, vylíčení rozhodujících skutečností, označení důkazů, žalobní návrh (petit), podpis a datum. Řízení je zahájeno dnem doručení žaloby soudu.' },
-    { q: 'Jaké druhy žalob rozlišujeme?', a: 'Na plnění (zaplatit, vydat, konat, zdržet se), určovací (určení existence práva nebo právního vztahu; nutný naléhavý právní zájem) a změnová/konstitutivní (např. zrušení spoluvlastnictví, rozvod manželství).' },
-    { q: 'Kazuistika: Pepa chce žalovat Járu, který bydlí v Brně a dluží mu peníze. Kde podá žalobu?', a: 'U obecného soudu žalovaného, tj. okresního soudu podle Járova bydliště (Brno), neexistuje-li výlučná příslušnost. Žalobu formuluje se skutkovými tvrzeními, důkazy a petitem, zaplatí soudní poplatek (5 % z hodnoty, min. 1 000 Kč).' },
-    { q: 'Jak probíhá sporné řízení?', a: 'Podání žaloby → kontrola náležitostí a příslušnosti → doručení a vyjádření žalovaného (příp. platební rozkaz) → jednání (ústní, veřejné) → dokazování (volné hodnocení důkazů) → rozsudek → odvolání → právní moc → vykonatelnost → výkon rozhodnutí / exekuce.' },
-    { q: 'Rozdíl mezi rozsudkem a usnesením?', a: 'Rozsudek rozhoduje o věci samé (o žalobním návrhu) a vyhlašuje se vždy veřejně. Usnesení řeší ostatní, zejména procesní otázky (zastavení řízení, nařízení jednání, příslušnost, náklady).' },
-    { q: 'Co je právní moc a vykonatelnost?', a: 'Právní moc nastává, když rozhodnutí nelze napadnout řádným opravným prostředkem (formální právní moc) a je závazné i nezměnitelné (materiální právní moc – překážka věci rozsouzené). Vykonatelné je po uplynutí lhůty k plnění (zpravidla 3 dny od právní moci); pak je exekučním titulem.' },
-    { q: 'Jaké jsou opravné prostředky v civilním řízení?', a: 'Řádný: odvolání (15 dnů od doručení rozsudku). Mimořádné: dovolání (2 měsíce, Nejvyšší soud, jen se zásadním právním významem, zastoupení advokátem), obnova řízení, žaloba pro zmatečnost. Nad rámec: ústavní stížnost.' },
-    { q: 'Kazuistika: Rozsudek byl Járovi doručen 1. března. Odvolání nepodal. Kdy nastane právní moc?', a: 'Lhůta pro odvolání je 15 dnů od doručení (do 16. března). Pokud odvolání nepodal ani druhá strana, rozsudek nabude právní moci uplynutím lhůty. Plnit má Jára zpravidla do 3 dnů od právní moci; poté je rozsudek vykonatelný.' },
-    { q: 'Jak lze vymoci splnění pravomocného rozsudku, který povinný nesplnil?', a: 'Návrhem na nařízení výkonu rozhodnutí (soud) nebo exekucí (soudní exekutor, zákon č. 120/2001 Sb.). Způsoby: srážky ze mzdy, přikázání pohledávky z účtu, prodej movitých a nemovitých věcí.' },
-    { q: 'Jak se uplatní promlčení v civilním řízení?', a: 'Soud k promlčení přihlédne jen tehdy, namítne-li je dlužník (§ 609 OZ); k prekluzi soud přihlíží z úřední povinnosti. Promlčený nárok zůstává, jen ho nelze úspěšně vymáhat po námitce.' },
-    { q: 'Co je to nesporné řízení a kde se upravuje?', a: 'Řízení, v němž nejde o spor s protichůdnými zájmy (např. rodinné věci, osobní stav, svéprávnost, opatrovnictví, pozůstalost). Upravuje je zákon č. 292/2013 Sb., o zvláštních řízeních soudních; podpůrně OSŘ. Řízení lze často zahájit i bez návrhu a platí vyšetřovací zásada.' }
+    { q: 'Co je občanské právo procesní?', a: 'Soubor norem upravujících postup soudů a účastníků (příp. dalších osob) v řízení, jehož cílem je ochrana porušených či ohrožených subjektivních práv. Rozhoduje se o věcech soukromého práva (občanského, obchodního, rodinného, pracovního), pokud je nerozhodují jiné orgány.' },
+    { q: 'Které předpisy upravují civilní řízení před soudy?', a: 'Zákon č. 99/1963 Sb., občanský soudní řád (sporné řízení), a zákon č. 292/2013 Sb., o zvláštních řízeních soudních (nesporné řízení). Dále mj. Ústava, LZPS, exekuční řád 120/2001 Sb., zákon o soudních poplatcích 549/1991 Sb., zákon o rozhodčím řízení 216/1994 Sb.' },
+    { q: 'Jaká je soustava obecných soudů?', a: 'Okresní soudy (v Praze obvodní, v Brně Městský soud), krajské soudy (v Praze Městský soud), vrchní soudy v Praze a Olomouci, Nejvyšší soud v Brně; vedle nich Nejvyšší správní soud v Brně.' },
+    { q: 'Na jaké druhy se dělí občanské soudní řízení?', a: 'Nalézací (soud zjišťuje, co je právem; dělí se na sporné a nesporné), zajišťovací (prozatímní ochrana – předběžné opatření, zajištění důkazů…) a vykonávací (vynucení povinnosti z exekučního titulu).' },
+    { q: 'Jaký je rozdíl mezi sporným a nesporným řízením?', a: 'Sporné: žalobce × žalovaný, zahajuje se vždy žalobou, zásady dispoziční, projednací a formální pravdy, funkce reparační. Nesporné (ZŘS): účastníci nejsou odpůrci, lze zahájit i bez návrhu, zásady oficiality, vyhledávací a materiální pravdy, funkce preventivní (např. dědictví, osvojení, zápis do OR).' },
+    { q: 'Vyjmenuj zásady sporného řízení.', a: 'Rovnost účastníků, dispoziční, projednací, volné hodnocení důkazů, veřejnost, ústnost a přímost, jednotnost řízení, rychlost a hospodárnost, formální (procesní) pravda.' },
+    { q: 'Co je předběžné opatření?', a: 'Rozhodnutí zajišťovacího řízení, kterým soud dočasně upraví poměry účastníků do rozhodnutí ve věci samé, hrozí-li poškození práv. Soud rozhodne do 7 dnů bez slyšení účastníků, usnesením; navrhovatel skládá jistotu 10 000 Kč (mezi podnikateli 50 000 Kč).' },
+    { q: 'Jaké druhy příslušnosti rozlišujeme?', a: 'Věcnou (který soud rozhoduje v 1. stupni – zpravidla okresní, krajský jen v případech § 9 odst. 2 OSŘ) a místní: obecnou (bydliště/sídlo žalovaného), na výběr (např. místo újmy) a výlučnou (taxativně, např. poslední společné bydliště manželů).' },
+    { q: 'Jaké jsou podmínky řízení?', a: 'Pravomoc a příslušnost soudu, způsobilost být účastníkem (příp. zastoupení), aktivní a pasivní legitimace, podaná žaloba a zaplacený poplatek, neexistence překážky věci rozhodnuté (res iudicata) a věci zahájené (litispendence).' },
+    { q: 'Co musí obsahovat žaloba?', a: 'Obecné náležitosti podání (soud, kdo ji činí, věc, co sleduje, podpis, datum) a dále přesné označení účastníků, vylíčení rozhodných skutečností s označením důkazů a žalobní petit (§ 79 OSŘ).' },
+    { q: 'Jaké druhy žalob znáš?', a: 'Na plnění (dát, konat, zdržet se, strpět – např. zaplacení, vydání věci), určovací (existence práva či vztahu – např. neplatnost smlouvy), statusové (rozvod, určení otcovství) a právotvorné (zrušení podílového spoluvlastnictví). Negatorní žaloba směřuje ke zdržení se rušení.' },
+    { q: 'Jaké účinky má podání žaloby?', a: 'Procesní: vzniká litispendence – v téže věci mezi týmiž účastníky nelze zahájit další řízení. Hmotněprávní: zastaví se běh lhůt, nárok se nepromlčí ani nezanikne prekluzí.' },
+    { q: 'Co je koncentrace řízení?', a: 'Povinnost předložit všechny důkazy do skončení přípravného jednání, jinak do konce prvního jednání; výjimečně lze stanovit lhůtu nejvýše 30 dnů.' },
+    { q: 'Jaké náležitosti má rozsudek?', a: 'Určení soudu, účastníků, označení věci (č. j., sp. zn.), výrok, odůvodnění, poučení o opravném prostředku a o možnosti výkonu rozhodnutí.' },
+    { q: 'Jaké druhy rozsudků rozlišujeme podle vztahu k předmětu řízení?', a: 'Částečný (jen o části předmětu), mezitímní (jen o základu věci), pro uznání (žalovaný nárok uznal / nevyjádřil se na výzvu) a pro zmeškání (žalovaný se bez omluvy nedostavil k prvnímu jednání, žalobce přítomen a navrhl to).' },
+    { q: 'Jaký je rozdíl mezi platebním a směnečným platebním rozkazem?', a: 'Platební rozkaz soud vydat může; žalovaný podá odpor do 15 dnů a rozkaz se tím ruší. Směnečný (šekový) soud vydat musí (s originálem směnky); námitky do 3 dnů rozkaz neruší, soud o nich nařídí jednání.' },
+    { q: 'Jaké jsou opravné prostředky v civilním řízení?', a: 'Řádné (proti nepravomocnému): odvolání, odpor, námitky, stížnost. Mimořádné (proti pravomocnému): dovolání, žaloba na obnovu řízení, žaloba pro zmatečnost.' },
+    { q: 'Jak se podává odvolání a jak může odvolací soud rozhodnout?', a: 'Do 15 dnů od doručení, prostřednictvím soudu 1. stupně; má odkladný účinek. Odvolací soud odvolání odmítne (opožděné), rozhodnutí potvrdí, změní, nebo zruší a vrátí soudu 1. stupně, který je vázán jeho názorem.' },
+    { q: 'Kdy lze podat dovolání?', a: 'Proti rozhodnutí odvolacího soudu, které se odchýlilo od ustálené praxe nebo řeší nevyřešenou otázku; do 2 měsíců od doručení, jen s advokátem, bez nových skutečností. Rozhoduje Nejvyšší soud; dovolání nemá vliv na právní moc a vykonatelnost.' },
+    { q: 'Kdo dnes provádí výkon rozhodnutí?', a: 'Od 1. 1. 2013 přednostně soudní exekutoři, kteří exekuci sami nařizují. Soud nařizuje a provádí výkon jen ve věcech výchovy nezletilých, vyklizení bytu s bytovou náhradou, vykázání ze společného obydlí, zákazu kontaktu, u rozhodnutí orgánů EU a cizích rozhodnutí.' },
+    { q: 'Jaké jsou výhody rozhodčího řízení?', a: 'Je neveřejné, rychlé, levnější, jednoinstanční a méně formální; rozhodčí nález je doručením pravomocný a vykonatelný; strany si vybírají rozhodce. Rozhodčí smlouva musí být písemná; se spotřebitelem ji od 1. 12. 2016 nelze platně uzavřít.' },
+    { q: 'Kazuistika: Rozsudek byl Járovi doručen 1. března a ukládá zaplatit do 3 dnů od právní moci. Kdy nastane právní moc a vykonatelnost?', a: 'Lhůta k odvolání je 15 dnů od doručení – začíná běžet 2. března a končí 16. března. Neodvolá-li se nikdo, rozsudek nabude právní moci uplynutím této lhůty. Od právní moci běží 3denní lhůta k plnění; teprve když marně uplyne, je rozsudek vykonatelný a lze podat návrh na exekuci.' }
   ]
 });

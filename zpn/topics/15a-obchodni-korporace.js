@@ -1,5 +1,5 @@
 registerTopic({
-  id: 'obchodni-korporace', order: 18, sem: [4], icon: '🏢', title: 'Obchodní korporace a formy podnikání', src: 'podklady', where: 'IV. seminář – veřejnoprávní úprava podnikání (JUDr. Cvik) + 4. seminární cvičení (Dodamgoda) + vzor společenské smlouvy s.r.o. + vzor smlouvy o výkonu funkce jednatelky',
+  id: 'obchodni-korporace', order: 18, sem: [4], icon: '🏢', title: 'Obchodní korporace a formy podnikání', src: 'podklady', where: 'IV. seminář – veřejnoprávní úprava podnikání (JUDr. Cvik) + 4. seminární cvičení (Dodamgoda) + vzor společenské smlouvy s.r.o. + vzor smlouvy o výkonu funkce jednatelky + Cvičení č. 5 – právní úprava podnikání (Mgr. Duxová)',
   summary: 'Právní formy podnikání (OSVČ, v.o.s., k.s., s.r.o., a.s., družstvo) a jejich srovnání; zákon o obchodních korporacích a prameny obchodního práva; osobní × kapitálové společnosti; založení × vznik, zrušení × zánik; základní kapitál, vklady, podíl, rezervní fond; společenská smlouva, zakladatelská listina, stanovy; s.r.o. podle vzorové smlouvy; smlouva o výkonu funkce, péče řádného hospodáře, střet zájmů a ručení členů orgánů.',
   vocab: [
     { w: 'ZOK', x: 'Zákon č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích), účinný od 1. 1. 2014.' },
@@ -136,6 +136,47 @@ registerTopic({
         '<b>Likvidační zůstatek</b> a podíl na zisku se vyplácejí v penězích v poměru vkladů.'
       ] }
     ] },
+    { title: 'Podrobnosti k jednotlivým formám (Cvičení 5)', blocks: [
+      { t: 'def', term: 'Komanditní suma (k.s.)', x: 'Částka zapsaná do obchodního rejstříku, do níž konkrétní <b>komanditista</b> ručí za dluhy společnosti, určí-li to společenská smlouva.', items: [
+        'jinak komanditista ručí společně a nerozdílně do výše svého <b>nesplaceného vkladu</b> podle zápisu v OR',
+        'komanditní suma se realizuje <b>mimo vkladovou povinnost</b>',
+        'je-li ve firmě jméno komanditisty, ručí jako <b>komplementář</b> (neomezeně)',
+        'statutárním orgánem k.s. jsou <b>komplementáři</b>; společenská smlouva určí, kdo je komplementář a kdo komanditista, a výši vkladu každého komanditisty'
+      ] },
+      { t: 'nums', title: 'Vkladová povinnost u s.r.o.', items: [
+        { n: '1', u: 'Kč', x: 'minimální vklad společníka (dříve 200 000 Kč)' },
+        { n: '30 %', u: '', x: 'každého peněžitého vkladu musí být splaceno před vznikem společnosti (§ 148 ZOK)' },
+        { n: '100 %', u: '', x: 'nepeněžitých vkladů (znalecky oceněných) se splácí před zápisem do OR' },
+        { n: '5', u: 'let', x: 'nejpozději do této doby od vzniku se splatí zbytek peněžitých vkladů' }
+      ] },
+      { t: 'ul', items: [
+        'Společenská smlouva může tyto podmínky <b>zpřísnit, ne změkčit</b>. Při prodlení hrozí úrok z prodlení a <b>kaduční řízení</b> – postup, jímž společnost na základě rozhodnutí VH společníka <b>vyloučí</b> (pojem v ZOK výslovně není).',
+        '<b>Kmenový list</b>: určí-li tak společenská smlouva, je podíl představován cenným papírem – vždy na řad, jen listinný, nesmí být obchodován na veřejném trhu (tím se liší od akcie).',
+        '<b>Kumulativní hlasování</b> (nově umožněno) při volbě do orgánů: hlasy společníka se vynásobí počtem volených členů a společník je může rozdělit mezi kandidáty – menšinový společník tak může prosadit svého kandidáta.',
+        '<b>Per rollam</b>: návrh se zašle všem společníkům s lhůtou; schvaluje se většinou <b>všech</b> hlasů a <b>nereagování znamená nesouhlas</b>.',
+        'Neplatnosti usnesení VH se společník, jednatel, člen DR či likvidátor může dovolávat jen, pokud na VH podal <b>protest</b> (s výjimkami).',
+        'Jednatel nesmí bez souhlasu všech společníků ve stejném předmětu podnikání podnikat, být členem statutárního orgánu jiné osoby ani neomezeně ručícím společníkem (<b>zákaz konkurence</b>).'
+      ] },
+      { t: 'versus', title: 'Dualistický × monistický systém a.s.', x: 'ZOK nechává zakladatele akciové společnosti vybrat, jak bude řízena. V dualistickém systému jsou řízení a kontrola oddělené: představenstvo vede společnost a dozorčí rada ho kontroluje. V monistickém systému tyto dva orgány nahrazuje jediná správní rada, doplněná statutárním ředitelem. V obou systémech zůstává nejvyšším orgánem valná hromada akcionářů. Velká firma s mnoha akcionáři často volí dualismus kvůli oddělené kontrole; menší a.s. s jedním vlastníkem může upřednostnit jednodušší monismus.', cols: [
+        { h: 'Dualistický (§ 435 an. ZOK)', items: ['valná hromada', '<b>představenstvo</b> – statutární orgán', '<b>dozorčí rada</b> – kontrola'] },
+        { h: 'Monistický (§ 456 an. ZOK)', items: ['valná hromada', '<b>správní rada</b>', '<b>statutární ředitel</b>'] }
+      ] },
+      { t: 'ul', items: [
+        '<b>Akcie</b>: stanovy určí druhy akcií – kmenové i se zvláštními právy (jiný podíl na zisku, váha hlasu), v mezích rovného zacházení a dobrých mravů. <b>Kusové akcie</b> nemají jmenovitou hodnotu (§ 257 ZOK).',
+        'Základní kapitál a.s. alespoň <b>2 000 000 Kč</b> nebo <b>80 000 EUR</b> (vede-li účetnictví v eurech); a.s. se zakládá <b>přijetím stanov</b> a úpisem akcií.',
+        '<b>Družstvo</b>: nejméně <b>3 členy</b>; stanovy (veřejná listina) přijaté na ustavující schůzi; vzniká zápisem do OR; <b>neuzavřený počet členů</b> – členové přistupují a odcházejí bez změny stanov.',
+        'Družstvo povinně zřizuje <b>členskou schůzi</b> (nejvyšší), <b>představenstvo</b> (statutární) a <b>kontrolní komisi</b>. Základní kapitál tvoří <b>základní členské vklady</b>.',
+        '<b>Bytové družstvo</b> – vzájemná podpora členů při uspokojování bytové potřeby; <b>sociální družstvo</b> – obecně prospěšná činnost, pracovní a sociální integrace znevýhodněných osob.'
+      ] }
+    ] },
+    { title: 'Veřejné rejstříky a jejich publicita', blocks: [
+      { t: 'p', x: 'Zákon č. <b>304/2013 Sb.</b>, o veřejných rejstřících právnických a fyzických osob, upravuje <b>spolkový</b>, <b>nadační</b> rejstřík, <b>rejstřík ústavů</b>, <b>rejstřík společenství vlastníků jednotek</b>, <b>obchodní</b> rejstřík a <b>rejstřík obecně prospěšných společností</b>. Jsou informačním systémem veřejné správy, vedou se elektronicky a vede je <b>rejstříkový soud</b>.' },
+      { t: 'versus', title: 'Formální × materiální publicita', x: 'Formální publicita znamená, že rejstřík je veřejně přístupný: soud zveřejní údaje a listiny ve sbírce listin dálkově a vydá ověřený elektronický opis. Materiální publicita říká, jaké má zápis právní účinky. Pozitivně: co je zapsáno a zveřejněno, působí vůči třetím osobám. Negativně: kdo jedná v dobré víře v zápis, tomu nelze namítat, že zápis neodpovídá skutečnosti. Když s.r.o. odvolá jednatele, ale nedá to zapsat, a ten pak podepíše smlouvu s dodavatelem, který spoléhal na rejstřík, společnost se nemůže bránit tím, že už jednatelem nebyl.', cols: [
+        { h: 'Formální publicita', items: ['údaje a sbírka listin dálkově přístupné', 'úředně ověřený elektronický opis'] },
+        { h: 'Materiální publicita', items: ['<b>pozitivní</b>: zapsané účinné vůči třetím osobám ode dne zveřejnění', '<b>negativní</b>: proti tomu, kdo jedná v dobré víře v rejstřík, nelze namítat nesoulad zápisu se skutečností'] }
+      ] },
+      { t: 'tip', x: 'Kde hledat: obchodní a další veřejné rejstříky – <b>justice.cz</b>; živnostenský rejstřík – <b>rzp.cz</b>; evidence zemědělských podnikatelů – <b>eagri.cz</b>; ARES (MF).' }
+    ] },
     { title: 'Členové orgánů: smlouva o výkonu funkce a odpovědnost', blocks: [
       { t: 'def', term: 'Smlouva o výkonu funkce (kapitálová společnost)', x: 'Smlouva mezi korporací a členem orgánu o právech a povinnostech při výkonu funkce.', items: [
         'sjednává se <b>písemně</b>; ji i její změny <b>schvaluje nejvyšší orgán</b>',
@@ -171,6 +212,11 @@ registerTopic({
     'Prokázat, že jednal s péčí řádného hospodáře, musí <b>člen orgánu</b>, ne žalobce.'
   ],
   qa: [
+    { q: 'Co je komanditní suma?', a: 'Částka zapsaná v OR, do níž komanditista ručí za dluhy k.s., určí-li to společenská smlouva; realizuje se mimo vkladovou povinnost. Jinak komanditista ručí do výše nesplaceného vkladu podle zápisu v OR.' },
+    { q: 'Kolik a kdy musí společník s.r.o. splatit z vkladu?', a: 'Minimální vklad je 1 Kč. Před vznikem společnosti nejméně 30 % každého peněžitého vkladu a celé nepeněžité vklady; zbytek peněžitých vkladů do 5 let od vzniku. Společenská smlouva to může zpřísnit, ne zmírnit.' },
+    { q: 'Jaký je rozdíl mezi dualistickým a monistickým systémem a.s.?', a: 'Dualistický: valná hromada, představenstvo a dozorčí rada. Monistický: valná hromada, správní rada a statutární ředitel.' },
+    { q: 'Jaké orgány musí mít družstvo a kolik členů?', a: 'Nejméně 3 členy; povinně členskou schůzi (nejvyšší orgán), představenstvo (statutární orgán) a kontrolní komisi. Počet členů není uzavřen.' },
+    { q: 'Co je formální a materiální publicita veřejného rejstříku?', a: 'Formální: údaje a sbírka listin jsou dálkově přístupné, lze získat ověřený opis. Materiální: zapsané údaje jsou účinné vůči třetím osobám od zveřejnění (pozitivní) a tomu, kdo jedná v dobré víře v zápis, nelze namítat jeho nesoulad se skutečností (negativní).' },
     { q: 'Které právnické osoby jsou obchodními korporacemi?', a: 'Obchodní společnosti – v.o.s., k.s., s.r.o., a.s. (a evropská společnost a EHZS) – a družstva (i bytové, sociální a evropská družstevní společnost). Upravuje je zákon č. 90/2012 Sb.' },
     { q: 'Jak ručí za dluhy jednotlivé formy podnikání?', a: 'OSVČ celým svým majetkem; v.o.s. všichni společníci neomezeně; k.s. komplementáři neomezeně, komanditisté do výše nesplaceného vkladu; s.r.o. společnost svým majetkem, společníci omezeně; a.s. a družstvo svým majetkem.' },
     { q: 'Jaký je minimální základní kapitál?', a: 'A.s. 2 000 000 Kč nebo 80 000 EUR (jediná forma se zákonným minimem); s.r.o. vklad společníka min. 1 Kč, minimum ZK neuvedeno; v.o.s. ZK nevytváří; v k.s. ZK tvoří vklady komanditistů.' },

@@ -1,6 +1,6 @@
 registerTopic({
-  id: 'dedictvi', order: 19, sem: [5], icon: '⚰️', title: 'Dědické právo', src: 'podklady', where: 'Seminář 4 – dědické právo (30. 10. 2024); § 1475 an. OZ',
-  summary: 'Pojmy a zásady dědického práva, čtyři předpoklady dědění, dědická nezpůsobilost, dědické tituly (závěť, dědická smlouva, zákon), formy závěti a svědci, šest dědických tříd, vydědění, odmítnutí a odevzdání dědictví a příklady ze semináře.',
+  id: 'dedictvi', order: 19, sem: [5], icon: '⚰️', title: 'Dědické právo', src: 'podklady', where: 'Seminář 4 – dědické právo (30. 10. 2024) + V. seminář – dědické právo (JUDr. Cvik); § 1475 an. OZ',
+  summary: 'Pojmy a zásady dědického práva, čtyři předpoklady dědění, dědická nezpůsobilost, dědické tituly (závěť, dědická smlouva, zákon), formy závěti a svědci, šest dědických tříd, vydědění, odmítnutí a odevzdání dědictví, náhradní dědic, odkaz, zřeknutí se dědického práva, povinný díl, přechod dluhů a soupis pozůstalosti a příklady ze seminářů.',
   vocab: [
     { w: 'Zůstavitel', x: 'Zemřelý, po kterém se dědí.' },
     { w: 'Pozůstalost × dědictví', x: 'Pozůstalost je celé jmění zůstavitele v době smrti (aktiva i pasiva); dědictví je to, co z ní připadne dědicům.' },
@@ -19,7 +19,9 @@ registerTopic({
     '<b>6 dědických tříd</b> (§ 1635–1640), bližší vylučuje vzdálenější: 1. děti + manžel; 2. manžel (vždy ≥ ½), rodiče, spolužijící; 3. sourozenci, spolužijící; 4. prarodiče; 5. prarodiče rodičů; 6. děti dětí sourozenců a děti prarodičů.',
     '<b>Dědická nezpůsobilost</b>: úmyslný trestný čin proti zůstaviteli (jeho předku, potomku, manželu) nebo zavrženíhodný čin proti jeho poslední vůli – ledaže zůstavitel čin výslovně prominul.',
     '<b>Vydědění</b> neopomenutelného dědice jen ze 4 důvodů: nepomohl v nouzi, neprojevuje opravdový zájem, odsouzen za TČ svědčící o zvrhlé povaze, trvale nezřízený život.',
-    '<b>Odmítnutí</b> dědictví: výslovně vůči soudu do <b>1 měsíce</b> od vyrozumění (§ 1487); hledí se na dědice, jako by nikdy nedědil. <b>Odevzdání</b>: vzdání se ve prospěch jiného dědice, který souhlasí.'
+    '<b>Odmítnutí</b> dědictví: výslovně vůči soudu do <b>1 měsíce</b> od vyrozumění (§ 1487); hledí se na dědice, jako by nikdy nedědil. <b>Odevzdání</b>: vzdání se ve prospěch jiného dědice, který souhlasí.',
+    '<b>Povinný díl</b> potomka: nezletilý <b>¾</b>, zletilý <b>¼</b> zákonného podílu; opomenutí v závěti nezpůsobí neplatnost, jen právo na vyplacení.',
+    '<b>Dluhy</b> přecházejí na dědice v plném rozsahu, i nad hodnotu dědictví; ochranou je <b>soupis pozůstalosti</b>. <b>Odkazovník</b> není dědic a za dluhy neodpovídá.'
   ],
   sections: [
     { title: 'Pojmy a zásady dědického práva', blocks: [
@@ -74,7 +76,7 @@ registerTopic({
         ['<b>Alografní obecná</b> (soukromá)', 'napsaná jakkoli, jen ne vlastní rukou; zůstavitel ji <b>vlastní rukou podepíše</b> a před <b>dvěma současně přítomnými svědky</b> prohlásí, že listina obsahuje jeho poslední vůli'],
         ['<b>Alografní zvláštní</b> (§ 1535, 1536)', 'pro osoby se smyslovým postižením; podle postižení se liší způsob zaznamenání vůle, počet a funkce svědků, zapsání či přečtení závěti a podpis'],
         ['<b>Veřejná listina</b>', 'může kdokoli svéprávný; osoba <b>starší 15 let</b> bez plné svéprávnosti i bez souhlasu zákonného zástupce; osoba <b>omezená ve svéprávnosti</b> jen touto formou (v rámci omezení)'],
-        ['<b>Privilegovaná</b>', 'bezprostřední ohrožení života; důvodná obava smrti před sepsáním veřejné listiny; vážný důvod při cestě námořním plavidlem pod vlajkou ČR či letadlem z leteckého rejstříku ČR; účast v ozbrojeném konfliktu. Úlevy na formě a svědcích, <b>časově omezená platnost</b>']
+        ['<b>Privilegovaná</b>', 'bezprostřední ohrožení života; důvodná obava smrti před sepsáním veřejné listiny; vážný důvod při cestě námořním plavidlem pod vlajkou ČR či letadlem z leteckého rejstříku ČR; účast v ozbrojeném konfliktu. Úlevy na formě a svědcích, <b>časově omezená platnost</b>: ústní před <b>třemi svědky</b> – <b>2 týdny</b>; zaznamenaná <b>starostou</b> obce – <b>3 měsíce</b>; na palubě lodi, letadla nebo ve válce před velitelem jednotky ČR – <b>3 měsíce</b>']
       ] },
       { t: 'def', term: 'Svědek závěti', x: 'Osoba, která <b>nemá zájem na obsahu závěti</b>. Svědkem nemůže být:', items: ['dědic', 'odkazovník', 'osoba dědici nebo odkazovníku blízká', 'zaměstnanec dědice nebo odkazovníka'] },
       { t: 'table', head: ['Vedlejší ustanovení v závěti', 'Příklad'], rows: [
@@ -123,15 +125,55 @@ registerTopic({
         'Jaké jsou možnosti převodu nemovitosti na třetí osobu, aniž by vznikl podíl neopominutelnému dědici?',
         'Jak byste využili soupis pozůstalosti? Jaký má tento institut praktický dopad?'
       ] },
-      { t: 'tip', x: 'Vodítko z podkladů: pozůstalost zahrnuje i <b>pasiva</b>, takže dluh zůstavitele přechází na dědice – pohledávku tedy uplatníte vůči dědicům (v řízení o pozůstalosti). <b>Soupis pozůstalosti</b> zjistí čistou hodnotu majetku a <b>výhrada soupisu</b> chrání dědice. Co v podkladech není (např. rozsah odpovědnosti za dluhy), najdeš v sekci „doplněno“ níže.' }
+      { t: 'tip', x: 'Vodítko z podkladů: pozůstalost zahrnuje i <b>pasiva</b>, takže dluh zůstavitele přechází na dědice – pohledávku tedy uplatníte vůči dědicům (v řízení o pozůstalosti). <b>Soupis pozůstalosti</b> zjistí čistou hodnotu majetku a <b>výhrada soupisu</b> chrání dědice. Dluhy přecházejí v plném rozsahu, ochranou je soupis – viz sekce „Povinný díl, zřeknutí se dědictví a dluhy“ níže.' }
     ] },
-    { title: 'Povinný díl, odpovědnost za dluhy a řízení o pozůstalosti (doplněno)', blocks: [
-      { t: 'ul', items: [
-        '<b>Povinný díl</b> neopomenutelného dědice (§ 1643 OZ): <b>nezletilý</b> potomek musí dostat nejméně <b>¾</b>, <b>zletilý</b> nejméně <b>¼</b> svého zákonného dědického podílu.',
-        '<b>Dluhy</b>: dědic, který uplatnil <b>výhradu soupisu</b>, hradí dluhy zůstavitele jen do výše ceny nabytého dědictví (§ 1706 OZ); bez výhrady odpovídá za dluhy v plném rozsahu (§ 1704 OZ).',
-        '<b>Řízení o pozůstalosti</b> upravuje zákon č. 292/2013 Sb., o zvláštních řízeních soudních. Vede je <b>soud</b>, úkony v něm provádí <b>notář jako soudní komisař</b>; končí rozhodnutím soudu, které potvrdí nabytí dědictví.'
+    { title: 'Pořadí titulů, náhradní dědic a odkaz (V. seminář)', blocks: [
+      { t: 'p', x: 'Občanský zákoník (§ 1476) uznává tři dědické tituly: <b>dědickou smlouvu</b>, <b>závěť</b> a <b>zákon</b>. Co do právní síly je <b>dědická smlouva nejsilnější</b>; nová úprava posiluje poslední vůli zůstavitele, takže dědění ze zákona má nastat jen výjimečně.' },
+      { t: 'svg', title: 'V jakém pořadí soud zkoumá tituly', x: ZPN.poradiTitulu(), cap: 'Zleva doprava: co soud v řízení o pozůstalosti zjišťuje postupně podle zákona o zvláštních řízeních soudních. Teprve když nenajde odkaz, dědickou smlouvu ani závěť (modře), rozhoduje o dědění ze zákona (oranžově). Pod řadou dvě pravidla, která se k prvním dvěma krokům vážou.' },
+      { t: 'versus', title: 'Dědic × odkazovník', x: 'Dědic nabývá pozůstalost nebo její podíl jako celek – tedy i s dluhy zůstavitele. Odkazovník dostane jen určitou věc (nebo několik věcí určitého druhu), kterou mu podle příkazu zůstavitele vydá dědic; dědicem není a za dluhy neodpovídá. Odkaz se hodí, když chce zůstavitel někomu zanechat jen věc na památku. Když babička odkáže sousedce svůj servis, sousedka po dědicích žádá vydání servisu, ale babiččin dluh u banky ji nezajímá.', cols: [
+        { h: 'Dědic', items: ['nabývá pozůstalost nebo její podíl', 'hradí dluhy zůstavitele', 'vydává odkazy (k tíži všem dědicům podle podílů)'] },
+        { h: 'Odkazovník', items: ['má právo na <b>jednotlivou věc</b> (či věci určitého druhu)', '<b>není dědic</b> a <b>nehradí dluhy</b>', 'žádá vydání věci po dědici nebo jiném odkazovníkovi', 'musí být způsobilý dědit'] }
       ] },
-      { t: 'warn', x: 'Tato sekce není ze slajdů semináře; čísla a paragrafy si ověř v zákoně nebo u vyučujícího.' }
+      { t: 'ul', items: [
+        'Odkaz se zřídí v pořízení pro případ smrti příkazem, aby určitá osoba vydala odkazovníkovi předmět odkazu. Povolá-li zůstavitel dědice s tím, že určitou věc dědit nemá, jde o <b>odkaz zákonným dědicům</b>.',
+        'Má se za to, že odkaz byl <b>odvolán</b>, jestliže zůstavitel odkázanou věc zničí, zcizí a znovu nenabude, změní ji tak, že je to věc jiná, nebo odkázanou pohledávku vymůže.',
+        'Odkazovník nabývá <b>právo na odkaz smrtí zůstavitele</b>; samotnou věc nabývá způsobem, jakým se nabývá vlastnické právo. U věci zapisované do veřejného seznamu nahradí vydání prohlášení vykonavatele závěti (jinak obtížené osoby) s úředně ověřeným podpisem.'
+      ] },
+      { t: 'def', term: 'Náhradní dědic (dědická substituce)', x: 'Zůstavitel může pro případ, že povolaný dědic dědictví <b>nenabude</b>, povolat mu <b>náhradníka</b>.', items: [
+        'i náhradníkům lze povolat další náhradníky',
+        'dědí ten, kdo je ve výčtu <b>nejblíže</b> osobě, která dědictví nenabyla'
+      ] },
+      { t: 'p', x: 'Závěť může obsahovat i <b>vedlejší doložky</b>: <b>podmínku</b> (její splnění musí nastat až po smrti zůstavitele – např. vystudování vysoké školy), <b>doložku času</b> (váže se k události, která v budoucnu nastat musí) a <b>příkaz</b> (dědic má určitým způsobem konat).' }
+    ] },
+    { title: 'Povinný díl, zřeknutí se dědictví a dluhy (V. seminář)', blocks: [
+      { t: 'nums', title: 'Povinný díl neopomenutelného dědice', items: [
+        { n: '¾', u: 'zákonného podílu', x: '<b>nezletilý</b> potomek' },
+        { n: '¼', u: 'zákonného podílu', x: '<b>zletilý</b> potomek' }
+      ] },
+      { t: 'ul', items: [
+        'Nepominutelnými dědici zůstali podle NOZ jen <b>potomci</b>. Nová úprava snížila jejich nárok, a tím posílila <b>pořizovací svobodu</b> zůstavitele.',
+        'Opomenutí nepominutelného dědice v závěti už <b>nezpůsobuje neplatnost závěti</b> – zakládá jen jeho právo požadovat <b>vyplacení povinného dílu</b>.'
+      ] },
+      { t: 'ex', x: 'Zůstavitel má dvě děti – nezletilého Adama a zletilou Báru – a není ženatý. Ze zákona by každé dědilo <b>½</b>. Závětí odkáže vše nadaci. Adam má nárok na povinný díl <b>¾ × ½ = ⅜</b> pozůstalosti, Bára <b>¼ × ½ = ⅛</b>; nadace jim tyto částky musí vyplatit, závěť jinak platí.' },
+      { t: 'def', term: 'Zřeknutí se dědického práva', x: 'Dědic se může svého dědického práva předem vzdát <b>smlouvou se zůstavitelem</b>.', items: [
+        'smlouva vyžaduje formu <b>veřejné listiny</b>; zrušit ji lze i písemnou formou',
+        'není-li ujednáno jinak, působí zřeknutí i <b>proti potomkům</b>',
+        'kdo se zřekne dědického práva, zříká se i <b>povinného dílu</b>; kdo se zřekne jen povinného dílu, dědického práva ze zákona se nezříká',
+        'prakticky: řeší dědické spory už za života zůstavitele (např. když některého z dědiců za života zvýhodnil)'
+      ] },
+      { t: 'def', term: 'Přechod dluhů', x: 'NOZ posiluje pozici <b>věřitelů</b>: dluhy přecházejí na dědice v <b>plném rozsahu</b>.', items: [
+        'dědic hradí dluhy i <b>nad rozsah nabytého dědictví</b>, případně ze svého majetku',
+        'ochrana: <b>soupis pozůstalosti</b> (zpravidla vyhotoví notář) – ohraničí rozsah povinnosti hradit dluhy',
+        'v jednoduchých případech lze soupis nahradit <b>společným prohlášením dědiců</b> o majetku'
+      ] },
+      { t: 'warn', x: 'Slajd o dědických titulech uvádí, že úprava „rozlišuje dva právní tituly“, a hned vyjmenuje tři. Správně jsou <b>tři</b>: dědická smlouva, závěť, zákon (§ 1476 OZ).' }
+    ] },
+    { title: 'Řízení o pozůstalosti (doplněno)', blocks: [
+      { t: 'ul', items: [
+        'Přesné paragrafy k dluhům: s <b>výhradou soupisu</b> hradí dědic dluhy jen do výše ceny nabytého dědictví (§ 1706 OZ), bez ní v plném rozsahu (§ 1704 OZ).',
+        'Řízení o pozůstalosti upravuje zákon č. 292/2013 Sb. (hlava III); vede je <b>soud</b>, úkony v něm provádí <b>notář jako soudní komisař</b>.'
+      ] },
+      { t: 'warn', x: 'Tato sekce není ze slajdů seminářů; paragrafy a roli notáře si ověř v zákoně nebo u vyučujícího.' }
     ] }
   ],
   mistakes: [
@@ -160,6 +202,12 @@ registerTopic({
     { q: 'Jak by se to změnilo, kdyby manželé měli 3 děti a jedno bylo vyděděno?', a: 'Dědí 1. třída: manželka a děti stejným dílem. Vyděděné dítě nedědí; nemá-li vlastní děti, dědí manželka a dvě děti po ⅓. Má-li děti, nabývají jeho podíl ony (§ 1635 odst. 2) a každý „kmen“ má ¼.' },
     { q: 'Změní se něco, když s rodinou žila aspoň rok tetička odkázaná na výživu zůstavitele?', a: 'Při dětech ne – v 1. třídě spolužijící osoby nedědí. V bezdětném případě by tetička dědila ve 2. třídě: manželka ½, tetička a oba rodiče po ⅙.' },
     { q: 'Z jakých důvodů lze vydědit?', a: 'Neopomenutelný dědic neposkytl zůstaviteli potřebnou pomoc v nouzi, neprojevuje o něj opravdový zájem, byl odsouzen pro trestný čin spáchaný za okolností svědčících o zvrhlé povaze, nebo vede trvale nezřízený život.' },
+    { q: 'Jak velký je povinný díl neopomenutelného dědice?', a: 'Nezletilý potomek musí dostat nejméně ¾, zletilý nejméně ¼ svého zákonného dědického podílu. Opomenutí v závěti nezpůsobí její neplatnost – dědic má jen právo na vyplacení povinného dílu.' },
+    { q: 'Jaký je rozdíl mezi dědicem a odkazovníkem?', a: 'Dědic nabývá pozůstalost nebo její podíl včetně dluhů. Odkazovník má jen právo na vydání určité věci od dědice, dědicem není a za dluhy zůstavitele neodpovídá; musí být způsobilý dědit.' },
+    { q: 'Co je náhradní dědic?', a: 'Osoba, kterou zůstavitel povolá pro případ, že povolaný dědic dědictví nenabude (dědická substituce); lze povolat i další náhradníky – dědí ten, kdo je ve výčtu nejblíže osobě, která nenabyla.' },
+    { q: 'Jak se lze zříci dědického práva?', a: 'Smlouvou se zůstavitelem ve formě veřejné listiny. Není-li ujednáno jinak, působí i proti potomkům; zřeknutí dědického práva zahrnuje i povinný díl, zřeknutí se jen povinného dílu dědické právo nedotkne.' },
+    { q: 'Odpovídá dědic za dluhy zůstavitele?', a: 'Ano, podle NOZ přecházejí dluhy v plném rozsahu, i nad hodnotu dědictví. Dědic se chrání soupisem pozůstalosti (zpravidla notář), který rozsah povinnosti ohraničí; v jednoduchých případech stačí společné prohlášení dědiců.' },
+    { q: 'Jak dlouho platí privilegovaná závěť?', a: 'Ústní před třemi svědky 2 týdny; zaznamenaná starostou obce 3 měsíce; pořízená na palubě lodi, letadla nebo ve válce před velitelem vojenské jednotky ČR 3 měsíce.' },
     { q: 'Jak lze dědictví odmítnout a co je odevzdání?', a: 'Odmítnutí: výslovné prohlášení vůči soudu do 1 měsíce od vyrozumění o dědickém právu (§ 1487); hledí se, jako by dědic nikdy nedědil. Odevzdání: dědic, který neodmítl, se výslovně před soudem vzdá dědictví ve prospěch jiného dědice, který souhlasí.' }
   ]
 });

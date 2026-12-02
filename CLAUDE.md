@@ -13,6 +13,7 @@ assets/dg.js            SVG helpery pro diagramy (DG)
 <předmět>/diagrams.js   SVG diagramy předmětu (const UPP / ZPN …)
 assets/wg.js            kostra interaktivních widgetů: WG.app (krokování, ovládací prvky, události) a drobné pomocníky
 assets/tt-widget.js     widget 'tt' (pravdivostní tabulka, ekvivalence, důsledek, ÚDNT/ÚKNT) sdílený UPP a MLG
+assets/repo.js          tlačítko v horní liště s odkazem na GitHub repozitář
 assets/map.js           společný engine myšlenkové mapy (#/mapa, widget 'mapa'): MINDMAP(kostra)
 <předmět>/wg*.js         widgety předmětu (window.WIDGETS[name]), načtené před topics/*.js
 <předmět>/map.js         kostra mapy: MINDMAP({ h, c, x, kids: [{ h, c, x, kids: ['id-tématu', …] }] }); sekce a pojmy se berou z témat; vzor upp/map.js
@@ -125,7 +126,7 @@ V `<předmět>/diagrams.js` uvnitř `const XXX = (() => { const { svg, text, rec
 - `box(x, y, w, h, cls, popisek, podpopisek)`, `rect`, `text(x, y, s, cls)`, `line(x1, y1, x2, y2, cls, '' | 'end' | 'both')`, `path(d, cls, šipka)`, `cells(x, y, '0101', clsPole)` (bity).
 - Třídy (styly v `style.css`, sekce `.dg`): výplně `b` (neutrální), `fA` (červená), `fD` (modrá), `fW` (oranžová), `fE` (růžová), `pd` (čárkovaný rámeček); čáry `ln`, `lA`, `lD`, `lW`, `ds` (čárkovaná); text `c` (na střed), `e` (zarovnat vpravo), `bd`, `sm`, `mu` (šedý), `mo` (monospace), `tA/tD/tW/tE` (barvy).
 - Do tématu: `{ t: 'svg', title: '…', x: XXX.nazev(), cap: '…' }` – diagram musí být v `diagrams.js` načteném před tématy.
-- Kontrola: vyrenderovat do PNG a prohlédnout; hlídat přetékající text v boxech a překryvy. Headless Chrome tu nefunguje, renderuje WebKit: `swiftc -O -o /tmp/shot tools/shot.swift`, pak `/tmp/shot / diagram.html diagram.png` (HTML stránka s `<div class="dg">` a odkazem na `assets/style.css`; snímek 1280×720).
+- Kontrola: vyrenderovat do PNG a prohlédnout; hlídat přetékající text v boxech a překryvy. Headless Chrome tu nefunguje, renderuje WebKit: `swiftc -O -o /tmp/shot tools/shot.swift`, pak `/tmp/shot / diagram.html diagram.png` (HTML stránka s `<div class="dg">` a odkazem na `assets/style.css`; snímek 1280×720). Na Linuxu (bez WebKitu) funguje `chromium --headless --no-sandbox --screenshot=out.png --window-size=820,400 file:///…/diagram.html`, celá stránka tématu s `--virtual-time-budget=3000` a `#/id-tématu`.
 
 ## Ověření změn
 - `node --check assets/app.js`; témata předmětu načíst v `node:vm` s `registerTopic` (odhalí chybějící čárky).

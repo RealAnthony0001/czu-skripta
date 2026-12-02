@@ -331,5 +331,128 @@ const ZPN = (() => {
     box(420, 146, 140, 40, 'fE', 'DPP', 'provedení práce') + box(580, 146, 140, 40, 'fE', 'DPČ', 'pracovní činnosti') +
     line(150, 132, 95, 146, 'ln', 'end') + line(230, 132, 250, 146, 'ln', 'end') + line(530, 132, 490, 146, 'ln', 'end') + line(610, 132, 650, 146, 'ln', 'end'));
 
-  return { predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
+  // ---- Civilní proces ----
+  const soustavaSoudu = () => svg(760, 300,
+    text(190, 20, 'OBECNÉ SOUDY (civilní a trestní věci)', 'c sm bd tD') + text(620, 20, 'SPRÁVNÍ SOUDNICTVÍ', 'c sm bd tW') +
+    box(70, 32, 240, 46, 'fA', 'Nejvyšší soud', 'Brno – dovolání') +
+    box(70, 98, 240, 46, 'fW', 'Vrchní soudy', 'Praha, Olomouc') +
+    box(70, 164, 240, 46, 'b', 'Krajské soudy', 'v Praze Městský soud') +
+    box(70, 230, 240, 46, 'fD', 'Okresní soudy', 'v Praze obvodní, v Brně Městský soud') +
+    line(190, 230, 190, 210, 'ln', 'end') + line(190, 164, 190, 144, 'ln', 'end') + line(190, 98, 190, 78, 'ln', 'end') +
+    text(320, 258, '1. stupeň ve většině věcí (věcná příslušnost)', 'sm') + text(320, 182, '1. stupeň jen ve věcech', 'sm') + text(320, 198, '§ 9 odst. 2 OSŘ, jinak', 'sm') + text(320, 214, 'odvolací soud', 'sm') +
+    box(510, 32, 220, 46, 'fA', 'Nejvyšší správní soud', 'Brno') + box(510, 164, 220, 46, 'b', 'Krajské soudy', 'správní úseky') +
+    line(620, 164, 620, 78, 'ln', 'end') +
+    text(630, 124, 'kasační stížnost', 'sm mu') +
+    text(20, 294, 'Šipka = kam míří opravný prostředek proti rozhodnutí nižšího soudu. Ústavní soud stojí mimo soustavu obecných soudů.', 'sm mu'));
+
+  const druhyRizeni = () => svg(760, 262,
+    box(250, 10, 260, 46, 'fD', 'Občanské soudní řízení', 'OSŘ 99/1963 Sb. + ZŘS 292/2013 Sb.') +
+    line(380, 56, 380, 70, 'ln') + line(130, 70, 630, 70, 'ln') +
+    line(130, 70, 130, 84, 'ln', 'end') + line(380, 70, 380, 84, 'ln', 'end') + line(630, 70, 630, 84, 'ln', 'end') +
+    box(30, 84, 200, 46, 'fD', 'A) Nalézací', 'co je právem → rozhodnutí') +
+    box(280, 84, 200, 46, 'fW', 'B) Zajišťovací', 'prozatímní ochrana') +
+    box(530, 84, 200, 46, 'fA', 'C) Vykonávací', 'vynucení → výkon / exekuce') +
+    line(80, 130, 80, 150, 'ln', 'end') + line(180, 130, 180, 150, 'ln', 'end') +
+    box(10, 150, 120, 50, 'b', 'Sporné', 'OSŘ') + box(140, 150, 120, 50, 'b', 'Nesporné', 'ZŘS') +
+    text(10, 218, 'žalobce × žalovaný; dispoziční,', 'sm') + text(10, 234, 'projednací, formální pravda', 'sm') +
+    text(10, 252, 'nesporné: oficialita, vyhledávací, materiální pravda', 'sm mu') +
+    text(290, 160, 'předběžné opatření, smírčí', 'sm') + text(290, 176, 'řízení, zajištění důkazů,', 'sm') + text(290, 192, 'soudcovské zástavní právo,', 'sm') + text(290, 208, 'ochrana pokojného stavu', 'sm') +
+    text(540, 160, 'jen na návrh oprávněného', 'sm') + text(540, 176, 'podklad = exekuční titul', 'sm') + text(540, 192, 'soud (část 6. OSŘ) nebo', 'sm') + text(540, 208, 'soudní exekutor (EŘ)', 'sm') +
+    text(540, 234, 'není další fází nalézacího', 'sm mu'));
+
+  const opravneCivil = () => svg(760, 250,
+    line(20, 80, 740, 80, 'ln', 'end') +
+    line(60, 68, 60, 92, 'lD') + text(60, 56, 'doručení rozhodnutí', 'c sm bd') +
+    rect(60, 74, 200, 12, 'fW') + text(160, 106, '15 dnů – odvolání (řádný)', 'c sm bd tW') +
+    line(260, 68, 260, 92, 'lA') + text(260, 56, 'PRÁVNÍ MOC', 'c sm bd tA') +
+    rect(260, 74, 220, 12, 'fE') + text(370, 106, 'lhůta k plnění', 'c sm') +
+    line(480, 68, 480, 92, 'lA') + text(480, 56, 'vykonatelnost', 'c sm bd') +
+    text(620, 56, 'výkon rozhodnutí / exekuce', 'c sm') +
+    box(20, 140, 230, 64, 'fW', 'ŘÁDNÉ – proti nepravomocnému', 'odvolání · odpor · námitky · stížnost') +
+    box(270, 140, 470, 64, 'fA', 'MIMOŘÁDNÉ – proti pravomocnému', 'dovolání (2 měsíce, NS, advokát) · obnova řízení (3 měs./3 roky) · zmatečnost (3 měs.)') +
+    text(20, 228, 'Odvolání má odkladný účinek (rozhodnutí nenabude právní moci). Dovolání na právní moc ani vykonatelnost nemá vliv.', 'sm mu'));
+
+  // ---- Správní právo ----
+  const verejnaSprava = () => svg(760, 250,
+    box(280, 10, 200, 46, 'fD', 'Veřejná správa', 'správa ve veřejném zájmu') +
+    line(380, 56, 380, 70, 'ln') + line(190, 70, 570, 70, 'ln') + line(190, 70, 190, 84, 'ln', 'end') + line(570, 70, 570, 84, 'ln', 'end') +
+    box(80, 84, 220, 46, 'fA', 'Státní správa', 'vykonává stát') + box(460, 84, 220, 46, 'fW', 'Samospráva', 'veřejnoprávní korporace') +
+    text(20, 154, '• vláda, ministerstva', 'sm') + text(20, 172, '• jiné ústřední správní úřady (ČSÚ, ČÚZK…)', 'sm') +
+    text(20, 190, '• úřady s celostátní působností (ČOI)', 'sm') + text(20, 208, '• územní úřady (finanční, úřady práce)', 'sm') +
+    line(500, 130, 420, 150, 'ln', 'end') + line(570, 130, 570, 150, 'ln', 'end') + line(640, 130, 715, 150, 'ln', 'end') +
+    box(360, 150, 120, 46, 'b', 'Územní', 'obce, kraje') + box(510, 150, 120, 46, 'b', 'Zájmová', 'svazy, společenstva') + box(650, 150, 100, 46, 'b', 'Profesní', 'komory') +
+    text(560, 222, 'obec / kraj: samostatná působnost (vlastní věci)', 'c sm') + text(560, 240, '+ přenesená působnost (státní správa)', 'c sm tA'));
+
+  const obecKraj = () => svg(760, 268,
+    text(190, 20, 'OBEC (zákon 128/2000 Sb.)', 'c bd tD') + text(570, 20, 'KRAJ (zákon 129/2000 Sb.)', 'c bd tW') + line(380, 10, 380, 260, 'ln ds') +
+    box(60, 32, 260, 46, 'fD', 'Zastupitelstvo', 'volený orgán; volí starostu a radu') +
+    box(60, 98, 260, 46, 'b', 'Rada obce', 'výkonný; lichý počet 5–11 členů') +
+    box(60, 164, 260, 46, 'b', 'Starosta', 'zastupuje obec navenek') +
+    text(190, 232, 'výbory: finanční a kontrolní vždy;', 'c sm') + text(190, 250, 'pro národnostní menšiny při ≥ 10 %', 'c sm') +
+    box(440, 32, 260, 46, 'fW', 'Zastupitelstvo', 'max. 65 členů; volí hejtmana a radu') +
+    box(440, 98, 260, 46, 'b', 'Rada kraje', '9 členů (≤ 600 tis. obyv.), jinak 11') +
+    box(440, 164, 260, 46, 'b', 'Hejtman + krajský úřad', 'navenek · úřední agenda') +
+    text(570, 232, 'výbory: finanční, kontrolní, pro výchovu,', 'c sm') + text(570, 250, 'vzdělávání a zaměstnanost; menšiny při ≥ 5 %', 'c sm') +
+    line(190, 78, 190, 98, 'ln', 'end') + line(190, 144, 190, 164, 'ln', 'end') + line(570, 78, 570, 98, 'ln', 'end') + line(570, 144, 570, 164, 'ln', 'end'));
+
+  const spravniStadia = () => {
+    const S = [['1 Zahájení', 'na návrh / z moci úřední', 'b'], ['2 Podklady', 'důkazy, jednání, spis', 'b'], ['3 Rozhodnutí', 'výrok, odůvodnění…', 'fD'], ['4 Přezkoumání', 'opravné / dozorčí', 'fW'], ['5 Výkon', 'správní exekuce', 'fA']];
+    let o = '';
+    S.forEach(([h, s, c], i) => { const x = 10 + i * 150; o += box(x, 30, 140, 56, c, h, s); if (i < 4) o += line(x + 140, 58, x + 150, 58, 'ln', 'end'); });
+    o += text(380, 18, 'STÁDIA SPRÁVNÍHO ŘÍZENÍ (správní řád 500/2004 Sb.)', 'c sm mu');
+    o += text(310, 110, 'odvolání do 15 dnů', 'sm tW') + text(460, 110, 'nemusí nastat:', 'sm tA') + text(460, 126, 'dobrovolné splnění,', 'sm') + text(460, 142, 'rozhodnutí jen o právech', 'sm');
+    o += text(10, 110, 'žádost: rozhoduje obsah,', 'sm') + text(10, 126, 'ne forma podání', 'sm');
+    return svg(760, 152, o);
+  };
+
+  const prezkumSpravni = () => svg(760, 230,
+    box(250, 10, 260, 46, 'fD', 'Přezkoumání správního aktu', 'vyšší orgán vůči nižšímu') +
+    line(380, 56, 380, 70, 'ln') + line(190, 70, 570, 70, 'ln') + line(190, 70, 190, 84, 'ln', 'end') + line(570, 70, 570, 84, 'ln', 'end') +
+    box(60, 84, 260, 46, 'fW', 'Opravné prostředky', 'podává účastník (dispoziční úkon)') +
+    box(440, 84, 260, 46, 'fA', 'Dozorčí prostředky', 'z moci úřední (ex offo); účastník jen podnět') +
+    text(60, 152, 'řádné (proti nepravomocnému):', 'sm bd') + text(60, 170, 'odvolání · rozklad · odpor', 'sm') +
+    text(60, 194, 'mimořádné (proti pravomocnému):', 'sm bd') + text(60, 212, 'obnova řízení na návrh účastníka', 'sm') +
+    text(440, 152, 'přezkumné řízení', 'sm') + text(440, 170, 'obnova řízení zahájená správním orgánem', 'sm') +
+    text(440, 200, 'autoremedura (§ 87): orgán I. stupně sám', 'sm mu') + text(440, 218, 'vyhoví odvolání, nikomu nevznikne újma', 'sm mu'));
+
+  // ---- Mezinárodní právo a EU ----
+  const mpvMps = () => svg(760, 236,
+    text(190, 20, 'MEZINÁRODNÍ PRÁVO VEŘEJNÉ', 'c bd tD') + text(570, 20, 'MEZINÁRODNÍ PRÁVO SOUKROMÉ', 'c bd tW') + line(380, 10, 380, 228, 'ln ds') +
+    box(40, 50, 120, 44, 'fD', 'Stát A') + box(220, 50, 120, 44, 'fD', 'Stát B / OSN') + line(160, 72, 220, 72, 'lD', 'both') +
+    text(190, 124, 'vztahy mezi státy a dalšími subjekty', 'c sm') + text(190, 142, 'prameny: smlouvy, obyčej, obecné zásady', 'c sm') + text(190, 160, 'jus cogens – zákaz agrese, genocidy, mučení', 'c sm') +
+    text(190, 190, 'spor: jednání, arbitráž, MSD, sankce RB OSN', 'c sm mu') +
+    box(410, 50, 130, 44, 'b', 'Český spotřebitel') + box(600, 50, 130, 44, 'b', 'Německý e-shop') + line(540, 72, 600, 72, 'lW', 'both') +
+    text(570, 124, 'soukromý vztah s cizím prvkem', 'c sm') + text(570, 142, 'MPS určí: 1) příslušný soud (Brusel I bis)', 'c sm') + text(570, 160, '2) rozhodné právo (Řím I / Řím II)', 'c sm') + text(570, 178, '3) uznání a výkon cizího rozhodnutí', 'c sm') +
+    text(570, 208, 'ČR: zákon 91/2012 Sb. + nařízení EU', 'c sm mu'));
+
+  const pravoEU = () => svg(760, 246,
+    box(20, 14, 340, 56, 'fA', 'Primární právo', 'SEU · SFEU · Listina základních práv EU · přístupové smlouvy') +
+    line(190, 70, 190, 92, 'ln', 'end') +
+    box(20, 92, 340, 56, 'fW', 'Sekundární právo', 'nařízení · směrnice · rozhodnutí · doporučení, stanoviska') +
+    text(20, 172, 'nařízení = přímo použitelné ve všech státech', 'sm') + text(20, 190, 'směrnice = nutná transpozice do zákona', 'sm') + text(20, 208, 'doporučení, stanoviska = nezávazné', 'sm mu') +
+    text(400, 24, 'ZÁSADY', 'sm bd') +
+    box(400, 34, 160, 40, 'fD', 'přednost') + box(580, 34, 160, 40, 'fD', 'přímý účinek') +
+    box(400, 84, 160, 40, 'b', 'loajalita') + box(580, 84, 160, 40, 'b', 'ekvivalence, efektivita') +
+    text(400, 152, 'přednost: obecní úřad aplikuje nařízení EU', 'sm') + text(400, 170, 'i proti rozpornému českému zákonu', 'sm') +
+    text(400, 194, 'přímý účinek (vertikální): spotřebitel se', 'sm') + text(400, 212, 'dovolá jasné směrnice vůči státu', 'sm') +
+    text(20, 238, 'Soudní ochrana: vnitrostátní soudy aplikují právo EU, Soudní dvůr EU zajišťuje jednotný výklad (předběžná otázka čl. 267).', 'sm mu'));
+
+  const zalobyEU = () => {
+    const R = [['čl. 267', 'Předběžná otázka', 'národní soud → SDEU', 'soud poslední instance musí'], ['čl. 258–260', 'Nesplnění povinnosti', 'Komise / jiný stát → stát', 'pokuta nebo penále'], ['čl. 263', 'Žaloba na neplatnost', 'státy, EP, Rada, Komise; jednotlivec', 'jen přímo a osobně dotčen'], ['čl. 265', 'Žaloba na nečinnost', 'proti orgánu EU', 'měl povinnost jednat'], ['čl. 268/340', 'Odpovědnost EU za škodu', 'poškozený → EU', 'norma, závažnost, kauzalita']];
+    let o = text(20, 20, 'ČLÁNEK SFEU', 'sm bd mu') + text(130, 20, 'ŘÍZENÍ', 'sm bd mu') + text(360, 20, 'KDO → PROTI KOMU', 'sm bd mu') + text(590, 20, 'POZNÁMKA', 'sm bd mu');
+    R.forEach(([a, h, k, p], i) => { const y = 30 + i * 40; o += box(20, y, 100, 32, i === 0 ? 'fD' : 'b', a) + text(130, y + 21, h, 'sm bd') + text(360, y + 21, k, 'sm') + text(590, y + 21, p, 'sm'); });
+    o += text(20, 246, 'Navíc: státní odpovědnost za porušení práva EU (Francovich, Brasserie) – žaluje se stát u vnitrostátního soudu.', 'sm mu');
+    return svg(760, 256, o);
+  };
+
+  // ---- Dědictví: pořadí titulů v řízení o pozůstalosti ----
+  const poradiTitulu = () => {
+    const S = [['1 Odkaz', 'odkázal něco?', 'b'], ['2 Dědická smlouva', 'nejsilnější titul', 'fD'], ['3 Závěť', 'poslední vůle', 'fD'], ['4 Zákon', 'jen když nic z toho', 'fW']];
+    let o = text(380, 18, 'CO SOUD V ŘÍZENÍ O POZŮSTALOSTI ZJIŠŤUJE POSTUPNĚ (ZŘS, hlava III)', 'c sm mu');
+    S.forEach(([h, s, c], i) => { const x = 10 + i * 188; o += box(x, 30, 176, 54, c, h, s); if (i < 3) o += line(x + 176, 57, x + 188, 57, 'ln', 'end'); });
+    o += text(10, 108, 'Dědická smlouva: veřejná listina, ¼ pozůstalosti zůstává volná.', 'sm') + text(10, 126, 'Odkazovník není dědic – dostane věc od dědice a za dluhy neodpovídá.', 'sm');
+    return svg(760, 138, o);
+  };
+
+  return { soustavaSoudu, druhyRizeni, opravneCivil, verejnaSprava, obecKraj, spravniStadia, prezkumSpravni, mpvMps, pravoEU, zalobyEU, poradiTitulu, predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
 })();

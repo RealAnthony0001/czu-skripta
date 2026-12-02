@@ -1,160 +1,286 @@
 registerTopic({
-  id: 'spravni-pravo', order: 14, icon: '🏛️', title: 'Správní právo a správní řízení', src: 'doplneno', lec: [9], where: 'Sylabus – přednáška 9',
-  summary: 'Pojem a členění správního práva, veřejná správa (státní správa × samospráva), správní orgány, zásady a průběh správního řízení dle správního řádu 500/2004 Sb., opravné prostředky, správní akty, soudní přezkum a správní trestání.',
+  id: 'spravni-pravo', order: 14, icon: '🏛️', title: 'Správní právo a správní řízení', src: 'podklady', lec: [9], where: 'Přednáška „Správní právo“ (Přednáška č. 10 ZPN – JUDr. Cvik, 10. 12. 2025); sylabus – přednáška 9',
+  summary: 'Pojem správy, veřejná × soukromá správa, správní právo a jeho znaky, správněprávní vztahy, státní správa a samospráva, obec a kraj (působnost, orgány), systém, prameny a normy správního práva, formy veřejné správy, záruky zákonnosti, správní řízení (zásady, účastníci, stádia), správní rozhodnutí, opravné a dozorčí prostředky, správní exekuce.',
   vocab: [
-    {w:'FO a PO',x:'Fyzická osoba (FO) je člověk, právnická osoba (PO) firma či jiná organizace s vlastní právní osobností.'},
-    {w:'Pravomoc (kompetence)',x:'Zákonem svěřené oprávnění orgánu rozhodovat o určité věci; bez něj je jeho rozhodnutí vadné.'},
-    {w:'Podzákonný předpis',x:'Předpis nižší než zákon, který ho provádí: nařízení vlády, vyhláška ministerstva, vyhláška obce.'},
-    {w:'LZPS',x:'Listina základních práv a svobod – součást ústavního pořádku ČR, zaručuje základní práva občanů.'},
-    {w:'Subsidiární použití',x:'Obecný předpis (zde správní řád) se použije jen tam, kde zvláštní zákon nemá vlastní úpravu.'},
-    {w:'Sankce',x:'Nepříznivý následek porušení povinnosti uložený úřadem nebo soudem (pokuta, zákaz činnosti, trest).'},
-    {w:'Exekuce',x:'Nucené vymožení pravomocně uloženého plnění, např. zabavením majetku nebo srážkami ze mzdy.'},
-    {w:'Datová schránka',x:'Elektronická úřední schránka pro doručování dokumentů mezi úřady, firmami a občany.'}
+    { w: 'FO a PO', x: 'Fyzická osoba (člověk) a právnická osoba (firma, spolek, obec…).' },
+    { w: 'VS', x: 'Zkratka veřejné správy ve slajdech.' },
+    { w: 'Podzákonný', x: 'Vykonávaný na základě a v mezích zákona; veřejná správa nesmí jít nad rámec zákona.' },
+    { w: 'Subsidiární předpis', x: 'Obecný předpis (správní řád), který se použije jen tam, kde zvláštní zákon nemá vlastní úpravu.' },
+    { w: 'Ex offo', x: 'Z moci úřední – orgán jedná sám, bez návrhu účastníka.' },
+    { w: 'Úřední deska', x: 'Veřejně přístupná deska (i elektronická), kde obec a úřady vyvěšují vyhlášky a oznámení.' },
+    { w: 'Exekuce', x: 'Nucené vymožení povinnosti, kterou povinný nesplnil dobrovolně.' },
+    { w: 'Sistace', x: 'Pozastavení výkonu správního aktu.' }
   ],
   key: [
-    '<b>Správní právo</b> = odvětví <b>veřejného práva</b> upravující organizaci a činnost veřejné správy; vztah <b>nadřízenosti a podřízenosti</b> (orgán × adresát).',
-    '<b>Obecná část</b> (správní řád, přestupkový zákon, soudní řád správní) × <b>zvláštní část</b> (stavební, dopravní, životní prostředí, daně, školství…).',
-    '<b>Veřejná správa</b> = <b>státní správa</b> (ministerstva, úřady) + <b>samospráva</b> (územní: obce, kraje; zájmová: komory, VŠ).',
-    '<b>Správní řád 500/2004 Sb.</b>: zásady (zákonnost, materiální pravda, rovnost, nestrannost, přiměřenost, součinnost, rychlost); řízení se zahajuje <b>na žádost</b> nebo <b>z moci úřední</b>.',
-    '<b>Lhůty</b>: rozhodnutí do <b>30 dnů</b> od zahájení (<b>60 dnů</b> u zvlášť složitých případů); <b>odvolání do 15 dnů</b> od oznámení rozhodnutí.',
-    '<b>Právní moc</b> = nelze řádně napadnout (odvolání); <b>vykonatelnost</b> = lze vynutit plnění. Mimořádné prostředky: <b>přezkumné řízení, obnova, nové rozhodnutí</b>.',
-    '<b>Soudní přezkum</b>: správní žaloba u krajského soudu (<b>2 měsíce</b>) po vyčerpání řádných opravných prostředků; kasační stížnost k NSS (2 týdny).',
-    '<b>Správní trestání</b>: <b>přestupky</b> (zák. 250/2016 Sb.; FO, PO, podnikající FO) a <b>jiné správní delikty</b> (PO a podnikající FO); trestné činy jsou věcí soudu (trestní právo).'
+    '<b>Veřejná správa</b> = správa veřejných záležitostí ve veřejném zájmu, součást <b>výkonné moci</b>; tvoří ji <b>státní správa</b> a <b>samospráva</b>. Je <b>podzákonná</b>: orgán smí jen to, co mu dovolí zákon.',
+    '<b>Správní právo</b> = odvětví <b>veřejného práva</b> upravující vztahy vznikající při výkonu veřejné správy. Znaky: ochrana veřejného zájmu, <b>nerovné postavení</b> subjektů, správní donucení, obsah určen úřední mocí.',
+    'Samospráva: <b>územní</b> (obce, kraje), <b>zájmová</b> (svazy, společenstva), <b>profesní</b> (komory). Obec a kraj mají působnost <b>samostatnou</b> a <b>přenesenou</b> (výkon státní správy).',
+    '<b>Obec</b> (128/2000 Sb.): zastupitelstvo, rada (lichý počet 5–11), starosta; <b>kraj</b> (129/2000 Sb.): zastupitelstvo (max. 65), rada (9 / 11), hejtman, krajský úřad. ČR má <b>13 krajů + hl. m. Praha</b>.',
+    'Vyhlášky obce: vyvěšení na úřední desce na <b>15 dnů</b>; platnost vyvěšením, účinnost zpravidla <b>15. dnem</b> po vyhlášení.',
+    '<b>Správní řád – zákon č. 500/2004 Sb.</b> je obecný a <b>subsidiární</b> předpis. Stádia: zahájení → podklady → rozhodnutí → přezkoumání → výkon.',
+    'Rozhodnutí: výrok, odůvodnění (nemusí být, vyhoví-li se všem), poučení – <b>odvolání do 15 dnů</b>. <b>Autoremedura</b> (§ 87): orgán sám plně vyhoví odvolání.',
+    '<b>Opravné prostředky</b> podává účastník (řádné: odvolání, rozklad, odpor; mimořádné: obnova na návrh); <b>dozorčí</b> uplatňuje orgán ex offo (přezkumné řízení, obnova z moci úřední).',
+    '<b>Správní exekuce</b> na nepeněžité plnění: nařídit do <b>5 let</b>, provést do <b>10 let</b>; donucovací pokuty až <b>100 000 Kč</b>; exekuční výzva → exekuční příkaz.'
   ],
   sections: [
-    { title: 'Pojem, členění a prameny správního práva', blocks: [
-      { t: 'def', term: 'Správní právo', x: 'Soubor právních norem veřejného práva upravujících:', items: ['<b>organizaci</b> a <b>činnost veřejné správy</b>', '<b>vztahy mezi orgány veřejné správy a adresáty</b> (občany, firmami)', 'pro vztah je typická <b>nadřízenost a podřízenost</b>, zásada <b>legality</b> (orgán smí jen to, co mu zákon dovoluje) a ochrana veřejného zájmu'] },
-      { t: 'table', head: ['Část', 'Obsah', 'Příklad předpisů'], rows: [
-        ['<b>Obecná</b>', 'společné instituty: organizace, správní řízení, správní akty, trestání, soudní přezkum', 'správní řád 500/2004 Sb., soudní řád správní 150/2002 Sb., přestupkový zákon 250/2016 Sb., zákon o obcích, o krajích'],
-        ['<b>Zvláštní</b>', 'úprava jednotlivých oblastí veřejné správy', 'stavební zákon, silniční (dopravní) zákon, zákon o ochraně přírody, živnostenský zákon 455/1991 Sb., zákon o sociálním zabezpečení, školské zákony, daňový řád 280/2009 Sb. (daňové řízení)'],
-        ['Procesní × hmotné', 'procesní = jak řízení probíhá; hmotné = jaká práva a povinnosti', 'správní řád (procesní); stavební zákon (hmotné)']
+    { title: 'Správa: pojem, veřejná × soukromá', blocks: [
+      { t: 'def', term: 'Správa', x: 'Záměrná a uvědomělá činnost sledující dosažení určitého cíle – vedení, řízení, péče o určité záležitosti (správa = administrativa).', items: [
+        'sleduje krátkodobé i dlouhodobé tvůrčí úkoly a udržuje pořádek ve společnosti',
+        'je výkonem určitého oprávnění, obstaráváním a řízením záležitostí'
       ] },
-      { t: 'table', head: ['', 'Správní právo', 'Soukromé (občanské) právo', 'Trestní právo'], rows: [
-        ['Vztah', 'nadřízenost – podřízenost', 'rovnost stran', 'stát × pachatel'],
-        ['Ochrana', 'veřejný zájem', 'soukromý zájem', 'společenský zájem'],
-        ['Rozhoduje', 'správní orgán (soud jen přezkum)', 'soud', 'soud'],
-        ['Zásada', 'co není zákonem dovoleno, je zakázáno (orgán)', 'co není zakázáno, je dovoleno', 'bez zákona není trestu']
+      { t: 'versus', title: 'Veřejná × soukromá správa', x: 'Obě jsou řízením určitých záležitostí, liší se tím, v čím zájmu se vykonávají a jak volně. Veřejná správa spravuje věci veřejné ve veřejném zájmu a státní moc smí uplatňovat jen v případech, mezích a způsobem, které stanoví zákon. Soukromá správa probíhá prakticky v každé firmě, slouží soukromému zájmu a je svázána méně – platí, že co není zákonem zakázáno, je dovoleno. Když finanční úřad vyměřuje daň, musí mít oporu v zákoně pro každý krok; když jednatel s.r.o. mění dodavatele, nepotřebuje k tomu zákonné zmocnění.', cols: [
+        { h: 'Veřejná správa', items: ['správa věcí veřejných ve <b>veřejném zájmu</b>', 'státní moc jen v mezích a způsobem dle zákona', 'vykonává ji stát a subjekty zmocněné zákonem'] },
+        { h: 'Soukromá správa', items: ['v <b>soukromém zájmu</b>, spojena s hospodářskou činností FO a PO', 'probíhá v každé PO soukromého práva', '„co není zákonem zakázáno, je dovoleno“'] }
       ] },
-      { t: 'p', x: '<b>Prameny</b>: Ústava, LZPS, zákony, <b>nařízení vlády</b>, <b>vyhlášky ministerstev</b>, obecně závazné vyhlášky obcí a nařízení krajů, mezinárodní smlouvy, právo EU (nařízení přímo účinná). <b>Judikatura</b> (Nejvyšší správní soud) není formálním pramenem práva, ale sjednocuje výklad.' }
+      { t: 'law', ref: 'Mates, Wokoun, s. 135 (citováno na slajdu)', x: 'Veřejná správa je správou veřejných záležitostí, která je uskutečňována ve veřejném zájmu, jakožto projev, resp. součást výkonné moci. Vzhledem k tomu, že jde o organizovanou činnost, musí být svěřena určitému subjektu, který zaručuje, že bude vykonávána. Tímto subjektem je v první řadě stát a dále jiné subjekty, které k tomu byly státem zákonem zmocněny… Veřejná správa je tvořena dvěma subsystémy, a to státní správou a samosprávou.' }
     ] },
-    { title: 'Veřejná správa a správní orgány', blocks: [
-      { t: 'def', term: 'Veřejná správa', x: 'Činnost vykonávaná <b>veřejnými subjekty</b> (stát, obce, kraje, zájmové korporace) v zájmu společnosti na základě zákona.', items: ['<b>organizačně</b> i <b>funkčně</b> odlišná od moci zákonodárné a soudní'] },
-      { t: 'table', head: ['', 'Státní správa', 'Samospráva'], rows: [
-        ['Podstata', 'výkon státní moci orgány státu (nebo přenesený výkon)', 'správa vlastních záležitostí samosprávnými celky, nikoli státem'],
-        ['Orgány', '<b>ministerstva</b>, jiné ústřední správní úřady (ČSÚ, ČÚZK), územní orgány (finanční, celní, živnostenské úřady)', '<b>územní</b>: obec, město (zastupitelstvo, rada, starosta), kraj; <b>zájmová</b>: profesní komory (ČLK, ČAK, ČKA), veřejné vysoké školy'],
-        ['Řízení', 'hierarchicky: nadřízený orgán řídí podřízený', 'bez řízení státu, jen <b>dozor</b> nad zákonností'],
-        ['Financování', 'státní rozpočet', 'vlastní rozpočty, daně, poplatky'],
-        ['Působnost', 'výkon státní správy', '<b>samostatná</b> (vlastní věci) a <b>přenesená</b> (stát ji svěřuje samosprávě)']
+    { title: 'Správní právo a správněprávní vztahy', blocks: [
+      { t: 'def', term: 'Správní právo', x: 'Odvětví <b>veřejného práva</b>, jehož normy upravují společenské vztahy vznikající v oblasti <b>veřejné správy</b> (při uskutečňování výkonné moci).', items: [
+        'je <b>právním řádem veřejné správy</b>; má blízko k právu ústavnímu (to určuje místo výkonné moci v dělbě moci)',
+        'vztah <b>nadřízenosti a podřízenosti</b>',
+        'předmět: školství, zdravotnictví, kultura, bezpečnost, vnitřní věci, životní prostředí aj.'
       ] },
-      { t: 'p', x: '<b>Přenesená působnost</b>: obec nebo kraj vykonává státní správu (např. matriky, stavební úřad, sociální dávky) – nadřízený orgán ji řídí a kontroluje i z hlediska věcné správnosti. <b>Samostatná působnost</b>: nad obcí dohlíží kraj / ministerstvo vnitra jen z hlediska zákonnosti.' },
-      { t: 'table', head: ['Správní orgán', 'Znaky'], rows: [
-        ['<b>Správní orgán</b> (§ 1 odst. 2 správního řádu)', 'orgán moci výkonné, obec nebo jiný subjekt, kterému zákon svěřuje rozhodování o právech a povinnostech v oblasti veřejné správy'],
-        ['Vymezení pravomoci', '<b>věcná příslušnost</b> (o čem), <b>místní příslušnost</b> (kde, podle sídla/bydliště), <b>funkční</b> (kdo v instanci)'],
-        ['Dvojinstančnost', 'obvykle <b>první stupeň</b> (rozhodnutí) – <b>druhý stupeň</b> (odvolací orgán, zpravidla nadřízený)'],
-        ['Podjatost', 'úřední osoba je <b>vyloučena</b>, má-li poměr k věci, účastníku nebo jeho zástupci (§ 14 správního řádu)']
+      { t: 'icons', title: 'Znaky správního práva', items: [
+        { i: '🏛️', h: 'Veřejný zájem', x: 'chrání veřejný zájem' },
+        { i: '⚖️', h: 'Nerovnost', x: 'nerovné postavení subjektů' },
+        { i: '🚓', h: 'Donucení', x: 'možnost správního donucení' },
+        { i: '📜', h: 'Úřední moc', x: 'konkrétní obsah vztahu určuje úřední moc' }
       ] },
-      { t: 'ex', x: 'Pepa chce postavit garáž. Žádost podá na stavební úřad obce s rozšířenou působností (přenesená působnost). Proti rozhodnutí stavebního úřadu se může odvolat ke krajskému úřadu (nadřízený), poté správní žalobou ke krajskému soudu.' }
+      { t: 'p', x: '<b>Subjekty</b> správního práva: správní orgány veřejné správy (správní úřady) a osoby fyzické i právnické. <b>Správněprávní (administrativněprávní) vztahy</b> vznikají při výkonu veřejné správy mezi těmito subjekty; jejich obsah určuje převážně <b>jednostranně orgán veřejné správy</b> jako nositel veřejné moci – tzv. <b>administrativněprávní metoda</b> regulace.' },
+      { t: 'ex', x: 'Správněprávní vztah vzniká mezi <b>stavebním úřadem a stavebníkem</b> při vydávání stavebního povolení nebo mezi <b>obcí a podnikatelem</b>, kterému ukládá pokutu za znečišťování prostředí. Obsah vztahu (povolení, výši pokuty) určí úřad, ne dohoda stran.' },
+      { t: 'versus', title: 'Obecná × zvláštní část správního práva', x: 'Obecná část řeší to, co mají všechny oblasti veřejné správy společné – jak úřady postupují, jak vydávají rozhodnutí, jak se proti nim lze bránit. Zvláštní část upravuje jednotlivé oblasti, například živnosti nebo životní prostředí, a stanoví v nich konkrétní práva a povinnosti. Při žádosti o živnostenské oprávnění se tak použije živnostenský zákon (zvláštní část) a v tom, co neupravuje, správní řád (obecná část).', cols: [
+        { h: 'Obecná část', items: ['co je jednotlivým oblastem VS společné', 'organizace, správní řízení, správní akty'] },
+        { h: 'Zvláštní část', items: ['úprava jednotlivých oblastí', 'živnosti, životní prostředí, školství…'] }
+      ] },
+      { t: 'table', head: ['Systém správního práva', 'Obsah', 'Příklad'], rows: [
+        ['<b>Organizační</b>', 'organizace veřejné správy', 'zákon o obcích, o krajích'],
+        ['<b>Hmotné</b> (v užším smyslu)', 'práva a povinnosti adresátů v oblastech VS – těžiště SP', 'zákon o vysokých školách'],
+        ['<b>Procesní</b>', 'postup orgánů a účastníků', 'správní řád'],
+        ['<b>Trestní</b>', 'odpovědnost za správní delikty', 'zákon o přestupcích']
+      ] }
     ] },
-    { title: 'Správní řád: zásady a průběh řízení', blocks: [
-      { t: 'p', x: '<b>Správní řád (zák. 500/2004 Sb.)</b> upravuje postup <b>správních orgánů</b> při rozhodování a vydávání dalších úkonů. Vztahuje se na ministerstva, kraje, obce v přenesené působnosti, jiné orgány a na komory/korporace při výkonu veřejné moci.' },
-      { t: 'table', head: ['Zásada', 'Obsah'], rows: [
-        ['<b>Zákonnost</b>', 'orgán postupuje jen v mezích zákona a pravomoci; zákaz zneužití pravomoci'],
-        ['<b>Rovnost</b> a <b>nestrannost</b>', 'stejně v obdobných případech; nezávislost a neutralita úředních osob'],
-        ['<b>Přiměřenost</b>', 'zásah do práv jen v nezbytné míře'],
-        ['<b>Legitimní očekávání</b>, <b>dobrá víra</b>', 'orgán chrání důvěru v postup a rozhodnutí; nelze trestat za řádný postup podle dřívější praxe'],
-        ['<b>Materiální pravda</b>', 'zjištění stavu, o kterém nejsou důvodné pochybnosti; orgán dokazování provádí i z úřední povinnosti'],
-        ['<b>Součinnost</b> (vstřícnost)', 'orgán poskytuje poučení, pomoc; účastník spolupracuje'],
-        ['<b>Rychlost a hospodárnost</b>', 'bez zbytečných průtahů, lhůty; využívat elektronické prostředky'],
-        ['<b>Oficialita</b> × <b>dispoziční</b>', 'z moci úřední (orgán zahajuje sám) × na žádost (účastník)'],
-        ['<b>Ústnost × písemnost</b>', 'ústní jednání pro vyjádření; základ písemný záznam'],
-        ['<b>Volné hodnocení důkazů</b>', 'orgán hodnotí důkazy podle své úvahy, všechny stejně (§ 50)'],
-        ['<b>Dvojinstančnost</b>', 'rozhodnutí lze přezkoumat vyšším orgánem']
+    { title: 'Veřejná správa: státní správa a samospráva', blocks: [
+      { t: 'svg', title: 'Struktura veřejné správy', x: ZPN.verejnaSprava(), cap: 'Veřejná správa (nahoře) se dělí na státní správu (červeně, vykonává ji stát – výčet orgánů pod boxem) a samosprávu (oranžově), kterou vykonávají veřejnoprávní korporace: územní, zájmové a profesní. Dole: obec a kraj mají vedle vlastní (samostatné) působnosti i přenesenou, v níž vykonávají státní správu.' },
+      { t: 'p', x: 'Veřejná správa je <b>nejdůležitějším pojmem</b> správního práva. Vždy v ní vystupuje subjekt jako <b>nositel veřejné moci</b> (zásada nerovnosti) a vykonává ji na základě zákonů – jde o činnost <b>podzákonnou</b>.' },
+      { t: 'icons', title: 'Funkce veřejné správy', items: [
+        { i: '🧩', h: 'Organizující', x: 'regulativní – uspořádání subjektů VS a vztahů mezi nimi' },
+        { i: '🛡️', h: 'Mocenská ochrana', x: 'bezporuchový chod státu, náprava tam, kde ochrana selhala' },
+        { i: '🏗️', h: 'Dílčí správa', x: 'konkrétní činnosti ve veřejném zájmu' }
       ] },
-      { t: 'table', head: ['Fáze řízení', 'Obsah'], rows: [
-        ['<b>1. Zahájení</b>', '<b>na žádost</b> – dnem doručení podání; <b>z moci úřední</b> – dnem, kdy orgán oznámí zahájení prvnímu účastníkovi (§ 44)'],
-        ['<b>2. Účastníci</b> (§ 27)', 'žadatel, <b>adresát</b> (kdo je dotčen), osoby, jejichž práva mohou být dotčena (např. soused ve stavebním řízení); mají práva: nahlížet do spisu, vyjádřit se, navrhovat důkazy, být zastoupen'],
-        ['<b>3. Podklady</b>, <b>dokazování</b>', 'listiny, výslech svědků, znalecký posudek, ohledání; účastníci mohou navrhovat důkazy; <b>před rozhodnutím se mohou vyjádřit</b> k podkladům'],
-        ['<b>4. Rozhodnutí</b>', 'lhůta <b>30 dnů</b> od zahájení; <b>60 dnů</b> u zvlášť složitých; <b>výrok, odůvodnění, poučení</b> o opravném prostředku'],
-        ['<b>5. Oznámení</b>', 'doručením (datová schránka, pošta, osobně, veřejná vyhláška)'],
-        ['<b>6. Opravné prostředky</b>', 'odvolání (řádné), mimořádné: přezkumné řízení, obnova, nové rozhodnutí'],
-        ['<b>7. Právní moc a vykonatelnost</b>', 'rozhodnutí je <b>pravomocné</b>, nelze-li je napadnout odvoláním; <b>vykonatelné</b>, pokud je lze vymáhat'],
-        ['<b>8. Vykonání</b>', 'dobrovolné splnění nebo <b>exekuce</b> (peněžitá i nepeněžitá plnění)']
+      { t: 'ul', items: [
+        '<b>Státní správa</b> je činností: <b>podzákonnou</b> (řídí se zákony), <b>výkonnou</b> (zákony uskutečňuje), <b>nařizovací</b> (vyhlášky ministerstev, individuální rozhodnutí) a <b>organizátorskou</b> (každodenní nenařizovací činnost – osvědčení, informace).',
+        '<b>Stát</b> v užším pojetí = souhrn ústředních institucí; v širším = veřejná správa, která se člení na státní správu a územní samosprávu.',
+        '<b>Veřejný sektor</b> zahrnuje vztahy, v nichž je jedním subjektem stát, město nebo obec.'
       ] },
-      { t: 'warn', x: 'Nepleť: <b>právní moc</b> (formální: nelze řádně napadnout) a <b>vykonatelnost</b> (lze vynutit). Rozhodnutí zpravidla nabývá obojího, ale odvolání může mít <b>odkladný účinek</b> (pak nabude vykonatelnosti později), naopak může orgán povolit <b>předběžnou vykonatelnost</b> (ve veřejném zájmu).' },
-      { t: 'table', head: ['Lhůta', 'Délka'], rows: [
-        ['Rozhodnutí v řízení', '30 dnů od zahájení; 60 dnů u zvlášť složitých případů'],
-        ['Odvolání', '15 dnů od oznámení rozhodnutí'],
-        ['Přezkumné řízení', 'do 1 roku od právní moci (§ 96)'],
-        ['Obnova řízení', 'do 3 měsíců od zjištění důvodu (§ 100)'],
-        ['Žaloba ve správním soudnictví', '2 měsíce od doručení rozhodnutí'],
-        ['Kasační stížnost k NSS', '2 týdny od doručení rozhodnutí']
+      { t: 'table', head: ['Kdo zastupuje stát ve VS', 'Příklady'], rows: [
+        ['<b>Vláda</b>', 'vrcholný orgán výkonné moci'],
+        ['<b>Ministerstva</b> (v čele člen vlády)', 'financí; zahraničních věcí; školství, mládeže a tělovýchovy; práce a sociálních věcí; zdravotnictví; spravedlnosti; vnitra; průmyslu a obchodu; pro místní rozvoj; zemědělství; obrany; dopravy; životního prostředí; kultury'],
+        ['<b>Jiné ústřední správní úřady</b> (v čele osoba jmenovaná vládou)', 'Český statistický úřad; Český úřad zeměměřický a katastrální; Český báňský úřad; Úřad průmyslového vlastnictví; Úřad pro ochranu hospodářské soutěže; Státní úřad pro jadernou bezpečnost; Národní bezpečnostní úřad; Energetický regulační úřad aj.'],
+        ['<b>Úřady s celostátní působností</b>', 'Česká energetická inspekce; Česká obchodní inspekce (ČOI)'],
+        ['<b>Specializované územní úřady</b>', 'úřady práce, finanční úřady, správy policie']
       ] },
-      { t: 'tip', x: 'Odvolání (15 dnů) podáváš u orgánu, který rozhodnutí vydal – ten ho může sám napravit (autoremedura) nebo postoupí odvolacímu orgánu. Nezapomeň: v poučení musí být uvedena lhůta a kde se podává.' }
+      { t: 'warn', x: 'Slajd mezi ústředními úřady uvádí i <b>Komisi pro cenné papíry</b> – ta byla v roce 2006 zrušena a její působnost převzala <b>Česká národní banka</b>. Ostatní výčet ber jako ilustraci.' },
+      { t: 'p', x: '<b>Samospráva</b> se uskutečňuje <b>veřejnoprávními korporacemi</b>: <b>územními</b> (obce, kraje), <b>zájmovými</b> (svazy, společenstva) a <b>profesními</b> (komory – Česká lékařská komora, Česká advokátní komora, Agrární komora). Územní samospráva je základním principem demokratického systému – představuje svobodnou účast občanů na správě veřejných záležitostí.' }
     ] },
-    { title: 'Opravné prostředky, správní akty a soudní přezkum', blocks: [
-      { t: 'table', head: ['Prostředek', 'Kdo / Kdy', 'Účel'], rows: [
-        ['<b>Odvolání</b> (§ 81)', 'účastník; do 15 dnů od oznámení; odkladný účinek', 'přezkum vyšším orgánem, který rozhodnutí potvrdí, změní nebo zruší'],
-        ['<b>Rozklad</b> (§ 152)', 'proti rozhodnutí ministra / vedoucího ústředního úřadu', 'rozhoduje ministr na návrh rozkladové komise'],
-        ['<b>Přezkumné řízení</b> (§ 94 an.)', 'z moci úřední nadřízený orgán; do 1 roku od právní moci', 'zrušení nebo změna pravomocného rozhodnutí v rozporu s právními předpisy'],
-        ['<b>Obnova řízení</b> (§ 100)', 'účastník, na žádost; do 3 měsíců od zjištění důvodu', 'nové skutečnosti, důkazy, které účastník bez své viny nemohl uplatnit'],
-        ['<b>Nové rozhodnutí</b> (§ 101)', 'orgán z moci úřední', 'zrušuje původní rozhodnutí, které záviselo na zrušeném rozhodnutí soudu'],
-        ['<b>Opatření proti nečinnosti</b> (§ 80)', 'účastník, když orgán nerozhoduje ve lhůtě', 'nadřízený orgán určí nápravu; následně i žaloba na ochranu před nečinností']
+    { title: 'Obec a kraj', blocks: [
+      { t: 'p', x: 'Ústava rozlišuje dva stupně územní samosprávy: <b>obce</b> (základní územní samosprávné celky, zákon č. 128/2000 Sb.) a <b>kraje</b> (vyšší územní samosprávné celky, zákon č. 129/2000 Sb.).' },
+      { t: 'icons', title: 'Základy obce', items: [
+        { i: '🗺️', h: 'Územní', x: 'vlastní vymezené katastrální území' },
+        { i: '👥', h: 'Personální', x: 'obyvatelstvo obce' },
+        { i: '⚖️', h: 'Právní', x: 'právní subjektivita obce' },
+        { i: '💰', h: 'Ekonomický', x: 'vlastní majetek a hospodaření podle vlastního rozpočtu' }
       ] },
-      { t: 'def', term: 'Správní akt (rozhodnutí)', x: 'Úkon správního orgánu, kterým <b>jednostranně zakládá, mění nebo ruší práva a povinnosti</b> konkrétního adresáta (rozhodnutí) nebo o nich závazně rozhoduje.', items: ['vadné rozhodnutí může být <b>nezákonné</b> (lze zrušit odvoláním, přezkumem nebo soudem)', 'nebo zcela <b>nicotné</b> (od počátku neexistuje – např. vydal ho orgán zcela bez pravomoci)'] },
-      { t: 'table', head: ['Správní akt', 'Povaha', 'Příklad'], rows: [
-        ['<b>Správní rozhodnutí</b>', 'individuální, konkrétní; vydává se ve správním řízení', 'stavební povolení, pokuta, přiznání dávky'],
-        ['<b>Opatření obecné povahy</b> (§ 171)', 'konkrétní předmět, obecně vymezený okruh adresátů', 'územní plán, stanovení dopravního značení'],
-        ['<b>Normativní správní akt</b>', 'obecně závazný předpis veřejné správy', 'vyhláška obce, nařízení vlády'],
-        ['<b>Veřejnoprávní smlouva</b> (§ 159)', 'dohoda dvou subjektů veřejného práva', 'smlouva obce s krajem o výkonu agendy'],
-        ['<b>Závazné stanovisko</b> (§ 149)', 'podklad pro rozhodnutí, samostatně nenapadnutelné', 'stanovisko dotčeného orgánu v řízení'],
-        ['<b>Osvědčení</b>, <b>sdělení</b>', 'potvrzení skutečností', 'výpis z matriky, ověřená listina']
+      { t: 'versus', title: 'Samostatná × přenesená působnost obce', x: 'V samostatné působnosti obec spravuje své vlastní záležitosti – hospodaří s majetkem, vydává obecně závazné vyhlášky, zřizuje školky nebo hasiče – a stát jí do věcného rozhodování nemluví. V přenesené působnosti vykonává obec za stát státní správu, a proto je v ní podřízena a kontrolována orgány státní správy. Když zastupitelstvo rozhodne o prodeji obecního pozemku, jde o samostatnou působnost; když obecní úřad vede matriku nebo jako stavební úřad vydá povolení, jde o přenesenou.', cols: [
+        { h: 'Samostatná', items: ['pravomoc vymezená zákonem – vlastní záležitosti', 'hospodaření s majetkem, rozpočet', 'správa školních zařízení, požární ochrana, místní poplatky', 'obecně závazné vyhlášky, zřizování PO'] },
+        { h: 'Přenesená', items: ['výkon <b>státní správy</b> svěřený obci', 'orgány obce podřízeny a kontrolovány státní správou', 'živnostenská správa, evidence obyvatel, matriky', 'územní a stavební řízení'] }
       ] },
-      { t: 'p', x: '<b>Správní soudnictví</b> (soudní řád správní, zák. 150/2002 Sb.): soudy přezkoumávají <b>zákonnost</b> rozhodnutí správních orgánů. <b>Správní žaloba</b> (§ 65 an.) – u krajského soudu do <b>2 měsíců</b> od doručení rozhodnutí; podmínka: vyčerpání řádných opravných prostředků. Soud rozhodnutí potvrdí (žalobu zamítne) nebo <b>zruší</b> a vrátí věc orgánu, nemůže ho vlastním rozhodnutím nahradit (výjimky). <b>Kasační stížnost</b> k Nejvyššímu správnímu soudu (Brno) – do 2 týdnů.' },
-      { t: 'ex', x: 'Pepovi úřad uložil pokutu 10 000 Kč. Odvolal se do 15 dnů ke krajskému úřadu – zamítnuto. Může podat správní žalobu ke krajskému soudu do 2 měsíců od doručení druhoinstančního rozhodnutí. Po případném zamítnutí žaloby může podat kasační stížnost (2 týdny) k NSS.' }
+      { t: 'svg', title: 'Orgány obce a kraje', x: ZPN.obecKraj(), cap: 'Vlevo obec, vpravo kraj. V každém sloupci shora: volené zastupitelstvo, výkonná rada a monokratický představitel (starosta, hejtman s krajským úřadem). Šipky ukazují, kdo koho volí. Dole povinné výbory a hranice pro výbor pro národnostní menšiny.' },
+      { t: 'table', head: ['Orgán obce', 'Postavení'], rows: [
+        ['<b>Zastupitelstvo</b> (volené)', 'počet členů podle počtu obyvatel a velikosti obvodu; schvaluje program rozvoje, územní plán, rozpočet; zřizuje fondy, příspěvkové organizace a obecní policii; vydává obecně závazné vyhlášky; volí starostu, místostarostu a radu'],
+        ['<b>Rada obce</b> (výkonná)', 'lichý počet, <b>min. 5, max. 11</b> členů – starosta, místostarosta, členové rady; <b>nevolí se</b>, má-li zastupitelstvo méně než 15 členů'],
+        ['<b>Starosta</b>', 'zastupuje obec navenek; volen s místostarostou z řad zastupitelstva'],
+        ['<b>Výbory</b> (poradní a kontrolní)', '<b>finanční</b> a <b>kontrolní</b> se zřizují vždy (nejméně tříčlenné); pro národnostní menšiny, hlásí-li se aspoň <b>10 %</b> obyvatel k jiné než české národnosti']
+      ] },
+      { t: 'p', x: '<b>Majetek obcí</b>: nemovitosti (pozemky, budovy, komunikace), movité věci, majetková práva a pohledávky, peněžní prostředky, cenné papíry, nehmotná aktiva.' },
+      { t: 'def', term: 'Kraj', x: 'Územní společenství občanů s právem na samosprávu – <b>veřejnoprávní korporace</b> (PO veřejného práva).', items: [
+        'vytvořit nebo zrušit jej lze jen <b>ústavním zákonem</b>; hranice kraje lze měnit <b>zákonem</b>',
+        'vykonává <b>samostatnou</b> i <b>přenesenou</b> působnost',
+        'v ČR je <b>13 krajů</b> + postavení kraje má <b>hlavní město Praha</b>'
+      ] },
+      { t: 'table', head: ['Orgán kraje', 'Postavení'], rows: [
+        ['<b>Zastupitelstvo</b>', 'rozhoduje v klíčových samosprávných otázkách (v přenesené působnosti jen dle zvláštního zákona); vydává obecně závazné vyhlášky; volební období 4 roky; <b>max. 65 členů</b>, schází se aspoň 1× za 3 měsíce, schvaluje nadpoloviční většinou'],
+        ['<b>Rada kraje</b>', 'výkonný orgán v samostatné působnosti; hejtman, náměstci a další členové; <b>9 členů</b> v krajích do 600 tis. obyvatel, <b>11</b> nad 600 tis.; vydává nařízení; může zřídit komise (žádné nejsou povinné)'],
+        ['<b>Hejtman</b>', 'monokratický představitel, zastupuje kraj navenek; volen zastupitelstvem z jeho členů a odpovědný mu; občan ČR; předseda bezpečnostní rady kraje'],
+        ['<b>Krajský úřad</b>', 'orgán úředního typu – úřední agenda v samostatné a hlavně přenesené působnosti; člení se na odbory a oddělení'],
+        ['<b>Ředitel krajského úřadu</b>', 'zaměstnanec kraje, jmenuje ho hejtman po souhlasu ministerstva vnitra'],
+        ['<b>Výbory</b>', 'vždy finanční, kontrolní a pro výchovu, vzdělávání a zaměstnanost; pro národnostní menšiny při aspoň <b>5 %</b> občanů jiné národnosti']
+      ] },
+      { t: 'warn', x: 'Slajd o hejtmanovi uvádí, že úkony vyžadující schválení zastupitelstvem či radou „může <b>starosta</b> provést jen po předchozím schválení“ – jde o přepis z úpravy obce; u kraje platí totéž pro <b>hejtmana</b>. Bez schválení jsou takové úkony od počátku neplatné.' }
     ] },
-    { title: 'Správní trestání a vztah k jiným řízením', blocks: [
-      { t: 'table', head: ['', 'Přestupek', 'Jiný správní delikt', 'Trestný čin'], rows: [
-        ['Předpis', 'zák. 250/2016 Sb. + zvláštní zákony', 'zvláštní zákony (např. o ŽP, stavební)', 'trestní zákoník 40/2009 Sb.'],
-        ['Subjekt', 'FO od 15 let, PO, podnikající FO', 'PO a podnikající FO (FO jen výjimečně)', 'FO od 15 let; PO (418/2011 Sb.)'],
-        ['Orgán', 'správní orgán (obec, úřad), policie blokově', 'správní orgán', 'soud'],
-        ['Sankce', 'napomenutí, pokuta, zákaz činnosti, propadnutí věci, zveřejnění', 'pokuta (někdy vysoká), zákaz činnosti', 'trest odnětí svobody, peněžitý trest atd.'],
-        ['Zavinění', 'u FO ano; u PO <b>objektivní</b> (zprostí se, pokud vynaložila veškeré úsilí)', 'objektivní (obvykle)', 'ano (subjektivní)'],
-        ['Promlčení', 'zpravidla 1 rok (u sazby nad 100 000 Kč 3 roky), běží od spáchání', 'dle zvláštního zákona', 'dle závažnosti']
+    { title: 'Prameny a normy správního práva', blocks: [
+      { t: 'p', x: 'Správní právo <b>nelze kodifikovat</b> (je příliš rozsáhlé a rozmanité). Prameny jsou obecně závazné normativní akty včetně aktů nižší právní síly – <b>nařízení vlády</b>, vyhlášky správních orgánů, obcí a krajů. Předpisy se vyhlašují ve <b>Sbírce zákonů</b>, kromě vyhlášek a nařízení obcí a krajů.' },
+      { t: 'nums', title: 'Vyhlášky a nařízení obce', items: [
+        { n: '15', u: 'dnů', x: 'vyvěšení na úřední desce' },
+        { n: 'vyvěšení', u: '', x: '= platnost' },
+        { n: '15.', u: 'den', x: 'po vyhlášení zpravidla nastává účinnost' }
       ] },
-      { t: 'p', x: '<b>Zásady správního trestání</b>: zákonnost (bez zákona není přestupku), <b>zákaz dvojího postihu</b> (ne bis in idem), presumpce neviny, <b>subsidiarita trestní represe</b> (trestným činem je čin, kde nestačí správní sankce), hrozí-li souběh přestupku a trestného činu, uplatní se trestní právo. <b>Příkaz na místě</b> (pokuta do 10 000 Kč na místě), <b>příkazní řízení</b> (příkaz s pokutou bez nařízení jednání), <b>obecné řízení</b> (ústní jednání).' },
-      { t: 'table', head: ['Řízení', 'Charakter', 'Rozdíl oproti správnímu'], rows: [
-        ['<b>Občanskoprávní (civilní)</b>', 'spor rovných stran; rozhoduje soud', 'správní: orgán stojí nad stranou, působí z úřední moci'],
-        ['<b>Trestní</b>', 'trestní postih; státní zástupce / policie / soud', 'správní trestání má menší závažnost a méně přísné sankce'],
-        ['<b>Daňové</b> (zák. 280/2009 Sb.)', 'speciální řízení vedené finančními úřady', 'správní řád se použije jen subsidiárně'],
-        ['<b>Ústavní soudnictví</b>', 'ústavní stížnost proti pravomocnému rozhodnutí', 'po vyčerpání všech opravných prostředků']
+      { t: 'ul', items: [
+        'Normy SP podle povahy: <b>zavazující</b> (přikazující a zakazující) a <b>zmocňující</b>; podle obsahu: kompetenční, organizačněprávní, hmotněprávní, procesněprávní.',
+        '<b>Působnost norem</b>: <b>místní</b> (celý stát, okres, obec), <b>časová</b> (od účinnosti do zrušení), <b>osobní</b> (všichni občané, jen někteří – např. služba v ozbrojených silách, všechny osoby na území – přestupky), <b>věcná</b> (školství, zemědělství, vnitro…).'
+      ] }
+    ] },
+    { title: 'Formy veřejné správy a záruky zákonnosti', blocks: [
+      { t: 'versus', title: 'Vnější × vnitřní formy realizace VS', x: 'Formy realizace jsou konečným výrazem činnosti správních orgánů. Vnější formy směřují ven ze systému veřejné správy, k občanům a firmám, a zakládají jim práva a povinnosti. Vnitřní formy míří dovnitř systému – adresátem je jiný orgán nebo úředník – a vnější formy jen podporují a doplňují. Povolávací rozkaz doručený občanovi je vnější forma; pokyn vedoucího úřadu, aby referát přijal nového zaměstnance, je vnitřní.', cols: [
+        { h: 'Vnější', items: ['směřují navenek VS', 'např. povolávací rozkaz'] },
+        { h: 'Vnitřní', items: ['adresát uvnitř systému VS', 'podpůrné a doplňující k vnějším', 'např. pokyn přednosty vedoucímu referátu'] }
       ] },
-      { t: 'warn', x: 'Správní řád se použije <b>subsidiárně</b> tam, kde zvláštní zákon (daňový řád, stavební zákon, přestupkový zákon) stanoví vlastní procesní pravidla. Správní řízení × <b>přestupkové řízení</b> – ke správnímu trestání se použije <b>přestupkový zákon</b> a správní řád subsidiárně.' }
+      { t: 'ul', items: [
+        'Podle právní formy: <b>normativní správní akty</b>, <b>individuální správní akty</b>, <b>interní normativní akty</b>, <b>individuální služební akty</b>, <b>veřejnoprávní dohody</b>. Těžiště je ve <b>správních aktech</b>.',
+        '<b>Zákonnost ve VS</b> = dodržování právních norem subjekty SP, výkon funkcí VS zákonnými metodami a formami a právní ochrana subjektů SP.'
+      ] },
+      { t: 'icons', title: 'Záruky zákonnosti ve veřejné správě', items: [
+        { i: '🔎', h: 'Kontrola VS', x: 'soudy, NKÚ, správní orgány, podněty, stížnosti a petice občanů' },
+        { i: '✂️', h: 'Náprava aktů', x: 'zrušení, změna a sistace (pozastavení) správních aktů' },
+        { i: '⚖️', h: 'Odpovědnost', x: 'za porušení povinností; za škodu z nezákonného rozhodnutí' },
+        { i: '🚓', h: 'Přímé donucení', x: 'bezprostřední zákrok a výkon správního rozhodnutí' }
+      ] }
+    ] },
+    { title: 'Správní řízení: pojem, zásady, účastníci', blocks: [
+      { t: 'def', term: 'Správní řízení', x: 'Postup, při němž vykonavatelé veřejné správy rozhodují o <b>právech a povinnostech</b> adresátů veřejné správy (FO a PO).', items: [
+        'týká se <b>konkrétní věci</b> (stavba, přestupek) a <b>individuálně určených osob</b> (vlastník lesa J. P., podnikatel K. K.)',
+        'je upraveno <b>správním řádem</b> a zvláštními zákony (právo nahlížet do spisu, povinnost postupovat hospodárně)',
+        'výsledkem je <b>správní rozhodnutí</b> – individuální správní akt (pokuta, stavební povolení)',
+        'vedou ho různé úřady: obecní, krajské, stavební, živnostenské, vodoprávní, katastrální, celní, policejní, finanční, i vysoké školy'
+      ] },
+      { t: 'versus', title: 'Obecné × zvláštní správní řízení', x: 'Obecnou úpravu obsahuje správní řád (zákon č. 500/2004 Sb.), který je předpisem subsidiárním. Vedle něj existuje velké množství zvláštních zákonů, které často spolu s hmotnými pravidly upravují i vlastní postup – například zákony vodohospodářské nebo celní. Správní řád se pak použije na všechny otázky, které zvláštní předpis neupravuje. Působnost správního řádu je v něm vymezena pozitivně (co je správní řízení) i negativně – výčtem případů, na které se nevztahuje, například vyřizování stížností.', cols: [
+        { h: 'Obecné', items: ['správní řád – zákon č. <b>500/2004 Sb.</b>', 'subsidiární – na vše, co zvláštní předpis neupravuje'] },
+        { h: 'Zvláštní', items: ['velký počet zvláštních předpisů', 'zpravidla upravují i hmotné vztahy (vodohospodářské, celní zákony)'] }
+      ] },
+      { t: 'p', x: '<b>Základní zásady správního řízení</b> (podle slajdu): zákonnost; součinnost správního orgánu s dalšími subjekty; <b>materiální (objektivní) pravda</b>; aktivní účast účastníků; rovnost účastníků; rychlost a hospodárnost; volné hodnocení důkazů; <b>dvojinstančnost</b>; jednotnost řízení; <b>oficialita</b> modifikovaná zásadou dispoziční; <b>písemnost</b> modifikovaná ústností; <b>neveřejnost</b> modifikovaná veřejností.' },
+      { t: 'tip', x: 'Porovnej se soudním řízením: ve sporném civilním řízení platí <b>formální</b> pravda a <b>veřejnost</b>, ve správním řízení <b>materiální</b> pravda a zásadně <b>neveřejnost</b> a <b>písemnost</b>.' },
+      { t: 'def', term: 'Účastníci správního řízení', x: 'Osoby, které mají v řízení postavení účastníka:', items: [
+        'o jejichž právech, právem chráněných zájmech nebo povinnostech má být jednáno',
+        'jejichž práva, chráněné zájmy nebo povinnosti mohou být rozhodnutím dotčeny',
+        'které tvrdí, že se jich rozhodnutí může dotknout (dokud se neprokáže opak)',
+        'kterým postavení účastníka přiznává zvláštní předpis (např. stavební zákon)',
+        'účastníkem může být FO, PO i subjekt veřejné správy (obec v řízení o umístění stavby)'
+      ] }
+    ] },
+    { title: 'Stádia správního řízení', blocks: [
+      { t: 'svg', title: 'Pět stádií správního řízení', x: ZPN.spravniStadia(), cap: 'Řízení postupuje zleva doprava: zahájení, zjišťování podkladů, vydání rozhodnutí (modře), přezkoumání opravnými či dozorčími prostředky (oranžově) a výkon rozhodnutí (červeně). Popisky pod boxy upozorňují na pravidla k jednotlivým stádiím; poslední dvě stádia nastat nemusí.' },
+      { t: 'table', head: ['Způsob zahájení', 'Zásada', 'Příklad'], rows: [
+        ['<b>Na návrh účastníka</b>', 'dispoziční', 'žádost o přijetí na školu'],
+        ['<b>Z podnětu správního orgánu</b>', 'oficiality', 'zastavení provozu restaurace, nařízení nezbytných úprav'],
+        ['<b>Oběma způsoby</b>', '—', 'pozemkové úpravy']
+      ] },
+      { t: 'ul', items: [
+        'Návrh musí obsahovat náležitosti dle správního řádu (údaje o osobě, věci a co účastník požaduje). Pro posouzení podání <b>není rozhodující forma, ale obsah</b> (kdo je činí, čeho se týká, co navrhuje).',
+        'Nemá-li podání náležitosti, řízení se <b>přeruší</b> a účastník se vyzve k odstranění nedostatků; orgán je povinen mu pomoci.'
+      ] },
+      { t: 'table', head: ['Zajištění průběhu a účelu řízení', 'Obsah'], rows: [
+        ['<b>Ústní jednání</b>', 'není pravidlem; orgán pozve všechny účastníky a sepíše protokol; někdy spojeno s místním šetřením'],
+        ['<b>Nahlížení do spisu</b>', 'právo účastníků'],
+        ['<b>Lhůty</b>', 'počítání lhůt a prominutí jejich zmeškání'],
+        ['<b>Doručování</b>', 'do vlastních rukou poštou, veřejnou vyhláškou, náhradní doručení'],
+        ['<b>Podklady rozhodnutí</b>', 'podání, návrhy a vyjádření účastníků; důkazy a čestná prohlášení; skutečnosti všeobecně známé nebo známé z úřední činnosti'],
+        ['<b>Procesní prostředky</b>', 'předvolání, předvedení, předběžná opatření, dožádání, pořádková opatření']
+      ] },
+      { t: 'def', term: 'Správní rozhodnutí', x: 'Individuální správní akt, který je <b>závazný</b> a <b>vynutitelný</b>.', items: [
+        '<b>formální náležitosti</b>: označení orgánu, datum, příslušnost aj.',
+        '<b>výrok</b>',
+        '<b>odůvodnění</b> – nemusí být, vyhovuje-li se plně všem účastníkům',
+        '<b>poučení o opravném prostředku</b> – <b>odvolací lhůta 15 dnů</b>'
+      ] }
+    ] },
+    { title: 'Přezkoumání: opravné a dozorčí prostředky', blocks: [
+      { t: 'svg', title: 'Opravné × dozorčí prostředky', x: ZPN.prezkumSpravni(), cap: 'Přezkoumání správního aktu vykonávají instančně vyšší orgány vůči nižším (víceinstanční princip). Vlevo opravné prostředky, které podává účastník, rozdělené na řádné a mimořádné; vpravo dozorčí prostředky, které orgán uplatňuje z moci úřední. Dole vpravo autoremedura.' },
+      { t: 'versus', title: 'Opravné × dozorčí prostředky', x: 'Rozdíl je v tom, kdo přezkum spustí. Opravný prostředek je dispoziční úkon účastníka – je na něm, zda ho podá, a směřuje ke zrušení nebo změně rozhodnutí. Dozorčí prostředek uplatňuje správní orgán z moci úřední; účastník může dát jen podnět, ale nárok na zahájení nemá. Když Pepa nesouhlasí s pokutou, podá odvolání (opravný prostředek); když nadřízený úřad sám zjistí, že pravomocné rozhodnutí je nezákonné, zahájí přezkumné řízení (dozorčí prostředek).', cols: [
+        { h: 'Opravné prostředky', items: ['podání <b>účastníka</b> (dispoziční úkon)', '<b>řádné</b> – proti nepravomocnému: odvolání, rozklad, odpor', '<b>mimořádné</b> – proti pravomocnému: obnova řízení na návrh účastníka'] },
+        { h: 'Dozorčí prostředky', items: ['úkon orgánu <b>ex offo</b>', 'účastník může podat jen <b>podnět</b>', 'přezkumné řízení, obnova řízení zahájená orgánem'] }
+      ] },
+      { t: 'table', head: ['Řádný prostředek', 'Proti čemu'], rows: [
+        ['<b>Odvolání</b>', 'proti správnímu rozhodnutí (15 dnů)'],
+        ['<b>Odpor</b>', 'proti platebnímu příkazu'],
+        ['<b>Rozklad</b>', 'rozhodoval-li v 1. stupni <b>ústřední orgán</b> (např. územní odbor ministerstva zemědělství → o rozkladu rozhoduje ministr)'],
+        ['<b>Námitky</b>', 'proti exekuci (jednotlivým exekučním úkonům)']
+      ] },
+      { t: 'p', x: '<b>Mimořádné prostředky</b> podle slajdu: <b>obnova řízení</b>, <b>přezkoumání rozhodnutí mimo odvolací řízení</b> a <b>přezkoumání rozhodnutí soudem</b>.' },
+      { t: 'def', term: 'Autoremedura (§ 87 správního řádu)', x: 'Orgán, který rozhodnutí vydal, ho může sám změnit nebo zrušit, jestliže:', items: [
+        'tím <b>plně vyhoví odvolání</b>',
+        'a nikomu z účastníků tím nevznikne újma (ledaže všichni vysloví souhlas)',
+        'proti novému rozhodnutí lze podat odvolání – autoremedura <b>není odvolací řízení</b>'
+      ] }
+    ] },
+    { title: 'Správní exekuce', blocks: [
+      { t: 'p', x: 'Uložené povinnosti je třeba plnit řádně a včas; nejsou-li plněny dobrovolně, nastupuje <b>exekuce</b> – další stádium řízení, k němuž nemusí dojít. Exekuční řízení je <b>samostatné nové řízení</b> směřující k faktickým donucovacím úkonům, ne k vydání rozhodnutí.' },
+      { t: 'warn', x: 'K exekuci <b>nemůže dojít</b>, obsahuje-li rozhodnutí <b>jen práva</b> (stavební povolení, přijetí na školu), nebo byla-li povinnost <b>dobrovolně splněna</b>.' },
+      { t: 'table', head: ['Způsob vymožení', 'Předpis', 'Kdo'], rows: [
+        ['<b>Soudní výkon rozhodnutí</b>', 'občanský soudní řád', 'soud'],
+        ['<b>Exekuce soudním exekutorem</b>', 'exekuční řád', 'exekutor pověřený usnesením soudu'],
+        ['<b>Správní exekuce</b>', 'správní řád, daňový řád', 'exekuční správní orgán']
+      ] },
+      { t: 'def', term: 'Exekuční titul', x: 'Pravomocné a <b>vykonatelné</b> rozhodnutí nebo jiná listina vydaná oprávněným orgánem, která je podkladem pro exekuci.', items: [
+        'vykonatelné rozhodnutí, příkaz nebo schválený smír (pravomocné + marně uplynula lhůta k plnění)',
+        'oprávněný ho musí uplatnit u <b>exekučního správního orgánu</b>',
+        'podnět k exekuci dává orgán, který rozhodl v 1. stupni (nebo schválil smír), nebo osoba oprávněná z titulu'
+      ] },
+      { t: 'versus', title: 'Peněžité × nepeněžité plnění', x: 'Správní řád rozlišuje, zda se vymáhají peníze, nebo jiné plnění. Peníze se vymáhají z majetku a příjmů povinného – ze mzdy, z účtu nebo prodejem věcí v dražbě. U nepeněžitého plnění musí orgán dosáhnout určitého jednání: buď nechá práci udělat někoho jiného na náklady povinného, nebo věc přímo vynutí, anebo ukládá donucovací pokuty, dokud povinný nesplní. Nezaplacenou pokutu tak úřad strhne z účtu; nezbouranou černou stavbu nechá odstranit firmou na náklad stavebníka.', cols: [
+        { h: 'Peněžité', items: ['srážky ze mzdy a jiných příjmů', 'přikázání pohledávky z účtu', 'prodej movitých a nemovitých věcí v dražbě'] },
+        { h: 'Nepeněžité', items: ['<b>náhradní výkon</b> (zastupitelné plnění) – jiná osoba na náklad a nebezpečí povinného', '<b>přímé vynucení</b> – vyklizení, odejmutí věci, předvedení; oznámit 5 dnů předem, za přítomnosti nestranné osoby', '<b>donucovací pokuty</b> – do výše nákladů náhradního výkonu, jinak až 100 000 Kč'] }
+      ] },
+      { t: 'flow', title: 'Exekuce na nepeněžité plnění', steps: [
+        { h: 'Exekuční titul', x: 'vykonatelné rozhodnutí nebo vykonatelný smír' },
+        { h: 'Exekuční výzva', x: 'výzva k plnění s náhradní lhůtou; forma usnesení – nelze se odvolat; jen nehrozí-li zmaření účelu exekuce' },
+        { h: 'Exekuční příkaz', x: 'nařizuje exekuci; označení povinného, titulu a způsobu exekuce; usnesení – nelze se odvolat' },
+        { h: 'Provedení', x: 'náhradní výkon, přímé vynucení nebo donucovací pokuty; proti úkonům lze podat námitky' }
+      ] },
+      { t: 'nums', title: 'Lhůty a částky správní exekuce', items: [
+        { n: '5', u: 'let', x: 'nařídit exekuci na nepeněžité plnění lze nejpozději do 5 let od uplynutí lhůty k plnění' },
+        { n: '10', u: 'let', x: 'provést (ukončit) ji lze nejpozději do 10 let' },
+        { n: '5', u: 'dnů', x: 'předem se oznamuje přímé vynucení' },
+        { n: '100 000', u: 'Kč', x: 'horní hranice donucovací pokuty (není-li vázána na náklady náhradního výkonu)' }
+      ] },
+      { t: 'p', x: '<b>Exekuční správní orgán</b> pro nepeněžité plnění je orgán, který vydal rozhodnutí v 1. stupni (popř. schválil smír) a je orgánem moci výkonné; jinak obecní úřad (rozhodl-li orgán obce), krajský úřad (rozhodl-li orgán kraje) nebo obecní úřad obce s rozšířenou působností.' }
+    ] },
+    { title: 'Lhůty a soudní přezkum (doplněno)', blocks: [
+      { t: 'ul', items: [
+        'Správní orgán vydá rozhodnutí <b>bez zbytečného odkladu</b>, nejpozději do <b>30 dnů</b> od zahájení řízení, ve zvlášť složitých případech do <b>60 dnů</b> (§ 71 správního řádu).',
+        'Proti nečinnosti orgánu se lze bránit žádostí o <b>opatření proti nečinnosti</b> u nadřízeného orgánu (§ 80).',
+        'Po vyčerpání řádných opravných prostředků lze rozhodnutí napadnout <b>žalobou ve správním soudnictví</b> (soudní řád správní, zákon č. 150/2002 Sb.) u krajského soudu do <b>2 měsíců</b> od doručení; proti rozhodnutí krajského soudu <b>kasační stížnost</b> k Nejvyššímu správnímu soudu.'
+      ] },
+      { t: 'warn', x: 'Tato sekce není ze slajdů přednášky; čísla ověř v zákoně nebo u vyučujícího.' }
     ] }
   ],
   mistakes: [
-    'Zaměnit <b>právní moc</b> (nelze řádně napadnout) a <b>vykonatelnost</b> (lze vynutit).',
-    'Lhůty: <b>30 / 60 dnů</b> na rozhodnutí, <b>15 dnů</b> odvolání, <b>2 měsíce</b> správní žaloba, <b>2 týdny</b> kasační stížnost.',
-    'Zaměnění <b>státní správy</b> a <b>samosprávy</b>: ve státní správě řídí nadřízený, v samostatné působnosti jen dozor nad zákonností. Přenesená působnost je státní správa vykonávaná obcí / krajem.',
-    'Správní soud přezkoumává pouze <b>zákonnost</b> (rozhodnutí zruší, nenahradí), ne věcnou správnost; správní žalobu lze podat až po vyčerpání odvolání.',
-    'Odvolání se podává u orgánu, který rozhodnutí vydal (ne přímo u odvolacího orgánu).',
-    'Zaměňování přestupku a trestného činu; PO může spáchat přestupek i trestný čin; věková hranice odpovědnosti je u obou 15 let.',
-    'Správní řád × zvláštní řízení (daňové, stavební): správní řád se použije jen subsidiárně.',
-    'Nepleť <b>opatření obecné povahy</b> (územní plán) s rozhodnutím (individuální) a obecně závaznou vyhláškou (normativní).'
+    'Zaměnit <b>státní správu</b> a <b>samosprávu</b>: přenesená působnost obce je výkon <b>státní správy</b>, ne samosprávy.',
+    'Myslet si, že ve veřejné správě platí „co není zakázáno, je dovoleno“ – to je soukromá správa; veřejná je <b>podzákonná</b>.',
+    'Zaměnit <b>opravné</b> prostředky (podává účastník) a <b>dozorčí</b> (orgán ex offo, účastník jen podnět).',
+    '<b>Rozklad</b> je obdoba odvolání proti rozhodnutí <b>ústředního orgánu</b> v 1. stupni; rozhoduje o něm ministr (vedoucí úřadu).',
+    'Autoremedura není odvolací řízení – orgán jen <b>plně vyhoví</b> odvolání a proti novému rozhodnutí se lze znovu odvolat.',
+    'Exekuci nelze vést, když rozhodnutí obsahuje <b>jen práva</b> (stavební povolení) nebo byla povinnost splněna.',
+    'Rada obce se nevolí v obcích se zastupitelstvem do 15 členů; rada kraje má 9 nebo 11 členů podle počtu obyvatel (600 tis.).',
+    'Výbor pro národnostní menšiny: obec od <b>10 %</b>, kraj od <b>5 %</b> obyvatel jiné národnosti.',
+    'Vyhláška obce je <b>platná vyvěšením</b>, účinná zpravidla <b>15. dnem</b> po vyhlášení – ne ve Sbírce zákonů.'
   ],
   qa: [
-    { q: 'Co je správní právo a jak se člení?', a: 'Odvětví veřejného práva upravující organizaci a činnost veřejné správy a její vztah k adresátům. Člení se na <b>obecnou část</b> (správní řád, přestupkové právo, soudní řád správní, organizace) a <b>zvláštní část</b> (stavební, dopravní, živnostenské, školské…).' },
-    { q: 'Rozdíl mezi státní správou a samosprávou.', a: 'Státní správu vykonávají orgány státu (ministerstva, úřady) nebo pověřené orgány v přenesené působnosti; hierarchicky řízeny. Samospráva: územní (obce, kraje) a zájmová (komory, VŠ) spravují vlastní záležitosti pod dozorem státu nad zákonností.' },
-    { q: 'Co je samostatná a přenesená působnost?', a: 'Samostatná: obec / kraj spravuje vlastní záležitosti (rozpočet, místní komunikace), dozor jen nad zákonností. Přenesená: obec / kraj vykonává státní správu (matriky, stavební úřad) a stát ji řídí i kontroluje věcně.' },
-    { q: 'Vyjmenuj základní zásady správního řízení.', a: 'Zákonnost, rovnost, nestrannost, přiměřenost, ochrana legitimního očekávání a dobré víry, materiální pravda, součinnost, rychlost a hospodárnost, oficialita, volné hodnocení důkazů, dvojinstančnost.' },
-    { q: 'Jak se zahajuje správní řízení?', a: '<b>Na žádost</b> – okamžikem doručení žádosti správnímu orgánu. <b>Z moci úřední</b> – dnem, kdy orgán oznámí zahájení prvnímu známému účastníkovi (§ 44).' },
-    { q: 'Jaké jsou lhůty pro vydání rozhodnutí a pro odvolání?', a: 'Rozhodnutí do 30 dnů od zahájení řízení, do 60 dnů ve zvlášť složitých případech. Odvolání do 15 dnů od oznámení rozhodnutí; podává se u orgánu, který rozhodnutí vydal.' },
-    { q: 'Co je právní moc a vykonatelnost rozhodnutí?', a: 'Právní moc: rozhodnutí nelze napadnout řádným opravným prostředkem (odvoláním). Vykonatelnost: rozhodnutí lze vynutit (exekuce); obvykle nastává s právní mocí, ale může se oddálit (odkladný účinek) nebo předběžně nastat dříve.' },
-    { q: 'Jaké jsou mimořádné opravné prostředky?', a: 'Přezkumné řízení (z moci úřední, do 1 roku od právní moci), obnova řízení (na žádost, nové důkazy, do 3 měsíců od zjištění), nové rozhodnutí (po zrušení závislého rozhodnutí soudem).' },
-    { q: 'Rozlišuj rozhodnutí, opatření obecné povahy a vyhlášku obce.', a: 'Rozhodnutí: individuální, konkrétní adresát (stavební povolení). Opatření obecné povahy: konkrétní předmět, obecně vymezený okruh adresátů (územní plán). Vyhláška: obecně závazný předpis (normativní akt).' },
-    { q: 'Jak lze napadnout pravomocné rozhodnutí správního orgánu u soudu?', a: 'Správní žalobou k příslušnému krajskému soudu do 2 měsíců od doručení rozhodnutí; až po vyčerpání řádných opravných prostředků. Proti rozsudku kasační stížnost k NSS do 2 týdnů.' },
-    { q: 'Rozdíl mezi přestupkem, správním deliktem a trestným činem.', a: 'Přestupek: lehčí protiprávní čin FO, PO, podnikající FO, řeší správní orgán (zák. 250/2016 Sb.). Jiný správní delikt: delikt PO a podnikajících FO podle zvláštních zákonů. Trestný čin: nejzávažnější, řeší soud (trestní zákoník).' },
-    { q: 'Pepovi doručili rozhodnutí o pokutě 2. 3., odvolat se chce 20. 3. Stihne to? Komu odvolání podá?', a: 'Lhůta 15 dnů od oznámení (doručení) končí 17. 3.; odvolání 20. 3. je opožděné (zmeškání by šlo prominout jen ze závažných důvodů). Odvolání se podává u orgánu, který rozhodnutí vydal, ne u odvolacího.' },
-    { q: 'Obec nevydává povolení již 5 měsíců od žádosti. Co může žadatel dělat?', a: 'Správní orgán musí rozhodnout v 30/60 dnech. Žadatel může podat <b>žádost o opatření proti nečinnosti</b> u nadřízeného orgánu, případně žalobu na ochranu proti nečinnosti u správního soudu; popř. požadovat náhradu škody dle zák. 82/1998 Sb. (nesprávný úřední postup).' },
-    { q: 'V jakém poměru je správní řád ke zvláštním procesním předpisům?', a: 'Správní řád je <b>obecným procesním předpisem</b> a použije se subsidiárně tam, kde zvláštní zákon (daňový řád, stavební zákon, přestupkový zákon) nestanoví jinak; podstatné odchylky musí vyplývat z povahy věci.' }
+    { q: 'Co je veřejná správa a z čeho se skládá?', a: 'Správa veřejných záležitostí ve veřejném zájmu jako součást výkonné moci; vykonává ji stát a subjekty zmocněné zákonem. Tvoří ji státní správa a samospráva (územní, zájmová, profesní).' },
+    { q: 'Jaký je rozdíl mezi veřejnou a soukromou správou?', a: 'Veřejná: ve veřejném zájmu, moc jen v mezích a způsobem dle zákona (podzákonnost). Soukromá: v soukromém zájmu, spojená s hospodářskou činností FO a PO, méně svázaná předpisy – co není zakázáno, je dovoleno.' },
+    { q: 'Co je správní právo a jaké má znaky?', a: 'Odvětví veřejného práva upravující vztahy vznikající v oblasti veřejné správy (právní řád veřejné správy). Znaky: ochrana veřejného zájmu, nerovné postavení subjektů, možnost správního donucení, obsah vztahu určený úřední mocí.' },
+    { q: 'Co je administrativněprávní metoda regulace?', a: 'Obsah správněprávních vztahů určuje převážně jednostranně orgán veřejné správy jako nositel veřejné moci – např. stavební úřad vůči stavebníkovi, obec vůči podnikateli při ukládání pokuty.' },
+    { q: 'Jak se člení systém správního práva?', a: 'Organizační (organizace VS – zákony o obcích a krajích), hmotné (práva a povinnosti adresátů – těžiště), procesní (správní řád) a trestní (správní delikty – zákon o přestupcích).' },
+    { q: 'Jaký je rozdíl mezi samostatnou a přenesenou působností obce?', a: 'Samostatná: vlastní záležitosti obce (hospodaření, rozpočet, vyhlášky, školy, požární ochrana, místní poplatky). Přenesená: výkon státní správy (živnostenská správa, matriky, evidence obyvatel, stavební řízení), v němž je obec podřízena a kontrolována státem.' },
+    { q: 'Jaké orgány má obec?', a: 'Zastupitelstvo (volené; rozpočet, územní plán, vyhlášky, volí starostu a radu), radu obce (lichý počet 5–11, nevolí se při zastupitelstvu pod 15 členů), starostu (zastupuje navenek) a výbory – finanční a kontrolní vždy, pro národnostní menšiny při ≥ 10 %.' },
+    { q: 'Jaké orgány má kraj?', a: 'Zastupitelstvo (max. 65 členů, 4 roky, vyhlášky), radu kraje (9 nebo 11 členů podle 600 tis. obyvatel; nařízení), hejtmana (zastupuje navenek), krajský úřad s ředitelem (jmenuje hejtman se souhlasem MV) a výbory (finanční, kontrolní, pro výchovu, vzdělávání a zaměstnanost).' },
+    { q: 'Kdy je vyhláška obce platná a účinná?', a: 'Obec ji vyvěšuje na úřední desce po dobu 15 dnů; platnosti nabývá vyvěšením, účinnosti zpravidla 15. dnem po vyhlášení. Ve Sbírce zákonů se nevyhlašuje.' },
+    { q: 'Co jsou záruky zákonnosti ve veřejné správě?', a: 'Právní prostředky k zajištění dodržování práva: kontrola VS (soudy, NKÚ, správní orgány, podněty, stížnosti a petice občanů), zrušení, změna a sistace aktů, odpovědnost za porušení povinností a za škodu z nezákonného rozhodnutí, přímé donucení.' },
+    { q: 'Jaké jsou znaky správního řízení?', a: 'Týká se konkrétní věci a individuálně určených osob, je upraveno správním řádem a zvláštními zákony a jeho výsledkem je správní rozhodnutí – individuální správní akt.' },
+    { q: 'Jaký je vztah správního řádu ke zvláštním předpisům?', a: 'Správní řád (500/2004 Sb.) je obecný a subsidiární: použije se na všechny otázky, které zvláštní předpisy (např. vodohospodářské, celní zákony) neupravují.' },
+    { q: 'Kdo je účastníkem správního řízení?', a: 'Osoby, o jejichž právech či povinnostech se jedná; osoby, jejichž práva mohou být rozhodnutím dotčena; osoby, které to tvrdí (do prokázání opaku); a osoby, kterým postavení přiznává zvláštní předpis. Může jím být FO, PO i subjekt VS (obec).' },
+    { q: 'Jaká jsou stádia správního řízení?', a: '1. zahájení (na návrh / z moci úřední / oběma způsoby), 2. zjišťování podkladů a zajištění průběhu, 3. vydání rozhodnutí, 4. přezkoumání (opravné a dozorčí prostředky), 5. výkon rozhodnutí.' },
+    { q: 'Co obsahuje správní rozhodnutí?', a: 'Formální náležitosti (orgán, datum, příslušnost), výrok, odůvodnění (lze vynechat, vyhovuje-li se plně všem účastníkům) a poučení o opravném prostředku – odvolání do 15 dnů.' },
+    { q: 'Jaký je rozdíl mezi opravnými a dozorčími prostředky?', a: 'Opravné podává účastník (řádné proti nepravomocnému: odvolání, rozklad, odpor; mimořádné proti pravomocnému: obnova na návrh). Dozorčí uplatňuje orgán z moci úřední (přezkumné řízení, obnova z moci úřední); účastník dává jen podnět.' },
+    { q: 'Co je autoremedura?', a: 'Podle § 87 správního řádu může orgán, který rozhodnutí vydal, sám rozhodnutí změnit nebo zrušit, jestliže tím plně vyhoví odvolání a nikomu nevznikne újma (ledaže všichni souhlasí). Proti novému rozhodnutí lze podat odvolání.' },
+    { q: 'Jak probíhá exekuce na nepeněžité plnění?', a: 'Exekuční titul → exekuční výzva (usnesení s náhradní lhůtou, bez odvolání) → exekuční příkaz (usnesení, nařizuje exekuci a její způsob) → provedení náhradním výkonem, přímým vynucením nebo donucovacími pokutami (až 100 000 Kč). Nařídit do 5 let, provést do 10 let od uplynutí lhůty k plnění.' },
+    { q: 'Kazuistika: Stavební úřad Pepovi nařídil odstranit plot, Pepa ve lhůtě nic neudělal. Co může úřad dělat?', a: 'Rozhodnutí je exekučním titulem (pravomocné, marně uplynula lhůta). Úřad vydá exekuční výzvu s náhradní lhůtou, pak exekuční příkaz. Odstranění plotu je zastupitelné plnění → náhradní výkon jinou osobou na Pepův náklad; případně donucovací pokuty. Exekuci musí nařídit do 5 let.' }
   ]
 });

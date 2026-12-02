@@ -1,5 +1,5 @@
 registerTopic({
-  id: 'zivnostenske-podnikani', order: 17, sem: [4], icon: '🏪', title: 'Podnikání a živnostenské právo', src: 'podklady', where: 'IV. seminář – veřejnoprávní úprava podnikání (JUDr. Cvik) + 4. seminární cvičení (Dodamgoda) + seznam oborů volné živnosti + domácí úloha k IV. semináři',
+  id: 'zivnostenske-podnikani', order: 17, sem: [4], icon: '🏪', title: 'Podnikání a živnostenské právo', src: 'podklady', where: 'IV. seminář – veřejnoprávní úprava podnikání (JUDr. Cvik) + 4. seminární cvičení (Dodamgoda) + seznam oborů volné živnosti + domácí úloha k IV. semináři + Cvičení č. 5 – právní úprava podnikání (Mgr. Duxová)',
   summary: 'Pojmy podnikání, podnikatel, podnik, obchodní firma, živnost; prameny; všeobecné a zvláštní podmínky a překážky provozování živnosti; ohlašovací (řemeslné, vázané, volné) a koncesované živnosti; vznik, rozsah a zánik oprávnění; živnostenská kontrola a přestupky; živnostenské úřady a rejstřík; svobodná povolání a zemědělské podnikání; podnikání × zaměstnání.',
   vocab: [
     { w: 'OZ, ŽZ, ŽÚ, ŽR', x: 'Občanský zákoník (89/2012 Sb.), živnostenský zákon (455/1991 Sb.), živnostenský úřad, živnostenský rejstřík.' },
@@ -32,8 +32,12 @@ registerTopic({
         ['<b>Spotřebitel</b>', 'každý člověk, který <b>mimo rámec své podnikatelské činnosti</b> uzavírá smlouvu s podnikatelem nebo s ním jinak jedná'],
         ['<b>Provozovna</b>', 'prostor, ve kterém se podnikatelská činnost vykonává (prodejna, kancelář, dílna, restaurace)'],
         ['<b>Obchodní rejstřík</b>', 'veřejný rejstřík vedený soudy, do kterého se zapisují zejména obchodní společnosti a některé další osoby'],
-        ['<b>IČO</b>', 'jedinečný identifikátor podnikatele nebo jiné právnické osoby']
+        ['<b>IČO</b>', 'jedinečný identifikátor podnikatele nebo jiné právnické osoby'],
+        ['<b>OSVČ</b>', 'osoba samostatně výdělečně činná – pojem daňových zákonů a předpisů o sociálním a zdravotním pojištění pro FO s příjmy z podnikání nebo jiné samostatné výdělečné činnosti (živnostník, samostatný zemědělec, umělec, soudní znalec)'],
+        ['<b>Neoprávněné podnikání</b>', 'soustavné provozování výdělečné činnosti <b>bez příslušného oprávnění</b> – přestupek proti ŽZ, popřípadě trestný čin']
       ] },
+      { t: 'law', ref: '§ 421 OZ', x: '(1) Za podnikatele se považuje osoba zapsaná v obchodním rejstříku. Za jakých podmínek se osoby zapisují do obchodního rejstříku, stanoví jiný zákon. (2) Má se za to, že podnikatelem je osoba, která má k podnikání živnostenské nebo jiné oprávnění podle jiného zákona.' },
+      { t: 'tip', x: 'Tři cesty, jak být podnikatelem podle OZ: <b>skutečně podnikat</b> (§ 420 – samostatně, soustavně, za účelem zisku), být <b>zapsán v obchodním rejstříku</b> (§ 421 odst. 1 – vždy), nebo mít <b>živnostenské či jiné oprávnění</b> (§ 421 odst. 2 – jen vyvratitelná domněnka „má se za to“). Obchodní firma nesmí být <b>zaměnitelná</b> ani <b>klamavá</b> (§ 424).' },
       { t: 'table', head: ['Právní úprava podnikání', 'Obsah'], rows: [
         ['Zákon č. 89/2012 Sb., občanský zákoník', 'podnikatel, obchodní firma, závazky'],
         ['Zákon č. 90/2012 Sb., o obchodních korporacích', 'obchodní společnosti a družstva – viz téma <a href="#/obchodni-korporace">Obchodní korporace</a>'],
@@ -62,7 +66,11 @@ registerTopic({
         ['<b>zamítnutí insolvenčního návrhu</b>, protože majetek nepostačoval k úhradě nákladů insolvenčního řízení; nebo <b>zastavení</b> insolvenčního řízení, protože majetek byl nedostačující', '<b>3 roky</b> od právní moci rozhodnutí'],
         ['<b>zrušení konkurzu</b>, protože majetek byl zcela nedostačující pro uspokojení věřitelů', '<b>3 roky</b> od právní moci rozhodnutí']
       ] },
-      { t: 'tip', x: 'Živnostenský úřad může tyto překážky <b>prominout</b>, prokáže-li dlužník, že splňuje předpoklady pro řádné plnění povinností při podnikání a finančních závazků.' }
+      { t: 'tip', x: 'Živnostenský úřad může tyto překážky <b>prominout</b>, prokáže-li dlužník, že splňuje předpoklady pro řádné plnění povinností při podnikání a finančních závazků.' },
+      { t: 'versus', title: 'Konkurz × úpadek', x: 'Úpadek je stav: dlužník je v platební neschopnosti a nemůže splácet své závazky. Konkurz je jeden ze způsobů, jak úpadek řešit – formální insolvenční řízení, v němž soud rozhoduje o prodeji majetku dlužníka a rozdělení výnosu mezi věřitele; týká se hlavně podnikatelů a společností. Úpadek je tedy širší pojem a lze ho řešit i jinak, například oddlužením fyzické osoby. Překážkou provozování živnosti je podle ŽZ právě prohlášený konkurz, ne každý úpadek.', cols: [
+        { h: 'Konkurz', items: ['formální insolvenční řízení', 'majetek dlužníka se prodá, výnos se rozdělí věřitelům', 'hlavně podnikatelé a obchodní společnosti'] },
+        { h: 'Úpadek', items: ['širší pojem – platební neschopnost', 'řešení i jinak – např. <b>oddlužení</b> FO', 'dlužník nemůže splácet své závazky'] }
+      ] }
     ] },
     { title: 'Druhy živností', blocks: [
       { t: 'svg', title: 'Rozdělení živností', x: ZPN.zivnostiStrom(), cap: 'Živnosti se dělí na ohlašovací a koncesované. Ohlašovací se dál dělí na řemeslné, vázané (obě s odbornou způsobilostí, oranžově) a volné (bez ní, modře). U každé větve je příloha ŽZ, kde jsou vyjmenované, a okamžik vzniku oprávnění.' },
