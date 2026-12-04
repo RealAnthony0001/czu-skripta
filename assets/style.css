@@ -49,9 +49,6 @@ article p{margin:8px 0}article ul,article ol{margin:8px 0;padding-left:22px}arti
 .box.tip{background:var(--tip-s);border-color:var(--tip)}.box.tip .lb{color:var(--tip)}
 .box.warn{background:var(--warn-s);border-color:var(--warn)}.box.warn .lb{color:var(--warn)}
 .box.ex{background:var(--ex-s);border-color:var(--ex)}.box.ex .lb{color:var(--ex)}
-.recall .box.def,.recall .box.law,.recall .box.ex{cursor:pointer}
-.recall .box.def:not(.shown)>:not(.lb),.recall .box.law:not(.shown)>:not(.lb),.recall .box.ex:not(.shown)>:not(.lb){filter:blur(7px);user-select:none}
-.recall .box.def:not(.shown)::after,.recall .box.law:not(.shown)::after{content:"klikni pro odhalení";position:absolute;right:10px;top:8px;font:11px var(--mono);color:var(--muted)}
 .tbl{overflow-x:auto;margin:12px 0;border:1px solid var(--line2)}table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{border:1px solid var(--line);padding:7px 11px;text-align:left;vertical-align:top}th{background:var(--panel2);color:var(--accent);font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.04em}
 tr:nth-child(even) td{background:var(--panel)}td:first-child{font-weight:600}
@@ -286,5 +283,5 @@ svg [data-act]{cursor:pointer}
 .hit a.hl{display:block;color:inherit;text-decoration:none;padding:3px 6px;margin:0 -6px}.hit a.hl:hover{background:var(--panel2)}.mu{color:var(--muted)}
 /* mobil: kompaktní horní lišta – jen ikony, bez verze, týdne a kódu */
 @media(max-width:860px){.top{gap:6px;padding:0 8px}.top .ver,.top .week,.top .code{display:none}.top button{flex:none;padding:5px 8px;white-space:nowrap;line-height:1.2}
-.top #ankibtn,.top #quizbtn,.top #recall,.top #theme{font-size:0}.top #ankibtn::first-letter,.top #quizbtn::first-letter,.top #recall::first-letter,.top #theme::first-letter{font-size:15px}
+.top #ankibtn,.top #quizbtn,.top #theme{font-size:0}.top #ankibtn::first-letter,.top #quizbtn::first-letter,.top #theme::first-letter{font-size:15px}
 .top h1{min-width:0;font-size:12px}}

@@ -25,7 +25,6 @@ const semBar = big => SEMS ? `<div class="sems${big ? ' big' : ''}">${big ? '<sp
 const gTabs = big => GROUPS ? `<div class="gtabs${big ? ' big' : ''}">${GROUPS.map(g => `<button data-grp="${g.id}" class="${g.id === curG ? 'on' : ''}">${big ? (g.icon || '') + ' ' + g.name : g.short || g.name}${big ? ` <small>${topics.filter(t => !locked(t) && t.group === g.id).length}</small>` : ''}</button>`).join('')}</div>` : '';
 
 const setTheme = t => { document.documentElement.dataset.theme = t; store.set('theme', t); $('#theme').textContent = t === 'dark' ? '☀ Světlý' : '☾ Tmavý' };
-const setRecall = on => { document.body.classList.toggle('recall', on); store.set('recall', on); $('#recall').classList.toggle('on', on); };
 
 // interaktivní bloky: { t: 'widget', name, title, x } – kód widgetu je v <předmět>/*.js a registruje se do window.WIDGETS[name] = (element, blok) => …
 // tělo rámečku: x = úvodní věta, volitelně items = odrážky (definice, příklady, upozornění)
@@ -245,7 +244,6 @@ document.addEventListener('click', e => {
   if (e.target.dataset.anki === 'dl') ankiDl();
   const z = e.target.closest('[data-qz]'); if (z) qzAct(z.dataset.qz, z.dataset.k);
   const h3 = e.target.closest('article section>h3'); if (h3) h3.parentElement.classList.toggle('fold');
-  const bx = e.target.closest('.recall .box'); if (bx) bx.classList.toggle('shown');
   if (e.target.id === 'done') { const id = topics.find(t => '#/' + t.id === location.hash).id; done.has(id) ? done.delete(id) : done.add(id); store.set(KEY + '-done', [...done]); const y = scrollY; route(); scrollTo(0, y); }
 });
 // Anki: textový import (Soubor → Importovat), 1 řádek = otázka, odpověď, balíček podle tématu, štítek; zamčená témata vynechá
@@ -258,10 +256,9 @@ const ankiTxt = () => {
 const ankiDl = () => Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([ankiTxt()], { type: 'text/plain' })), download: `anki-${SUBJECT.id}.txt` }).click();
 addEventListener('DOMContentLoaded', () => {
   topics = T.sort((a, b) => a.order - b.order);
-  { const b = Object.assign(document.createElement('button'), { id: 'ankibtn', title: 'Kartičky otázka → odpověď (zkoušení i stažení do Anki)', onclick: () => location.hash = location.hash.startsWith('#/anki') ? '#/' : '#/anki' }); $('#recall').before(b); }
+  { const b = Object.assign(document.createElement('button'), { id: 'ankibtn', title: 'Kartičky otázka → odpověď (zkoušení i stažení do Anki)', onclick: () => location.hash = location.hash.startsWith('#/anki') ? '#/' : '#/anki' }); $('#theme').before(b); }
   $('#theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
-  $('#recall').onclick = () => setRecall(!document.body.classList.contains('recall'));
-  if (window.QUIZZES) { const b = document.createElement('button'); b.id = 'quizbtn'; b.onclick = () => location.hash = location.hash.startsWith('#/kviz') ? '#/' : '#/kviz'; $('#recall').before(b); }
+  if (window.QUIZZES) { const b = document.createElement('button'); b.id = 'quizbtn'; b.onclick = () => location.hash = location.hash.startsWith('#/kviz') ? '#/' : '#/kviz'; $('#theme').before(b); }
   // hledání v liště (jedno pole, nepřekresluje se při psaní); na mobilu se otevírá tlačítkem 🔍
   { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: 'Hledat v celém skriptu…', oninput: e => { window._q = e.target.value.trim(); location.hash = window._q.length > 1 ? '#/?q=' + encodeURIComponent(window._q) : '#/'; } });
     const b = Object.assign(document.createElement('button'), { id: 'sbtn', textContent: '🔍', title: 'Hledat', onclick: () => { document.body.classList.toggle('srch'); i.focus(); } });
@@ -270,6 +267,6 @@ addEventListener('DOMContentLoaded', () => {
     if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey) { e.preventDefault(); document.body.classList.add('srch'); i.focus(); }
     else if (e.key === 'Escape' && a === i) { i.value = window._q = ''; i.blur(); document.body.classList.remove('srch'); location.hash = '#/'; } });
   $('#burger').onclick = () => document.body.classList.toggle('nav');
-  setTheme(store.get('theme', 'dark')); setRecall(store.get('recall', false)); route();
+  setTheme(store.get('theme', 'dark')); route();
 });
 addEventListener('hashchange', route);
