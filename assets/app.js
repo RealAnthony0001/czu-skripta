@@ -38,7 +38,11 @@ function block(b) {
     case 'table': return table(b);
     case 'flow': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="flow">${b.steps.map((s, k) => `<div class="fs"><span class="no">${num(k + 1)}</span><b>${s.h}</b>${s.x ? `<p>${s.x}</p>` : ''}</div>`).join('')}</div></div>`;
     case 'pyramid': { const n = b.levels.length; return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="pyr">${b.levels.map((l, k) => `<div class="pl" style="width:${n > 1 ? 48 + 52 * k / (n - 1) : 100}%;--a:${(1 - k / (n + 1)).toFixed(2)}"><b>${l.h}</b>${l.x ? `<span>${l.x}</span>` : ''}</div>`).join('')}</div></div>`; }
-    case 'tree': { const nd = (x, d) => `<div class="tn d${Math.min(d, 3)}"><b>${x.h}</b>${x.x ? `<span>${x.x}</span>` : ''}</div>${x.kids?.length ? `<div class="tk">${x.kids.map(c => `<div class="tc">${nd(c, d + 1)}</div>`).join('')}</div>` : ''}`; return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="tree">${nd(b.root, 0)}</div></div>`; }
+    case 'tree': { // kořen nahoře, větve 1. úrovně vedle sebe ve sloupcích, hlubší úrovně pod nimi
+      const box = (x, d) => `<div class="tn d${Math.min(d, 3)}"><b>${x.h}</b>${x.x ? `<span>${x.x}</span>` : ''}</div>`;
+      const nd = (x, d) => box(x, d) + (x.kids?.length ? `<div class="tk">${x.kids.map(c => `<div class="tc">${nd(c, d + 1)}</div>`).join('')}</div>` : '');
+      const r = b.root, body = r.kids?.length ? `${box(r, 0)}<div class="tcols" style="--n:${Math.min(r.kids.length, 4)}">${r.kids.map(c => `<div class="tcol">${nd(c, 1)}</div>`).join('')}</div>` : box(r, 0);
+      return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="tree">${body}</div></div>`; }
     case 'timeline': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="tl">${b.items.map(i => `<div class="ti"><div class="w">${i.when}</div><b>${i.h}</b>${i.x ? `<p>${i.x}</p>` : ''}</div>`).join('')}</div></div>`;
     case 'nums': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="nums">${b.items.map(i => `<div class="nm"><b>${i.n}</b>${i.u ? `<em>${i.u}</em>` : ''}<span>${i.x}</span></div>`).join('')}</div></div>`;
     case 'icons': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="icons">${b.items.map(i => `<div class="ic"><div class="ico">${i.i}</div><b>${i.h}</b>${i.x ? `<span>${i.x}</span>` : ''}</div>`).join('')}</div></div>`;
