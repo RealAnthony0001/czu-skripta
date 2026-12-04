@@ -227,8 +227,6 @@ details.vocab dl>div{padding:7px 0;border-top:1px solid var(--line)}details.voca
 .lec{display:inline-block;font:700 11px var(--mono);color:var(--lc);background:color-mix(in srgb,var(--lc) 18%,transparent);border:1px solid var(--lc);padding:1px 6px;white-space:nowrap}
 nav.side a .lec{margin-left:auto;font-size:10px;padding:0 4px}nav.side a .lec+.lec{margin-left:0}nav.side a .lec~.ok,nav.side a .ok{margin-left:6px}
 .tcard .lecs{display:flex;gap:4px;flex-wrap:wrap}
-.scards{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}@media(max-width:860px){.scards{grid-template-columns:1fr}}.scard{min-height:0}.scard p{margin:0;font-size:13.5px;line-height:1.5}.scard p b{display:inline;font-size:12px;font-family:var(--mono);text-transform:uppercase;letter-spacing:.06em}.scard p b.ok{color:var(--ok)}.scard p b.warn{color:var(--warn)}
-.scard .vbadge.st.src{color:var(--ok);background:var(--ok-s);border-color:var(--ok)}.scard .vbadge.st.sup{color:var(--warn);background:var(--warn-s);border-color:var(--warn)}.scard .f{text-transform:none}
 .top .week{flex:none;font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:3px 9px;background:var(--accent);color:var(--on);white-space:nowrap}
 /* myšlenková mapa (zpn/map.js): plátno s posunem/zoomem, uzly absolutně v .mm-w, spojnice v SVG; barva větve v --c; „ručně kreslený“ vzhled */
 .mm-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 12px;border-bottom:1px solid var(--line)}.mm-top input{flex:1 1 220px;min-width:0;padding:7px 10px;border:1px solid var(--line2);background:var(--bg);color:var(--text);font:inherit;font-size:13px;outline:none}.mm-top input:focus{border-color:var(--accent,var(--text))}.mm-cnt{color:var(--muted);font-size:12px}
@@ -301,3 +299,4 @@ svg [data-act]{cursor:pointer}
 .grid.tlist .tcard .f,.grid.tlist .tcard .wip{grid-column:2/4;grid-row:3;font-size:11px}
 .grid.tlist .tcard.done{border-left-color:var(--ok)}.grid.tlist .tcard.lock{border-left-color:var(--line2)}
 @media(max-width:1000px){.grid.tlist{grid-template-columns:minmax(0,1fr)}}
+.grid.tlist .tcard .lecs .lec.code{--lc:var(--accent);font-size:11px;padding:0 6px}.grid.tlist .tcard .f{text-transform:none}

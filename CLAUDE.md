@@ -47,7 +47,7 @@ src_materials/<předmět>/extracted/   textová extrakce, 1 soubor .txt na origi
    - `<title>`, nadpis v `<header>` a kód v `<span class="code">`,
    - `window.SUBJECT = { id, code, name, desc, lockDraft: true }` (`id` = název složky; je i klíčem v localStorage),
    - pořadí skriptů: `../assets/app.js`, `../assets/dg.js`, `diagrams.js` (má-li diagramy), `../assets/map.js` + `map.js` (myšlenková mapa), pak `topics/*.js`.
-3. Kartu do kořenového `index.html` (`<a class="tcard" href="<id>/index.html">…`).
+3. Kartu do kořenového `index.html` – stejný kompaktní seznam (`.grid.tlist`) jako témata v předmětu: `<a class="tcard" href="<id>/index.html"><div class="n">emoji</div><div class="lecs"><span class="lec code">KÓD</span></div><b>název</b><span class="s">podklady (přednášky, co chybí)</span><div class="f">počty témat · otázek · diagramů · widgetů</div></a>` (bez štítku stavu a bez školy/fakulty). Hledání napříč předměty (`loadOthers` v `app.js`) bere odkazy `a.tcard` z této stránky.
 4. `<id>/diagrams.js` (viz „Diagramy“) – aspoň jeden diagram na téma tam, kde je co zobrazit (postupy, vztahy množin, schémata, tabulky převodů); do `index.html` ho dej před `topics/*.js`.
 5. `<id>/map.js` – myšlenková mapa: větve podle logiky předmětu, v nich id témat (téma mimo kostru spadne do větve „Ostatní“). Pojmy v uzlech se generují z témat.
 6. Přidej předmět do seznamu „Předměty“ výše.

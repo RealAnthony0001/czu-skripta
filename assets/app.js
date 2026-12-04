@@ -119,7 +119,7 @@ function findHits(q) {
 // ostatní předměty: seznam z kořenového index.html, každý se jednou načte do skrytého iframe (shortcut: nefunguje z file://, tam se hledá jen v tomto předmětu)
 let others;
 const loadOthers = () => others ||= fetch('../index.html').then(r => r.text())
-  .then(t => [...new DOMParser().parseFromString(t, 'text/html').querySelectorAll('a.scard')].map(a => a.getAttribute('href')).filter(h => !h.startsWith(SUBJECT.id + '/')))
+  .then(t => [...new DOMParser().parseFromString(t, 'text/html').querySelectorAll('a.tcard')].map(a => a.getAttribute('href')).filter(h => !h.startsWith(SUBJECT.id + '/')))
   .then(hs => Promise.all(hs.map(h => new Promise(res => { const f = Object.assign(document.createElement('iframe'), { hidden: true, src: '../' + h, onload: () => res({ win: f.contentWindow, base: '../' + h }), onerror: () => res(null) }); document.body.append(f); }))))
   .then(r => r.filter(x => x?.win.SUBJECT && x.win.findHits)).catch(() => []);
 let othersDone;

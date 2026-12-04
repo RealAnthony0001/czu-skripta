@@ -5,25 +5,20 @@
 <body>
 <header class="top"><h1>📚 ČZU Skripta</h1><button id="theme">🌓</button></header>
 <main style="max-width:1280px;margin:0 auto"><header class="hero"><div><h2>Předměty</h2><p>Vyber si předmět.</p></div></header>
-<div class="grid scards">
-<a class="tcard scard" href="zpn/index.html"><div class="n">⚖</div><span class="vbadge st sup">Rozpracováno</span><b>Základy právních nauk</b><span class="s">EJE17E / EJE18E / EJE30E · PEF · zkouška, 5 kreditů</span>
-<div class="f">17 z 20 témat · 240 otázek · 28 diagramů · kvíz (10 otázek)</div>
-<p><b class="warn">Chybí:</b> správní právo, civilní proces a trestní právo (přednášky P9–P11). Texty jsou napsané ze znalostí bez podkladů, proto jsou zamčené a bez diagramů.</p></a>
-<a class="tcard scard" href="upp/index.html"><div class="n">💻</div><span class="vbadge st sup">Rozpracováno</span><b>Úvod do principu počítačů</b><span class="s">B-UPP · PEF · zápočet + zkouška (písemná + ústní)</span>
-<div class="f">19 témat (přednášky P1–P11) · 211 otázek · 52 diagramů</div>
-<p><b class="warn">Chybí:</b> přednáška P12 (paralelní výpočetní systémy) – zatím bez podkladů.</p></a>
-<a class="tcard scard" href="tros/index.html"><div class="n">🧭</div><span class="vbadge st src">Hotovo</span><b>Teorie řízení organizačních systémů</b><span class="s">TŘOS · Základy řízení · KMM PEF · písemný test + ústní dozkoušení</span>
-<div class="f">13 ze 13 témat · 100 otázek · 18 diagramů</div>
-</a>
-<a class="tcard scard" href="mlg/index.html"><div class="n">∧</div><span class="vbadge st src">Hotovo</span><b>Matematická logika a grafy</b><span class="s">MLG · KMF TF · zápočtové testy + písemná zkouška (75 min)</span>
-<div class="f">18 témat (přednášky P1–P12) · 100 otázek · 26 diagramů · interaktivní Quine–McCluskey</div>
-</a>
-<a class="tcard scard" href="alg/index.html"><div class="n">🧮</div><span class="vbadge st sup">Rozpracováno</span><b>Algoritmizace</b><span class="s">PEF · zápočet (testíky v Moodle, 6 z 10) + ústní zkouška</span>
-<div class="f">10 témat (přednášky P1–P3, P5 + cvičení) · 80 otázek · 21 diagramů · krokování strukturogramů</div>
-<p><b class="warn">Chybí:</b> přednáška P4 a další přednášky, rekurze a logické hádanky (oblasti zápočtu) – zatím bez podkladů.</p></a>
-<a class="tcard scard" href="ang/index.html"><div class="n">🇬🇧</div><span class="vbadge st src">Hotovo</span><b>Angličtina</b><span class="s">Lifestyle Intermediate · Coursebook · lekce 1–12, Grammar reference, Review</span>
-<div class="f">41 témat · 230 otázek · 57 diagramů · myšlenková mapa</div>
-</a>
+<div class="grid tlist">
+<!-- karty předmětů: <a class="tcard" href="<id>/index.html"> emoji, kód, název, podklady, počty -->
+<a class="tcard" href="zpn/index.html"><div class="n">⚖️</div><div class="lecs"><span class="lec code">EJE17E</span></div><b>Základy právních nauk</b>
+<span class="s">Přednášky a semináře (cvičení 1–6); trestní právo (P11) zatím bez podkladů</span><div class="f">20 z 21 témat · 307 otázek · 38 diagramů · 2 widgety · kvíz</div></a>
+<a class="tcard" href="upp/index.html"><div class="n">💻</div><div class="lecs"><span class="lec code">B-UPP</span></div><b>Úvod do principu počítačů</b>
+<span class="s">Přednášky P1–P11; P12 (paralelní výpočetní systémy) zatím bez podkladů</span><div class="f">19 témat · 211 otázek · 54 diagramů · 20 widgetů</div></a>
+<a class="tcard" href="tros/index.html"><div class="n">🧭</div><div class="lecs"><span class="lec code">TŘOS</span></div><b>Teorie řízení organizačních systémů</b>
+<span class="s">Základy řízení · přednášky</span><div class="f">13 témat · 103 otázek · 32 diagramů · 4 widgety</div></a>
+<a class="tcard" href="mlg/index.html"><div class="n">∧</div><div class="lecs"><span class="lec code">MLG</span></div><b>Matematická logika a grafy</b>
+<span class="s">Přednášky P1–P12</span><div class="f">18 témat · 104 otázek · 19 diagramů · 20 widgetů</div></a>
+<a class="tcard" href="alg/index.html"><div class="n">🧮</div><div class="lecs"><span class="lec code">ALG</span></div><b>Algoritmizace</b>
+<span class="s">Přednášky P1–P3, P5 + cvičení; P4, rekurze a logické hádanky zatím bez podkladů</span><div class="f">10 témat · 80 otázek · 21 diagramů · 2 widgety</div></a>
+<a class="tcard" href="ang/index.html"><div class="n">🇬🇧</div><div class="lecs"><span class="lec code">ANG</span></div><b>Angličtina</b>
+<span class="s">Lifestyle Intermediate · lekce 1–12, Grammar reference, Review</span><div class="f">42 témat · 230 otázek · 64 diagramů · 7 widgetů</div></a>
 </div></main>
 <script>$=s=>document.querySelector(s);$('#theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.setItem('theme',JSON.stringify(t))}</script>
 <script src="assets/week.js"></script>
