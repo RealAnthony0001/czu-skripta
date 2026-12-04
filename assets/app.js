@@ -69,7 +69,8 @@ function topicHTML(t, i) {
   <div class="crumb"><a href="#/">${SUBJECT.name}</a> / ${num(i)}</div>
   <header class="hero"><div class="tile"><span>${t.icon || '§'}</span><i>${num(i)}</i></div><div><h2>${t.title}</h2><p>${t.summary || ''}</p>
     <div class="meta">${src}${semPills(t)}${t.where ? `<span class="badge">${t.where}</span>` : ''}<span class="badge">${t.sections.length} sekcí</span><span class="badge">${(t.qa || []).length} otázek</span></div></div></header>
-  ${t.vocab?.length ? `<details class="vocab" id="${t.id}-vocab" open><summary>Než začneš: slovníček (${t.vocab.length})</summary><dl>${t.vocab.map(v => `<div><dt>${v.w}</dt><dd>${v.x}</dd></div>`).join('')}</dl></details>` : ''}
+  ${t.vocab?.length || t.key?.length ? `<div class="intro${t.vocab?.length && t.key?.length ? '' : ' one'}">${t.vocab?.length ? `<details class="vocab" id="${t.id}-vocab" open><summary>Než začneš: slovníček (${t.vocab.length})</summary><dl>${t.vocab.map(v => `<div><dt>${v.w}</dt><dd>${v.x}</dd></div>`).join('')}</dl></details>` : ''}
+    ${t.key?.length ? `<div class="ibox key"><div class="ih">Rychlý přehled</div><ul>${t.key.map(k => `<li>${k}</li>`).join('')}</ul></div>` : ''}</div>` : ''}
   ${t.sections.map((s, k) => `<section id="${sid(t, k)}"><h3><span class="sn">${num(k + 1)}</span>${s.title}</h3>${s.blocks.map(block).join('')}</section>`).join('')}
   ${t.mistakes?.length ? `<div class="mist"><h3>Časté chyby</h3><ul>${t.mistakes.map(m => `<li>${m}</li>`).join('')}</ul></div>` : ''}
   <div class="qa-card" id="${t.id}-qa"><h3><span class="sn">?</span>Otázky k procvičení</h3>
@@ -77,12 +78,12 @@ function topicHTML(t, i) {
     <div id="fc"></div>
     ${(t.qa || []).map(q => `<details class="qa"><summary>${q.q}</summary><div class="a">${q.a}</div></details>`).join('')}</div>
   <div class="pager">${prev ? `<a class="btn" href="#/${prev.id}">← ${prev.title}</a>` : '<span></span>'}${next ? `<a class="btn" href="#/${next.id}">${next.title} →</a>` : ''}</div>
-  </article>
-  <aside class="info">
-    ${t.key?.length ? `<div class="ibox"><div class="ih">Rychlý přehled</div><ul>${t.key.map(k => `<li>${k}</li>`).join('')}</ul></div>` : ''}
-    <div class="ibox"><div class="ih">Na stránce</div><div class="toc">${t.vocab?.length ? `<a href="#" data-go="${t.id}-vocab"><span>Aa</span>Slovníček</a>` : ''}${t.sections.map((s, k) => `<a href="#" data-go="${sid(t, k)}"><span>${num(k + 1)}</span>${s.title}</a>`).join('')}<a href="#" data-go="${t.id}-qa"><span>?</span>Otázky</a></div>
-      <div class="pad"><button id="done" class="${done.has(t.id) ? 'on' : ''}">${done.has(t.id) ? '✔ Naučeno' : 'Označit jako naučené'}</button></div></div>
-  </aside>`;
+  </article>`;
+}
+// obsah stránky – v levém panelu dole
+function tocHTML(t) {
+  return `<div class="stoc"><div class="ih">Na stránce</div><div class="toc">${t.vocab?.length ? `<a href="#" data-go="${t.id}-vocab"><span>Aa</span>Slovníček</a>` : ''}${t.sections.map((s, k) => `<a href="#" data-go="${sid(t, k)}"><span>${num(k + 1)}</span>${s.title}</a>`).join('')}<a href="#" data-go="${t.id}-qa"><span>?</span>Otázky</a></div>
+      <div class="pad"><button id="done" class="${done.has(t.id) ? 'on' : ''}">${done.has(t.id) ? '✔ Naučeno' : 'Označit jako naučené'}</button></div></div>`;
 }
 const lecPills = (t, long) => semPills(t) + (t.lec || []).map(n => `<span class="lec" title="Přednáška ${n}" style="--lc:hsl(${n * 137.5 % 360} 65% 55%)">${long ? 'Přednáška ' : 'P'}${n}</span>`).join('');
 function home() {
@@ -135,9 +136,12 @@ function search(q) {
 }
 function nav() {
   const nd = topics.filter(t => !locked(t) && inG(t));
-  $('#side').innerHTML = `${gTabs()}${semBar()}<div class="prog"><i style="width:${nd.length ? nd.filter(t => done.has(t.id)).length / nd.length * 100 : 0}%"></i></div>
-  <a href="#/" class="${!location.hash.slice(2) ? 'cur' : ''}"><span class="n">⌂</span>Přehled</a>${window.WIDGETS?.mapa ? `<a href="#/mapa" class="${location.hash === '#/mapa' ? 'cur' : ''}"><span class="n">🗺</span>Myšlenková mapa</a>` : ''}<div class="grp">Témata</div>
-  ${topics.map((t, i) => !inG(t) || !inS(t) ? '' : locked(t) ? `<a class="lock" title="Nedodělané – chybí podklady"><span class="n">${num(i)}</span>${t.title}</a>` : `<a href="#/${t.id}" class="${location.hash === '#/' + t.id ? 'cur' : ''}"><span class="n">${num(i)}</span>${t.title}${lecPills(t)}${done.has(t.id) ? '<span class="ok">✔</span>' : ''}</a>`).join('')}`;
+  const ct = topics.find(t => location.hash === '#/' + t.id && !locked(t));
+  $('#side').innerHTML = `<div class="shead">${gTabs()}${semBar()}<div class="prog"><i style="width:${nd.length ? nd.filter(t => done.has(t.id)).length / nd.length * 100 : 0}%"></i></div>
+  <a href="#/" class="${!location.hash.slice(2) ? 'cur' : ''}"><span class="n">⌂</span>Přehled</a>${window.WIDGETS?.mapa ? `<a href="#/mapa" class="${location.hash === '#/mapa' ? 'cur' : ''}"><span class="n">🗺</span>Myšlenková mapa</a>` : ''}</div><div class="snav"><div class="grp">Témata</div>
+  ${topics.map((t, i) => !inG(t) || !inS(t) ? '' : locked(t) ? `<a class="lock" title="Nedodělané – chybí podklady"><span class="n">${num(i)}</span>${t.title}</a>` : `<a href="#/${t.id}" class="${location.hash === '#/' + t.id ? 'cur' : ''}" title="${t.title}"><span class="n">${num(i)}</span><span class="tt">${t.title}</span>${lecPills(t)}${done.has(t.id) ? '<span class="ok">✔</span>' : ''}</a>`).join('')}</div>${ct ? tocHTML(ct) : ''}`;
+  const sn = $('#side .snav'), cur = sn?.querySelector('a.cur'); // aktuální téma ať je v seznamu vidět
+  if (cur && (cur.offsetTop < sn.scrollTop || cur.offsetTop + cur.offsetHeight > sn.scrollTop + sn.clientHeight)) sn.scrollTop = cur.offsetTop - sn.clientHeight / 3;
 }
 // kartičky: náhodné pořadí, sebehodnocení Vím / Nevím, na konci opakování nezvládnutých
 let fc;
@@ -235,7 +239,7 @@ document.addEventListener('click', e => {
   const sb = e.target.closest('[data-sem]'); if (sb) { curS = +sb.dataset.sem; store.set(semKey, curS); route(); return; }
   const g = e.target.closest('[data-go]'), qa = e.target.dataset.qa, f = e.target.dataset.fc;
   const sh = e.target.closest('[data-sec]'); if (sh) window._sec = sh.dataset.sec;
-  if (g) { e.preventDefault(); document.getElementById(g.dataset.go)?.scrollIntoView(); }
+  if (g) { e.preventDefault(); document.body.classList.remove('nav'); document.getElementById(g.dataset.go)?.scrollIntoView(); }
   if (qa) $$('details.qa').forEach(d => d.open = qa === 'open');
   if (f) fcAct(f);
   if (e.target.dataset.anki === 'dl') ankiDl();
