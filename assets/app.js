@@ -228,8 +228,9 @@ function route() {
   if (window.QUIZZES) $('#quizbtn').textContent = isQz ? '📖 Skripta' : '📝 Kvízy';
   $$('.wg').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
   document.title = (i >= 0 ? topics[i].title + ' – ' : '') + SUBJECT.name;
-  if (!q) window._q = '';
-  nav(); $('#q').value = q ? window._q = h.slice(3) : ''; if (!q && document.activeElement !== $('#q')) document.body.classList.remove('srch'); // mobil: zavřít pole po přechodu na výsledek
+  if (!q && document.activeElement !== $('#q')) window._q = '';
+  nav(); if (q) window._q = h.slice(3); if (document.activeElement !== $('#q')) $('#q').value = q ? window._q : ''; // při psaní pole nepřepisovat
+  if (!q && document.activeElement !== $('#q')) document.body.classList.remove('srch'); // mobil: zavřít pole po přechodu na výsledek
   scrollTo(0, 0); if (window._sec) { document.getElementById(window._sec)?.scrollIntoView({ behavior: 'instant' }); window._sec = ''; }
   if (i >= 0) { // zvýraznění aktuální sekce v obsahu
     const links = $$('.toc a');
@@ -264,7 +265,7 @@ addEventListener('DOMContentLoaded', () => {
   $('#theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
   if (window.QUIZZES) { const b = document.createElement('button'); b.id = 'quizbtn'; b.onclick = () => location.hash = location.hash.startsWith('#/kviz') ? '#/' : '#/kviz'; $('#theme').before(b); }
   // hledání v liště (jedno pole, nepřekresluje se při psaní); na mobilu se otevírá tlačítkem 🔍
-  { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: 'Hledat v celém skriptu…', oninput: e => { window._q = e.target.value.trim(); location.hash = window._q.length > 1 ? '#/?q=' + encodeURIComponent(window._q) : '#/'; } });
+  { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: 'Hledat v celém skriptu…', onfocus: () => loadOthers(), oninput: e => { window._q = e.target.value.trim(); if (window._q.length > 1) location.hash = '#/?q=' + encodeURIComponent(window._q); else if (location.hash.startsWith('#/?q=')) location.hash = '#/'; } });
     const b = Object.assign(document.createElement('button'), { id: 'sbtn', textContent: '🔍', title: 'Hledat', onclick: () => { document.body.classList.toggle('srch'); i.focus(); } });
     $('.top h1').after(i); i.before(b); }
   addEventListener('keydown', e => { const i = $('#q'), a = document.activeElement, typing = /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);
