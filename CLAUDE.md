@@ -17,7 +17,7 @@ assets/repo.js          tlačítko v horní liště s odkazem na GitHub repozit�
 assets/map.js           společný engine myšlenkové mapy (#/mapa, widget 'mapa'): MINDMAP(kostra)
 <předmět>/wg*.js         widgety předmětu (window.WIDGETS[name]), načtené před topics/*.js
 <předmět>/map.js         kostra mapy: MINDMAP({ h, c, x, kids: [{ h, c, x, kids: ['id-tématu', …] }] }); sekce a pojmy se berou z témat; vzor upp/map.js
-tools/shot.swift        render HTML → PNG (WebKit) pro kontrolu diagramů
+tools/shot.swift        render HTML → PNG (WebKit) pro kontrolu diagramů a stránek (`SHOT_W`/`SHOT_H` = okno, `SHOT_DELAY` v s, `stránka.html#/id` = téma)
 tools/ppt2txt.py        textová extrakce starých .ppt (bez závislostí)
 ```
 
@@ -67,7 +67,7 @@ registerTopic({
   lec: [6],                    // čísla přednášek (štítek P6 v menu a na kartě); u více přednášek [6, 9]
   where: 'Přednáška 6 + Cvičení 3',   // volitelné, zdroj
   vocab: [{ w: 'pojem', x: 'vysvětlení' }],          // slovníček nahoře
-  key: ['<b>…</b> …'],                                // rychlý přehled vpravo
+  key: ['<b>…</b> …'],                                // rychlý přehled vedle slovníčku (pod 1000 px pod ním)
   sections: [{ title: 'Název sekce', blocks: [ … ] }],
   mistakes: ['…'],                                   // časté chyby
   qa: [{ q: 'otázka', a: 'odpověď' }]                // otázky + kartičky
@@ -90,9 +90,9 @@ Texty jsou HTML (`<b>`, `<sub>`, `<sup>`, `<i>`). Bloky v `blocks` (`t` = typ):
 | `table` | `head`, `rows` | podle tvaru: 2 sloupce → glosář; 1. hlavička „hledisko/kritérium/znak/prázdná“ → srovnání; jinak karty / řádky |
 | `grid` | `head`, `rows` | obyčejná tabulka (hodnoty, výsledky příkladů) |
 | `flow` | `title`, `steps: [{h, x}]` | očíslovaný postup |
-| `tree` | `title`, `root: {h, x, kids: [...]}` | strom |
+| `tree` | `title`, `root: {h, x, kids: [...]}` | strom: kořen nahoře, větve 1. úrovně vedle sebe ve sloupcích (max 4), hlubší úrovně pod nimi |
 | `pyramid` | `title`, `levels: [{h, x}]` | hierarchie (nahoře nejvyšší) |
-| `timeline` | `title`, `items: [{when, h, x}]` | časová osa |
+| `timeline` | `title`, `items: [{when, h, x}]` | časová osa (vodorovně, zalamuje se) |
 | `nums` | `title`, `items: [{n, u, x}]` | čísla k zapamatování |
 | `icons` | `title`, `items: [{i, h, x}]` | dlaždice s emoji |
 | `versus` | `title`, `cols: [{h, items}]`, `x` | srovnání sloupců (2 → se znakem ×); `x` = souvislé vysvětlení pod sloupci („Srozumitelně“) – u ZPN ho má každé porovnání |
