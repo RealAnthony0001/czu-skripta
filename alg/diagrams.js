@@ -224,13 +224,24 @@ const ALG = (() => {
       + text(570, 70, 'zásobník volání:', 'sm bd') + text(570, 90, 'nahoře je funkce,', 'sm') + text(570, 106, 'která právě běží', 'sm') + text(570, 130, 'po „vrať“ se rámec', 'sm') + text(570, 146, 'odebere a pokračuje', 'sm') + text(570, 162, 'se v místě volání', 'sm') + text(570, 196, 'výstup: 6, 1', 'bd tA'));
   };
 
-  // ===== Snap! =====
-  const snapOkno = () => svg(740, 250,
-    rect(10, 10, 720, 26, 'b') + text(370, 28, 'Tool Bar – menu, nastavení, Start / Pauza / Stop', 'c sm')
-    + rect(10, 40, 160, 200, 'fW') + text(90, 130, 'Palette', 'c bd') + text(90, 148, 'bloky podle kategorií', 'c sm')
-    + rect(175, 40, 290, 200, 'fD') + text(320, 130, 'Scripting Area', 'c bd') + text(320, 148, 'plocha se skripty (skládání bloků)', 'c sm')
-    + rect(470, 40, 260, 120, 'fA') + text(600, 95, 'Scéna (Stage)', 'c bd') + text(600, 113, 'zde se objekty pohybují a kreslí', 'c sm')
-    + rect(470, 165, 260, 75, 'b') + text(600, 198, 'Sprite Corral', 'c bd') + text(600, 216, 'ohrada s objekty (skřítky) a scénou', 'c sm'));
+  // okno Snap!: lišta, paleta bloků, plocha se skriptem, scéna se želvou, ohrada s objekty
+  const snapOkno = () => {
+    const N = NET, blk = (x, y, w, s, k) => N.r(x, y, w, 20, `f-${k} s-${k}`, 4) + N.t(x + 8, y + 14, s, 'nv-tg'), tur = (x, y) => `<path d="M${x},${y} l-12,-6 l4,6 l-4,6 z" class="nv-pers f-A s-A"/>`;
+    let o = N.win(10, 4, 720, 262, 'Snap! – Build Your Own Blocks') +
+      N.r(14, 32, 712, 24, 'nv-fld', 2) + N.t(24, 48, 'Tool Bar – menu, nastavení, Start / Pauza / Stop', 'nv-sub') +
+      N.c(650, 44, 7, 'm-O') + N.r(668, 38, 12, 12, 'm-W', 2) + N.r(690, 38, 12, 12, 'm-A', 2);
+    o += N.r(16, 62, 160, 198, 'f-W s-W', 3) + ['D', 'W', 'E', 'O', 'A', 'M', 'D', 'E'].map((k, i) => N.r(24 + (i % 2) * 74, 70 + Math.floor(i / 2) * 16, 68, 11, `m-${k}`, 2)).join('') +
+      [120, 96, 136, 80, 110].map((w, i) => N.r(24, 140 + i * 15, w, 11, 'f-D s-D', 3)).join('') +
+      N.t(96, 232, 'Palette', 'nv-lab c') + N.t(96, 248, 'bloky podle kategorií', 'nv-sub c');
+    o += N.r(182, 62, 270, 198, 'f-D s-D', 3) + blk(200, 76, 186, 'po kliknutí na vlajku', 'W') +
+      N.r(200, 100, 14, 70, 'f-W s-W', 0) + blk(200, 100, 130, 'opakuj 4×', 'W') + blk(214, 122, 116, 'posuň 100', 'D') + blk(214, 144, 116, 'otoč 90°', 'D') + N.r(200, 166, 130, 10, 'f-W s-W', 3) +
+      N.t(317, 232, 'Scripting Area', 'nv-lab c') + N.t(317, 248, 'plocha se skripty (skládání bloků)', 'nv-sub c');
+    o += N.r(458, 62, 264, 128, 'f-A s-A', 3) + N.r(562, 74, 56, 56, 'nv-ar s-D', 0) + tur(562, 130) +
+      N.t(590, 160, 'Scéna (Stage)', 'nv-lab c') + N.t(590, 176, 'zde se objekty pohybují a kreslí', 'nv-sub c') +
+      N.r(458, 196, 264, 64, 'nv-fld', 3) + N.r(468, 212, 30, 30, 'nv-body', 3) + tur(490, 227) +
+      N.t(508, 222, 'Sprite Corral', 'nv-lab') + N.t(508, 240, 'ohrada s objekty (skřítky) a scénou', 'nv-sub');
+    return N.svg(740, 272, o);
+  };
   const typyBloku = () => svg(740, 120,
     path('M20,30 h20 l6,6 h20 l6,-6 h110 v36 h-110 l-6,6 h-20 l-6,-6 h-20 z', 'fW') + text(110, 54, 'příkaz', 'c bd') + text(110, 100, 'nevrací hodnotu, něco vykoná', 'c sm')
     + `<rect x="270" y="30" width="180" height="36" rx="18" class="fD"/>` + text(360, 54, 'funkce', 'c bd') + text(360, 100, 'vrací hodnotu (např. odmocnina)', 'c sm')

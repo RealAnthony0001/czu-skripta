@@ -18,7 +18,7 @@ Náklady podle cvut-skripta (BI-MIT): ~5,5k výstupních tokenů na diagram; pra
 | ZPN | 39 | 6 překresleno: právní vztah (osoby, dům, dokumenty), kalendář lhůty, stránka zákona jako list papíru, uzavření smlouvy (osoby, nabídka, podpisy), koupě nemovitosti, soustava soudů (budovy); schémata (legislativní proces, citace, orgány obce a kraje, úřady) zůstávají abstraktní | – | NET + sada dokumentů a budov (`N.sheet`, `N.sig`, `N.stamp`, `N.house`, `N.court`) | ok |
 | TŘOS | 32 | 3 překresleno: komunikační proces (osoby, obálka se sdělením), směry komunikace (lidé na třech stupních), komunikace podle počtu účastníků (osoby, televize); delegování, Mintzbergovy role a organizační stupně jsou schémata pojmů – zůstávají abstraktní | – | NET (osoby) | ok |
 | MLG | 32 | 0 – grafy, automaty, Hasseho a Vennovy diagramy, stromy formulí | – | abstraktní, jen sjednocený styl čar | ok (styl) |
-| ALG | 23 | ~4: okno Snap! (`snapOkno`), scéna se želvou (`zelva`), zásobník, šifrování zprávy (`xorSifra`) | ~22k | NET (okno, editor kódu) | – |
+| ALG | 23 | 1 překresleno: okno Snap! (lišta, paleta, skript z bloků, scéna se želvou, ohrada); želví obrazce, zásobník volání a xor jsou abstraktní pojmy – zůstávají | – | NET (okno) | ok |
 | ANG | 64 | ~6: telefonování (L9), e-mail (L11), networking a profese (L11, L12), jídlo (L3) | ~33k | NET (telefon, okno e-mailu, osoby) | – |
 
 Celkem ~41 diagramů, ~230k výstupních tokenů + nové sady ~80k → 2–3 dávky (UPP; ZPN; TŘOS + ALG + ANG).
