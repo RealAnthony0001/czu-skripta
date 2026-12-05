@@ -100,7 +100,7 @@ Texty jsou HTML (`<b>`, `<sub>`, `<sup>`, `<i>`). Bloky v `blocks` (`t` = typ):
 | `timeline` | `title`, `items: [{when, h, x}]` | časová osa (vodorovně, zalamuje se) |
 | `nums` | `title`, `items: [{n, u, x}]` | čísla k zapamatování |
 | `icons` | `title`, `items: [{i, h, x}]` | dlaždice s emoji |
-| `versus` | `title`, `cols: [{h, items}]`, `x` | srovnání sloupců (2 → se znakem ×); `x` = souvislé vysvětlení pod sloupci („Srozumitelně“) – u ZPN ho má každé porovnání |
+| `versus` | `title`, `cols: [{h, items}]`, `x` | srovnání sloupců (2 → zrcadlo kolem středového pruhu: stejný počet bodů se páruje po řádcích, proto piš body ve stejném pořadí; začnou-li oba body v řádku stejným `Hledisko: …`, hledisko se ukáže uprostřed; × jen s „×“ v `title`); `x` = souvislé vysvětlení pod sloupci („Srozumitelně“) – u ZPN ho má každé porovnání |
 | `svg` | `title`, `x`, `cap` | vlastní diagram, `x: UPP.nazev()` |
 | `widget` | `name`, `title`, `fig`, `figcap`, `how`, `sol`, `cap` + libovolné parametry (`alg`, `k`, `m`, `items`, `pairs` …) | interaktivní prvek; kód ve `predmety/<předmět>/*.js` (před `topics/*.js`, po `../../assets/wg.js`) se registruje `WG.reg(name, (element, blok) => WG.app(element, {…}))`; styly s předponou `qw-` v `style.css`; vzory: `mlg/qm-widget.js` (Quine–McCluskey, vlastní UI), `mlg/wg-graf.js` (krokování nad grafy), `upp/wg-data.js` (převodníky), `ang/wg.js` (kvíz s daty přímo v bloku) |
 
