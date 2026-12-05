@@ -158,20 +158,27 @@ const TROS = (() => {
     text(112, 90, 'vysoká', 'e sm mu') + text(112, 220, 'nízká', 'e sm mu') + text(60, 155, 'orientace', 'c sm bd') + text(60, 170, 'na lidi (Y)', 'c sm bd') +
     text(260, 300, 'nízká', 'c sm mu') + text(540, 300, 'vysoká', 'c sm mu') + text(400, 320, 'orientace na úkol / výkon (X)', 'c sm bd'));
 
-  // 13) komunikační proces
-  const komunikace = () => svg(720, 210,
-    box(10, 70, 150, 56, 'fD', 'Komunikátor', 'kdo (vysílá)') + box(285, 70, 150, 56, 'fW', 'Sdělení', 'co + jakým médiem') + box(560, 70, 150, 56, 'fA', 'Komunikant', 'komu (přijímá)') +
-    line(160, 98, 285, 98, 'lA', 'end') + text(222, 88, 'kódování', 'c sm') + line(435, 98, 560, 98, 'lA', 'end') + text(497, 88, 'dekódování', 'c sm') +
-    line(360, 20, 360, 70, 'ln ds', 'end') + text(360, 14, 'rušení, bariéry, šum', 'c sm mu') +
-    path('M635,126 v40 h-555 v-40', 'lW', 'end') + text(360, 184, 'zpětná vazba (ověření, jak bylo sdělení pochopeno)', 'c sm bd tW'));
+  // 13) komunikační proces: komunikátor → sdělení (obálka) → komunikant, šum, zpětná vazba
+  const komunikace = () => {
+    const N = NET;
+    return N.svg(720, 206,
+      N.person(85, 40, 'D', 'Komunikátor', 'kdo (vysílá)') + N.person(635, 40, 'A', 'Komunikant', 'komu (přijímá)') +
+      N.r(318, 50, 84, 54, 'nv-pk f-W s-W', 4) + `<path d="M318,50 L360,82 L402,50" class="nv-pkl s-W"/>` + N.t(360, 124, 'Sdělení', 'nv-lab c') + N.t(360, 140, 'co + jakým médiem', 'nv-sub c') +
+      N.arrow(114, 76, 310, 76, 'A') + N.t(212, 66, 'kódování', 'nv-sub c') + N.arrow(410, 76, 604, 76, 'A') + N.t(507, 66, 'dekódování', 'nv-sub c') +
+      N.t(360, 14, 'rušení, bariéry, šum', 'nv-sub c') + N.flow('M368,20 l-9,11 h12 l-9,13', 'M', { w: 1.8 }) +
+      N.flow('M635,126 v44 h-550 v-42', 'W') + N.t(360, 192, 'zpětná vazba (ověření, jak bylo sdělení pochopeno)', 'nv-lab c t-W'));
+  };
 
-  // 14) směry komunikace v organizaci
-  const smery = () => svg(720, 250,
-    box(260, 10, 200, 44, 'fA', 'Vedení', 'vyšší stupeň') + box(260, 100, 200, 44, 'fE', 'Střední management') + box(260, 190, 200, 44, 'fD', 'Výkonní pracovníci', 'nižší stupeň') +
-    line(330, 54, 330, 100, 'lA', 'end') + line(330, 144, 330, 190, 'lA', 'end') + text(320, 78, 'sestupná', 'e sm bd') + text(320, 168, 'příkazy, instrukce, delegování', 'e sm mu') +
-    line(390, 190, 390, 144, 'lD', 'end') + line(390, 100, 390, 54, 'lD', 'end') + text(400, 78, 'vzestupná', 'sm bd') + text(400, 168, 'nápady, informace, stížnosti', 'sm mu') +
-    line(260, 122, 130, 122, 'lW', 'both') + text(195, 112, 'horizontální', 'c sm bd') + text(195, 140, 'koordinace OJ', 'c sm mu') +
-    line(470, 36, 600, 206, 'ln ds', 'both') + text(555, 120, 'diagonální (neformální)', 'sm bd'));
+  // 14) směry komunikace v organizaci: lidé na třech stupních
+  const smery = () => {
+    const N = NET, row = (y, xs, k, s) => xs.map(x => N.person(x, y, k)).join('') + N.t(360, y + 60, s, `nv-lab c t-${k}`);
+    return N.svg(720, 280,
+      row(10, [360], 'A', 'Vedení · vyšší stupeň') + row(110, [340, 380], 'E', 'Střední management') + row(210, [300, 340, 380, 420], 'D', 'Výkonní pracovníci · nižší stupeň') +
+      N.arrow(300, 76, 300, 106, 'A') + N.arrow(300, 176, 300, 206, 'A') + N.t(288, 88, 'sestupná', 'nv-lab e') + N.t(288, 103, 'příkazy, instrukce, delegování', 'nv-sub e') +
+      N.arrow(420, 206, 420, 176, 'D') + N.arrow(420, 106, 420, 76, 'D') + N.t(432, 88, 'vzestupná', 'nv-lab') + N.t(432, 103, 'nápady, informace, stížnosti', 'nv-sub') +
+      N.person(140, 110, 'W') + N.arrow(162, 131, 318, 131, 'W', { both: 1 }) + N.t(240, 123, 'horizontální', 'nv-lab c') + N.t(240, 150, 'koordinace OJ', 'nv-sub c') +
+      N.person(600, 210, 'M') + N.arrow(402, 142, 580, 222, 'M', { dash: 1, both: 1 }) + N.t(520, 168, 'diagonální (neformální)', 'nv-lab'));
+  };
 
   // 15) spolehlivost – sériové a paralelní spojení (příklad ze skript)
   const spolehlivost = () => {
@@ -321,12 +328,13 @@ const TROS = (() => {
 
   // 9) komunikace podle počtu účastníků
   const komunikaceUcastnici = () => {
-    const n = (x, y) => `<circle cx="${x}" cy="${y}" r="12" class="fD"/>`;
-    return svg(760, 190,
-      n(70, 60) + path('M60,50 C20,10 120,10 80,50', 'lA', 'end') + text(70, 110, 'intrapersonální', 'c bd') + text(70, 128, 'vnitřní komunikace', 'c sm mu') + text(70, 143, 'jednoho člověka', 'c sm mu') +
-      n(230, 60) + n(330, 60) + arr(244, 56, 316, 56, 'lA') + arr(316, 66, 244, 66, 'lA') + text(280, 110, 'interpersonální', 'c bd') + text(280, 128, 'mezi dvěma', 'c sm mu') + text(280, 143, 'a více lidmi', 'c sm mu') +
-      [[470, 30], [540, 30], [470, 90], [540, 90]].map(([x, y]) => n(x, y)).join('') + arr(484, 30, 526, 30, 'lA') + arr(470, 44, 470, 76, 'lA') + arr(540, 44, 540, 76, 'lA') + arr(526, 90, 484, 90, 'lA') + arr(482, 38, 530, 82, 'lA') + text(505, 125, 'skupinová', 'c bd') + text(505, 143, 'porady, týmové řešení', 'c sm mu') + text(505, 158, '(i přes internet)', 'c sm mu') +
-      n(640, 60) + [[705, 20], [715, 60], [705, 100]].map(([x, y]) => n(x, y) + arr(654, 60, x - 14, y, 'lW')).join('') + text(680, 125, 'masová', 'c bd') + text(680, 143, 'jednosměrná k velkému', 'c sm mu') + text(680, 158, 'počtu osob (TV, tisk)', 'c sm mu'), 760);
+    const N = NET, lab = (cx, h, a, b) => N.t(cx, 116, h, 'nv-lab c') + N.t(cx, 134, a, 'nv-sub c') + N.t(cx, 149, b, 'nv-sub c');
+    return N.svg(760, 160,
+      N.person(70, 40, 'D') + N.flow('M58,40 C40,4 100,4 82,40', 'A', { w: 1.6 }) + lab(70, 'intrapersonální', 'vnitřní komunikace', 'jednoho člověka') +
+      N.person(240, 40, 'D') + N.person(320, 40, 'D') + N.arrow(262, 58, 298, 58, 'A', { w: 1.6 }) + N.arrow(298, 70, 262, 70, 'A', { w: 1.6 }) + lab(280, 'interpersonální', 'mezi dvěma', 'a více lidmi') +
+      [462, 504, 546].map(x => N.person(x, 44, 'D')).join('') + N.flow('M466,40 q19,-20 38,0', 'A', { w: 1.5, both: 1 }) + N.flow('M504,40 q19,-20 38,0', 'A', { w: 1.5, both: 1 }) + N.flow('M466,36 q38,-40 76,0', 'A', { w: 1.5, both: 1 }) +
+      lab(504, 'skupinová', 'porady, týmové řešení', '(i přes internet)') +
+      N.pc(612, 34, { w: 64, h: 42 }).svg + N.waves(680, 55, 0, 3, 'W') + N.person(735, 8, 'M') + N.person(735, 56, 'M') + lab(680, 'masová', 'jednosměrná k velkému', 'počtu osob (TV, tisk)'));
   };
 
   // 10) čtyři generace plánování času

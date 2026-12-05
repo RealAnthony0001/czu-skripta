@@ -16,7 +16,7 @@ Náklady podle cvut-skripta (BI-MIT): ~5,5k výstupních tokenů na diagram; pra
 |---|---|---|---|---|---|
 | UPP | 61 | 13 překresleno: pevný disk (plotna, řez), optický disk s hlavou, vrstvy LCD, laserová tiskárna v řezu, tiskové hlavy, základní deska se sběrnicemi, grafická karta, topologie, hub × switch, Wi-Fi, virtuální paměť (RAM, disk), soubory (páska, disk), soubory × databáze; zbytek abstraktní | – | NET | ok |
 | ZPN | 39 | 6 překresleno: právní vztah (osoby, dům, dokumenty), kalendář lhůty, stránka zákona jako list papíru, uzavření smlouvy (osoby, nabídka, podpisy), koupě nemovitosti, soustava soudů (budovy); schémata (legislativní proces, citace, orgány obce a kraje, úřady) zůstávají abstraktní | – | NET + sada dokumentů a budov (`N.sheet`, `N.sig`, `N.stamp`, `N.house`, `N.court`) | ok |
-| TŘOS | 32 | ~6: komunikace (účastníci, kanál), delegování, organizační stupně (lidé v hierarchii), Mintzbergovy role | ~35k | NET (osoby, dokumenty) | – |
+| TŘOS | 32 | 3 překresleno: komunikační proces (osoby, obálka se sdělením), směry komunikace (lidé na třech stupních), komunikace podle počtu účastníků (osoby, televize); delegování, Mintzbergovy role a organizační stupně jsou schémata pojmů – zůstávají abstraktní | – | NET (osoby) | ok |
 | MLG | 32 | 0 – grafy, automaty, Hasseho a Vennovy diagramy, stromy formulí | – | abstraktní, jen sjednocený styl čar | ok (styl) |
 | ALG | 23 | ~4: okno Snap! (`snapOkno`), scéna se želvou (`zelva`), zásobník, šifrování zprávy (`xorSifra`) | ~22k | NET (okno, editor kódu) | – |
 | ANG | 64 | ~6: telefonování (L9), e-mail (L11), networking a profese (L11, L12), jídlo (L3) | ~33k | NET (telefon, okno e-mailu, osoby) | – |
