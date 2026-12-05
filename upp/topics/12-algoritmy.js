@@ -43,7 +43,16 @@ registerTopic({
         ['y', '6', '8', '10', '12'],
         ['z', '10', '5', '2', '1']
       ] },
-      { t: 'p', x: 'Výsledek: <b>x = 4, y = 12, z = 1</b> (z: 20 → 10 → 5 → 2 → 1, celočíselné dělení zahazuje zbytek).' }
+      { t: 'p', x: 'Výsledek: <b>x = 4, y = 12, z = 1</b> (z: 20 → 10 → 5 → 2 → 1, celočíselné dělení zahazuje zbytek).' },
+      { t: 'ex', x: '<b>Cyklus dokud se čtením vstupu</b> (typ testové úlohy): ze vstupu se do proměnné číslo postupně čtou 6, 4, 2, 0.<br>čti(číslo); a := číslo; <b>dokud číslo &lt;&gt; 0 opakuj</b> { b := číslo; čti(číslo); c := a · b }.<br>a se nastaví jen jednou (a = 6). V těle se <b>nejdřív uloží b, pak se čte další číslo</b> a teprve pak počítá c – podmínka se testuje až s nově přečteným číslem.' },
+      { t: 'grid', head: ['průchod', 'b := číslo', 'čti(číslo)', 'c := a · b', 'číslo &lt;&gt; 0?'], rows: [
+        ['1.', '6', '4', '6 · 6 = 36', 'ano'],
+        ['2.', '4', '2', '6 · 4 = 24', 'ano'],
+        ['3.', '2', '0', '6 · 2 = 12', 'ne → konec']
+      ] },
+      { t: 'p', x: 'Výsledek: <b>a = 6, b = 2, c = 12</b>. Poslední přečtená 0 cyklus ukončí, ale do b se už neuloží (b := číslo je před čtením).' },
+      { t: 'warn', x: 'Častá chyba: dosadit do b poslední vstup (0). Přiřazení b := číslo proběhne jen v těle cyklu, a to <b>před</b> čtením dalšího čísla; po přečtení 0 se tělo už znovu nespustí.' },
+      { t: 'widget', name: 'trasovani', title: 'Testovací tabulka krok za krokem (vlastní pseudokód)', how: ['Vyber příklad nebo do pole napiš vlastní pseudokód (začátek … konec, :=, čti(), piš(), dokud … opakuj, opakuj … dokud, pro i od … do … opakuj, jestliže … pak … jinak; operátory + − * / div mod, = &lt;&gt; &lt; &gt; &lt;= &gt;=).', 'Do pole „Vstup“ napiš čísla, která postupně vrací čti().', 'Vlevo je zvýrazněný právě prováděný řádek, vpravo testovací tabulka: každý řádek = jeden krok, tučně proměnná, která se změnila.', 'Poslední krok ukáže konečné hodnoty proměnných – to, na co se ptá test.'] }
     ] },
     { title: 'Prostorová a časová složitost', blocks: [
       { t: 'p', x: 'Skutečná efektivita programu (čas výpočtu, počet bajtů paměti) závisí na konkrétním HW a SW prostředí, jazyce (překladači), schopnostech programátora a reprezentaci dat. Proto se obvykle sleduje jen to, <b>jak rychle roste složitost</b> s rozsahem úlohy – <b>asymptotická složitost</b>.' },

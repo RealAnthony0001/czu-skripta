@@ -1,4 +1,4 @@
-// Widgety UPP (blok { t: 'widget', name }) – algoritmy, datové struktury a OS: banker, rekurze, seznam, zasobnik, fronta, hash, pipeline, procesy, minmax.
+// Widgety UPP (blok { t: 'widget', name }) – algoritmy, datové struktury a OS: banker, rekurze, seznam, zasobnik, fronta, hash, pipeline, procesy, minmax, trasovani (interpret pseudokódu + testovací tabulka).
 (() => {
   const { svg, text, rect, line, box } = DG;
   const vec = a => `[${a.join(' ')}]`, le = (a, b) => a.every((x, i) => x <= b[i]);
@@ -179,6 +179,134 @@
         S.push({ title: `Prvek ${x}`, what: `Selekce 1: ${x} > MAX? ${a ? 'ano → MAX := ' + x : 'ne'}. Selekce 2: ${x} < MIN? ${b ? 'ano → MIN := ' + x : 'ne'}. Pak posun na další prvek.`, why: 'Tělo cyklu jsou dvě nezávislé selekce a posun; algoritmus je stejný pro pole i pro soubor.', change: `MAX = ${mx}, MIN = ${mn}`, view: `<div class="qw-big">MAX = ${mx} · MIN = ${mn}</div><div class="qw-row">${v.map((y, k) => WG.c(y, k === i ? 'df' : k < i ? 'd1' : 'dd')).join('')}</div>` });
       }
       S.push({ title: 'Konec cyklu', what: ui.kb ? 'Přečtená nula ukončí cyklus a do výsledku se nezapočítá.' : 'Prošli jsme všechny prvky pole (I > 100 v původním zadání).', why: 'Datová struktura určuje strukturu programu: pole → cyklus s pevným počtem opakování, soubor → cyklus do EOF.', change: `Výstup: <b>MAX = ${mx}, MIN = ${mn}</b>`, view: `<div class="qw-big">MAX = ${mx} · MIN = ${mn}</div>` });
+      return S;
+    }
+  }));
+  // ---------- trasování pseudokódu (testovací tabulka) ----------
+  // Malý interpret pseudokódu z přednášek: začátek/konec, :=, čti(), piš(), dokud … opakuj, opakuj … dokud,
+  // pro i od … do … opakuj, jestliže … pak … jinak; výrazy + − * / div mod, porovnání = <> < > <= >=, and/or/not.
+  const PSEUDO = {
+    u1: { h: 'dokud + čti (vstup 6, 4, 2, 0)', inp: '6, 4, 2, 0', code: 'začátek\n  čti(číslo);\n  a := číslo;\n  dokud číslo <> 0 opakuj\n  začátek\n    b := číslo;\n    čti(číslo);\n    c := a * b;\n  konec;\nkonec.' },
+    u2: { h: 'pro i od 1 do 4 (x, y, z)', inp: '', code: 'začátek\n  x := 8;\n  y := x div 2;\n  z := y * 5;\n  pro i od 1 do 4 opakuj\n  začátek\n    x := x - 1;\n    y := y + 2;\n    z := z div 2;\n  konec;\nkonec.' },
+    sel: { h: 'jestliže … pak … jinak', inp: '', code: 'začátek\n  x := 9;\n  y := 7;\n  z := x + y;\n  jestliže x < y pak\n    x := x + 2\n  jinak\n    y := y * 3;\nkonec.' },
+    mod: { h: 'MOD A, B odčítáním', inp: '17, 5', code: 'začátek\n  čti(A); čti(B);\n  MOD := A;\n  dokud MOD >= B opakuj\n    MOD := MOD - B;\n  piš(MOD);\nkonec.' },
+    moc: { h: 'mocnina X na Y', inp: '3, 4', code: 'začátek\n  čti(X); čti(Y);\n  MOC := 1;\n  I := 1;\n  dokud I <= Y opakuj\n  začátek\n    MOC := MOC * X;\n    I := I + 1;\n  konec;\n  piš(MOC);\nkonec.' }
+  };
+  const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const OPS = { '≤': '<=', '≥': '>=', '≠': '<>', '·': '*', '−': '-', '←': ':=' };
+  const KWS = ['začátek', 'konec', 'dokud', 'opakuj', 'pro', 'od', 'do', 'jestliže', 'pak', 'jinak', 'div', 'mod', 'and', 'or', 'not', 'nebo', 'ne', 'čti', 'piš'];
+  const lex = src => {
+    const t = [];
+    src.split('\n').forEach((L, ln) => {
+      const re = /\s*(?:(\d+(?:[.,]\d+)?)|([\p{L}_][\p{L}\d_]*)|(:=|<>|<=|>=|[-+*/()<>=;.,≤≥≠·−←]))/uy;
+      while (re.lastIndex < L.length) {
+        const p = re.lastIndex, m = re.exec(L);
+        if (!m) { if (!L.slice(p).trim()) break; throw `Řádek ${ln + 1}: neznámý znak „${L.slice(p).trim()[0]}“.`; }
+        if (m[1]) t.push({ k: 'num', v: m[1], n: +m[1].replace(',', '.'), ln });
+        else if (m[2]) t.push(KWS.includes(m[2].toLowerCase()) ? { k: 'kw', v: m[2].toLowerCase(), ln } : { k: 'id', v: m[2], ln });
+        else t.push({ k: 'op', v: OPS[m[3]] || m[3], ln });
+      }
+    });
+    return t;
+  };
+  const parsePs = tk => {
+    let i = 0;
+    const pk = (o = 0) => tk[i + o] || { k: 'eof', v: '', ln: (tk[tk.length - 1]?.ln ?? 0) };
+    const is = v => pk().k !== 'id' && pk().k !== 'num' && pk().v === v;
+    const eat = v => { if (!is(v)) throw `Řádek ${pk().ln + 1}: čekám „${v}“, je tu „${pk().v || 'konec textu'}“.`; return tk[i++]; };
+    const txt = (a, b) => tk.slice(a, b).map(x => x.v).join(' ').replace(/\( /g, '(').replace(/ \)/g, ')');
+    const prim = () => {
+      const t = pk();
+      if (t.k === 'num') { i++; return () => t.n; }
+      if (t.k === 'id') { i++; return env => { if (!env.has(t.v)) throw `Proměnná ${t.v} zatím nemá hodnotu.`; return env.get(t.v); }; }
+      if (is('(')) { i++; const e = expr(); eat(')'); return e; }
+      if (is('-')) { i++; const e = prim(); return env => -e(env); }
+      if (is('not') || is('ne')) { i++; const e = cmp(); return env => !e(env); }
+      throw `Řádek ${t.ln + 1}: čekám výraz, je tu „${t.v || 'konec textu'}“.`;
+    };
+    const bin = (sub, ops) => () => {
+      let l = sub();
+      while (ops[pk().v] && pk().k !== 'id') {
+        const f = ops[tk[i++].v], a = l, b = sub(); l = env => f(a(env), b(env));
+      }
+      return l;
+    };
+    const dz = b => { if (b === 0) throw 'Dělení nulou.'; return b; };
+    const mul = bin(prim, { '*': (a, b) => a * b, '/': (a, b) => a / dz(b), div: (a, b) => Math.trunc(a / dz(b)), mod: (a, b) => a % dz(b) });
+    const add = bin(mul, { '+': (a, b) => a + b, '-': (a, b) => a - b });
+    const cmp = bin(add, { '=': (a, b) => a === b, '<>': (a, b) => a !== b, '<': (a, b) => a < b, '>': (a, b) => a > b, '<=': (a, b) => a <= b, '>=': (a, b) => a >= b });
+    const and = bin(cmp, { and: (a, b) => a && b });
+    const expr = bin(and, { or: (a, b) => a || b, nebo: (a, b) => a || b });
+    const cond = () => { const a = i, e = expr(); return { e, s: txt(a, i) }; };
+    const list = stop => { const b = []; while (pk().k !== 'eof' && !stop.some(is)) { b.push(stmt()); while (is(';') || is('.')) i++; } return b; };
+    const stmt = () => {
+      const t = pk(), ln = t.ln;
+      if (is('začátek')) { i++; const b = list(['konec']); eat('konec'); return { k: 'blk', b }; }
+      if (is('čti')) { i++; eat('('); const vs = []; do { if (pk().k !== 'id') throw `Řádek ${ln + 1}: v čti() musí být proměnná.`; vs.push(tk[i++].v); } while (is(',') && ++i); eat(')'); return { k: 'read', vs, ln }; }
+      if (is('piš')) { i++; eat('('); const a = i, es = [expr()]; while (is(',')) { i++; es.push(expr()); } const s = txt(a, i); eat(')'); return { k: 'write', es, s, ln }; }
+      if (is('dokud')) { i++; const c = cond(); eat('opakuj'); return { k: 'while', c, body: stmt(), ln }; }
+      if (is('opakuj')) { i++; const b = list(['dokud']); const l2 = pk().ln; eat('dokud'); return { k: 'repeat', b, c: cond(), ln: l2 }; }
+      if (is('pro')) {
+        i++; if (pk().k !== 'id') throw `Řádek ${ln + 1}: za „pro“ čekám proměnnou.`;
+        const v = tk[i++].v; eat('od'); const a = expr(); eat('do'); const b = expr(); eat('opakuj'); return { k: 'for', v, a, b, body: stmt(), ln };
+      }
+      if (is('jestliže')) {
+        i++; const c = cond(); eat('pak'); const th = stmt();
+        if (is(';') && pk(1).v === 'jinak' && pk(1).k === 'kw') i++;
+        let el = null; if (is('jinak')) { i++; el = stmt(); }
+        return { k: 'if', c, th, el, ln };
+      }
+      if (t.k === 'id') { i++; eat(':='); const a = i, e = expr(); return { k: 'set', v: t.v, e, s: txt(a, i), ln }; }
+      throw `Řádek ${ln + 1}: nečekané „${t.v || 'konec textu'}“.`;
+    };
+    const prog = list([]); if (pk().k !== 'eof') throw `Řádek ${pk().ln + 1}: přebytečné „${pk().v}“.`;
+    return prog;
+  };
+  const fmtV = v => (v === true ? 'pravda' : v === false ? 'nepravda' : Number.isInteger(v) ? String(v) : String(+v.toFixed(4)).replace('.', ','));
+  const runPs = (prog, inp) => {
+    const env = new Map(), rows = [], out = []; let k = 0;
+    const log = (ln, act, ch = []) => { if (rows.length >= 300) throw 'Více než 300 kroků – nejspíš nekonečný cyklus.'; rows.push({ ln, act, env: new Map(env), ch, out: out.join(', ') }); };
+    const run = s => {
+      if (Array.isArray(s)) return s.forEach(run);
+      switch (s.k) {
+        case 'blk': return run(s.b);
+        case 'read': return s.vs.forEach(v => { if (k >= inp.length) throw `čti(${v}): vstup už došel – doplň další hodnotu.`; env.set(v, inp[k++]); log(s.ln, `čti(${v}) ← ${fmtV(env.get(v))}`, [v]); });
+        case 'write': out.push(s.es.map(e => fmtV(e(env))).join(' ')); return log(s.ln, `piš(${s.s}) → ${out[out.length - 1]}`);
+        case 'set': env.set(s.v, s.e(env)); return log(s.ln, `${s.v} := ${s.s}${s.s === fmtV(env.get(s.v)) ? '' : ` = ${fmtV(env.get(s.v))}`}`, [s.v]);
+        case 'if': { const c = !!s.c.e(env); log(s.ln, `${s.c.s}? ${c ? 'ano → pak' : 'ne → jinak'}`); if (c) run(s.th); else if (s.el) run(s.el); return; }
+        case 'while': for (;;) { const c = !!s.c.e(env); log(s.ln, `dokud ${s.c.s}? ${c ? 'ano → tělo' : 'ne → konec cyklu'}`); if (!c) return; run(s.body); }
+        case 'repeat': for (;;) { run(s.b); const c = !!s.c.e(env); log(s.ln, `dokud ${s.c.s}? ${c ? 'ano → znovu' : 'ne → konec cyklu'}`); if (!c) return; }
+        case 'for': {
+          const a = s.a(env), b = s.b(env);
+          for (let x = a; x <= b; x++) { env.set(s.v, x); log(s.ln, `${s.v} = ${x} (od ${a} do ${b}) → tělo`, [s.v]); run(s.body); }
+          return log(s.ln, `konec cyklu pro (${b - a + 1 > 0 ? b - a + 1 : 0}× proběhl)`);
+        }
+      }
+    };
+    run(prog);
+    return { rows, env, out, left: inp.length - k };
+  };
+  WG.reg('trasovani', root => WG.app(root, {
+    state: { pre: 'u1', code: PSEUDO.u1.code, inp: PSEUDO.u1.inp },
+    top: ui => `${WG.lbl('Příklad:')}${WG.sel('pre', Object.entries(PSEUDO).map(([k, p]) => [k, p.h]), ui.pre)}${WG.lbl('Vstup pro čti():')}${WG.txt('inp', ui.inp, 'např. 6, 4, 2, 0', 16)}`
+      + `<textarea data-in="code" class="qw-in" rows="${Math.min(14, ui.code.split('\n').length + 1)}" spellcheck="false" style="display:block;width:100%;margin-top:8px;font:14px var(--mono);white-space:pre">${esc(ui.code)}</textarea>`,
+    input: (ui, k) => { if (k === 'pre') { ui.code = PSEUDO[ui.pre].code; ui.inp = PSEUDO[ui.pre].inp; } ui.step = 0; },
+    steps: ui => {
+      let r;
+      try {
+        const inp = ui.inp.split(/[\s;]+|,\s+|,(?=\S)/).filter(Boolean).map(x => +x.replace(',', '.'));
+        if (inp.some(isNaN)) throw 'Vstup musí být čísla oddělená čárkou.';
+        r = runPs(parsePs(lex(ui.code)), inp);
+      } catch (e) { return [{ title: '', view: WG.note(typeof e === 'string' ? e : 'Chyba: ' + e.message, 'bad') }]; }
+      const vars = [...r.env.keys()], lines = ui.code.split('\n'), hasOut = r.rows.some(x => x.out);
+      const listing = cur => `<div class="qw-cv"><table>${lines.map((L, j) => `<tr class="${j === cur ? 'cur' : ''}"><td class="sm">${j + 1}</td><td class="l" style="white-space:pre">${esc(L) || ' '}</td></tr>`).join('')}</table></div>`;
+      const table = upto => WG.tbl(['#', 'krok', ...vars, ...(hasOut ? ['výstup'] : [])], r.rows.slice(0, upto + 1).map((x, j) => ({
+        cls: j === upto ? 'cur' : '', cells: [j + 1, `<span style="white-space:nowrap">${esc(x.act)}</span>`, ...vars.map(v => (x.env.has(v) ? (x.ch.includes(v) ? `<b>${fmtV(x.env.get(v))}</b>` : fmtV(x.env.get(v))) : '–')), ...(hasOut ? [esc(x.out)] : [])]
+      })));
+      const view = (cur, upto) => `<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start"><div style="flex:0 1 auto">${listing(cur)}</div><div style="flex:1 1 320px;min-width:0">${table(upto)}</div></div>`;
+      const fin = vars.map(v => `${v} = <b>${fmtV(r.env.get(v))}</b>`).join(', ');
+      const S = r.rows.map((x, j) => ({ title: `Řádek ${x.ln + 1}: ${esc(x.act)}`, what: x.ch.length ? `Mění se ${x.ch.join(', ')} (tučně v tabulce).` : 'Vyhodnocení podmínky nebo výstup; proměnné se nemění.', change: vars.filter(v => x.env.has(v)).map(v => `${v} = ${fmtV(x.env.get(v))}`).join(', ') || '–', view: view(x.ln, j) }));
+      S.push({ title: 'Výsledek po skončení algoritmu', what: `Konečné hodnoty: ${fin}.${r.out.length ? ` Výstup: ${esc(r.out.join(', '))}.` : ''}`, why: 'V testu se ptají na hodnoty proměnných po provedení celého algoritmu – tedy na poslední řádek testovací tabulky.', change: r.left ? `Nepřečteno zůstalo ${r.left} vstupních hodnot.` : '', view: view(-1, r.rows.length - 1) + `<div class="qw-big">${fin}</div>` });
       return S;
     }
   }));
