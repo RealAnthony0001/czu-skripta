@@ -1,0 +1,24 @@
+# TODO – ČZU Skripta
+
+## Na řadě
+
+- **Překreslit diagramy předmětů z abstraktních boxů na realistické ilustrace** (pokyn uživatele 2026-12-05) podle vzoru cvut-skripta – plán a odhad níže. Teď se nepřekresluje.
+
+## Překreslení diagramů (abstraktní boxy → realistické ilustrace)
+
+Vzor: cvut-skripta (`assets/dg-net.js`, NET – kresby zařízení, terminál, soubory, složky, disky, telefon, editor kódu, osoby, okna s tabulkami; číslované kroky ①②③ přímo v obrázku a popisek na ně odkazuje; viz tabulka „Překreslení diagramů“ v `cvut-skripta/TODO.md`). Než se začne, zkopírovat `assets/dg-net.js` a jeho styly (`.nv …` a tokeny `--dv*`, `--scr*` ze `cvut-skripta/assets/style.css`) a načíst ho v `<předmět>/index.html` před `diagrams.js`.
+
+Pravidlo: překreslovat jen tam, kde existují reálné objekty (zařízení, dokumenty, okna aplikací, lidé, budovy). Grafy, automaty, Vennovy diagramy, tabulky převodů, bity, časové osy gramatiky a schémata pojmů zůstávají abstraktní – mají už sjednocený styl čar (`.dg svg:not(.nv)`, viz `DESIGN.md`).
+
+Náklady podle cvut-skripta (BI-MIT): ~5,5k výstupních tokenů na diagram; pracovat v dávkách po ~20–25 diagramech, každá dávka v nové session. Každá nová sada ilustrací (mimo NET) je jednorázově ~30–50k tokenů navíc. „Diagramů“ = bloky `svg` + obrázky widgetů (`fig`); „Kandidáti“ = odhad diagramů s reálnými objekty (před prací u předmětu projít a vybrat znovu).
+
+| Předmět | Diagramů | Kandidáti (odhad) | Výstup (odhad) | Ilustrace | Stav |
+|---|---|---|---|---|---|
+| UPP | 61 | ~16: disk (plotny, stopy), optická mechanika, LCD, laserová a další tiskárny, sběrnice a deska, registry CPU, GPU, paměť, soubory, DBMS, topologie sítě, Wi-Fi, přepínač | ~90k | NET (zařízení, disky, RAM, síť, soubory) + nová sada: tiskárna, monitor, základní deska (~40k) | – |
+| ZPN | 39 | ~9: stránka zákona a citace, Sbírka, smlouva (kontrakt, koupě nemovitosti), kalendář lhůt, soustava soudů, úřady (živnostenský, obec, kraj), legislativní proces | ~50k | nová sada: dokument / list zákona, budovy úřadů a soudů (~40k); osoby z NET | – |
+| TŘOS | 32 | ~6: komunikace (účastníci, kanál), delegování, organizační stupně (lidé v hierarchii), Mintzbergovy role | ~35k | NET (osoby, dokumenty) | – |
+| MLG | 32 | 0 – grafy, automaty, Hasseho a Vennovy diagramy, stromy formulí | – | abstraktní, jen sjednocený styl čar | ok (styl) |
+| ALG | 23 | ~4: okno Snap! (`snapOkno`), scéna se želvou (`zelva`), zásobník, šifrování zprávy (`xorSifra`) | ~22k | NET (okno, editor kódu) | – |
+| ANG | 64 | ~6: telefonování (L9), e-mail (L11), networking a profese (L11, L12), jídlo (L3) | ~33k | NET (telefon, okno e-mailu, osoby) | – |
+
+Celkem ~41 diagramů, ~230k výstupních tokenů + nové sady ~80k → 2–3 dávky (UPP; ZPN; TŘOS + ALG + ANG).

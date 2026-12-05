@@ -5,6 +5,7 @@ Statický web bez build kroku a bez závislostí: HTML + JS soubory, otevře se 
 
 ```
 index.html              rozcestník předmětů (karty)
+TODO.md                 rozpracované a plánované úkoly (plán překreslení diagramů)
 DESIGN.md               design systém (tokeny, typografie, rozvržení, komponenty) – zdroj pravdy pro vzhled
 assets/app.js           společný engine (vykreslení témat, hledání, kartičky)
 assets/style.css        styly (tmavý/světlý motiv přes CSS proměnné); vzhled řídí DESIGN.md
