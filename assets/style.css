@@ -3,8 +3,8 @@
 
 /* ── tokeny ─────────────────────────────────────────────── */
 :root{
-  --bg:oklch(0.175 0.006 250);--panel:oklch(0.205 0.007 250);--panel2:oklch(0.24 0.008 250);
-  --line:oklch(0.30 0.008 250);--line2:oklch(0.44 0.012 250);--text:oklch(0.93 0.004 250);--muted:oklch(0.72 0.01 250);
+  --bg:oklch(0.145 0.006 250);--panel:oklch(0.172 0.007 250);--panel2:oklch(0.205 0.008 250);
+  --line:oklch(0.27 0.008 250);--line2:oklch(0.41 0.012 250);--text:oklch(0.93 0.004 250);--muted:oklch(0.72 0.01 250);
   --accent:oklch(0.70 0.18 33);--on:oklch(0.16 0.02 33);
   --def:oklch(0.76 0.11 240);--law:oklch(0.86 0.12 100);--tip:oklch(0.86 0.01 250);--warn:oklch(0.80 0.14 72);
   --bad:oklch(0.72 0.17 18);--ex:oklch(0.77 0.12 350);--ok:oklch(0.78 0.13 155);
@@ -401,7 +401,7 @@ button.qw-b{font:14px var(--mono);padding:3px 9px;min-width:32px;justify-content
 .dg svg:not(.nv) .ln{stroke:var(--dvs);stroke-width:2;stroke-linecap:round}.dg svg:not(.nv) .lA,.dg svg:not(.nv) .lD,.dg svg:not(.nv) .lW{stroke-width:2.3;stroke-linecap:round}
 
 /* ── realistické ilustrace (assets/dg-net.js, NET – převzato z cvut-skripta) ─ */
-:root{--dvb:oklch(0.31 0.008 250);--dvf:oklch(0.24 0.008 250);--dvs:oklch(0.52 0.012 250);--dvo:oklch(0.12 0.006 250);--scr:oklch(0.14 0.012 250);--scrt:oklch(0.86 0.06 160)}
+:root{--dvb:oklch(0.29 0.008 250);--dvf:oklch(0.215 0.008 250);--dvs:oklch(0.52 0.012 250);--dvo:oklch(0.12 0.006 250);--scr:oklch(0.14 0.012 250);--scrt:oklch(0.86 0.06 160)}
 [data-theme=light]{--dvb:oklch(0.93 0.004 250);--dvf:oklch(0.80 0.006 250);--dvs:oklch(0.58 0.012 250);--dvo:oklch(0.30 0.01 250);--scr:oklch(0.22 0.014 250);--scrt:oklch(0.90 0.06 160)}
 .dg svg.nv{font:13px var(--sans)}
 .nv .nv-ar{fill:none;stroke-linecap:round;stroke-linejoin:round}.nv .nv-ds{stroke-dasharray:6 5}
