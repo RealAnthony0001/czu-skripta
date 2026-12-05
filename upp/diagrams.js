@@ -307,17 +307,28 @@ const UPP = (() => {
     return svg(720, 262, o);
   };
 
-  // 26) sběrnicová architektura osobního počítače
+  // 26) sběrnice na základní desce: CPU – severní můstek (paměť, grafika) – jižní můstek (periferie)
   const busDiagram = () => {
-    const bottom = ['PCI / PCIe sloty', 'USB, FireWire', 'HDD, CD / DVD', 'zvuk, síť, modem', 'BIOS (ROM)'];
-    let o = box(290, 8, 140, 42, 'fA', 'Procesor (CPU)', 'L1 cache') + line(360, 50, 360, 92, 'lA', 'both') + text(372, 76, 'procesorová sběrnice', 'sm tA') +
-      box(265, 92, 190, 52, 'fE', 'Severní můstek', 'paměťový řadič') +
-      box(15, 92, 150, 52, 'fD', 'Operační paměť', 'DRAM') + line(165, 118, 265, 118, 'ln', 'both') + text(215, 108, 'paměťová', 'c sm mu') + text(215, 136, 'sběrnice', 'c sm mu') +
-      box(555, 92, 150, 52, 'fD', 'Grafická karta', 'AGP / PCI Express') + line(455, 118, 555, 118, 'ln', 'both') + text(505, 110, 'AGP / PCIe', 'c sm mu') +
-      line(360, 144, 360, 184, 'ln', 'both') + text(372, 168, 'sběrnice mezi můstky', 'sm mu') +
-      box(265, 184, 190, 52, 'fW', 'Jižní můstek', 'pomalejší periferie') + line(360, 236, 360, 262, 'ln') + line(75, 262, 645, 262, 'ln');
-    bottom.forEach((t, i) => { const cx = 75 + i * 142.5; o += line(cx, 262, cx, 280, 'ln', 'end') + box(cx - 62, 280, 124, 40, 'b', t); });
-    return svg(720, 332, o);
+    const N = NET, tr = (d, c, w = 4) => `<path d="${d}" class="nv-trace s-${c}" style="stroke-width:${w}"/>`;
+    let o = N.r(10, 10, 720, 400, 'nv-pcb', 10) + N.t(24, 32, 'základní deska', 'nv-sub');
+    // sběrnice (spoje) pod součástkami
+    o += tr('M370,100 V150', 'A', 6) + tr('M300,178 H218', 'D', 5) + tr('M440,178 H520', 'D', 5) + tr('M370,212 V262', 'M', 4) +
+      tr('M300,284 H150 V316', 'W', 3) + tr('M300,300 H262 V330', 'W', 3) + tr('M440,284 H470 V318', 'W', 3) + tr('M440,296 H555 V318', 'W', 3) + tr('M440,306 H640 V318', 'W', 3);
+    o += N.chip(310, 34, 120, 64, 'CPU', { c: 'A' }) + N.t(442, 52, 'procesor', 'nv-lab') + N.t(442, 68, 'L1 cache', 'nv-sub');
+    o += N.t(380, 130, 'procesorová sběrnice', 'nv-tg t-A');
+    o += N.chip(300, 150, 140, 56, 'severní můstek') + N.t(362, 226, 'paměťový řadič', 'nv-sub e');
+    o += N.ram(40, 138, 168) + N.ram(40, 188, 168) + N.t(124, 250, 'operační paměť', 'nv-lab c') + N.t(124, 266, 'DRAM', 'nv-sub c') + N.t(259, 168, 'paměťová', 'nv-tg c t-D') + N.t(259, 198, 'sběrnice', 'nv-tg c t-D');
+    o += N.r(520, 172, 196, 12, 'nv-port', 2) + N.r(526, 110, 184, 60, 'nv-body', 4) + N.c(566, 140, 20, 'nv-face') + N.c(566, 140, 6, 'nv-body') +
+      N.t(650, 136, 'grafická karta', 'nv-lab c') + N.t(650, 152, 'AGP / PCI Express', 'nv-sub c') + N.t(480, 168, 'AGP / PCIe', 'nv-tg c t-D');
+    o += N.t(380, 244, 'sběrnice mezi můstky', 'nv-tg');
+    o += N.chip(300, 264, 140, 52, 'jižní můstek') + N.t(370, 334, 'pomalejší periferie', 'nv-sub c');
+    // periferie u spodního okraje
+    o += [0, 1, 2].map(i => N.r(40, 318 + i * 16, 190, 9, 'nv-port', 2)).join('') + N.t(135, 382, 'PCI / PCIe sloty', 'nv-lab c');
+    o += N.chip(246, 336, 34, 22, '') + N.t(263, 382, 'BIOS', 'nv-lab c') + N.t(263, 398, '(ROM)', 'nv-sub c');
+    o += [0, 1].map(i => N.r(458, 322 + i * 20, 26, 14, 'nv-port', 2)).join('') + N.t(471, 382, 'USB,', 'nv-lab c') + N.t(471, 398, 'FireWire', 'nv-sub c');
+    o += [0, 1].map(i => N.r(538, 322 + i * 20, 34, 12, 'm-W', 2)).join('') + N.t(555, 382, 'HDD,', 'nv-lab c') + N.t(555, 398, 'CD / DVD', 'nv-sub c');
+    o += N.r(618, 322, 24, 20, 'nv-port', 2) + [0, 1].map(i => N.c(668 + i * 22, 334, 8, 'nv-face')).join('') + N.t(660, 382, 'zvuk, síť,', 'nv-lab c') + N.t(660, 398, 'modem', 'nv-sub c');
+    return N.svg(740, 420, o);
   };
 
   // 27) aditivní RGB a subtraktivní CMY
@@ -336,16 +347,21 @@ const UPP = (() => {
       `<text x="640" y="40" style="fill:#000;font-size:11px;text-anchor:middle">CMY – subtraktivní</text><text x="690" y="214" style="fill:#555;font-size:11px;text-anchor:end">pigment</text>`);
   };
 
-  // 28) topologie sítě
+  // 28) topologie sítě: sběrnice, hvězda, strom – počítače a přepínače
   const topologyDiagram = () => {
-    const pc = (x, y) => box(x, y, 40, 28, 'b', 'PC');
-    let bus = text(110, 22, 'sběrnice', 'c bd tA') + line(20, 100, 200, 100, 'lA') + rect(14, 92, 8, 16, 'fW') + rect(198, 92, 8, 16, 'fW') + text(110, 196, 'terminátory na obou koncích (žlutě)', 'c sm mu');
-    [40, 90, 140].forEach(x => { bus += line(x + 20, 72, x + 20, 128, 'ln') + pc(x, 44) + pc(x, 128); });
-    const nodes = [[320, 40], [400, 40], [255, 100], [425, 100], [320, 160], [400, 160]];
-    const star = text(360, 22, 'hvězda', 'c bd tA') + nodes.map(([x, y]) => line(360, 114, x + 20, y + 14, 'ln')).join('') + box(305, 94, 110, 40, 'fE', 'switch / hub') + nodes.map(([x, y]) => pc(x, y)).join('');
-    const tree = text(580, 22, 'strom', 'c bd tA') + box(540, 40, 80, 30, 'fE', 'switch') +
-      [[520, 112], [640, 112]].map(([x, y]) => line(580, 70, x + 20, y, 'ln') + box(x - 20, y, 80, 30, 'fE', 'switch') + [[x - 30, 180], [x + 30, 180]].map(([px, py]) => line(x + 20, y + 30, px + 20, py, 'ln') + pc(px, py)).join('')).join('');
-    return svg(720, 220, bus + star + tree);
+    const N = NET, pc = (x, y) => N.pc(x - 17, y, { w: 34, h: 24 }).svg, cab = (d, c = 'D') => `<path d="${d}" class="nv-trace s-${c}" style="stroke-width:2.5"/>`;
+    // sběrnice: koaxiální kabel s odbočkami a terminátory
+    let o = N.t(110, 20, 'sběrnice', 'nv-lab c t-A') + cab('M22,118 H198', 'A');
+    [50, 110, 170].forEach(x => { o += cab(`M${x},92 V118`) + cab(`M${x},118 V144`) + pc(x, 54) + pc(x, 146); });
+    o += N.r(12, 110, 10, 16, 'm-W', 2) + N.r(198, 110, 10, 16, 'm-W', 2) + N.t(110, 212, 'terminátory na obou koncích (žlutě)', 'nv-sub c');
+    // hvězda
+    const sx = 370, sy = 124, st = [[300, 52], [440, 52], [266, 110], [474, 110], [300, 168], [440, 168]];
+    o += N.t(370, 20, 'hvězda', 'nv-lab c t-A') + st.map(([x, y]) => cab(`M${sx},${sy} L${x},${y + 14}`)).join('') + st.map(([x, y]) => pc(x, y)).join('') + N.mini(sx, sy, '', 'M') + N.t(370, 36, 'uprostřed switch / hub', 'nv-sub c');
+    // strom: propojené hvězdy
+    o += N.t(610, 20, 'strom', 'nv-lab c t-A') + cab('M610,60 L555,120') + cab('M610,60 L665,120');
+    [555, 665].forEach(x => { o += cab(`M${x},120 L${x - 28},170`) + cab(`M${x},120 L${x + 28},170`) + pc(x - 28, 168) + pc(x + 28, 168) + N.mini(x, 120); });
+    o += N.mini(610, 60) + N.t(610, 34, 'switch', 'nv-sub c');
+    return N.svg(740, 226, o);
   };
 
   // 29) vodopád × agilní vývoj
@@ -379,21 +395,20 @@ const UPP = (() => {
     return svg(720, 262, o);
   };
 
-  // 31) virtuální paměť: stránky → rámy / disk
+  // 31) virtuální paměť: stránky procesu → rámy v modulu RAM / pevný disk
   const virtMemDiagram = () => {
-    const py = i => 50 + i * 52, map = [2, 0, 'disk', 3];
-    let o = text(95, 28, 'virtuální paměť procesu', 'c bd tA') + text(95, 42, 'stránky (např. 4 kB)', 'c sm mu') +
-      text(395, 28, 'fyzická paměť', 'c bd tA') + text(395, 42, 'rámy stejné velikosti', 'c sm mu');
-    for (let i = 0; i < 4; i++) {
-      o += box(30, py(i), 130, 40, map[i] === 'disk' ? 'fW' : 'fD', 'stránka ' + i) +
-        (i === 1 ? '' : '') + (map[i] === 'disk' ? '' : '') +
-        (typeof map[i] === 'number' ? line(160, py(i) + 20, 330, py(map[i]) + 20, 'lA', 'end') : line(160, py(i) + 20, 330, 292, 'lW ds', 'end'));
-      o += i === 1 ? box(330, py(i), 130, 40, 'pd', 'rám 1', 'jiný proces') : box(330, py(i), 130, 40, typeof map.indexOf(i) === 'number' && map.indexOf(i) >= 0 ? 'fA' : 'b', 'rám ' + i, 'stránka ' + map.indexOf(i));
-    }
-    o += box(330, 270, 130, 44, 'fW', 'pevný disk', 'odložená stránka 2') +
-      text(500, 120, 'OS stránkám přiděluje a odebírá rámy;', 'sm') + text(500, 138, 'na chybějící stránku čeká proces,', 'sm') + text(500, 156, 'než ji OS načte z disku zpět.', 'sm') +
-      text(500, 196, 'Virtuální paměť smí být', 'sm mu') + text(500, 212, 'násobně větší než fyzická.', 'sm mu');
-    return svg(720, 330, o);
+    const N = NET, py = i => 56 + i * 52, map = [2, 0, 'disk', 3], fy = i => 70 + i * 40;
+    let o = N.t(95, 24, 'virtuální paměť procesu', 'nv-lab c') + N.t(95, 40, 'stránky (např. 4 kB)', 'nv-sub c');
+    for (let i = 0; i < 4; i++) o += `<path d="M30,${py(i)} h112 l18,10 v30 h-130 Z" class="nv-file${map[i] === 'disk' ? ' f-W s-W' : ' f-D s-D'}"/>` + N.t(88, py(i) + 26, 'stránka ' + i, 'nv-lab c');
+    // modul RAM (na výšku) s rámy
+    o += N.t(395, 24, 'fyzická paměť (RAM)', 'nv-lab c') + N.t(395, 40, 'rámy stejné velikosti', 'nv-sub c') + N.r(320, 52, 150, 176, 'nv-pcb', 4);
+    for (let i = 6; i < 172; i += 7) o += `<path d="M470,${52 + i} h6" class="nv-pin"/>`;
+    for (let i = 0; i < 4; i++) { const p = map.indexOf(i); o += N.r(334, fy(i) - 12, 122, 32, i === 1 ? 'nv-chip' : 'nv-chip s-A', 2) + N.t(395, fy(i) + 2, 'rám ' + i, 'nv-chipt') + N.t(395, fy(i) + 15, i === 1 ? 'jiný proces' : 'stránka ' + p, 'nv-tiny c' + (i === 1 ? '' : ' t-A')); }
+    o += N.hdd(340, 258, 110, 70) + N.t(395, 346, 'pevný disk', 'nv-lab c') + N.t(395, 362, 'odložená stránka 2', 'nv-sub c t-W');
+    map.forEach((m, i) => { o += typeof m === 'number' ? N.arrow(162, py(i) + 22, 330, fy(m) + 4, 'A', { w: 2 }) : N.flow(`M162,${py(i) + 22} C240,${py(i) + 22} 250,292 336,292`, 'W', { w: 2, dash: 1 }); });
+    o += N.t(500, 110, 'OS stránkám přiděluje a odebírá rámy;', 'nv-sub') + N.t(500, 128, 'na chybějící stránku čeká proces,', 'nv-sub') + N.t(500, 146, 'než ji OS načte z disku zpět.', 'nv-sub') +
+      N.t(500, 186, 'Virtuální paměť smí být', 'nv-lab') + N.t(500, 204, 'násobně větší než fyzická.', 'nv-lab');
+    return N.svg(740, 372, o);
   };
 
   // 32) binární semafor a kritická oblast
@@ -562,128 +577,152 @@ const UPP = (() => {
     return svg(720, 275, o);
   };
 
-  // 45) sekvenční soubor a soubor s přímým přístupem
+  // 45) soubory: sekvenční (páska se čtecí hlavou) a s přímým přístupem
   const fileDiagram = () => {
-    const blk = (x, y, w, t, c) => box(x, y, w, 36, c, t);
-    let o = text(10, 18, 'Sekvenční soubor', 'bd tA') + blk(10, 28, 60, 'PNS', 'fW') + blk(70, 28, 50, 'ZS', 'fW');
-    ['blok 1', 'blok 2', 'blok 3', 'blok 4'].forEach((t, i) => { o += blk(120 + i * 100, 28, 100, t, 'fA'); });
-    o += blk(520, 28, 60, 'KS', 'fW') + text(600, 52, '← konec souboru', 'sm mu') +
-      path('M470,88 V70', 'lD', 'end') + text(470, 104, 'čtecí hlava', 'c sm tD') +
-      text(10, 98, 'PNS – návěští souboru, ZS – značka souboru, KS – blok konce souboru', 'sm mu') +
-      text(10, 124, 'k bloku 4 se dostanu jen přes bloky 1–3 (postupné čtení)', 'sm');
-    o += text(10, 166, 'Soubor s přímým přístupem', 'bd tA') +
-      box(10, 180, 90, 34, 'fE', 'klíč k') + line(100, 197, 150, 197, 'ln', 'end') + box(150, 180, 120, 34, 'fW', 'f(k) / index') + line(270, 197, 320, 197, 'ln', 'end') +
-      box(320, 180, 110, 34, 'fD', 'adresa bloku') + line(430, 197, 480, 197, 'ln', 'end') + box(480, 180, 110, 34, 'fA', 'záznam') +
-      text(10, 240, 'adresovaný: adr = f(k)  ·  indexovaný: adresa se najde v tabulce indexů', 'sm mu') +
-      text(10, 258, 'operace: OPEN, READ, WRITE, REWRITE, DELETE, CLOSE', 'sm mu');
-    return svg(720, 270, o);
+    const N = NET, tx = 150;
+    let o = N.t(10, 18, 'Sekvenční soubor', 'nv-lab t-A') + N.t(10, 36, 'bloky se čtou postupně jako z pásky (ilustrace)', 'nv-sub');
+    o += [40, 680].map(cx => N.c(cx, 82, 30, 'nv-body') + N.c(cx, 82, 9, 'nv-face')).join('') + N.r(40, 56, 640, 6, 'nv-face', 0) + N.r(40, 56, 640, 6, 'nv-ar s-M', 0).replace('class="nv-ar', 'style="stroke-width:1" class="nv-ar');
+    const blk = [['PNS', 60, 'W'], ['ZS', 46, 'W'], ['blok 1', 92, 'A'], ['blok 2', 92, 'A'], ['blok 3', 92, 'A'], ['blok 4', 92, 'A'], ['KS', 56, 'W']];
+    let bx = 86; blk.forEach(([t, w, c]) => { o += N.r(bx, 48, w - 4, 22, `f-${c} s-${c}`, 2) + N.t(bx + (w - 4) / 2, 64, t, 'nv-tg c'); bx += w; });
+    o += N.r(tx + 266, 82, 40, 22, 'nv-body', 4) + N.arrow(tx + 286, 82, tx + 286, 74, 'D', { w: 2 }) + N.t(tx + 286, 122, 'čtecí hlava', 'nv-sub c t-D') + N.arrow(tx + 240, 116, tx + 160, 116, 'M', { w: 1.5 }) + N.t(tx + 150, 120, 'páska se posouvá', 'nv-sub e');
+    o += N.t(10, 146, 'PNS – návěští souboru, ZS – značka souboru, KS – blok konce souboru', 'nv-sub') + N.t(10, 164, 'k bloku 4 se dostanu jen přes bloky 1–3 (postupné čtení)', 'nv-lg');
+    o += N.t(10, 200, 'Soubor s přímým přístupem', 'nv-lab t-A') +
+      N.r(10, 214, 90, 34, 'f-E s-E', 4) + N.t(55, 236, 'klíč k', 'nv-lab c') + N.arrow(100, 231, 146, 231, 'M') +
+      N.r(150, 214, 120, 34, 'f-W s-W', 4) + N.t(210, 236, 'f(k) / index', 'nv-lab c') + N.arrow(270, 231, 316, 231, 'M') +
+      N.r(320, 214, 110, 34, 'f-D s-D', 4) + N.t(375, 236, 'adresa bloku', 'nv-lab c') + N.arrow(430, 231, 486, 231, 'M') +
+      N.hdd(490, 204, 84, 54) + N.r(588, 214, 100, 34, 'f-A s-A', 4) + N.t(638, 236, 'záznam', 'nv-lab c') + N.arrow(574, 231, 586, 231, 'A') +
+      N.t(10, 280, 'adresovaný: adr = f(k)  ·  indexovaný: adresa se najde v tabulce indexů', 'nv-sub') + N.t(10, 298, 'operace: OPEN, READ, WRITE, REWRITE, DELETE, CLOSE', 'nv-sub mo');
+    return N.svg(740, 308, o);
   };
 
-  // 46) soubory × databáze
-  const dbmsDiagram = () => svg(720, 280,
-    text(170, 18, 'Tradiční pohled: soubory', 'c bd tA') +
-    box(10, 40, 100, 34, 'fE', 'aplikace 1') + line(110, 57, 150, 57, 'ln', 'end') + box(150, 40, 130, 34, 'b', 'soubor 1', 'zákazník + adresa') +
-    box(10, 110, 100, 34, 'fE', 'aplikace 2') + line(110, 127, 150, 127, 'ln', 'end') + box(150, 110, 130, 34, 'b', 'soubor 2', 'zákazník + adresa') +
-    box(10, 180, 100, 34, 'fE', 'aplikace 3') + line(110, 197, 150, 197, 'ln', 'end') + box(150, 180, 130, 34, 'b', 'soubor 3', 'zákazník + faktura') +
-    text(170, 248, 'redundance · hrozí nekonzistence · pevné dotazy', 'c sm tW') +
-    text(530, 18, 'Databázový pohled', 'c bd tA') +
-    box(410, 40, 90, 34, 'fE', 'aplikace 1') + box(410, 110, 90, 34, 'fE', 'aplikace 2') + box(410, 180, 90, 34, 'fE', 'aplikace 3') +
-    line(500, 57, 540, 110, 'ln', 'end') + line(500, 127, 540, 127, 'ln', 'end') + line(500, 197, 540, 144, 'ln', 'end') +
-    box(540, 90, 70, 74, 'fA', 'SŘBD') + line(610, 127, 640, 127, 'ln', 'both') + box(640, 90, 70, 74, 'fD', 'databáze', 'integrovaná') +
-    text(560, 248, 'jednou uložená data · práva · souběžný přístup', 'c sm tD'));
+  // 46) soubory × databáze: aplikace v oknech, soubory a sdílená databáze
+  const dbmsDiagram = () => {
+    const N = NET, app = (x, y, t) => N.win(x, y, 100, 44, t, N.r(x + 10, y + 31, 60, 4, 'nv-txl', 1));
+    let o = N.t(170, 18, 'Tradiční pohled: soubory', 'nv-lab c t-A');
+    [['aplikace 1', 'zákazník + adresa'], ['aplikace 2', 'zákazník + adresa'], ['aplikace 3', 'zákazník + faktura']].forEach(([a, f], i) => {
+      const y = 36 + i * 68; o += app(10, y, a) + N.arrow(112, y + 24, 160, y + 24, 'M') + N.fileIco(180, y + 18, '') + N.t(202, y + 16, `soubor ${i + 1}`, 'nv-lab') + N.t(202, y + 32, f, 'nv-sub' + (i < 2 ? ' t-W' : '')); });
+    o += N.t(170, 252, 'redundance · hrozí nekonzistence · pevné dotazy', 'nv-sub c t-W');
+    o += N.t(560, 18, 'Databázový pohled', 'nv-lab c t-A') + [0, 1, 2].map(i => app(400, 36 + i * 68, `aplikace ${i + 1}`)).join('') +
+      N.arrow(502, 60, 548, 112, 'M') + N.arrow(502, 128, 548, 128, 'M') + N.arrow(502, 196, 548, 144, 'M') +
+      N.r(552, 104, 76, 48, 'nv-body', 4) + [0, 1].map(i => N.r(560, 112 + i * 20, 40, 10, 'nv-face', 1) + N.c(616, 117 + i * 20, 2.6, 'nv-led')).join('') + N.t(590, 172, 'SŘBD', 'nv-lab c') + N.arrow(630, 128, 654, 128, 'D', { both: 1, w: 1.6 }) + N.db(690, 100, 64, 60, 'D') + N.t(690, 182, 'databáze', 'nv-lab c') + N.t(690, 198, 'integrovaná', 'nv-sub c') +
+      N.t(560, 252, 'jednou uložená data · práva · souběžný přístup', 'nv-sub c t-D');
+    return N.svg(740, 264, o);
+  };
 
-  // ---------- T17 Technické vybavení I ----------
-  // 47) pevný disk: plotna, stopa, sektor, cylindr
+  // 47) pevný disk: plotna, stopa, sektor, cylindr – kresba disku bez víka a řez plotnami
   const hddDiagram = () => {
-    const cx = 150, cy = 140, pol = (r, a) => [cx + r * Math.cos(a * Math.PI / 180), cy + r * Math.sin(a * Math.PI / 180)];
-    let o = text(cx, 14, 'plotna shora', 'c sm bd tA');
-    [40, 65, 90, 115].forEach(r => { o += `<circle cx="${cx}" cy="${cy}" r="${r}" class="pd"/>`; });
-    o += `<circle cx="${cx}" cy="${cy}" r="102" style="fill:none;stroke:var(--def);stroke-opacity:.28;stroke-width:23"/>`;
-    const [a1, a2] = pol(115, -25), [b1, b2] = pol(90, -25), [c1, c2] = pol(115, 5), [d1, d2] = pol(90, 5);
-    o += path(`M${a1},${a2} A115,115 0 0 1 ${c1},${c2} L${d1},${d2} A90,90 0 0 0 ${b1},${b2} Z`, 'fA') + `<circle cx="${cx}" cy="${cy}" r="14" class="b"/>` +
-      text(cx + 150, 40, 'sektor (512 B)', 'sm tA') + line(cx + 148, 44, pol(102, -10)[0] + 2, pol(102, -10)[1] - 2, 'lA', 'end') +
-      text(cx + 150, 124, 'stopa (soustředný prstenec)', 'sm tD') + line(cx + 148, 128, pol(102, 60)[0] + 2, pol(102, 60)[1] - 2, 'lD', 'end');
-    const sx = 470;
-    o += text(sx + 100, 14, 'řez: 2 plotny = 4 strany', 'c sm bd tA') + rect(sx + 8, 30, 8, 196, 'b') + text(sx + 12, 244, 'vřeteno', 'c sm mu') +
-      rect(sx + 16, 70, 150, 12, 'fW') + rect(sx + 16, 150, 150, 12, 'fW') + text(sx + 90, 66, 'plotna 1', 'c sm mu') + text(sx + 90, 146, 'plotna 2', 'c sm mu') +
-      rect(sx + 124, 50, 28, 126, 'pd') + text(sx + 138, 196, 'cylindr', 'c sm tD bd') + rect(sx + 176, 52, 8, 124, 'fE') + text(sx + 180, 214, 'rameno s hlavami', 'c sm mu');
-    [58, 84, 138, 164].forEach(y => { o += rect(sx + 130, y, 16, 8, 'fE') + line(sx + 146, y + 4, sx + 176, y + 4, 'ln'); });
-    return svg(720, 262, o);
+    const N = NET, cx = 160, cy = 146, pol = (r, a) => [+(cx + r * Math.cos(a * Math.PI / 180)).toFixed(1), +(cy + r * Math.sin(a * Math.PI / 180)).toFixed(1)];
+    const arc = (r1, r2, a1, a2) => { const [p, q] = pol(r2, a1), [u, v] = pol(r2, a2), [e, f] = pol(r1, a2), [g, h] = pol(r1, a1); return `M${p},${q} A${r2},${r2} 0 0 1 ${u},${v} L${e},${f} A${r1},${r1} 0 0 0 ${g},${h} Z`; };
+    const [hx, hy] = pol(80, 8), [sx, sy] = pol(80, -55), [tx, ty] = pol(80, 40);
+    let o = N.t(160, 16, 'disk bez víka (shora)', 'nv-lab c') + N.r(28, 28, 264, 238, 'nv-body', 12) + [[40, 40], [280, 40], [40, 254], [280, 254]].map(([x, y]) => N.c(x, y, 4, 'nv-face')).join('');
+    o += N.c(cx, cy, 108, 'nv-plat');
+    [46, 63, 97].forEach(r => { o += `<circle cx="${cx}" cy="${cy}" r="${r}" class="nv-ar" style="stroke:var(--dvo);stroke-width:1;opacity:.5"/>`; });
+    o += `<circle cx="${cx}" cy="${cy}" r="80" class="nv-ar s-D" style="stroke-width:3"/>` + `<path d="${arc(71, 89, -70, -40)}" class="f-A s-A" style="stroke-width:2"/>`;
+    o += N.c(cx, cy, 20, 'nv-face') + N.c(cx, cy, 7, 'nv-body');
+    o += `<path d="M262,236 L${hx + 4},${hy + 6}" class="nv-arm" style="stroke-width:7"/>` + N.c(262, 236, 15, 'nv-body') + N.c(262, 236, 5, 'nv-face') + N.r(hx - 6, hy - 4, 14, 9, 'm-W', 2);
+    o += N.flow(`M318,62 L${sx + 6},${sy - 2}`, 'A', { w: 1.5 }) + N.t(322, 60, 'sektor (512 B)', 'nv-lab t-A') +
+      N.flow(`M318,132 L${hx + 12},${hy}`, 'W', { w: 1.5 }) + N.t(322, 130, 'čtecí hlava', 'nv-lab t-W') + N.t(322, 146, 'na rameni', 'nv-sub') +
+      N.flow(`M318,206 L${tx + 4},${ty + 2}`, 'D', { w: 1.5 }) + N.t(322, 204, 'stopa', 'nv-lab t-D') + N.t(322, 220, 'soustředný prstenec', 'nv-sub');
+    // řez: 2 plotny = 4 strany, hlavy nad i pod každou plotnou
+    const x0 = 486;
+    o += N.t(600, 16, 'řez: 2 plotny = 4 strany', 'nv-lab c') + N.r(x0, 34, 12, 200, 'nv-body', 2) + N.t(x0 + 6, 252, 'vřeteno', 'nv-sub c');
+    [86, 166].forEach((y, i) => { o += N.r(x0 + 12, y, 156, 10, 'nv-plat', 2) + N.t(x0 + 60, y - 8, `plotna ${i + 1}`, 'nv-sub c'); });
+    o += N.r(x0 + 116, 64, 30, 134, 'nv-ar s-D nv-ds', 4).replace('class="nv-ar', 'style="stroke-width:2" class="nv-ar') + N.t(x0 + 131, 216, 'cylindr', 'nv-lab c t-D');
+    o += N.r(x0 + 196, 56, 14, 150, 'nv-body', 3);
+    [74, 104, 154, 184].forEach(y => { o += `<path d="M${x0 + 196},${y + 3} H${x0 + 140}" class="nv-arm"/>` + N.r(x0 + 122, y, 20, 7, 'm-W', 2); });
+    o += N.t(x0 + 203, 228, 'rameno', 'nv-sub c') + N.t(x0 + 203, 243, 's hlavami', 'nv-sub c');
+    return N.svg(740, 270, o);
   };
 
   // 48) čtení optického disku: pevnina / jamka → bity
   const opticalDiagram = () => {
-    const st = 'LLPPPLLLPL', w = 56, x0 = 70, bits = [...st].map((c, i) => (c !== (i ? st[i - 1] : 'L') ? '1' : '0')).join('');
-    let d = `M${x0},96`, o = '';
-    [...st].forEach((c, i) => { const y = c === 'L' ? 96 : 126, prev = i ? (st[i - 1] === 'L' ? 96 : 126) : 96; d += `L${x0 + i * w},${y}`; d += `L${x0 + (i + 1) * w},${y}`; });
+    const N = NET, st = 'LLPPPLLLPL', w = 54, x0 = 190, bits = [...st].map((c, i) => (c !== (i ? st[i - 1] : 'L') ? '1' : '0')).join('');
+    // disk s výřezem
+    let o = N.c(86, 118, 70, 'nv-plat') + N.c(86, 118, 16, 'nv-face') + N.c(86, 118, 7, 'nv-body') +
+      `<path d="M86,118 m-58,0 a58,58 0 1 1 116,0 a54,54 0 1 1 -108,0 a50,50 0 1 1 100,0 a46,46 0 1 1 -92,0" class="nv-ar" style="stroke:var(--dvo);stroke-width:1;opacity:.45"/>` +
+      `<circle cx="140" cy="96" r="9" class="nv-ar s-A" style="stroke-width:2"/>` + N.flow('M149,92 L186,84', 'A', { w: 1.5, dash: 1, end: false }) + N.flow('M149,104 L186,170', 'A', { w: 1.5, dash: 1, end: false }) +
+      N.t(86, 210, 'jediná spirálová stopa', 'nv-sub c') + N.t(86, 226, 'dlouhá 5,77 km', 'nv-sub c');
+    let d = `M${x0},100`;
+    [...st].forEach((c, i) => { const y = c === 'L' ? 100 : 128; d += `L${x0 + i * w},${y}L${x0 + (i + 1) * w},${y}`; });
     d += `L${x0 + st.length * w},160 L${x0},160 Z`;
-    o += path(d, 'fW');
-    [...st].forEach((c, i) => { o += text(x0 + i * w + w / 2, c === 'L' ? 86 : 116, c === 'L' ? 'pevnina' : 'jamka', 'c sm' + (c === 'L' ? ' tA' : ' tW')); });
-    o += cells(x0, 176, bits, [...bits].map(b => (b === '1' ? 'fA' : 'b')), w, 34) + text(10, 198, 'bity', 'bd') +
-      text(x0 + 2 * w, 24, 'laser + senzor', 'c sm bd tD') + line(x0 + 2 * w - 16, 34, x0 + 2 * w - 16, 70, 'lD', 'end') + line(x0 + 2 * w + 16, 70, x0 + 2 * w + 16, 34, 'lD', 'end') +
-      text(x0 + 2 * w + 36, 56, 'odraz', 'sm tD') +
-      text(x0, 238, 'změna odraženého světla (pevnina ↔ jamka) = 1 · beze změny = 0', 'sm') +
-      text(x0, 256, 'jamky jsou vyraženy do jediné spirálové stopy dlouhé 5,77 km', 'sm mu');
-    return svg(720, 268, o);
+    o += `<path d="${d}" class="nv-plat"/>` + N.r(x0, 160, st.length * w, 10, 'nv-face', 0);
+    st.replace(/(L+|P+)/g, (m, _, i) => { o += N.t(x0 + (i + m.length / 2) * w, m[0] === 'L' ? 92 : 120, m[0] === 'L' ? 'pevnina' : 'jamka', 'nv-sub c ' + (m[0] === 'L' ? 't-A' : 't-W')); return m; });
+    // optická hlava: laser + senzor nad 2. přechodem
+    const hx = x0 + 2 * w;
+    o += N.r(hx - 42, 18, 84, 30, 'nv-body', 5) + N.t(hx, 37, 'laser + senzor', 'nv-tiny c') + `<ellipse cx="${hx}" cy="52" rx="16" ry="4" class="nv-face"/>` +
+      N.arrow(hx - 8, 56, hx - 8, 92, 'A', { w: 2 }) + N.arrow(hx + 8, 92, hx + 8, 58, 'D', { w: 2 }) + N.t(hx + 16, 76, 'odraz', 'nv-sub t-D');
+    o += DG.cells(x0, 184, bits, [...bits].map(b => (b === '1' ? 'fA' : 'b')), w, 32) + N.t(x0 - 10, 205, 'bity', 'nv-lab e') +
+      N.t(x0, 244, 'změna odraženého světla (pevnina ↔ jamka) = 1 · beze změny = 0', 'nv-lg');
+    return N.svg(740, 256, o);
   };
 
-  // ---------- T18 Technické vybavení II ----------
-  // 49) LCD: cesta světla
+  // 49) LCD: vrstvy panelu v rozloženém pohledu, světlo jde zleva doprava
   const lcdDiagram = () => {
-    const bs = [['Podsvícení', 'diody LED', 'fW'], ['Polarizační filtr 1', 'řídí směr světla', 'fA'], ['Tekuté krystaly', 'natáčejí světlo', 'fD'], ['Polarizační filtr 2', 'řídí množství světla', 'fA'], ['Bod obrazovky', '3 buňky R, G, B', 'fE']];
-    let o = '';
-    bs.forEach(([t, s, c], i) => { const x = 10 + i * 142; o += box(x, 40, 120, 64, c, t, s) + (i < 4 ? line(x + 120, 72, x + 142, 72, 'lW', 'end') : ''); });
-    o += text(360, 24, 'světlo prochází vrstvami zleva doprava', 'c sm mu');
-    ['R', 'G', 'B'].forEach((c, i) => { o += box(600 + i * 34, 124, 30, 30, ['fA', 'fD', 'fD'][i], c); });
-    o += text(360, 190, 'čím víc světla druhý filtr propustí, tím je bod světlejší', 'c sm') + text(360, 212, 'barvu dává kombinace tří buněk (stejně jako u CRT: RGB)', 'c sm mu');
-    return svg(720, 225, o);
+    const N = NET, y = 42, H = 120, D = 34, lay = (x, cls) => `<path d="M${x},${y + D} L${x + D},${y} L${x + D},${y + H} L${x},${y + H + D} Z" class="${cls}" style="stroke-width:1.4"/>`;
+    const L = [['podsvícení', 'diody LED'], ['polarizační filtr 1', 'řídí směr světla'], ['tekuté krystaly', 'natáčejí světlo'], ['polarizační filtr 2', 'řídí množství světla'], ['bod obrazovky', '3 buňky R, G, B']];
+    const X = i => 40 + i * 140;
+    let o = N.t(370, 18, 'světlo prochází vrstvami zleva doprava', 'nv-sub c');
+    // paprsky
+    [78, 102, 126].forEach(py => { o += N.arrow(X(0) + D + 4, py, X(4) - 6, py + 8, 'W', { w: 1.6, dash: 1 }); });
+    o += lay(X(0), 'f-W s-W') + [0, 1, 2].map(k => N.c(X(0) + 17, y + 46 + k * 30, 5, 'm-W')).join('');
+    o += lay(X(1), 'nv-fld') + [0, 1, 2, 3, 4, 5].map(k => `<path d="M${X(1) + 6 + k * 5},${y + D - 4 - k * 5 + 8} v${H - 6}" class="nv-ar s-M" style="stroke-width:1"/>`).join('');
+    o += lay(X(2), 'f-D s-D') + [0, 1, 2, 3].map(k => `<ellipse cx="${X(2) + 17}" cy="${y + 40 + k * 26}" rx="11" ry="4" transform="rotate(${-60 + k * 40} ${X(2) + 17} ${y + 40 + k * 26})" class="m-D"/>`).join('');
+    o += lay(X(3), 'nv-fld') + [0, 1, 2, 3, 4, 5].map(k => `<path d="M${X(3) + 4},${y + D + 14 + k * 18} l${D - 8},-${D - 8}" class="nv-ar s-M" style="stroke-width:1"/>`).join('');
+    o += lay(X(4), 'nv-body') + ['A', 'O', 'D'].map((c, k) => `<path d="M${X(4) + 4 + k * 10},${y + D - 4 - k * 10 + 12} l9,-9 v${H - 26} l-9,9 Z" class="m-${c}"/>`).join('');
+    L.forEach(([h, s], i) => { o += N.t(X(i) + D / 2, y + H + D + 26, h, 'nv-lab c') + N.t(X(i) + D / 2, y + H + D + 42, s, 'nv-sub c'); });
+    o += N.t(370, 272, 'čím víc světla druhý filtr propustí, tím je bod světlejší', 'nv-lg c') + N.t(370, 292, 'barvu dává kombinace tří buněk (stejně jako u CRT: RGB)', 'nv-sub c');
+    return N.svg(740, 304, o);
   };
 
-  // 50) laserová tiskárna
+  // 50) laserová tiskárna v řezu: laser → zrcadlo → válec, toner, přenos na papír, fixace
   const laserDiagram = () => {
-    const cx = 330, cy = 134, r = 64;
-    return svg(720, 300,
-      box(20, 20, 120, 40, 'fW', 'laser', 'modulovaný paprsek') + line(140, 44, cx - 50, cy - 40, 'lW ds', 'end') + text(300, 52, '① paprsek vybíjí náboj na válci', 'sm tW') +
-      `<circle cx="${cx}" cy="${cy}" r="${r}" class="fA"/>` + text(cx, cy - 2, 'válec', 'c bd') + text(cx, cy + 16, 'nabitý povrch', 'c sm mu') +
-      box(100, 148, 120, 44, 'fE', 'toner', 'ulpí na vybitém') + line(220, 166, cx - 56, cy + 36, 'lA', 'end') + text(100, 142, '② toner na válec', 'sm tA') +
-      rect(20, 204, 680, 8, 'b') + text(26, 198, 'papír', 'sm mu') + line(570, 208, 700, 208, 'ln', 'end') +
-      `<circle cx="${cx}" cy="242" r="28" class="fD"/>` + text(cx, 246, 'přenos', 'c sm') + text(cx - 38, 244, '③ toner se přenese na papír', 'e sm tD') +
-      `<circle cx="520" cy="190" r="14" class="fW"/><circle cx="520" cy="226" r="14" class="fW"/>` + text(520, 262, '④ fixace – vyhřívací válečky', 'c sm tW') +
-      text(610, 60, 'Elektrostatický princip:', 'c sm bd') + text(610, 78, 'toner drží jen tam,', 'c sm') + text(610, 94, 'kde laser náboj vybil.', 'c sm'));
+    const N = NET, dx = 330, dy = 160, r = 58;
+    let o = N.r(20, 28, 470, 250, 'nv-fld', 16) + N.t(34, 48, 'tiskárna v řezu', 'nv-sub');
+    o += N.r(46, 62, 120, 50, 'nv-body', 6) + N.t(106, 84, 'laser', 'nv-lab c') + N.t(106, 100, 'modulovaný paprsek', 'nv-tiny c');
+    o += `<path d="M196,72 l13,7.5 v15 l-13,7.5 l-13,-7.5 v-15 Z" class="nv-plat"/>` + N.t(196, 124, 'zrcadlo', 'nv-sub c');
+    o += N.arrow(166, 87, 182, 87, 'W', { w: 2.5 }) + N.arrow(208, 92, dx - 30, dy - 50, 'W', { w: 2.5 }) + N.num(266, 108, 1, 'W');
+    o += `<circle cx="${dx}" cy="${dy}" r="${r}" class="f-D s-D" style="stroke-width:2"/>` + N.t(dx, dy - 2, 'válec', 'nv-lab c') + N.t(dx, dy + 15, 'nabitý povrch', 'nv-sub c');
+    o += N.r(130, 132, 116, 66, 'nv-body', 8) + N.t(188, 156, 'toner', 'nv-lab c') + N.t(188, 172, 'ulpí na vybitém', 'nv-tiny c') +
+      [0, 1, 2, 3, 4, 5, 6, 7].map(k => N.c(146 + k * 12, 186 + (k % 2) * 4, 2.5, 'm-M')).join('') + N.c(262, 170, 15, 'nv-body') + N.num(262, 140, 2, 'A');
+    o += N.r(36, 224, 560, 6, 'nv-file', 1) + N.t(44, 218, 'papír', 'nv-sub') + N.arrow(520, 244, 590, 244, 'M', { w: 1.5 });
+    o += N.c(dx, 243, 12, 'nv-body') + N.num(dx + 32, 252, 3, 'D');
+    o += N.c(440, 212, 13, 'f-W s-W') + N.c(440, 243, 13, 'f-W s-W') + N.num(468, 200, 4, 'W');
+    o += [['W', 'paprsek vybíjí náboj na válci'], ['A', 'toner ulpí na vybitých místech'], ['D', 'toner se přenese na papír'], ['W', 'fixace: vyhřívací válečky']].map(([c, t], i) => N.num(529, 70 + i * 26, i + 1, c) + N.t(548, 74.5 + i * 26, t, 'nv-lg')).join('') +
+      N.t(518, 186, 'Elektrostatický princip:', 'nv-lab') + N.t(518, 204, 'toner drží jen tam,', 'nv-sub') + N.t(518, 220, 'kde laser náboj vybil.', 'nv-sub');
+    return N.svg(740, 292, o);
   };
 
-  // 51) hub × switch
+  // 51) hub × switch: rámec od A pro B
   const switchDiagram = () => {
-    const pc = (x, y, t, c = 'b') => box(x, y, 50, 30, c, t);
+    const N = NET, cab = (d, c) => `<path d="${d}" class="nv-trace s-${c}" style="stroke-width:${c === 'M' ? 2 : 3}"/>`;
     const panel = (ox, name, sw) => {
-      let o = text(ox + 170, 18, name, 'c bd tA') + box(ox + 120, 100, 100, 44, sw ? 'fA' : 'fW', sw ? 'switch' : 'hub');
-      const nodes = [[10, 40, 'A', 'fE'], [10, 190, 'B', 'fD'], [290, 40, 'C', 'b'], [290, 190, 'D', 'b']];
-      nodes.forEach(([x, y, t, c]) => { o += pc(ox + x, y, t, c); });
-      o += line(ox + 60, 70, ox + 120, 112, 'lA', 'end');
-      o += line(ox + 120, 132, ox + 60, 198, 'lA', 'end');
-      o += sw ? line(ox + 220, 112, ox + 290, 62, 'ln ds') + line(ox + 220, 132, ox + 290, 200, 'ln ds') : line(ox + 220, 112, ox + 290, 62, 'lA', 'end') + line(ox + 220, 132, ox + 290, 200, 'lA', 'end');
-      o += text(ox + 170, 250, sw ? 'jen na port s příjemcem B (tabulka MAC adres)' : 'na všechny ostatní porty (B, C, D)', 'c sm ' + (sw ? 'tD' : 'tW'));
+      const hub = { x: ox + 170, y: 132 }, pcs = [[ox + 46, 56, 'A'], [ox + 46, 186, 'B'], [ox + 294, 56, 'C'], [ox + 294, 186, 'D']];
+      let o = N.t(ox + 170, 20, name, 'nv-lab c t-A');
+      pcs.forEach(([x, y, t]) => { const hit = t === 'A' || t === 'B' || !sw; o += cab(`M${x},${y + 30} L${hub.x},${hub.y}`, hit ? (t === 'A' ? 'A' : sw ? 'D' : 'W') : 'M'); });
+      o += N.router(hub.x - 64, hub.y - 26, { name: sw ? 'switch' : 'hub', ports: 4, nameW: 46, h: 50, w: 128, on: sw ? [0, 1] : [0, 1, 2, 3] }).svg;
+      pcs.forEach(([x, y, t]) => { o += N.pc(x - 22, y, { w: 44, h: 30 }).svg + N.t(x, y + 20, t, 'nv-lab c t-' + (t === 'A' ? 'A' : t === 'B' ? 'D' : 'M')); });
+      o += N.pkt(ox + 106, 90, 'A', '') + N.pkt(ox + 108, 170, sw ? 'D' : 'W') + (sw ? '' : N.pkt(ox + 232, 90, 'W') + N.pkt(ox + 232, 170, 'W'));
+      o += N.t(ox + 170, 252, sw ? 'jen na port s příjemcem B (tabulka MAC adres)' : 'na všechny ostatní porty (B, C, D)', 'nv-sub c ' + (sw ? 't-D' : 't-W'));
       return o;
     };
-    return svg(720, 268, panel(0, 'Hub (opakovač)', false) + panel(370, 'Switch (přepínač)', true));
+    return N.svg(740, 266, panel(0, 'Hub (opakovač)', false) + N.flow('M370,40 V236', 'M', { dash: 1, end: false, w: 1 }) + panel(380, 'Switch (přepínač)', true));
   };
 
-  // 52) Wi-Fi: ad-hoc, infrastructure, WDS
+  // 52) Wi-Fi: ad-hoc, infrastructure, WDS – notebooky, přístupové body a vlny
   const wifiDiagram = () => {
-    const pc = (x, y, t) => box(x, y, 44, 28, 'b', t), ap = (x, y, t = 'AP') => box(x, y, 50, 30, 'fA', t);
-    return svg(720, 250,
-      text(110, 18, 'Ad-hoc', 'c bd tA') + text(110, 34, 'přímé spojení', 'c sm mu') +
-      pc(88, 50, 'PC') + pc(20, 150, 'PC') + pc(156, 150, 'PC') + line(100, 78, 50, 150, 'lA', 'both') + line(120, 78, 170, 150, 'lA', 'both') + line(64, 164, 156, 164, 'lA', 'both') +
-      text(110, 214, 'komunikují přímo, SSID', 'c sm mu') + text(110, 230, 'dosah několik metrů', 'c sm mu') +
-      text(360, 18, 'Infrastructure', 'c bd tA') + text(360, 34, 'do hvězdy přes AP', 'c sm mu') +
-      ap(335, 100) + pc(250, 50, 'PC') + pc(436, 50, 'PC') + pc(343, 170, 'PC') +
-      line(294, 78, 340, 106, 'lW ds', 'both') + line(436, 78, 380, 106, 'lW ds', 'both') + line(365, 130, 365, 170, 'lW ds', 'both') +
-      text(360, 214, 'AP vysílá SSID,', 'c sm mu') + text(360, 230, 'klienti si AP vyberou', 'c sm mu') +
-      text(610, 18, 'WDS link', 'c bd tA') + text(610, 34, 'spojení dvou sítí', 'c sm mu') +
-      ap(530, 100) + ap(640, 100) + line(580, 115, 640, 115, 'lA', 'both') + text(610, 104, 'WDS', 'c sm tA') +
-      pc(535, 50, 'PC') + pc(645, 50, 'PC') + pc(535, 170, 'PC') + pc(645, 170, 'PC') +
-      line(557, 78, 557, 100, 'ln') + line(667, 78, 667, 100, 'ln') + line(557, 130, 557, 170, 'ln') + line(667, 130, 667, 170, 'ln') +
-      text(610, 214, 'dva AP propojí dvě', 'c sm mu') + text(610, 230, 'sítě (drátové či bezdrátové)', 'c sm mu'));
+    const N = NET, lap = (x, y) => N.laptop(x - 26, y, { w: 52, h: 32 }).svg;
+    const ap = (cx, cy) => `<path d="M${cx - 18},${cy - 8} l-6,-26 M${cx + 18},${cy - 8} l6,-26" class="nv-ant" style="stroke-width:3.5"/>` + N.r(cx - 30, cy - 10, 60, 22, 'nv-body', 6) + [0, 1, 2].map(i => N.c(cx - 14 + i * 9, cy + 1, 2.4, 'nv-led')).join('') + N.t(cx + 14, cy + 5, 'AP', 'nv-tiny');
+    const link = (x1, y1, x2, y2, c, dash) => N.arrow(x1, y1, x2, y2, c, { w: 2, both: 1, dash });
+    let o = N.t(110, 18, 'Ad-hoc', 'nv-lab c t-A') + N.t(110, 34, 'přímé spojení', 'nv-sub c') +
+      lap(110, 52) + lap(46, 160) + lap(174, 160) + link(92, 104, 62, 150, 'A') + link(128, 104, 158, 150, 'A') + link(80, 180, 140, 180, 'A') +
+      N.t(110, 240, 'komunikují přímo, SSID', 'nv-sub c') + N.t(110, 256, 'dosah několik metrů', 'nv-sub c');
+    o += N.t(370, 18, 'Infrastructure', 'nv-lab c t-A') + N.t(370, 34, 'do hvězdy přes AP', 'nv-sub c') + ap(370, 130) + N.waves(370, 116, -90, 2, 'W', 34, 9) +
+      lap(282, 50) + lap(458, 50) + lap(370, 172) + link(312, 102, 338, 122, 'W', 1) + link(428, 102, 402, 122, 'W', 1) + link(370, 144, 370, 166, 'W', 1) +
+      N.t(370, 240, 'AP vysílá SSID,', 'nv-sub c') + N.t(370, 256, 'klienti si AP vyberou', 'nv-sub c');
+    o += N.t(630, 18, 'WDS link', 'nv-lab c t-A') + N.t(630, 34, 'spojení dvou sítí', 'nv-sub c') + ap(572, 130) + ap(688, 130) + link(604, 124, 656, 124, 'A') + N.t(630, 114, 'WDS', 'nv-tg c t-A') +
+      lap(572, 44) + lap(688, 44) + lap(572, 172) + lap(688, 172) + [572, 688].map(x => link(x, 94, x, 116, 'M', 1) + link(x, 144, x, 166, 'M', 1)).join('') +
+      N.t(630, 240, 'dva AP propojí dvě', 'nv-sub c') + N.t(630, 256, 'sítě (drátové či bezdrátové)', 'nv-sub c');
+    return N.svg(740, 268, o);
   };
 
   // ===== diagramy nahrazující tabulky =====
@@ -753,24 +792,34 @@ const UPP = (() => {
       a(col(4) - 20, 8, col(4) - 8, 50) + a(col(4) + 20, 8, col(4) + 8, 50) + `<circle cx="${col(4)}" cy="65" r="15" class="fE"/>` + a(col(4), 80, col(4), 112) + lab(4, 'Slučovací', ['vstupy 2 · výstupy 1', 'm× v grafu']), 740);
   };
 
-  // 53) grafický adaptér – součásti
-  const gpuBlocks = () => svg(740, 255,
-    box(20, 10, 150, 46, 'b', 'ovladač', 'software ↔ adaptér') + line(95, 56, 95, 108, 'lA', 'both') +
-    box(20, 108, 150, 60, 'fW', 'konektor pro sběrnici', 'PCI · AGP · PCI Express') + line(170, 138, 235, 138, 'lA', 'end') +
-    box(240, 10, 150, 46, 'fD', 'Video BIOS', 'rozhraní HW ↔ software') + line(315, 56, 315, 90, 'lD', 'end') +
-    box(240, 90, 150, 96, 'fA', 'grafický procesor', 'čipová sada: funkce a výkon') + box(240, 205, 150, 44, 'fE', 'paměť adaptéru', 'určuje rozlišení a barvy') + line(315, 186, 315, 203, 'lE', 'both') +
-    line(390, 138, 450, 138, 'lA', 'end') + box(450, 108, 140, 60, 'fD', 'konvertor D/A', 'digitální → analogový') + line(590, 138, 640, 138, 'lA', 'end') + box(640, 113, 90, 50, 'b', 'monitor'), 740);
+  // 53) grafický adaptér – součásti na kartě, ovladač v počítači, kabel k monitoru
+  const gpuBlocks = () => {
+    const N = NET;
+    let o = N.r(24, 60, 420, 158, 'nv-pcb', 6) + N.t(36, 80, 'grafická karta', 'nv-sub');
+    for (let i = 0; i < 26; i++) o += N.r(70 + i * 9, 218, 6, 14, 'm-W', 1);
+    o += [['M222,218 V180', 'W'], ['M116,124 H170', 'D'], ['M274,118 H300 M274,140 H300 M274,162 H300', 'E'], ['M240,180 V173 H370', 'D'], ['M420,173 H447', 'D']].map(([d, c]) => `<path d="${d}" class="nv-trace s-${c}" style="stroke-width:3"/>`).join('');
+    o += N.chip(170, 100, 104, 80, 'GPU', { c: 'A' }) + [0, 1, 2].map(i => N.chip(300, 92 + i * 34, 52, 24, '') ).join('') + N.chip(60, 108, 56, 32, 'BIOS', { c: 'D' }) + N.chip(370, 156, 50, 34, 'D/A', { c: 'D' });
+    o += N.r(444, 40, 18, 198, 'nv-body', 2) + `<path d="M447,154 h12 l-2,26 h-8 Z" class="nv-port"/>`;
+    o += N.num(180, 92, 1, 'A') + N.num(64, 100, 2, 'D') + N.num(360, 84, 3, 'E') + N.num(362, 150, 4, 'D') + N.num(160, 226, 5, 'W');
+    o += N.cable('M462,168 C520,168 520,150 560,150', 'M') + N.pc(560, 92, { w: 140, h: 92 }).svg + N.t(630, 214, 'monitor', 'nv-lab c');
+    o += N.win(500, 6, 200, 54, 'ovladač (software)', N.t(512, 48, 'software ↔ adaptér', 'nv-sub')) + N.flow('M500,36 C470,36 420,40 380,58', 'M', { dash: 1, both: 1 });
+    const L = [['A', 'grafický procesor', 'čipová sada: funkce a výkon'], ['D', 'Video BIOS', 'rozhraní HW ↔ software'], ['E', 'paměť adaptéru', 'určuje rozlišení a barvy'], ['D', 'konvertor D/A', 'digitální → analogový'], ['W', 'konektor pro sběrnici', 'PCI · AGP · PCI Express']];
+    L.forEach(([c, h, s], i) => { const x = i < 3 ? 24 : 400, y = 262 + (i % 3) * 24; o += N.num(x + 11, y, i + 1, c) + `<text x="${x + 30}" y="${y + 4.5}" class="nv-lg"><tspan class="bd">${h}</tspan> – ${s}</text>`; });
+    return N.svg(740, 330, o);
+  };
 
-  // 54) princip tiskáren (jehličková, inkoustová, termografická)
+  // 54) princip tiskáren (jehličková, inkoustová, termografická) – tisková hlava nad papírem
   const printerTypes = () => {
-    const paper = (x, y) => rect(x, y, 170, 12, 'b');
-    return svg(740, 185,
-      // jehličková
-      text(105, 18, 'jehličková', 'c bd') + rect(60, 28, 90, 28, 'fA') + text(105, 46, 'hlava', 'c sm') + [75, 95, 115, 135].map(x => line(x, 56, x, 82, 'lA')).join('') + path('M30,90 H180', 'lW') + text(105, 102, 'barvicí páska', 'c sm mu') + paper(20, 112) + text(105, 150, 'jehličky tisknou úderem', 'c sm') + text(105, 166, 'přes barvicí pásku', 'c sm') +
-      // inkoustová
-      text(370, 18, 'tryskové (inkoustové)', 'c bd') + rect(320, 28, 100, 28, 'fD') + text(370, 46, 'trysky', 'c sm') + [345, 370, 395].map((x, i) => `<circle cx="${x}" cy="${72 + i * 6}" r="4" class="fD"/><circle cx="${x}" cy="${92 + i * 6}" r="3" class="fD"/>`).join('') + paper(285, 112) + text(370, 150, 'kapičky inkoustu z trysek', 'c sm') + text(370, 166, 'vychylované elektrostatickým polem', 'c sm') +
-      // termografická
-      text(635, 18, 'termografická', 'c bd') + rect(585, 28, 100, 28, 'fE') + text(635, 46, 'zahřátá tělíska', 'c sm') + path('M555,76 H715', 'lW') + text(635, 92, 'vosková páska', 'c sm mu') + paper(550, 112) + text(635, 150, 'vosk se rozpustí', 'c sm') + text(635, 166, 'a přenese na papír', 'c sm'), 740);
+    const N = NET, paper = x => N.r(x, 120, 180, 8, 'nv-file', 1) + N.c(x + 90, 146, 16, 'nv-body') + N.t(x + 90, 150, 'válec', 'nv-tiny c');
+    let o = N.t(110, 18, 'jehličková', 'nv-lab c') + N.r(62, 30, 96, 38, 'nv-body', 5) + N.t(110, 53, 'hlava', 'nv-tiny c') +
+      [80, 96, 112, 128, 144].map((x, i) => `<path d="M${x - 4},68 V${i === 2 ? 108 : 90}" class="nv-arm" style="stroke-width:2.5"/>`).join('') +
+      N.r(30, 96, 160, 8, 'f-W s-W', 1) + N.t(198, 104, 'páska', 'nv-sub') + paper(20) + N.t(110, 186, 'jehličky tisknou úderem', 'nv-sub c') + N.t(110, 201, 'přes barvicí pásku', 'nv-sub c');
+    o += N.t(370, 18, 'tryskové (inkoustové)', 'nv-lab c') + N.r(318, 30, 104, 38, 'nv-body', 5) + N.t(370, 53, 'trysky', 'nv-tiny c') + N.r(330, 68, 80, 5, 'nv-face', 1) +
+      [345, 370, 395].map((x, i) => N.c(x, 84 + i * 4, 3.5, 'm-D') + N.c(x + (i - 1) * 3, 100 + i * 4, 3, 'm-D')).join('') + paper(280) + N.t(370, 186, 'kapičky inkoustu z trysek', 'nv-sub c') + N.t(370, 201, 'vychylované elektrostatickým polem', 'nv-sub c');
+    o += N.t(630, 18, 'termografická', 'nv-lab c') + N.r(578, 30, 104, 38, 'nv-body', 5) + N.t(630, 53, 'tisková hlava', 'nv-tiny c') +
+      [596, 614, 632, 650].map((x, i) => N.r(x, 68, 12, 6, i === 1 ? 'm-A' : 'nv-face', 1)).join('') + N.t(694, 78, 'zahřátá', 'nv-sub') + N.t(694, 92, 'tělíska', 'nv-sub') +
+      N.r(550, 96, 160, 8, 'f-E s-E', 1) + N.t(630, 116, 'vosková páska', 'nv-sub c') + paper(540) + N.t(630, 186, 'vosk se rozpustí', 'nv-sub c') + N.t(630, 201, 'a přenese na papír', 'nv-sub c');
+    return N.svg(740, 212, o);
   };
 
   // 17) stavy procesu

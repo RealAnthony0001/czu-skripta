@@ -14,7 +14,7 @@ Náklady podle cvut-skripta (BI-MIT): ~5,5k výstupních tokenů na diagram; pra
 
 | Předmět | Diagramů | Kandidáti (odhad) | Výstup (odhad) | Ilustrace | Stav |
 |---|---|---|---|---|---|
-| UPP | 61 | ~16: disk (plotny, stopy), optická mechanika, LCD, laserová a další tiskárny, sběrnice a deska, registry CPU, GPU, paměť, soubory, DBMS, topologie sítě, Wi-Fi, přepínač | ~90k | NET (zařízení, disky, RAM, síť, soubory) + nová sada: tiskárna, monitor, základní deska (~40k) | – |
+| UPP | 61 | 13 překresleno: pevný disk (plotna, řez), optický disk s hlavou, vrstvy LCD, laserová tiskárna v řezu, tiskové hlavy, základní deska se sběrnicemi, grafická karta, topologie, hub × switch, Wi-Fi, virtuální paměť (RAM, disk), soubory (páska, disk), soubory × databáze; zbytek abstraktní | – | NET | ok |
 | ZPN | 39 | ~9: stránka zákona a citace, Sbírka, smlouva (kontrakt, koupě nemovitosti), kalendář lhůt, soustava soudů, úřady (živnostenský, obec, kraj), legislativní proces | ~50k | nová sada: dokument / list zákona, budovy úřadů a soudů (~40k); osoby z NET | – |
 | TŘOS | 32 | ~6: komunikace (účastníci, kanál), delegování, organizační stupně (lidé v hierarchii), Mintzbergovy role | ~35k | NET (osoby, dokumenty) | – |
 | MLG | 32 | 0 – grafy, automaty, Hasseho a Vennovy diagramy, stromy formulí | – | abstraktní, jen sjednocený styl čar | ok (styl) |
