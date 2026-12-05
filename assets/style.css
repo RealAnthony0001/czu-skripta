@@ -429,7 +429,8 @@ button.qw-b{font:14px var(--mono);padding:3px 9px;min-width:32px;justify-content
   .top #sbtn{display:inline-flex}
   .top #q{display:none;position:absolute;left:8px;right:8px;top:8px;height:32px;flex:none;z-index:2}body.srch .top #q{display:block}
   .top h1{font-size:13px}
-  .top #theme{font-size:0;gap:0}.top #theme::first-letter{font-size:15px}
+  .top #theme .tl{display:none}.top #theme{gap:0}
+  .gtabs.big{flex-wrap:wrap}.gtabs.big button{flex:1 1 auto;padding:6px 10px}
   .home{padding:20px 16px 64px}
 }
 @media(max-width:700px){
