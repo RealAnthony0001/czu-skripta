@@ -293,12 +293,34 @@ details.qa .a{padding:0 0 12px 24px;font:15.5px/1.6 var(--serif)}
 .grid.tlist.idx .tcard .f span{grid-row:1;text-align:right;font:12.5px var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
 .grid.tlist.idx .tcard .f span:nth-child(1){grid-column:3}.grid.tlist.idx .tcard .f span:nth-child(2){grid-column:4}.grid.tlist.idx .tcard .f span:nth-child(3){grid-column:5}
 /* kořenový rozcestník: kód předmětu místo emoji */
-.home{max-width:1180px;margin:0 auto;padding:40px 32px 80px}
-.subjects .tcard{grid-template-columns:76px minmax(0,1fr)!important}
+.home{max-width:1600px;margin:0 auto;padding:14px 32px 80px}
+/* rozcestník: karta předmětu = kód | název + popis | počet témat; barva a vzor pozadí podle předmětu */
+.grid.tlist.subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;border-top:0}
+.subjects .tcard{--h:250;--sc:oklch(0.70 0.13 var(--h));
+  grid-template-columns:68px minmax(0,1fr)!important;gap:0 12px!important;padding:9px 140px 9px 14px!important;align-items:baseline;
+  background:color-mix(in oklch,var(--sc) 7%,var(--bg));overflow:hidden;border:1px solid color-mix(in oklch,var(--sc) 38%,transparent)!important;border-left:3px solid var(--sc)!important;border-radius:var(--r);transition:border-color .15s var(--ease),background-color .15s var(--ease)}
+.subjects .tcard:hover{border-color:var(--sc)!important;background-color:color-mix(in oklch,var(--sc) 13%,var(--bg))}
+.subjects .tcard:hover b{color:var(--sc)!important}
+[data-theme=light] .subjects .tcard{--sc:oklch(0.55 0.15 var(--h))}
 .subjects .tcard .n{display:none}
-.subjects .tcard .lecs{grid-column:1;grid-row:1;justify-content:flex-start;padding-top:4px}
-.subjects .tcard .lec{border:0;background:none;padding:0;font:500 12.5px var(--mono);color:var(--accent)}
-.subjects .tcard b,.subjects .tcard span.s,.subjects .tcard .f{grid-column:2}
+.subjects .tcard .lecs{grid-column:1;grid-row:1;justify-content:flex-start;padding-top:0}
+.subjects .tcard .lec{border:0;background:none;padding:0;font:600 12.5px var(--mono);color:var(--sc)}
+.subjects .tcard b{grid-column:2;grid-row:1;font-size:15px}
+.subjects .tcard span.s{grid-column:2;grid-row:2;font-size:13.5px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.subjects .tcard .f{grid-column:1;grid-row:2;margin:0;font-size:10.5px;line-height:1.4;white-space:nowrap;font-variant-numeric:tabular-nums}
+/* kresby předmětů (tahová SVG jako maska, obarví se barvou předmětu) */
+.subjects .tcard::after{content:"";position:absolute;right:12px;top:7px;bottom:7px;width:112px;background:var(--sc);opacity:.75;pointer-events:none;-webkit-mask:var(--art) right center/contain no-repeat;mask:var(--art) right center/contain no-repeat;transition:opacity .15s var(--ease)}
+.subjects .tcard:hover::after{opacity:1}
+.subjects .tcard>*{position:relative;z-index:1}
+.subjects .tcard::before{content:"";position:absolute;right:0;top:0;bottom:0;width:132px;border-left:1px solid color-mix(in oklch,var(--sc) 25%,transparent);background:color-mix(in oklch,var(--sc) 8%,transparent)}
+.subjects .tcard[href*="/zpn/"]{--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M100 8v62M76 74h48M100 14h-50M100 14h50'/><path d='M50 14l-14 30M50 14l14 30M150 14l-14 30M150 14l14 30'/><path d='M32 44a18 8 0 0 0 36 0zM132 44a18 8 0 0 0 36 0z'/><circle cx='100' cy='10' r='3'/> <path d='M186 30c-4-6-14-4-12 3 2 6 14 6 14 14s-12 9-14 2M176 40c-6 4-4 12 4 12'/></svg>")}
+.subjects .tcard[href*="/upp/"]{--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><rect x='24' y='10' width='76' height='50' rx='3'/><path d='M54 60l-4 12h24l-4-12M44 72h36'/><path d='M34 22h10M34 30h22M34 38h16'/> <rect x='128' y='18' width='44' height='44' rx='3'/><rect x='140' y='30' width='20' height='20'/><path d='M136 18v-8M146 18v-8M156 18v-8M166 18v-8M136 62v8M146 62v8M156 62v8M166 62v8M128 28h-8M128 40h-8M128 52h-8M172 28h8M172 40h8M172 52h8'/></svg>")}
+.subjects .tcard[href*="/tros/"]{--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='6' width='40' height='18' rx='2'/><path d='M100 24v10M40 34h120M40 34v8M100 34v8M160 34v8'/><rect x='22' y='42' width='36' height='16' rx='2'/><rect x='82' y='42' width='36' height='16' rx='2'/><rect x='142' y='42' width='36' height='16' rx='2'/></svg>")}
+.subjects .tcard[href*="/mlg/"]{--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M14 22h22M14 50h22M36 14h18a22 22 0 0 1 0 44H36z'/><path d='M76 36h18'/><circle cx='130' cy='18' r='6'/><circle cx='118' cy='62' r='6'/><circle cx='168' cy='40' r='6'/><circle cx='186' cy='70' r='5'/> <path d='M128 24l-8 32M136 21l26 15M124 60l38-17M172 46l11 19'/><path d='M94 36h18'/></svg>")}
+.subjects .tcard[href*="/alg/"]{--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><rect x='70' y='2' width='60' height='14' rx='7'/><path d='M100 16v8'/><path d='M100 24l22 14-22 14-22-14z'/><path d='M78 38H40v10M122 38h38v10M40 64v8M160 64v8'/> <rect x='18' y='48' width='44' height='16' rx='1'/><rect x='138' y='48' width='44' height='16' rx='1'/><path d='M40 72h120M100 52v20'/><path d='M42 44l-2 4-2-4M162 44l-2 4-2-4'/></svg>")}
+.subjects .tcard[href*="/ang/"]{--art:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'><path d='M24 10h76a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H52l-14 12v-12H24a6 6 0 0 1-6-6V16a6 6 0 0 1 6-6z'/><path d='M34 24h56M34 34h40'/> <path d='M118 28h58a6 6 0 0 1 6 6v24a6 6 0 0 1-6 6h-8v12l-14-12h-36a6 6 0 0 1-6-6V34a6 6 0 0 1 6-6z'/><path d='M128 40h40M128 50h28'/></svg>")}
+/* barvy předmětů (odstín OKLCH) */
+.subjects .tcard[href*="/zpn/"]{--h:25}.subjects .tcard[href*="/upp/"]{--h:240}.subjects .tcard[href*="/tros/"]{--h:150}.subjects .tcard[href*="/mlg/"]{--h:300}.subjects .tcard[href*="/alg/"]{--h:60}.subjects .tcard[href*="/ang/"]{--h:200}
 .lec{--lc:var(--muted);display:inline-block;font:500 11px/1.5 var(--mono);color:var(--lc);border:1px solid color-mix(in oklch,var(--lc) 45%,transparent);padding:0 5px;border-radius:var(--r);white-space:nowrap}
 .lec.code,.lec.sem{--lc:var(--accent)}
 nav.side a .lec{margin-left:auto;font-size:10px;padding:0 4px}nav.side a .lec+.lec{margin-left:0}nav.side a .lec~.ok,nav.side a .ok{margin-left:6px}
@@ -493,6 +515,8 @@ button.qw-b{font:14px var(--mono);padding:3px 9px;min-width:32px;justify-content
   article section>h3 .sn,.qa-card>h3 .sn{position:static;margin:0 8px 0 0;vertical-align:2px}
   .hero h2{font-size:28px}
   .grid.tlist{grid-template-columns:minmax(0,1fr)}
+  .grid.tlist.subjects{grid-template-columns:minmax(0,1fr)}
+  .subjects .tcard{grid-template-columns:68px minmax(0,1fr)!important}.subjects .tcard span.s{grid-column:2;white-space:normal}
   .grid.tlist.idx .tcard{grid-template-columns:36px minmax(0,1fr)}.grid.tlist.idx .tcard .f{display:flex;grid-column:2;grid-row:3}.grid.tlist.idx .tcard .f span{grid-row:auto;text-align:left}.grid.tlist.idx .tcard .lecs{grid-row:4}
   .top{gap:6px;padding:0 8px}.top .week,.top .code,.top h1 .ver{display:none}
   .top button{flex:none;padding:4px 8px}
@@ -501,7 +525,7 @@ button.qw-b{font:14px var(--mono);padding:3px 9px;min-width:32px;justify-content
   .top h1{font-size:13px}
   .top #theme .thl{display:none}.top #theme{gap:0}
   .gtabs.big{flex-wrap:wrap}.gtabs.big button{flex:1 1 auto;padding:6px 10px}
-  .home{padding:20px 16px 64px}
+  .home{padding:10px 16px 64px}
 }
 @media(max-width:700px){
   .vm>*{padding:6px 9px}.vm ul{padding:0 9px}.vm .vmh{font-size:15px}.vm.lab .vms{min-width:0;font-size:10px}
