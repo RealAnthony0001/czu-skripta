@@ -5,8 +5,10 @@ Statický web bez build kroku a bez závislostí: HTML + JS soubory, otevře se 
 
 ```
 index.html              rozcestník předmětů (karty)
+DESIGN.md               design systém (tokeny, typografie, rozvržení, komponenty) – zdroj pravdy pro vzhled
 assets/app.js           společný engine (vykreslení témat, hledání, kartičky)
-assets/style.css        styly (tmavý/světlý motiv přes CSS proměnné)
+assets/style.css        styly (tmavý/světlý motiv přes CSS proměnné); vzhled řídí DESIGN.md
+assets/fonts/           self-hostované IBM Plex Sans / Serif / Mono (woff2 + fonts.css, OFL)
 assets/dg.js            SVG helpery pro diagramy (DG)
 <předmět>/index.html    stránka předmětu: window.SUBJECT + seznam <script> s tématy
 <předmět>/topics/NN-*.js   jedno téma = jeden soubor, volá registerTopic({...})
@@ -127,6 +129,10 @@ V `<předmět>/diagrams.js` uvnitř `const XXX = (() => { const { svg, text, rec
 - Třídy (styly v `style.css`, sekce `.dg`): výplně `b` (neutrální), `fA` (červená), `fD` (modrá), `fW` (oranžová), `fE` (růžová), `pd` (čárkovaný rámeček); čáry `ln`, `lA`, `lD`, `lW`, `ds` (čárkovaná); text `c` (na střed), `e` (zarovnat vpravo), `bd`, `sm`, `mu` (šedý), `mo` (monospace), `tA/tD/tW/tE` (barvy).
 - Do tématu: `{ t: 'svg', title: '…', x: XXX.nazev(), cap: '…' }` – diagram musí být v `diagrams.js` načteném před tématy.
 - Kontrola: vyrenderovat do PNG a prohlédnout; hlídat přetékající text v boxech a překryvy. Headless Chrome tu nefunguje, renderuje WebKit: `swiftc -O -o /tmp/shot tools/shot.swift`, pak `/tmp/shot / diagram.html diagram.png` (HTML stránka s `<div class="dg">` a odkazem na `assets/style.css`; snímek 1280×720). Na Linuxu (bez WebKitu) funguje `chromium --headless --no-sandbox --screenshot=out.png --window-size=820,400 file:///…/diagram.html`, celá stránka tématu s `--virtual-time-budget=3000` a `#/id-tématu`.
+
+## Vzhled
+
+Vzhled („učebnice s okrajem“, převzatý z cvut-skripta) popisuje `DESIGN.md` – při změně `style.css` nebo vykreslování v `app.js` ho udržuj aktuální. `tip` a `warn` se vykreslí jako marginálie na okraji, `svg` jako číslovaný obrázek s popiskem (`title` + `cap`), slovníček jde na okraj vedle „V kostce“ (`key`).
 
 ## Ověření změn
 - `node --check assets/app.js`; témata předmětu načíst v `node:vm` s `registerTopic` (odhalí chybějící čárky).

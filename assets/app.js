@@ -24,12 +24,15 @@ const semPills = t => SEMS ? (t.sem || []).map(n => `<span class="lec sem" title
 const semBar = big => SEMS ? `<div class="sems${big ? ' big' : ''}">${big ? '<span class="lb">Filtr podle cvičení</span>' : ''}<button data-sem="0" class="${curS ? '' : 'on'}">Vše</button>${SEMS.map(x => `<button data-sem="${x.n}" class="${curS === x.n ? 'on' : ''}" title="Cvičení ${x.n}: ${x.h}">${big ? `C${x.n} · ${x.h}` : 'C' + x.n}</button>`).join('')}</div>` : '';
 const gTabs = big => GROUPS ? `<div class="gtabs${big ? ' big' : ''}">${GROUPS.map(g => `<button data-grp="${g.id}" class="${g.id === curG ? 'on' : ''}">${big ? (g.icon || '') + ' ' + g.name : g.short || g.name}${big ? ` <small>${topics.filter(t => !locked(t) && t.group === g.id).length}</small>` : ''}</button>`).join('')}</div>` : '';
 
-const setTheme = t => { document.documentElement.dataset.theme = t; store.set('theme', t); $('#theme').textContent = t === 'dark' ? '☀ Světlý' : '☾ Tmavý' };
+const setTheme = t => { document.documentElement.dataset.theme = t; store.set('theme', t); $('#theme').textContent = t === 'dark' ? '☀ Světlý' : '☾ Tmavý'; $('#theme').title = 'Přepnout motiv' };
 
 // interaktivní bloky: { t: 'widget', name, title, x } – kód widgetu je v <předmět>/*.js a registruje se do window.WIDGETS[name] = (element, blok) => …
 // tělo rámečku: x = úvodní věta, volitelně items = odrážky (definice, příklady, upozornění)
 const boxBody = b => (b.items?.length ? `${b.x ? `<p class="lead">${b.x}</p>` : ''}<ul>${b.items.map(i => `<li>${i}</li>`).join('')}</ul>` : b.x);
 const WGB = [];
+// popisek obrázku pod ním: „Obr. 15.3 Název. Popis“ (číslo dopočítá CSS čítač)
+const wide = x => +(/viewBox="0 0 (\d+)/.exec(x || '')?.[1] || 0) >= 900 ? ' wide' : '';
+const figcap = (h, c) => h || c ? `<figcaption><span class="fn"></span>${h ? `<b>${h}.</b> ` : ''}${c || ''}</figcaption>` : '<figcaption><span class="fn"></span></figcaption>';
 const LBL = { tip: 'Zapamatuj si', warn: 'Pozor', ex: 'Příklad' };
 function block(b) {
   switch (b.t) {
@@ -48,13 +51,17 @@ function block(b) {
     case 'icons': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="icons">${b.items.map(i => `<div class="ic"><div class="ico">${i.i}</div><b>${i.h}</b>${i.x ? `<span>${i.x}</span>` : ''}</div>`).join('')}</div></div>`;
     case 'versus': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="vsb" style="--n:${b.cols.length}">${b.cols.map((c, k) => `<div class="vcol c${k}"><div class="vh">${c.h}</div><ul>${c.items.map(i => `<li>${i}</li>`).join('')}</ul></div>`).join('')}${b.cols.length === 2 ? '<div class="x">×</div>' : ''}</div>${b.x ? `<div class="vx"><span class="lb">Srozumitelně</span>${b.x}</div>` : ''}</div>`;
     case 'grid': return `<div class="tbl"><table><tr>${b.head.map(h => `<th>${h}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
-    case 'svg': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="dg">${b.x}</div>${b.cap ? `<p class="cap">${b.cap}</p>` : ''}</div>`;
-    case 'widget': WGB.push(b); return `<div class="vz wgv">${b.title ? `<div class="vt">${b.title}</div>` : ''}${b.fig ? `<div class="dg">${b.fig}</div>${b.figcap ? `<p class="cap">${b.figcap}</p>` : ''}` : ''}${b.how ? `<div class="how"><span class="lb">Jak to číst a ovládat</span><ul>${b.how.map(i => `<li>${i}</li>`).join('')}</ul></div>` : ''}${b.sol ? `<div class="box ex sol"><span class="lb">Správné řešení – vzorový příklad</span>${b.sol}</div>` : ''}<div class="wg" data-wi="${WGB.length - 1}"></div>${b.cap ? `<p class="cap">${b.cap}</p>` : ''}</div>`;
+    case 'svg': return `<figure class="vz fig${wide(b.x)}"><div class="dg">${b.x}</div>${figcap(b.title, b.cap)}</figure>`;
+    case 'widget': WGB.push(b); if (b.name === 'mapa') return `<div class="vz wgv"><div class="wg" data-wi="${WGB.length - 1}"></div></div>`;
+      return `${b.fig ? `<figure class="vz fig${wide(b.fig)}"><div class="dg">${b.fig}</div>${figcap(b.title, b.figcap)}</figure>` : ''}${b.how ? `<div class="how"><span class="lb">Jak číst a ovládat</span><ul>${b.how.map(i => `<li>${i}</li>`).join('')}</ul></div>` : ''}${b.sol ? `<div class="box ex sol"><span class="lb">Řešení vzorového příkladu</span>${b.sol}</div>` : ''}<div class="vz wgv"><div class="wgl">Vyzkoušej si${!b.fig && b.title ? ': ' + b.title : ''}</div><div class="wg" data-wi="${WGB.length - 1}"></div>${b.cap ? `<p class="cap">${b.cap}</p>` : ''}</div>`;
     case 'def': return `<div class="box def"><span class="lb">${b.term}</span>${boxBody(b)}</div>`;
     case 'law': return `<div class="box law"><span class="lb">${b.ref}</span>${boxBody(b)}</div>`;
-    default: return `<div class="box ${b.t}"><span class="lb">${LBL[b.t] || b.t}</span>${boxBody(b)}</div>`;
+    default: { const m = b.t === 'tip' || b.t === 'warn'; // tip a pozor jdou na okraj stránky (marginálie)
+      return `<${m ? 'aside' : 'div'} class="box ${b.t}${m ? ' mn' : ''}"><span class="lb">${LBL[b.t] || b.t}</span>${boxBody(b)}</${m ? 'aside' : 'div'}>`; }
   }
 }
+// štítky přednášek (t.lec): odstín podle čísla, světlost podle motivu (CSS .lec.p)
+const lecPills = (t, long) => semPills(t) + (t.lec || []).map(n => `<span class="lec p" title="Přednáška ${n}" style="--lh:${Math.round(n * 137.5 % 360)}">${long ? 'Přednáška ' : 'P'}${n}</span>`).join('');
 // tabulky se podle tvaru vykreslí jako: srovnání vedle sebe / glosář / karty / řádky s popisky
 function table({ head: h, rows: r }) {
   const f = (c, k) => c ? `<div class="f"><span>${h[k]}</span>${c}</div>` : '';
@@ -66,42 +73,40 @@ function table({ head: h, rows: r }) {
 }
 const sid = (t, i) => `${t.id}-s${i}`;
 function topicHTML(t, i) {
-  const src = t.src === 'doplneno' ? '<span class="badge sup" title="K tématu nebyly podklady – ověř v zákoně">Doplněno mimo podklady</span>' : '<span class="badge src">Z podkladů</span>';
+  const src = t.src === 'doplneno' ? '<span class="badge sup" title="K tématu nebyly podklady – ověř v zákoně">doplněno mimo podklady</span>' : '<span class="badge src">z podkladů</span>';
   const sameG = x => !GROUPS || !x.group || !t.group || x.group === t.group, prev = topics.slice(0, i).reverse().find(x => !locked(x) && sameG(x)), next = topics.slice(i + 1).find(x => !locked(x) && sameG(x));
-  return `<article>
-  <div class="crumb"><a href="#/">${SUBJECT.name}</a> / ${num(i)}</div>
-  <header class="hero"><div class="tile"><span>${t.icon || '§'}</span><i>${num(i)}</i></div><div><h2>${t.title}</h2><p>${t.summary || ''}</p>
-    <div class="meta">${src}${semPills(t)}${t.where ? `<span class="badge">${t.where}</span>` : ''}<span class="badge">${t.sections.length} sekcí</span><span class="badge">${(t.qa || []).length} otázek</span></div></div></header>
-  ${t.vocab?.length || t.key?.length ? `<div class="intro${t.vocab?.length && t.key?.length ? '' : ' one'}">${t.vocab?.length ? `<details class="vocab" id="${t.id}-vocab" open><summary>Než začneš: slovníček (${t.vocab.length})</summary><dl>${t.vocab.map(v => `<div><dt>${v.w}</dt><dd>${v.x}</dd></div>`).join('')}</dl></details>` : ''}
-    ${t.key?.length ? `<div class="ibox key"><div class="ih">Rychlý přehled</div><ul>${t.key.map(k => `<li>${k}</li>`).join('')}</ul></div>` : ''}</div>` : ''}
-  ${t.sections.map((s, k) => `<section id="${sid(t, k)}"><h3><span class="sn">${num(k + 1)}</span>${s.title}</h3>${s.blocks.map(block).join('')}</section>`).join('')}
-  ${t.mistakes?.length ? `<div class="mist"><h3>Časté chyby</h3><ul>${t.mistakes.map(m => `<li>${m}</li>`).join('')}</ul></div>` : ''}
-  <div class="qa-card" id="${t.id}-qa"><h3><span class="sn">?</span>Otázky k procvičení</h3>
-    <div class="row"><button data-fc="start" class="on">▶ Zkoušení (kartičky)</button><button data-qa="open">Zobrazit odpovědi</button><button data-qa="close">Skrýt</button></div>
+  return `<article style="--tn:'${i}'">
+  <header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> <span>§ ${i}</span></div><h2>${t.title}</h2>${t.summary ? `<p>${t.summary}</p>` : ''}
+    <div class="meta">${semPills(t)}${t.where ? `<span class="badge where">${t.where}</span>` : ''}<span>${t.sections.length} sekcí · ${(t.qa || []).length} otázek</span>${src}<button class="lnk${done.has(t.id) ? ' on' : ''}" data-done aria-pressed="${done.has(t.id)}">${done.has(t.id) ? '☑ naučeno' : '☐ označit jako naučené'}</button></div></header>
+  ${t.vocab?.length || t.key?.length ? `<div class="intro">${t.vocab?.length ? `<aside class="mn vocab" id="${t.id}-vocab"><div class="mh">Slovníček</div><dl>${t.vocab.map(v => `<div><dt>${v.w}</dt><dd>${v.x}</dd></div>`).join('')}</dl></aside>` : ''}
+    ${t.key?.length ? `<div class="key"><div class="kh">V kostce</div><ol>${t.key.map(k => `<li>${k}</li>`).join('')}</ol></div>` : ''}</div>` : ''}
+  ${t.sections.map((s, k) => `<section id="${sid(t, k)}"><h3><span class="sn">${i}.${k + 1}</span>${s.title}</h3>${s.blocks.map(block).join('')}</section>`).join('')}
+  ${t.mistakes?.length ? `<section class="mist" id="${t.id}-mist"><h3><span class="sn">${i}.!</span>Časté chyby</h3><ul>${t.mistakes.map(m => `<li>${m}</li>`).join('')}</ul></section>` : ''}
+  <div class="qa-card" id="${t.id}-qa"><h3><span class="sn">${i}.Q</span>Otázky k procvičení</h3>
+    <div class="row"><button data-fc="start" class="on">Zkoušet kartičkami</button><button data-qa="open">Zobrazit odpovědi</button><button data-qa="close">Skrýt</button></div>
     <div id="fc"></div>
     ${(t.qa || []).map(q => `<details class="qa"><summary>${q.q}</summary><div class="a">${q.a}</div></details>`).join('')}</div>
-  <div class="pager">${prev ? `<a class="btn" href="#/${prev.id}">← ${prev.title}</a>` : '<span></span>'}${next ? `<a class="btn" href="#/${next.id}">${next.title} →</a>` : ''}</div>
+  <nav class="pager">${prev ? `<a href="#/${prev.id}"><span>← předchozí</span>${prev.title}</a>` : '<span></span>'}${next ? `<a class="nx" href="#/${next.id}"><span>další →</span>${next.title}</a>` : ''}</nav>
   </article>`;
 }
-// obsah stránky – v levém panelu dole
+// obsah stránky – vnořený pod aktuálním tématem v levém panelu (jako strom wiki)
 function tocHTML(t) {
-  return `<div class="stoc"><div class="ih">Na stránce</div><div class="toc">${t.vocab?.length ? `<a href="#" data-go="${t.id}-vocab"><span>Aa</span>Slovníček</a>` : ''}${t.sections.map((s, k) => `<a href="#" data-go="${sid(t, k)}"><span>${num(k + 1)}</span>${s.title}</a>`).join('')}<a href="#" data-go="${t.id}-qa"><span>?</span>Otázky</a></div>
-      <div class="pad"><button id="done" class="${done.has(t.id) ? 'on' : ''}">${done.has(t.id) ? '✔ Naučeno' : 'Označit jako naučené'}</button></div></div>`;
+  const i = topics.indexOf(t);
+  return `<div class="toc">${t.sections.map((s, k) => `<a href="#" data-go="${sid(t, k)}"><span>${i}.${k + 1}</span>${s.title}</a>`).join('')}${t.mistakes?.length ? `<a href="#" data-go="${t.id}-mist"><span>${i}.!</span>Časté chyby</a>` : ''}<a href="#" data-go="${t.id}-qa"><span>${i}.Q</span>Otázky</a></div>`;
 }
-const lecPills = (t, long) => semPills(t) + (t.lec || []).map(n => `<span class="lec" title="Přednáška ${n}" style="--lc:hsl(${n * 137.5 % 360} 65% 55%)">${long ? 'Přednáška ' : 'P'}${n}</span>`).join('');
 function home() {
   const ok = topics.filter(t => !locked(t) && inG(t) && inS(t)), wip = topics.filter(t => locked(t) && inG(t) && inS(t)), cnt = ok.filter(t => !GROUPS || t.group), nd = cnt.filter(t => done.has(t.id)).length;
   const card = t => { const i = topics.indexOf(t), l = locked(t);
     return `<${l ? 'div' : 'a href="#/' + t.id + '"'} class="tcard${l ? ' lock' : ''}${done.has(t.id) ? ' done' : ''}"><div class="n">${num(i)}</div>${l || !(t.lec || t.sem) ? '' : `<div class="lecs">${lecPills(t, 1)}</div>`}<b>${t.title}</b>
-    <span class="s">${t.summary || ''}</span>${l ? '<span class="wip">Nedodělané – chybí podklady</span>' : `<div class="f"><span>${t.sections.length} sekcí</span><span>${(t.qa || []).length} otázek</span>${done.has(t.id) ? '<span style="color:var(--ok)">✔ naučeno</span>' : ''}</div>`}</${l ? 'div' : 'a'}>`; };
-  return `<div class="crumb">${SUBJECT.code || ''}</div><header class="hero"><div><h2>${SUBJECT.name}</h2><p>${SUBJECT.desc || ''}</p></div></header>
+    <span class="s">${t.summary || ''}</span>${l ? '<span class="wip">Nedodělané – chybí podklady</span>' : `<div class="f"><span>${t.sections.length} sekcí</span><span>${(t.qa || []).length} otázek</span><span class="okm">${done.has(t.id) ? '✔' : ''}</span></div>`}</${l ? 'div' : 'a'}>`; };
+  return `<header class="hero"><div class="bc">${SUBJECT.code || ''}</div><h2>${SUBJECT.name}</h2><p>${SUBJECT.desc || ''}</p>
+  <div class="meta"><span>${cnt.length} témat · ${cnt.reduce((a, t) => a + (t.qa || []).length, 0)} otázek · naučeno ${nd} z ${cnt.length}</span></div></header>
   ${gTabs(1)}${semBar(1)}${curS ? `<div class="notice">Zobrazena jen témata potřebná na <b>cvičení ${curS}: ${SEMS.find(x => x.n === curS).h}</b>${SEMS.find(x => x.n === curS).all ? ' (všechna témata ze cvičení)' : ''}. Filtr platí i pro menu vlevo; zrušíš ho tlačítkem „Vše“.</div>` : ''}
-  <div class="stats"><div><b>${cnt.length}</b><span>témat k učení</span></div><div><b>${cnt.reduce((a, t) => a + (t.qa || []).length, 0)}</b><span>otázek</span></div><div><b>${nd}/${cnt.length}</b><span>naučeno</span></div></div>
-  <div class="gh">Hotová témata</div><div class="grid tlist">${ok.map(card).join('')}</div>
+  <div class="grid tlist idx">${ok.map(card).join('')}</div>
   ${wip.length ? `<div class="gh">Nedodělané (${wip.length})</div><div class="notice">K těmto tématům nebyly dodány podklady, proto jsou zatím zamčená. Po dodání materiálů se odemknou.</div><div class="grid tlist" style="margin-top:12px">${wip.map(card).join('')}</div>` : ''}`;
 }
 // myšlenková mapa (#/mapa): widget 'mapa' z <předmět>/map.js – kostra předmětu + sekce a pojmy z témat
-const mapHTML = () => `<div class="crumb"><a href="#/">${SUBJECT.name}</a> / Mapa</div><header class="hero"><div><h2>Myšlenková mapa</h2><p>Klikni na uzel – rozbalí se a vpravo dole uvidíš vysvětlení a odkaz do kapitoly. Najetím myší se ukáže krátký popis.</p></div></header>${block({ t: 'widget', name: 'mapa' })}`;
+const mapHTML = () => `<header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> <span>mapa</span></div><h2>Myšlenková mapa</h2><p>Klikni na uzel – rozbalí se a vpravo dole uvidíš vysvětlení a odkaz do kapitoly. Najetím myší se ukáže krátký popis.</p></header>${block({ t: 'widget', name: 'mapa' })}`;
 // hledání: bez ohledu na diakritiku a velikost písmen, víceslovný dotaz = všechna slova ve stejné části; fold() drží délku textu (kvůli zvýraznění)
 const fold = x => [...x].map(c => c.length > 1 ? c : c.normalize('NFD')[0].toLowerCase()).join('');
 // nálezy v tématech tohoto předmětu (volá se i z iframe ostatních předmětů, viz loadOthers)
@@ -112,7 +117,7 @@ function findHits(q) {
   return topics.filter(t => !locked(t)).map(t => ({ t, parts: [
     ...t.sections.flatMap((s, k) => s.blocks.map(b => [s.title, strip(flat(b)), sid(t, k)])),
     ...(t.vocab || []).map(v => ['Slovníček', strip(v.w + ' ' + v.x), t.id + '-vocab']),
-    ['Rychlý přehled', strip(flat(t.key || [])), ''], ['Časté chyby', strip(flat(t.mistakes || [])), ''],
+    ['V kostce', strip(flat(t.key || [])), ''], ['Časté chyby', strip(flat(t.mistakes || [])), ''],
     ...(t.qa || []).map(x => ['Otázky', strip(x.q + ' ' + x.a), ''])
   ].filter(([, x]) => x && ok(x)) })).filter(h => h.parts.length || ok(strip(h.t.title))).map(h => ({ ...h, tm: ok(strip(h.t.title)) })).sort((a, b) => b.tm - a.tm || b.parts.length - a.parts.length); // nejdřív téma s dotazem v názvu, pak podle počtu nálezů
 }
@@ -141,8 +146,8 @@ function nav() {
   const nd = topics.filter(t => !locked(t) && inG(t));
   const ct = topics.find(t => location.hash === '#/' + t.id && !locked(t));
   $('#side').innerHTML = `<div class="shead">${gTabs()}${semBar()}<div class="prog"><i style="width:${nd.length ? nd.filter(t => done.has(t.id)).length / nd.length * 100 : 0}%"></i></div>
-  <a href="#/" class="${!location.hash.slice(2) ? 'cur' : ''}"><span class="n">⌂</span>Přehled</a>${window.WIDGETS?.mapa ? `<a href="#/mapa" class="${location.hash === '#/mapa' ? 'cur' : ''}"><span class="n">🗺</span>Myšlenková mapa</a>` : ''}</div><div class="snav"><div class="grp">Témata</div>
-  ${topics.map((t, i) => !inG(t) || !inS(t) ? '' : locked(t) ? `<a class="lock" title="Nedodělané – chybí podklady"><span class="n">${num(i)}</span>${t.title}</a>` : `<a href="#/${t.id}" class="${location.hash === '#/' + t.id ? 'cur' : ''}" title="${t.title}"><span class="n">${num(i)}</span><span class="tt">${t.title}</span>${lecPills(t)}${done.has(t.id) ? '<span class="ok">✔</span>' : ''}</a>`).join('')}</div>${ct ? tocHTML(ct) : ''}`;
+  <a href="#/" class="${!location.hash.slice(2) ? 'cur' : ''}"><span class="n">⌂</span>Přehled</a>${window.WIDGETS?.mapa ? `<a href="#/mapa" class="${location.hash === '#/mapa' ? 'cur' : ''}"><span class="n">◇</span>Myšlenková mapa</a>` : ''}</div><div class="snav"><div class="grp">Témata</div>
+  ${topics.map((t, i) => !inG(t) || !inS(t) ? '' : locked(t) ? `<a class="lock" title="Nedodělané – chybí podklady"><span class="n">${num(i)}</span>${t.title}</a>` : `<a href="#/${t.id}" class="${location.hash === '#/' + t.id ? 'cur' : ''}" title="${t.title}"><span class="n">${num(i)}</span><span class="tt">${t.title}</span>${lecPills(t)}${done.has(t.id) ? '<span class="ok">✔</span>' : ''}</a>${ct === t ? tocHTML(t) : ''}`).join('')}</div>`;
   const sn = $('#side .snav'), cur = sn?.querySelector('a.cur'); // aktuální téma ať je v seznamu vidět
   if (cur && (cur.offsetTop < sn.scrollTop || cur.offsetTop + cur.offsetHeight > sn.scrollTop + sn.clientHeight)) sn.scrollTop = cur.offsetTop - sn.clientHeight / 3;
 }
@@ -224,8 +229,8 @@ function route() {
   if (isAnki) h === 'anki' ? ankiList() : ankiDeck(h.slice(5)); else
   if (isQz) { qu ? (qz = { qu, queue: [] }, qzRender()) : qzList(); } else
   m.innerHTML = q ? search(h.slice(3)) : i >= 0 ? topicHTML(topics[i], i) : h === 'mapa' && window.WIDGETS?.mapa ? mapHTML() : home();
-  $('#ankibtn').textContent = isAnki ? '📖 Skripta' : '🃏 Anki';
-  if (window.QUIZZES) $('#quizbtn').textContent = isQz ? '📖 Skripta' : '📝 Kvízy';
+  $('#ankibtn').textContent = isAnki ? 'Skripta' : 'Anki';
+  if (window.QUIZZES) $('#quizbtn').textContent = isQz ? 'Skripta' : 'Kvízy';
   $$('.wg').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
   document.title = (i >= 0 ? topics[i].title + ' – ' : '') + SUBJECT.name;
   if (!q && document.activeElement !== $('#q')) window._q = '';
@@ -249,7 +254,7 @@ document.addEventListener('click', e => {
   if (e.target.dataset.anki === 'dl') ankiDl();
   const z = e.target.closest('[data-qz]'); if (z) qzAct(z.dataset.qz, z.dataset.k);
   const h3 = e.target.closest('article section>h3'); if (h3) h3.parentElement.classList.toggle('fold');
-  if (e.target.id === 'done') { const id = topics.find(t => '#/' + t.id === location.hash).id; done.has(id) ? done.delete(id) : done.add(id); store.set(KEY + '-done', [...done]); const y = scrollY; route(); scrollTo(0, y); }
+  if (e.target.closest('[data-done]')) { const id = topics.find(t => '#/' + t.id === location.hash).id; done.has(id) ? done.delete(id) : done.add(id); store.set(KEY + '-done', [...done]); const y = scrollY; route(); scrollTo(0, y); }
 });
 // Anki: textový import (Soubor → Importovat), 1 řádek = otázka, odpověď, balíček podle tématu, štítek; zamčená témata vynechá
 const ankiTxt = () => {
@@ -265,8 +270,8 @@ addEventListener('DOMContentLoaded', () => {
   $('#theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
   if (window.QUIZZES) { const b = document.createElement('button'); b.id = 'quizbtn'; b.onclick = () => location.hash = location.hash.startsWith('#/kviz') ? '#/' : '#/kviz'; $('#theme').before(b); }
   // hledání v liště (jedno pole, nepřekresluje se při psaní); na mobilu se otevírá tlačítkem 🔍
-  { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: 'Hledat v celém skriptu…', onfocus: () => loadOthers(), oninput: e => { window._q = e.target.value.trim(); if (window._q.length > 1) location.hash = '#/?q=' + encodeURIComponent(window._q); else if (location.hash.startsWith('#/?q=')) location.hash = '#/'; } });
-    const b = Object.assign(document.createElement('button'), { id: 'sbtn', textContent: '🔍', title: 'Hledat', onclick: () => { document.body.classList.toggle('srch'); i.focus(); } });
+  { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: 'Hledat ve skriptech   /', onfocus: () => loadOthers(), oninput: e => { window._q = e.target.value.trim(); if (window._q.length > 1) location.hash = '#/?q=' + encodeURIComponent(window._q); else if (location.hash.startsWith('#/?q=')) location.hash = '#/'; } });
+    const b = Object.assign(document.createElement('button'), { id: 'sbtn', textContent: '⌕', title: 'Hledat', onclick: () => { document.body.classList.toggle('srch'); i.focus(); } });
     $('.top h1').after(i); i.before(b); }
   addEventListener('keydown', e => { const i = $('#q'), a = document.activeElement, typing = /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);
     if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey) { e.preventDefault(); document.body.classList.add('srch'); i.focus(); }

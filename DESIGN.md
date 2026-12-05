@@ -1,0 +1,87 @@
+# DESIGN.md – ČZU Skripta
+
+Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejdou s tímto souborem, platí tento soubor. Vzhled je převzatý z projektu cvut-skripta (redesign v2 „učebnice s okrajem“) a doplněný o prvky, které má jen ČZU (přednášky, cvičení, záložky, kvízy, týden semestru).
+
+## Context (from discovery)
+
+- Artifact type: docs / knowledge wiki (statický web, bez build kroku, otevírá se i z `file://`)
+- Positioning: technical, utilitarian
+- Audience: student PEF ČZU, který se učí na zkoušky | Primary action: najít a pochopit fakt (téma → sekce → obrázek), pak se z něj vyzkoušet
+- Adjectives: precise, dense, legible, calm, technical
+- Aesthetic essence: printed, exact, quiet
+- Single-minded proposition: učebnice, ne webová aplikace – text, obrázky a poznámky na okraji, žádné krabice
+- References: technická učebnice s okrajovými poznámkami (Tufte, Feynman Lectures). Vyhnout se: kartám s barevným pruhem po straně, boxům s tintou, emoji v hlavičkách, rámečkům kolem každého bloku.
+- Mode: both (tmavý je výchozí) | Density: dense
+- Constraints: bez závislostí; fonty self-hostované (`assets/fonts/`); obsah témat (`topics/*.js`) se kvůli vzhledu nemění; informace o předmětu (přednášky, cvičení, zkouška, podklady) zůstávají – mění se jen jejich vzhled
+
+## Aesthetic
+
+- Direction: tištěná technická učebnice s okrajem (marginálie)
+- Defining trait: struktura se vyjadřuje typografií, linkou a polohou na stránce – žádné boxy s pozadím, žádné postranní barevné pruhy
+- Signature move: **okrajový sloupec** – slovníček, „Zapamatuj si“, „Pozor“ a popisky obrázků stojí na okraji vedle textu, ke kterému patří; čísla sekcí (`15.2`) visí v levém okraji, obrázky a příklady jsou číslované (Obr. 15.3, Příklad 15.1)
+
+## Typography
+
+- Text: IBM Plex Serif 400/400i/600 (16.5 px / 1.62) – čtení
+- UI, nadpisy, popisky, tabulky: IBM Plex Sans (variabilní; nadpisy `font-stretch: 85 %`, váha 600)
+- Mono: IBM Plex Mono – čísla sekcí/obrázků, kódy, štítky přednášek a cvičení, `code`
+- Scale (ratio ~1.2): 36 h1 · 23 h2 sekce · 17 podtitul (serif kurzíva) · 16.5 text · 13.5 okraj a popisky · 12 mono štítky
+- Velká písmena jen u štítku „DEFINICE“; žádné kickery nad nadpisem
+
+## Color
+
+- Grafit s nízkou chromou (hue 250) + rumělkový akcent (hue 33), sémantické barvy stejné světlosti (def modrá, warn jantar, ex růžová, ok zelená, bad červená). Barva je jen v textu štítků a v diagramech, ne jako výplň bloků.
+- Dark: bg `oklch(0.175 0.006 250)`, panel `0.205`, panel2 `0.24`, text `0.93`, muted `0.72`, line `0.30`, line2 `0.44`, accent `oklch(0.70 0.18 33)`
+- Light: bg `oklch(0.975 0.003 250)`, panel `0.995`, panel2 `0.95`, text `0.22`, muted `0.47`, line `0.89`, line2 `0.72`, accent `oklch(0.54 0.19 32)`
+- Tinty `--*-s` jsou barva míchaná do `--panel` (neprůhledné – v diagramech nesmí prosvítat hrany)
+- Štítky přednášek `P1…` (`.lec.p`): odstín podle čísla přednášky (`--lh`), světlost a chroma podle motivu (`--lcl`: 0.76 tmavý / 0.50 světlý, chroma 0.12) – čitelné v obou režimech
+- Názvy proměnných (`--panel`, `--line2`, `--accent-s` …) zůstávají kvůli widgetům a diagramům předmětů.
+
+## Spacing, radius, shadow
+
+- Základ 4 px; mezi bloky 12–16, kolem obrázků 28, mezi sekcemi 40
+- Radius: 3 px (tlačítka, pole, štítky, rám widgetu), jinak ostré
+- Shadow: žádné. Linky: 1.5 px barvou textu = začátek/konec celku (tabulka, srovnání, příklad), 1 px `--line` = dělení uvnitř
+
+## Layout and composition
+
+- Horní lišta: drobečková navigace (Skripta / předmět, kód, verze), hledání (`/`), týden semestru (akcentní štítek), GitHub, Anki, Kvízy (má-li předmět), motiv
+- Strom navigace vlevo (256 px): záložky (`SUBJECT.groups`), filtr cvičení (`SUBJECT.sems`), postup naučeného, témata se štítky `C1…`/`P1…`, pod aktuálním tématem vnořený obsah stránky (sekce, časté chyby, otázky) se zvýrazněním aktuální sekce
+- Hlavní plocha (max 1320 px, container query): textový sloupec + okraj `--mw = min(290px, 30cqi)` s mezerou 40 px, pokud je obsah ≥ 800 px; jinak jeden sloupec a marginálie jsou odstavce s linkou nad sebou
+- Široké prvky (srovnání, tabulky, postupy, widgety, obrázky s viewBox ≥ 900) jdou přes text i okraj a čistí plovoucí poznámky (`clear: right`)
+- Hlavička tématu: `Předmět § n`, název, podtitul (serif kurzíva), meta řádek: štítky cvičení, zdroj (`where`, např. „Přednáška 6 + Cvičení 3“), počty sekcí a otázek, „z podkladů“ / „doplněno mimo podklady“, přepínač „označit jako naučené“
+- Rejstřík předmětu: jeden sloupec, číslo | název + podtitul + štítky cvičení a přednášek | sekce | otázky | ✔; počty témat, otázek a naučených v meta řádku; zamčená témata (bez podkladů) zvlášť pod poznámkou
+- Rozcestník předmětů: dva sloupce, kód předmětu (mono, akcent) místo emoji, název, podklady (přednášky, co chybí), počty témat · otázek · diagramů · widgetů
+
+## Components
+
+- Definice: heslo (serif 600) se štítkem DEFINICE, tělo odsazené
+- Citace zákona (`law`): kurzíva, odkaz na paragraf jako štítek
+- Příklad: číslovaný („Příklad 15.1“), mezi dvěma linkami
+- Zapamatuj si / Pozor: marginálie (★ / ▲)
+- Tabulky: knižní (horní a spodní linka 1.5 px, pod hlavičkou 1 px), tabular-nums
+- Srovnání A × B: sloupce oddělené svislou linkou, pod nimi „Srozumitelně“ serifem
+- Widget: obrázek (`fig`), návod a řešení jako text, pak „▸ Vyzkoušej si“ a jediný hairline rám
+- Otázky: seznam s +/–, odpovědi serifem; kartičky a kvízy mezi linkami
+- Štítky: `C1…` cvičení (akcent), `P1…` přednášky (barva podle čísla), kód předmětu – mono 11 px s tenkým rámem
+- Tlačítka: sekundární (průhledné s okrajem), primární `.on` (akcent); „označit jako naučené“ je textový přepínač v meta řádku
+- Myšlenková mapa: záměrně „ručně kreslená“ (výjimka ze střídmosti – jde o hravý nástroj na opakování)
+
+## Diagramy
+
+- Obecné diagramy: `assets/dg.js` (DG) a třídy `.dg` v `style.css`; bez rámu a pozadí, číslovaný popisek vedle na okraji (široké pod obrázkem)
+- `max-width` z `DG.svg(w, h, body, max)` platí – malé diagramy (strukturogramy) se nenafukují na šířku sloupce
+- Realistické ilustrace (`assets/dg-net.js`, NET, z cvut-skripta) zatím nejsou – plán překreslení v `TODO.md`
+- Pravidlo čitelnosti: každý diagram vypráví jeden děj; pořadí kroků je očíslované přímo na kresbě a stejná čísla nese popisek. Text v diagramu ≥ 12 px, kontrast plný, šipky ukazují směr toku.
+
+## Motion
+
+- 120 ms ease-out jen na barvy; vysunutí mobilní navigace 160 ms transform; `prefers-reduced-motion` vypíná smooth scroll i přechody.
+
+## Accessibility
+
+- Kontrast textu AA v obou režimech, viditelný focus všude, cíle ≥ 24 px, typ bloku nese i symbol a text štítku, ne jen barvu.
+
+## Changelog
+
+- 2026-12-05 – převzat redesign v2 z cvut-skripta (učebnice s okrajem, IBM Plex, grafit + rumělka, marginálie, knižní tabulky, vnořený obsah v navigaci); doplněny štítky přednášek, zdroj tématu, kvízy, týden semestru a GitHub v liště.
