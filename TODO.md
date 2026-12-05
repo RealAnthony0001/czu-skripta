@@ -2,7 +2,7 @@
 
 ## Na řadě
 
-- **Překreslit diagramy předmětů z abstraktních boxů na realistické ilustrace** (pokyn uživatele 2026-12-05) podle vzoru cvut-skripta – plán a odhad níže. Teď se nepřekresluje.
+- Překreslení diagramů na realistické ilustrace je hotové (2026-12-05, tabulka níže). Nové diagramy s reálnými objekty kreslit rovnou přes NET (`assets/dg-net.js`).
 
 ## Překreslení diagramů (abstraktní boxy → realistické ilustrace)
 
@@ -19,6 +19,6 @@ Náklady podle cvut-skripta (BI-MIT): ~5,5k výstupních tokenů na diagram; pra
 | TŘOS | 32 | 3 překresleno: komunikační proces (osoby, obálka se sdělením), směry komunikace (lidé na třech stupních), komunikace podle počtu účastníků (osoby, televize); delegování, Mintzbergovy role a organizační stupně jsou schémata pojmů – zůstávají abstraktní | – | NET (osoby) | ok |
 | MLG | 32 | 0 – grafy, automaty, Hasseho a Vennovy diagramy, stromy formulí | – | abstraktní, jen sjednocený styl čar | ok (styl) |
 | ALG | 23 | 1 překresleno: okno Snap! (lišta, paleta, skript z bloků, scéna se želvou, ohrada); želví obrazce, zásobník volání a xor jsou abstraktní pojmy – zůstávají | – | NET (okno) | ok |
-| ANG | 64 | ~6: telefonování (L9), e-mail (L11), networking a profese (L11, L12), jídlo (L3) | ~33k | NET (telefon, okno e-mailu, osoby) | – |
+| ANG | 64 | 2 překresleno: telefonování podle fáze hovoru (telefony), formální e-mail (okno zprávy s částmi); jídlo, networking a řemesla jsou slovníčky bez děje – zůstávají | – | NET (telefon, okno) | ok |
 
-Celkem ~41 diagramů, ~230k výstupních tokenů + nové sady ~80k → 2–3 dávky (UPP; ZPN; TŘOS + ALG + ANG).
+Výsledek: překresleno 25 diagramů (UPP 13, ZPN 6, TŘOS 3, ALG 1, ANG 2); ostatní kandidáti z odhadu se při procházení ukázali jako schémata pojmů nebo slovníčky a zůstali abstraktní.

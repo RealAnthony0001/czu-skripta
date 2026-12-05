@@ -458,11 +458,20 @@ const ANG = (() => {
   ]);
 
   // --- Lekce 9: IT generation
-  const l9Phone = () => groups([
-    { h: 'Začátek', c: 'fD', t: ['pick up', 'phone someone up', 'ring up'] },
-    { h: 'Uprostřed', c: 'fW', t: ['hold on', 'put through', 'put on hold', 'get back to'] },
-    { h: 'Konec', c: 'fE', t: ['phone back', 'hang up'] }
-  ]);
+  // frázová slovesa podle fáze hovoru: telefon zvoní → hovor čeká → zavěšeno
+  const l9Phone = () => {
+    const N = NET, C = [
+      [120, 'D', 'Začátek', ['pick up', 'phone someone up', 'ring up']],
+      [360, 'W', 'Uprostřed', ['hold on', 'put through', 'put on hold', 'get back to']],
+      [600, 'E', 'Konec', ['phone back', 'hang up']]
+    ];
+    let o = '';
+    C.forEach(([cx, k, h, t]) => { o += N.phone(cx - 17, 12).svg + N.t(cx, 100, h, `nv-lab c t-${k}`) + N.lines(cx, 126, t, 'nv-code c', 19); });
+    o += N.waves(142, 42, 0, 2, 'D') + N.waves(98, 42, 180, 2, 'D') +
+      N.r(352, 32, 6, 18, 'm-W', 1) + N.r(362, 32, 6, 18, 'm-W', 1) + N.mark(624, 20, false) +
+      N.arrow(176, 44, 316, 44) + N.arrow(404, 44, 556, 44);
+    return N.svg(720, 196, o);
+  };
   const l9Requests = () => formRows([
     { n: 'Blízcí a cizí|krátká žádost', p: [['A caffè latte, please.', 'fD'], ['Can I use yours?', 'fD']], sep: '' },
     { n: 'Střední vzdálenost|delší žádost', p: [['Would it be OK to use the Canon projector…?', 'fW']], sep: '' },
@@ -485,13 +494,18 @@ const ANG = (() => {
   ]);
 
   // --- Lekce 11: Working together
-  const l11Email = () => formRows([
-    { n: 'Oslovení', p: [['Dear Ms McDonald,', 'fD']], sep: '' },
-    { n: 'Důvod', p: [['I am writing to confirm…', 'fW']], sep: '' },
-    { n: 'Žádost', p: [['Could you please… · We would really appreciate it if…', 'fA']], sep: '' },
-    { n: 'Nabídka pomoci', p: [['Please do not hesitate to contact me should you…', 'fE']], sep: '' },
-    { n: 'Závěr', p: [['We look forward to hearing from you. Best regards,', 'fD']], sep: '' }
-  ]);
+  // formální e-mail: okno zprávy, části v pořadí s typickými formulacemi
+  const l11Email = () => {
+    const N = NET, R = [
+      ['D', 'Oslovení', 'Dear Ms McDonald,'], ['W', 'Důvod', 'I am writing to confirm…'],
+      ['A', 'Žádost', 'Could you please… · We would really appreciate it if…'],
+      ['E', 'Nabídka pomoci', 'Please do not hesitate to contact me should you…'], ['D', 'Závěr', 'We look forward to hearing from you. Best regards,']
+    ];
+    return N.svg(720, 252, N.win(10, 4, 700, 242, 'E-mail') + R.map(([k, h, s], i) => {
+      const y = 56 + i * 40;
+      return N.num(32, y, i + 1, k) + N.t(52, y + 5, h, 'nv-lab') + N.r(176, y - 14, 520, 28, `nv-rowhi f-${k} s-${k}`, 3) + N.t(188, y + 5, s, 'nv-lg');
+    }).join(''));
+  };
   const l11Network = () => groups([
     { h: 'Seznámit se', c: 'fD', t: ["I don't think we've met.", 'Tell me about yourself.'] },
     { h: 'Vyměnit novinky', c: 'fW', t: ['I hear she’s expecting.', 'Congratulations!'] },
