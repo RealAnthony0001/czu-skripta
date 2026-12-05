@@ -22,15 +22,15 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 ## Typography
 
-- Text: IBM Plex Serif 400/400i/600 (16.5 px / 1.62) – čtení
+- Text: IBM Plex Serif 400/400i/600 (15.5 px / 1.55) – čtení
 - UI, nadpisy, popisky, tabulky: IBM Plex Sans (variabilní; nadpisy `font-stretch: 85 %`, váha 600)
 - Mono: IBM Plex Mono – čísla sekcí/obrázků, kódy, štítky přednášek a cvičení, `code`
-- Scale (ratio ~1.2): 36 h1 · 23 h2 sekce · 17 podtitul (serif kurzíva) · 16.5 text · 13.5 okraj a popisky · 12 mono štítky
+- Scale: 30 h1 · 20 h2 sekce · 15.5 podtitul (serif kurzíva) · 15.5 text · 13–13.5 okraj, popisky a tabulky · 12 mono štítky
 - Velká písmena jen u štítku „DEFINICE“; žádné kickery nad nadpisem
 
 ## Color
 
-- Grafit s nízkou chromou (hue 250) + rumělkový akcent (hue 33), sémantické barvy stejné světlosti (def modrá, warn jantar, ex růžová, ok zelená, bad červená). Barva je jen v textu štítků a v diagramech, ne jako výplň bloků.
+- Grafit s nízkou chromou (hue 250) + rumělkový akcent (hue 33), sémantické barvy stejné světlosti (def modrá, warn jantar, ex růžová, ok zelená, bad červená). Každá sekce tématu má vlastní barvu `--sc` (střídá se def → ok → warn → ex → accent): nadpis a jeho linka, číslo sekce, tučný text, horní linka tabulek a srovnání, hlavička tabulky (tinta 12 %), čísla postupů a časové osy. Definice, citace, příklady a marginálie mají jemnou tintu své barvy.
 - Dark: bg `oklch(0.145 0.006 250)`, panel `0.172`, panel2 `0.205`, text `0.93`, muted `0.72`, line `0.27`, line2 `0.41`, accent `oklch(0.70 0.18 33)`
 - Light: bg `oklch(0.975 0.003 250)`, panel `0.995`, panel2 `0.95`, text `0.22`, muted `0.47`, line `0.89`, line2 `0.72`, accent `oklch(0.54 0.19 32)`
 - Tinty `--*-s` jsou barva míchaná do `--panel` (neprůhledné – v diagramech nesmí prosvítat hrany)
@@ -39,7 +39,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 ## Spacing, radius, shadow
 
-- Základ 4 px; mezi bloky 12–16, kolem obrázků 28, mezi sekcemi 40
+- Základ 4 px; mezi bloky 8–10, kolem obrázků 18, mezi sekcemi 26 (hustá sazba)
 - Radius: 3 px (tlačítka, pole, štítky, rám widgetu), jinak ostré
 - Shadow: žádné. Linky: 1.5 px barvou textu = začátek/konec celku (tabulka, srovnání, příklad), 1 px `--line` = dělení uvnitř
 
@@ -85,6 +85,8 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - Kontrast textu AA v obou režimech, viditelný focus všude, cíle ≥ 24 px, typ bloku nese i symbol a text štítku, ne jen barvu.
 
 ## Changelog
+
+- 2026-12-05 – v3 (z cvut-skripta): hustší sazba (text 15.5 px, menší mezery) a víc barvy – barva sekce v nadpisech a linkách, tintované definice, příklady a marginálie.
 
 - 2026-12-05 – převzat redesign v2 z cvut-skripta (učebnice s okrajem, IBM Plex, grafit + rumělka, marginálie, knižní tabulky, vnořený obsah v navigaci); doplněny štítky přednášek, zdroj tématu, kvízy, týden semestru a GitHub v liště.
 - 2026-12-05 – tmavý motiv ztmaven (bg 0.175 → 0.145, panely a linky o ~0.03 níž, díly ilustrací úměrně).

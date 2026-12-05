@@ -506,6 +506,39 @@ button.qw-b{font:14px var(--mono);padding:3px 9px;min-width:32px;justify-content
   .mn{float:none;width:auto;max-width:none!important;margin:0 0 14px;padding-top:6px;border-top:1px solid var(--line)}
 }
 @media(max-width:1000px){.tcols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* ── v3: hustší sazba a víc barvy (viz DESIGN.md) ─────────── */
+body{font-size:14.5px}
+main{padding:22px 32px 72px 60px}
+.hero{margin-bottom:18px}.hero h2{font-size:30px;margin-bottom:6px}.hero p{font-size:15.5px}.meta{margin-top:8px}
+article{font:15.5px/1.55 var(--serif)}
+article section,.intro{margin:0 0 26px}
+article p{margin:0 0 8px}article ul,article ol{margin:0 0 8px}article li{margin:2px 0}
+.box{margin:0 0 10px}.mn{font-size:13px;margin-bottom:12px}
+figure,.vz{margin:6px 0 18px}figcaption,.cap{font-size:13px;margin-top:6px}
+.tbl{margin:4px 0 14px}table{font-size:13.5px}th,td{padding:5px 12px 5px 0}
+.vs,.gl,.cards,.rl{margin:2px 0 14px}.flow{margin-top:14px}.tl{margin:10px 0 4px}
+details.qa summary{padding:7px 0}details.qa .a{font-size:14.5px;padding-bottom:9px}.qa-card{margin-bottom:18px}
+.vx{font-size:14.5px;margin-top:8px}
+/* barva sekce: nadpisy a linky sekcí se střídají v odstínech, bloky mají jemnou tintu */
+article section:nth-of-type(5n+1),.qa-card{--sc:var(--def)}article section:nth-of-type(5n+2){--sc:var(--ok)}article section:nth-of-type(5n+3){--sc:var(--warn)}
+article section:nth-of-type(5n+4){--sc:var(--ex)}article section:nth-of-type(5n+5){--sc:var(--accent)}
+article section>h3,.qa-card>h3{max-width:calc(100% - var(--mw) - var(--gap))!important;font-size:20px;margin-bottom:8px;color:var(--sc);padding-bottom:3px;border-bottom:1.5px solid color-mix(in oklch,var(--sc) 45%,transparent)}
+article section>h3 .sn,.qa-card>h3 .sn{color:var(--sc);top:4px}
+article section b{color:color-mix(in oklch,var(--sc) 30%,var(--text))}
+.tbl,.vm,.vsb,.rl,.gr:first-child,.cd,.nm,.ic{border-top-color:var(--sc,var(--text))!important}
+th{background:color-mix(in oklch,var(--sc,var(--def)) 12%,transparent);color:var(--sc,var(--text));padding-left:8px}td:first-child{padding-left:8px}
+.ti::before,.fs .no{border-color:var(--sc,var(--accent))}.ti .w,.fs .no{color:var(--sc,var(--accent))}
+.fs .no{background:color-mix(in oklch,var(--sc,var(--accent)) 18%,var(--bg))}
+.box.def{background:var(--def-s);padding:8px 12px 6px 30px;border-radius:var(--r)}.box.def .lb{margin-left:-18px}
+.box.law{background:var(--law-s);padding:8px 12px 6px 30px;border-radius:var(--r)}.box.law .lb{margin-left:-18px}
+.box.ex{background:var(--ex-s);border:0;padding:8px 12px 6px;border-radius:var(--r)}
+.box.tip.mn{background:var(--tip-s);padding:6px 10px;border-radius:var(--r)}
+.box.warn.mn{background:var(--warn-s);padding:6px 10px;border-radius:var(--r)}
+.mist li::before{color:var(--bad)}
+.key li::before{color:var(--sc,var(--accent))}
+.pl{background:color-mix(in oklch,var(--sc,var(--accent)) calc(var(--a)*40%),var(--panel))}
+.tn.d1 b{color:var(--sc,var(--def))}
+details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
 @media(max-width:860px){
   .burger{display:inline-flex}
   .layout{grid-template-columns:1fr}
