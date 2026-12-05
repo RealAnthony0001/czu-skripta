@@ -256,5 +256,32 @@ const NET = (() => {
         : `<path d="M${p.cx},${yb + 1} V${ly(p.r) - 12}" class="nv-brk s-${p.k}" style="stroke-dasharray:2 3"/>` + T(p.cx, ly(p.r), p.l, `nv-tg c t-${p.k}`); });
     return { svg: s, h: th + 20 + nr * 18 };
   };
+  // ---- dokumenty a budovy (doplněno v czu-skripta: právo, organizace) ----
+  // podpis (klikyhák) od bodu x, y
+  N.sig = (x, y, k = 'D') => `<path d="M${x},${y} c5,-13 11,-13 8,0 s9,-11 12,-2 s7,4 15,-7" class="nv-ar s-${k}" style="stroke-width:1.7"/>`;
+  // list papíru s řádky textu; o = { title, sign: [barvy podpisů], hi: barva zvýraznění, lines }
+  N.sheet = (x, y, w, h, o = {}) => {
+    let s = `<path d="M${x},${y} h${w - 12} l12,12 v${h - 12} h-${w} Z" class="nv-file${o.hi ? ` f-${o.hi} s-${o.hi}` : ''}"/><path d="M${x + w - 12},${y} v12 h12" class="nv-fold"/>`;
+    const top = o.title ? 32 : 16, n = o.lines ?? Math.max(1, Math.floor((h - top - 10 - (o.sign ? 18 : 0)) / 9));
+    if (o.title) s += T(x + w / 2, y + 21, o.title, 'nv-tg c');
+    for (let i = 0; i < n; i++) s += R(x + 9, y + top + i * 9, (w - 18) * (i % 3 === 2 ? 0.6 : 1), 3, 'nv-txl', 1);
+    (o.sign || []).forEach((k, i, a) => { s += N.sig(x + 8 + i * (w - 16) / a.length, y + h - 9, k); });
+    return s;
+  };
+  // razítko
+  N.stamp = (cx, cy, s, k = 'A', r = 17) => C(cx, cy, r, `nv-ar s-${k}`) + C(cx, cy, r - 4, `nv-ar s-${k}`).replace('class', 'style="stroke-width:1" class') + T(cx, cy + 4, s, `nv-tg c t-${k}`);
+  // rodinný dům (objekt vlastnictví)
+  N.house = (x, y, w = 80, k = 'W') => {
+    const h = w * 0.62, ry = y + w * 0.42;
+    return `<path d="M${x - 6},${ry + 2} L${x + w / 2},${y} L${x + w + 6},${ry + 2} Z" class="nv-pers f-${k} s-${k}"/>` + R(x, ry, w, h, 'nv-body', 1) +
+      R(x + w * 0.16, ry + h * 0.22, w * 0.24, h * 0.28, 'nv-face', 1) + R(x + w * 0.56, ry + h * 0.34, w * 0.26, h * 0.66, 'nv-face', 1);
+  };
+  // úřední budova se sloupy (soud, úřad, banka); vrací kresbu šířky w od x
+  N.court = (x, y, w = 60, k = 'M') => {
+    const h = w * 0.95, ph = w * 0.22, n = 4, cw = w / (n * 2 + 1);
+    let s = `<path d="M${x - 4},${y + ph} L${x + w / 2},${y} L${x + w + 4},${y + ph} Z" class="nv-pers f-${k} s-${k}"/>` + R(x - 2, y + ph, w + 4, 5, 'nv-body', 1);
+    for (let i = 0; i < n; i++) s += R(x + cw * (1 + i * 2), y + ph + 6, cw, h - ph - 14, 'nv-body', 0.5);
+    return s + R(x - 4, y + h - 8, w + 8, 5, 'nv-body', 1) + R(x - 8, y + h - 3, w + 16, 5, 'nv-body', 1);
+  };
   return N;
 })();

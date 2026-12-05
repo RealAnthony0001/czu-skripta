@@ -56,16 +56,22 @@ const ZPN = (() => {
     return svg(760, 290, o);
   };
 
-  // 6) právní vztah: předpoklady + prvky (subjekt, objekt, obsah) na kupní smlouvě
-  const relationDiagram = () => svg(760, 270,
-    text(105, 24, '2 PŘEDPOKLADY', 'c sm mu') + box(20, 40, 170, 50, 'b', 'Právní norma', 'např. občanský zákoník') + box(20, 150, 170, 50, 'b', 'Právní skutečnost', 'např. kupní smlouva') +
-    line(190, 65, 248, 105, 'ln', 'end') + line(190, 175, 248, 150, 'ln', 'end') +
-    rect(250, 20, 490, 240, 'pd') + text(495, 42, 'PRÁVNÍ VZTAH – 3 prvky', 'c bd') +
-    box(270, 62, 150, 50, 'fD', 'Subjekt', 'prodávající') + box(570, 62, 150, 50, 'fD', 'Subjekt', 'kupující') +
-    line(420, 76, 570, 76, 'lA', 'end') + text(495, 70, 'převést vlastnictví', 'c sm') +
-    line(570, 100, 420, 100, 'lA', 'end') + text(495, 118, 'zaplatit kupní cenu', 'c sm') +
-    text(495, 146, 'OBSAH: práva a povinnosti', 'c sm bd tA') +
-    box(420, 190, 150, 50, 'fE', 'Objekt', 'nemovitost') + line(345, 112, 430, 190, 'ln ds') + line(645, 112, 560, 190, 'ln ds'));
+  // 6) právní vztah: předpoklady (norma, skutečnost) + prvky (subjekty, objekt, obsah) na kupní smlouvě
+  const relationDiagram = () => {
+    const N = NET;
+    let o = N.t(100, 22, '2 PŘEDPOKLADY', 'nv-tg c t-M') +
+      N.sheet(64, 34, 72, 68, { title: '§' }) + N.t(100, 122, 'Právní norma', 'nv-lab c') + N.t(100, 138, 'např. občanský zákoník', 'nv-sub c') +
+      N.sheet(64, 160, 72, 66, { sign: ['D'] }) + N.t(100, 246, 'Právní skutečnost', 'nv-lab c') + N.t(100, 262, 'např. kupní smlouva', 'nv-sub c') +
+      N.arrow(146, 70, 246, 104) + N.arrow(146, 192, 246, 160);
+    o += N.region(252, 12, 494, 270, 'M') + N.t(499, 36, 'PRÁVNÍ VZTAH – 3 prvky', 'nv-lab c') +
+      N.person(320, 52, 'D', 'Subjekt', 'prodávající') + N.person(678, 52, 'D', 'Subjekt', 'kupující') +
+      N.arrow(352, 72, 644, 72, 'A') + N.t(499, 64, 'převést vlastnictví', 'nv-sub c') +
+      N.arrow(644, 96, 352, 96, 'A') + N.t(499, 114, 'zaplatit kupní cenu', 'nv-sub c') +
+      N.t(499, 150, 'OBSAH: práva a povinnosti', 'nv-lab c t-A') +
+      N.flow('M320,146 L452,214', 'M', { dash: 1, end: false, w: 1.5 }) + N.flow('M678,146 L546,214', 'M', { dash: 1, end: false, w: 1.5 }) +
+      N.house(459, 168, 80, 'E') + N.t(499, 272, 'Objekt – nemovitost', 'nv-lab c t-E');
+    return N.svg(760, 290, o);
+  };
 
   // 7) právní skutečnosti jako matice vůle × soulad s právem
   const factsDiagram = () => svg(760, 290,
@@ -90,19 +96,21 @@ const ZPN = (() => {
 
   // 9) kalendář k příkladu: lhůta 8 dnů od 21. 10. 2024, 28. 10. svátek
   const calendarDiagram = () => {
-    const x0 = 30, y0 = 58, w = 44, h = 34, first = (new Date(2024, 9, 1).getDay() + 6) % 7; // pondělí = 0
-    let o = text(x0 + 3.5 * w, 24, 'Říjen 2024', 'c bd') + ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne'].map((d, i) => text(x0 + i * w + w / 2, y0 - 8, d, 'c sm mu')).join('');
+    const N = NET, x0 = 30, y0 = 78, w = 44, h = 32, first = (new Date(2024, 9, 1).getDay() + 6) % 7; // pondělí = 0
+    let o = N.r(18, 16, 332, 240, 'nv-file', 6) + N.r(18, 16, 332, 34, 'f-A s-A', 6) + N.t(184, 39, 'Říjen 2024', 'nv-lab c t-A');
+    for (let i = 0; i < 6; i++) o += N.r(44 + i * 56, 8, 6, 18, 'nv-body', 3);
+    o += ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne'].map((d, i) => N.t(x0 + i * w + w / 2, y0 - 8, d, 'nv-sub c')).join('');
     for (let d = 1; d <= 31; d++) {
       const k = first + d - 1, x = x0 + (k % 7) * w, y = y0 + Math.floor(k / 7) * h;
-      const cls = d === 29 ? 'fA' : d === 28 ? 'fW' : d >= 21 && d < 28 ? 'fD' : 'b';
-      o += rect(x + 1, y + 1, w - 2, h - 2, cls) + text(x + w / 2, y + h / 2 + 5, d, `c mo${k % 7 > 4 && cls === 'b' ? ' mu' : ''}`);
+      const c = d === 29 ? 'A' : d === 28 ? 'W' : d >= 21 && d < 28 ? 'D' : '';
+      o += N.r(x + 1, y + 1, w - 2, h - 2, c ? `f-${c} s-${c}` : 'nv-fld', 2) + N.t(x + w / 2, y + h / 2 + 5, d, `nv-code c${k % 7 > 4 && !c ? ' t-M' : ''}`);
     }
-    const lx = 370;
-    return svg(760, 290, o +
-      rect(lx, 70, 18, 18, 'fD') + text(lx + 28, 84, '1.–7. den lhůty: 21.–27. 10.', '') +
-      rect(lx, 110, 18, 18, 'fW') + text(lx + 28, 124, '8. den 28. 10. – státní svátek', '') +
-      rect(lx, 150, 18, 18, 'fA') + text(lx + 28, 164, 'konec lhůty: úterý 29. 10. (§ 607)', 'bd') +
-      text(lx, 210, 'Padne-li poslední den na sobotu, neděli', 'sm mu') + text(lx, 228, 'nebo svátek, posouvá se na nejbližší', 'sm mu') + text(lx, 246, 'následující pracovní den.', 'sm mu'));
+    const lx = 380;
+    return N.svg(760, 268, o +
+      N.r(lx, 70, 18, 18, 'f-D s-D', 2) + N.t(lx + 28, 84, '1.–7. den lhůty: 21.–27. 10.', 'nv-lg') +
+      N.r(lx, 110, 18, 18, 'f-W s-W', 2) + N.t(lx + 28, 124, '8. den 28. 10. – státní svátek', 'nv-lg') +
+      N.r(lx, 150, 18, 18, 'f-A s-A', 2) + N.t(lx + 28, 164, 'konec lhůty: úterý 29. 10. (§ 607)', 'nv-lg bd') +
+      N.lines(lx, 210, ['Padne-li poslední den na sobotu, neděli', 'nebo svátek, posouvá se na nejbližší', 'následující pracovní den.'], 'nv-sub', 18));
   };
 
   // 10) promlčení × prekluze: co zbude po uplynutí doby
@@ -158,19 +166,19 @@ const ZPN = (() => {
 
   // 13) stránka zákona (občanský zákoník) s popisky
   const lawPage = () => {
-    const L = (y, s, c) => text(225, y, s, c);
-    const tag = (y, h, x) => line(432, y - 4, 462, y - 4, 'ln') + text(470, y, h, 'bd') + text(470, y + 16, x, 'sm mu');
-    return svg(760, 430,
-      rect(20, 10, 410, 410, 'b') + rect(36, 214, 378, 104, 'fW') +
-      text(414, 38, 'č. 89/2012 Sb.', 'e sm') + L(62, 'ZÁKON', 'c bd') + L(82, 'ze dne 3. února 2012', 'c sm') + L(104, 'občanský zákoník', 'c bd') +
-      L(130, 'Parlament se usnesl na tomto zákoně České republiky:', 'c sm mu') +
-      L(162, 'ČÁST PRVNÍ – [název části]', 'c bd') + L(182, 'HLAVA I – [název hlavy]', 'c sm bd') + L(200, 'Díl 1 – [název dílu]', 'c sm') +
-      L(234, '§ 605', 'c bd') + text(52, 256, '(1) Lhůta nebo doba určená podle dnů počíná dnem, …', 'sm') + text(52, 276, '(2) Konec lhůty nebo doby určené podle týdnů, měsíců …', 'sm') + L(304, '§ 606 · § 607 · § 608 …', 'c sm') +
-      L(340, '⋮', 'c mu') + L(362, '§ 3081', 'c bd') + L(380, 'Tento zákon nabývá účinnosti dnem 1. ledna 2014.', 'c sm') + L(406, 'prezident · předseda Sněmovny · předseda vlády', 'c sm mu') +
-      tag(38, 'Číslo a rok ve Sbírce', '89/2012 Sb. – podle toho se cituje') + tag(90, 'Druh, datum a název', 'zákon ze dne …, název předpisu') +
-      tag(130, 'Úvodní věta', 'kdo zákon přijal') + tag(172, 'Členění: část → hlava → díl', 'jen u rozsáhlých zákonů') +
+    const N = NET, L = (y, s, c) => N.t(225, y, s, c);
+    const tag = (y, h, x) => `<path d="M434,${y - 4} h28" class="nv-ar s-M" style="stroke-width:1.3"/>` + N.t(470, y, h, 'nv-lab') + N.t(470, y + 16, x, 'nv-sub');
+    return N.svg(760, 440,
+      `<path d="M20,10 h388 l22,22 v388 h-410 Z" class="nv-file"/><path d="M408,10 v22 h22" class="nv-fold"/>` + N.r(36, 214, 378, 104, 'f-W s-W', 3) +
+      N.t(400, 44, 'č. 89/2012 Sb.', 'nv-sub e') + L(66, 'ZÁKON', 'nv-lab c') + L(86, 'ze dne 3. února 2012', 'nv-sub c') + L(108, 'občanský zákoník', 'nv-lab c') +
+      L(132, 'Parlament se usnesl na tomto zákoně České republiky:', 'nv-sub c') +
+      L(162, 'ČÁST PRVNÍ – [název části]', 'nv-lab c') + L(182, 'HLAVA I – [název hlavy]', 'nv-lg c bd') + L(200, 'Díl 1 – [název dílu]', 'nv-lg c') +
+      L(236, '§ 605', 'nv-lab c') + N.t(52, 258, '(1) Lhůta nebo doba určená podle dnů počíná dnem, …', 'nv-lg') + N.t(52, 278, '(2) Konec lhůty nebo doby určené podle týdnů, měsíců …', 'nv-lg') + L(304, '§ 606 · § 607 · § 608 …', 'nv-lg c') +
+      L(340, '⋮', 'nv-sub c') + L(362, '§ 3081', 'nv-lab c') + L(380, 'Tento zákon nabývá účinnosti dnem 1. ledna 2014.', 'nv-lg c') + L(406, 'prezident · předseda Sněmovny · předseda vlády', 'nv-sub c') +
+      tag(44, 'Číslo a rok ve Sbírce', '89/2012 Sb. – podle toho se cituje') + tag(92, 'Druh, datum a název', 'zákon ze dne …, název předpisu') +
+      tag(132, 'Úvodní věta', 'kdo zákon přijal') + tag(172, 'Členění: část → hlava → díl', 'jen u rozsáhlých zákonů') +
       tag(226, 'Paragraf (§)', 'základní číslovaná jednotka') + tag(270, 'Odstavec (odst.)', 'číslo v závorce na začátku') +
-      tag(312, 'Průběžné číslování', '§ jdou dál napříč částmi, OZ až § 3081') + tag(366, 'Účinnost (v závěru)', 'jinak 15. den po vyhlášení') + tag(408, 'Podpisy', 'tři ústavní činitelé'));
+      tag(312, 'Průběžné číslování', '§ jdou dál napříč částmi, OZ až § 3081') + tag(366, 'Účinnost (v závěru)', 'jinak 15. den po vyhlášení') + tag(406, 'Podpisy', 'tři ústavní činitelé'));
   };
 
   // 14) citace ustanovení
@@ -183,35 +191,47 @@ const ZPN = (() => {
   };
 
   // 14) uzavření smlouvy: jednání → oferta → akceptace → smlouva, varianty přijetí
-  const kontrakt = () => svg(760, 262,
-    box(20, 30, 150, 56, 'b', 'Jednání', '§ 1728–1730') + box(225, 30, 150, 56, 'fW', 'Oferta (nabídka)', '§ 1732–1733') +
-    box(430, 30, 140, 56, 'fA', 'Akceptace', '§ 1734–1735') + box(615, 30, 125, 56, 'fD', 'Smlouva', 'uzavřena (§ 1725)') +
-    line(170, 58, 225, 58, 'ln', 'end') + line(375, 58, 430, 58, 'ln', 'end') + line(570, 58, 615, 58, 'ln', 'end') +
-    text(98, 106, 'poctivost, informace, důvěrnost', 'c sm mu') +
-    line(500, 86, 500, 120, 'ln') + line(120, 120, 620, 120, 'ln') + text(512, 108, 'jak může přijetí vypadat', 'sm mu') +
-    line(120, 120, 120, 152, 'ln', 'end') + line(360, 120, 360, 152, 'ln', 'end') + line(620, 120, 620, 152, 'ln', 'end') +
-    box(20, 152, 200, 56, 'fE', 'S dodatkem, výhradou', '= odmítnutí + nová nabídka') +
-    box(250, 152, 220, 56, 'b', 'S nepodstatnou odchylkou', 'platí, pokud oferent neodmítne') +
-    box(500, 152, 240, 56, 'b', 'Konkludentně (§ 1744)', 'plněním podle nabídky') +
-    text(380, 238, 'Zvláštní způsoby: dražba (příklep, § 1771) · veřejná soutěž (§ 1772) · veřejná nabídka (§ 1780)', 'c sm mu'));
+  const kontrakt = () => {
+    const N = NET, lab = (cx, h, s, s2) => N.t(cx, 98, h, 'nv-lab c') + N.t(cx, 114, s, 'nv-sub c') + (s2 ? N.t(cx, 130, s2, 'nv-sub c') : '');
+    let o = N.person(72, 22, 'M') + N.person(112, 22, 'M') + N.flow('M80,20 q12,-12 24,0', 'M', { w: 1.5, both: 1 }) + lab(92, 'Jednání', '§ 1728–1730', 'poctivost, informace, důvěrnost') +
+      N.sheet(258, 16, 54, 64, { hi: 'W' }) + lab(285, 'Oferta (nabídka)', '§ 1732–1733') +
+      N.person(470, 22, 'A') + N.mark(492, 58, true) + lab(470, 'Akceptace', '§ 1734–1735') +
+      N.sheet(622, 14, 80, 66, { hi: 'D', sign: ['D', 'D'] }) + lab(662, 'Smlouva', 'uzavřena (§ 1725)');
+    o += N.num(44, 18, 1, 'M') + N.num(242, 18, 2, 'W') + N.num(438, 18, 3, 'A') + N.num(606, 18, 4, 'D') +
+      N.arrow(140, 50, 246, 50) + N.arrow(322, 50, 446, 50) + N.arrow(506, 50, 612, 50);
+    o += N.flow('M470,138 V152 H120 V176', 'M', { w: 1.5 }) + N.flow('M360,152 V176', 'M', { w: 1.5 }) + N.flow('M470,152 H620 V176', 'M', { w: 1.5 }) + N.t(480, 146, 'jak může přijetí vypadat', 'nv-sub') +
+      N.r(20, 178, 200, 54, 'f-E s-E', 4) + N.t(120, 200, 'S dodatkem, výhradou', 'nv-lab c') + N.t(120, 218, '= odmítnutí + nová nabídka', 'nv-sub c') +
+      N.r(250, 178, 220, 54, 'nv-fld', 4) + N.t(360, 200, 'S nepodstatnou odchylkou', 'nv-lab c') + N.t(360, 218, 'platí, pokud oferent neodmítne', 'nv-sub c') +
+      N.r(500, 178, 240, 54, 'nv-fld', 4) + N.t(620, 200, 'Konkludentně (§ 1744)', 'nv-lab c') + N.t(620, 218, 'plněním podle nabídky', 'nv-sub c') +
+      N.t(380, 260, 'Zvláštní způsoby: dražba (příklep, § 1771) · veřejná soutěž (§ 1772) · veřejná nabídka (§ 1780)', 'nv-sub c');
+    return N.svg(760, 272, o);
+  };
 
   // 15) koupě nemovitosti krok za krokem
   const koupeNemovitosti = () => {
-    const st = [
-      ['b', '1 Prověření', ['výpis z katastru', 'zástava, břemena,', 'plomba, nájemce']],
-      ['fW', '2 Smlouva', ['písemná forma', 'podpisy na jedné', 'listině, ověřené']],
-      ['fE', '3 Úschova', ['cena do úschovy', 'advokát/notář/banka', 'podle smlouvy']],
-      ['fA', '4 Návrh', ['formulář KÚ', 'poplatek 2 000 Kč', 'i datovou schránkou']],
-      ['fA', '5 Rozhodnutí', ['KÚ povolí vklad', 'účinky zpětně ke', 'dni podání návrhu']],
-      ['fD', '6 Vlastník', ['kupující je', 'vlastníkem', 'cena se uvolní']]
+    const N = NET, st = [
+      ['M', 'Prověření', ['výpis z katastru', 'zástava, břemena,', 'plomba, nájemce']],
+      ['W', 'Smlouva', ['písemná forma', 'podpisy na jedné', 'listině, ověřené']],
+      ['E', 'Úschova', ['cena do úschovy', 'advokát/notář/banka', 'podle smlouvy']],
+      ['A', 'Návrh', ['formulář KÚ', 'poplatek 2 000 Kč', 'i datovou schránkou']],
+      ['A', 'Rozhodnutí', ['KÚ povolí vklad', 'účinky zpětně ke', 'dni podání návrhu']],
+      ['D', 'Vlastník', ['kupující je', 'vlastníkem', 'cena se uvolní']]
+    ];
+    const ico = [
+      cx => N.sheet(cx - 26, 12, 50, 64, { title: 'LV' }) + N.c(cx + 18, 60, 10, 'nv-ar s-D') + N.flow(`M${cx + 25},${67} l9,9`, 'D', { w: 3, end: false }),
+      cx => N.sheet(cx - 36, 12, 72, 66, { hi: 'W', sign: ['W', 'W'] }),
+      cx => N.r(cx - 30, 20, 60, 54, 'nv-body', 4) + N.r(cx - 24, 26, 48, 42, 'nv-face', 3) + N.c(cx, 47, 12, 'nv-body') + N.c(cx, 47, 3.5, 'm-E') + N.r(cx - 26, 74, 10, 5, 'nv-body', 1) + N.r(cx + 16, 74, 10, 5, 'nv-body', 1),
+      cx => N.sheet(cx - 26, 12, 52, 64, { title: 'návrh', hi: 'A' }),
+      cx => N.sheet(cx - 30, 12, 52, 64, {}) + N.stamp(cx + 14, 58, 'KÚ', 'A', 18),
+      cx => N.house(cx - 26, 18, 56, 'D')
     ];
     let o = '';
     st.forEach(([c, h, d], i) => {
-      const x = 15 + i * 123;
-      o += box(x, 20, 105, 40, c, h) + d.map((t, k) => text(x + 52, 82 + k * 16, t, 'c sm mu')).join('');
-      if (i < st.length - 1) o += line(x + 105, 40, x + 123, 40, 'ln', 'end');
+      const x = 15 + i * 123, cx = x + 52;
+      o += ico[i](cx) + N.num(cx - 36, 100, i + 1, c) + N.t(cx - 20, 105, h, 'nv-lab') + N.lines(cx, 126, d, 'nv-sub c', 16);
+      if (i < st.length - 1) o += N.arrow(cx + 38, 46, cx + 84, 46);
     });
-    return svg(760, 150, o + text(380, 142, 'Vlastnictví nemovitosti vzniká až zápisem (vkladem) do katastru – ne podpisem smlouvy.', 'c sm bd'));
+    return N.svg(760, 200, o + N.t(380, 190, 'Vlastnictví nemovitosti vzniká až zápisem (vkladem) do katastru – ne podpisem smlouvy.', 'nv-lab c'));
   };
 
   // ---- Dědictví ----
@@ -331,19 +351,19 @@ const ZPN = (() => {
     box(420, 146, 140, 40, 'fE', 'DPP', 'provedení práce') + box(580, 146, 140, 40, 'fE', 'DPČ', 'pracovní činnosti') +
     line(150, 132, 95, 146, 'ln', 'end') + line(230, 132, 250, 146, 'ln', 'end') + line(530, 132, 490, 146, 'ln', 'end') + line(610, 132, 650, 146, 'ln', 'end'));
 
-  // ---- Civilní proces ----
-  const soustavaSoudu = () => svg(760, 300,
-    text(190, 20, 'OBECNÉ SOUDY (civilní a trestní věci)', 'c sm bd tD') + text(620, 20, 'SPRÁVNÍ SOUDNICTVÍ', 'c sm bd tW') +
-    box(70, 32, 240, 46, 'fA', 'Nejvyšší soud', 'Brno – dovolání') +
-    box(70, 98, 240, 46, 'fW', 'Vrchní soudy', 'Praha, Olomouc') +
-    box(70, 164, 240, 46, 'b', 'Krajské soudy', 'v Praze Městský soud') +
-    box(70, 230, 240, 46, 'fD', 'Okresní soudy', 'v Praze obvodní, v Brně Městský soud') +
-    line(190, 230, 190, 210, 'ln', 'end') + line(190, 164, 190, 144, 'ln', 'end') + line(190, 98, 190, 78, 'ln', 'end') +
-    text(320, 258, '1. stupeň ve většině věcí (věcná příslušnost)', 'sm') + text(320, 182, '1. stupeň jen ve věcech', 'sm') + text(320, 198, '§ 9 odst. 2 OSŘ, jinak', 'sm') + text(320, 214, 'odvolací soud', 'sm') +
-    box(510, 32, 220, 46, 'fA', 'Nejvyšší správní soud', 'Brno') + box(510, 164, 220, 46, 'b', 'Krajské soudy', 'správní úseky') +
-    line(620, 164, 620, 78, 'ln', 'end') +
-    text(630, 124, 'kasační stížnost', 'sm mu') +
-    text(20, 294, 'Šipka = kam míří opravný prostředek proti rozhodnutí nižšího soudu. Ústavní soud stojí mimo soustavu obecných soudů.', 'sm mu'));
+  // soustava soudů: budovy soudů po stupních, šipky = opravné prostředky
+  const soustavaSoudu = () => {
+    const N = NET, court = (x, y, k, h, s) => N.court(x + 6, y, 44, k) + N.t(x + 68, y + 20, h, 'nv-lab') + N.t(x + 68, y + 37, s, 'nv-sub');
+    let o = N.t(190, 18, 'OBECNÉ SOUDY (civilní a trestní věci)', 'nv-tg c t-D') + N.t(620, 18, 'SPRÁVNÍ SOUDNICTVÍ', 'nv-tg c t-W') +
+      court(70, 32, 'A', 'Nejvyšší soud', 'Brno – dovolání') + court(70, 98, 'W', 'Vrchní soudy', 'Praha, Olomouc') +
+      court(70, 164, 'M', 'Krajské soudy', 'v Praze Městský soud') + court(70, 230, 'D', 'Okresní soudy', 'v Praze obvodní, v Brně Městský soud');
+    [98, 164, 230].forEach(y => { o += N.arrow(98, y - 1, 98, y - 17, 'M'); });
+    o += N.lines(380, 252, ['1. stupeň ve většině věcí', '(věcná příslušnost)'], 'nv-sub', 16) + N.lines(356, 176, ['1. stupeň jen ve věcech', '§ 9 odst. 2 OSŘ, jinak', 'odvolací soud'], 'nv-sub', 16) +
+      court(510, 32, 'A', 'Nejvyšší správní soud', 'Brno') + court(510, 164, 'M', 'Krajské soudy', 'správní úseky') +
+      N.arrow(538, 166, 538, 78, 'M') + N.t(550, 126, 'kasační stížnost', 'nv-sub') +
+      N.t(20, 300, 'Šipka = kam míří opravný prostředek proti rozhodnutí nižšího soudu. Ústavní soud stojí mimo soustavu obecných soudů.', 'nv-sub');
+    return N.svg(760, 310, o);
+  };
 
   const druhyRizeni = () => svg(760, 262,
     box(250, 10, 260, 46, 'fD', 'Občanské soudní řízení', 'OSŘ 99/1963 Sb. + ZŘS 292/2013 Sb.') +

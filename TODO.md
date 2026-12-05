@@ -15,7 +15,7 @@ Náklady podle cvut-skripta (BI-MIT): ~5,5k výstupních tokenů na diagram; pra
 | Předmět | Diagramů | Kandidáti (odhad) | Výstup (odhad) | Ilustrace | Stav |
 |---|---|---|---|---|---|
 | UPP | 61 | 13 překresleno: pevný disk (plotna, řez), optický disk s hlavou, vrstvy LCD, laserová tiskárna v řezu, tiskové hlavy, základní deska se sběrnicemi, grafická karta, topologie, hub × switch, Wi-Fi, virtuální paměť (RAM, disk), soubory (páska, disk), soubory × databáze; zbytek abstraktní | – | NET | ok |
-| ZPN | 39 | ~9: stránka zákona a citace, Sbírka, smlouva (kontrakt, koupě nemovitosti), kalendář lhůt, soustava soudů, úřady (živnostenský, obec, kraj), legislativní proces | ~50k | nová sada: dokument / list zákona, budovy úřadů a soudů (~40k); osoby z NET | – |
+| ZPN | 39 | 6 překresleno: právní vztah (osoby, dům, dokumenty), kalendář lhůty, stránka zákona jako list papíru, uzavření smlouvy (osoby, nabídka, podpisy), koupě nemovitosti, soustava soudů (budovy); schémata (legislativní proces, citace, orgány obce a kraje, úřady) zůstávají abstraktní | – | NET + sada dokumentů a budov (`N.sheet`, `N.sig`, `N.stamp`, `N.house`, `N.court`) | ok |
 | TŘOS | 32 | ~6: komunikace (účastníci, kanál), delegování, organizační stupně (lidé v hierarchii), Mintzbergovy role | ~35k | NET (osoby, dokumenty) | – |
 | MLG | 32 | 0 – grafy, automaty, Hasseho a Vennovy diagramy, stromy formulí | – | abstraktní, jen sjednocený styl čar | ok (styl) |
 | ALG | 23 | ~4: okno Snap! (`snapOkno`), scéna se želvou (`zelva`), zásobník, šifrování zprávy (`xorSifra`) | ~22k | NET (okno, editor kódu) | – |
