@@ -395,6 +395,11 @@ button.qw-b{font:14px var(--mono);padding:3px 9px;min-width:32px;justify-content
 ::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}::-webkit-scrollbar-thumb:hover{background:var(--line2)}::-webkit-scrollbar-corner{background:transparent}
 
 
+/* ── abstraktní diagramy (DG, vše mimo svg.nv): silnější hrany a obrysy (styl z cvut-skripta) ─ */
+:root{--dvs:oklch(0.52 0.012 250)}[data-theme=light]{--dvs:oklch(0.58 0.012 250)}
+.dg svg:not(.nv) circle{stroke-width:2}.dg svg:not(.nv) rect.b,.dg svg:not(.nv) rect.fA,.dg svg:not(.nv) rect.fD,.dg svg:not(.nv) rect.fW,.dg svg:not(.nv) rect.fE{stroke-width:1.4}.dg svg:not(.nv) .b{stroke:var(--dvs)}
+.dg svg:not(.nv) .ln{stroke:var(--dvs);stroke-width:2;stroke-linecap:round}.dg svg:not(.nv) .lA,.dg svg:not(.nv) .lD,.dg svg:not(.nv) .lW{stroke-width:2.3;stroke-linecap:round}
+
 /* ── navíc v ČZU Skriptech ──────────────────────────────── */
 /* štítky přednášek P1… (t.lec): odstín podle čísla (--lh), světlost podle motivu */
 :root{--lcl:0.76}[data-theme=light]{--lcl:0.50}
