@@ -138,3 +138,7 @@ Vzhled („učebnice s okrajem“, převzatý z cvut-skripta) popisuje `DESIGN.m
 ## Ověření změn
 - `node --check assets/app.js`; témata předmětu načíst v `node:vm` s `registerTopic` (odhalí chybějící čárky).
 - Spustit `python3 -m http.server` a projít hlavní stránku i téma; po změně CSS/JS může prohlížeč držet starou verzi v cache.
+
+## Rules
+
+- Every feature and every bug fix gets its own commit, with any docs, changelog or translation changes it needs in that same commit. Never bundle unrelated changes into one commit.
