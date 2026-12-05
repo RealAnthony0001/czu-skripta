@@ -34,6 +34,21 @@ const WGB = [];
 const wide = x => +(/viewBox="0 0 (\d+)/.exec(x || '')?.[1] || 0) >= 900 ? ' wide' : '';
 const figcap = (h, c) => h || c ? `<figcaption><span class="fn"></span>${h ? `<b>${h}.</b> ` : ''}${c || ''}</figcaption>` : '<figcaption><span class="fn"></span></figcaption>';
 const LBL = { tip: 'Zapamatuj si', warn: 'Pozor', ex: 'Příklad' };
+// tabulka hodnot; sloupce s binárními čísly se kreslí jako bitové buňky (jako v diagramech).
+// Sloupec je binární, když ≥ 75 % jeho buněk tvoří jen 0/1 (aspoň 2 číslice, mezery = skupiny) a hlavička zmiňuje „bin“/„kód“,
+// nebo některá hodnota začíná nulou (desítková čísla 10, 100 tak zůstanou čísly). Má-li tabulka záporná čísla, první bit je znaménko → zvýraznění.
+const isBin = c => /^[01]{2,}( [01]+)*$/.test(c);
+const bits = (c, sg) => `<span class="bits">${[...c].map((d, i) => d === ' ' ? '<i class="gap"></i>' : `<i${sg && !i ? ' class="s"' : ''}>${d}</i>`).join('')}</span>`;
+function grid(b) {
+  const v = c => String(c ?? '').trim();
+  const bin = b.head.map((h, j) => {
+    const cs = b.rows.map(r => v(r[j])).filter(c => c && !/^[—–-]$/.test(c)), n = cs.filter(isBin).length;
+    return n >= 2 && n >= cs.length * 0.75 && (/bin|kód|kod/i.test(h) || cs.some(c => isBin(c) && c[0] === '0'));
+  });
+  const sg = b.rows.some(r => r.some(c => /^[−-]\s?\d/.test(v(c))));
+  const cell = (c, j) => !bin[j] ? c : isBin(v(c)) ? bits(v(c), sg) : String(c ?? '').replace(/\b[01]{4,}\b/g, m => bits(m, sg));
+  return `<div class="tbl${bin.some(Boolean) ? ' bin' : ''}"><table><tr>${b.head.map(h => `<th>${h}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map((c, j) => `<td>${cell(c, j)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+}
 // srovnání A × B jako „zrcadlo“: dva sloupce proti sobě kolem středového pruhu.
 // Stejný počet bodů → páry po řádcích; začínají-li oba body stejným „Hledisko:“, jde hledisko doprostřed.
 // Znak × v hlavičce jen u nadpisu s „×“ (nebo bez nadpisu). Jiný počet bodů → sloupce nezávisle (bez falešného párování). Tři a více sloupců → sloupce vedle sebe.
@@ -67,7 +82,7 @@ function block(b) {
     case 'nums': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="nums">${b.items.map(i => `<div class="nm"><b>${i.n}</b>${i.u ? `<em>${i.u}</em>` : ''}<span>${i.x}</span></div>`).join('')}</div></div>`;
     case 'icons': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="icons">${b.items.map(i => `<div class="ic"><div class="ico">${i.i}</div><b>${i.h}</b>${i.x ? `<span>${i.x}</span>` : ''}</div>`).join('')}</div></div>`;
     case 'versus': return versus(b);
-    case 'grid': return `<div class="tbl"><table><tr>${b.head.map(h => `<th>${h}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+    case 'grid': return grid(b);
     case 'svg': return `<figure class="vz fig${wide(b.x)}"><div class="dg">${b.x}</div>${figcap(b.title, b.cap)}</figure>`;
     case 'widget': WGB.push(b); if (b.name === 'mapa') return `<div class="vz wgv"><div class="wg" data-wi="${WGB.length - 1}"></div></div>`;
       return `${b.fig ? `<figure class="vz fig${wide(b.fig)}"><div class="dg">${b.fig}</div>${figcap(b.title, b.figcap)}</figure>` : ''}${b.how ? `<div class="how"><span class="lb">Jak číst a ovládat</span><ul>${b.how.map(i => `<li>${i}</li>`).join('')}</ul></div>` : ''}${b.sol ? `<div class="box ex sol"><span class="lb">Řešení vzorového příkladu</span>${b.sol}</div>` : ''}<div class="vz wgv"><div class="wgl">Vyzkoušej si${!b.fig && b.title ? ': ' + b.title : ''}</div><div class="wg" data-wi="${WGB.length - 1}"></div>${b.cap ? `<p class="cap">${b.cap}</p>` : ''}</div>`;

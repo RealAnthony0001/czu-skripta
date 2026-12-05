@@ -60,6 +60,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - Příklad: číslovaný („Příklad 15.1“), mezi dvěma linkami
 - Zapamatuj si / Pozor: marginálie (★ / ▲)
 - Tabulky: knižní (horní a spodní linka 1.5 px, pod hlavičkou 1 px), tabular-nums
+- Binární sloupce v tabulkách (`grid`): bitové buňky (mono, rámeček `--line2`), tabulka jen tak široká jako obsah; má-li tabulka záporná čísla, první bit (znaménko) je podbarvený `--def`
 - Srovnání A × B (2 sloupce): „zrcadlo“ – levý sloupec zarovnaný doprava, pravý doleva, mezi nimi úzký pruh (`--panel2`) se znakem × v hlavičce (jen má-li nadpis bloku „×“ nebo žádný nadpis); stejný počet bodů → páry po řádcích s linkou, a začínají-li oba body stejným „Hledisko:“, hledisko (mono, verzálky) stojí v pruhu; jiný počet bodů → sloupce nezávisle bez párování. 3+ sloupce: sloupce oddělené svislou linkou. Pod srovnáním „Srozumitelně“ serifem
 - Widget: obrázek (`fig`), návod a řešení jako text, pak „▸ Vyzkoušej si“ a jediný hairline rám
 - Otázky: seznam s +/–, odpovědi serifem; kartičky a kvízy mezi linkami
@@ -88,3 +89,4 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - 2026-12-05 – převzat redesign v2 z cvut-skripta (učebnice s okrajem, IBM Plex, grafit + rumělka, marginálie, knižní tabulky, vnořený obsah v navigaci); doplněny štítky přednášek, zdroj tématu, kvízy, týden semestru a GitHub v liště.
 - 2026-12-05 – tmavý motiv ztmaven (bg 0.175 → 0.145, panely a linky o ~0.03 níž, díly ilustrací úměrně).
 - 2026-12-05 – srovnání dvou sloupců jako zrcadlo se středovým pruhem a hledisky.
+- 2026-12-05 – binární hodnoty v tabulkách jako bitové buňky.

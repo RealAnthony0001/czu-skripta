@@ -151,6 +151,11 @@ table{border-collapse:collapse;width:100%;font:14px/1.45 var(--sans);font-varian
 th,td{padding:7px 14px 7px 0;text-align:left;vertical-align:top}
 th{font-weight:600;color:var(--text);border-bottom:1px solid var(--line2);white-space:nowrap}
 td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first-child{font-weight:600}
+/* tabulka s binárními sloupci: jen tak široká jako obsah, bity v buňkách (grid v app.js) */
+.tbl.bin{width:fit-content;max-width:100%}.tbl.bin table{width:auto}.tbl.bin td,.tbl.bin th{padding:5px 30px 5px 0;vertical-align:middle}
+.bits{display:inline-flex;gap:2px;vertical-align:middle}
+.bits i{font:600 12.5px/1 var(--mono);font-style:normal;width:19px;height:23px;display:grid;place-items:center;border:1px solid var(--line2);border-radius:2px;color:var(--text);background:var(--panel)}
+.bits i.s{background:color-mix(in oklch,var(--def) 32%,var(--panel));border-color:var(--def)}.bits i.gap{width:5px;border:0;background:none}
 /* tabulky vykreslené jinak: srovnání (.vs), glosář (.gl), karty (.cards), řádky (.rl) */
 .f{font:14px/1.45 var(--sans);margin-top:3px}.f span{display:block;font:600 12px var(--sans);color:var(--muted)}
 .ct{font:600 15px var(--sans);color:var(--text)}
