@@ -39,10 +39,19 @@ registerTopic({
         { h: 'Součet S', x: 's<sub>i</sub> = a<sub>i</sub> ⊕ b<sub>i</sub> ⊕ c<sub>i</sub>' },
         { h: 'Validace', x: 'v = c<sub>n</sub> ⊕ c<sub>n−1</sub>' }
       ] },
-      { t: 'widget', name: 'dopln', how: ['Vyber počet bitů a zadej čísla x a y; operaci + nebo −.', 'Kroky ukazují zakódování operandů, sčítání po bitech s přenosy, příznak přetečení v = c<sub>n</sub> ⊕ c<sub>n−1</sub> a výsledek.', 'Odčítání x − y se počítá jako x + (−y).'], sol: '<b>100 + 50 v 8 bitech:</b> 01100100 + 00110010 = 10010110, c<sub>8</sub> = 0, c<sub>7</sub> = 1 → v = 1 = <b>přetečení</b> (150 se do rozsahu −128 … 127 nevejde). <b>5 − 3 ve 4 bitech:</b> 0101 + 1101 = (1)0010 = 2; přenos z nejvyššího řádu se zahodí, v = 0 → výsledek je správný.', title: 'Sčítání a odčítání v doplňkovém kódu s příznakem přetečení' },
+      { t: 'warn', x: '<b>SUM a CARRY v testu:</b> SUM = řetězec S (n bitů), CARRY = <b>celý řetězec přenosů C = c<sub>n</sub> … c<sub>0</sub></b> (n + 1 bitů, poslední je vždy c<sub>0</sub> = 0), ne jen přenos z nejvyššího řádu. Oba jsou podle slajdu binární řetězce.' },
+      { t: 'widget', name: 'dopln', how: ['Vyber počet bitů a zadej čísla x a y; operaci + nebo −.', 'Kroky ukazují zakódování operandů, sčítání po bitech s přenosy, příznak přetečení v = c<sub>n</sub> ⊕ c<sub>n−1</sub> a výsledek.', 'Odčítání x − y se počítá jako x + (−y).', 'Poslední krok shrne odpověď ve tvaru testu: SUM, CARRY (celý řetězec C) a platnost.'], sol: '<b>100 + 50 v 8 bitech:</b> 01100100 + 00110010 = 10010110, c<sub>8</sub> = 0, c<sub>7</sub> = 1 → v = 1 = <b>přetečení</b> (150 se do rozsahu −128 … 127 nevejde). <b>5 − 3 ve 4 bitech:</b> 0101 + 1101 = (1)0010 = 2; přenos z nejvyššího řádu se zahodí, v = 0 → výsledek je správný.', title: 'Sčítání a odčítání v doplňkovém kódu s příznakem přetečení' },
       { t: 'def', term: 'Validační kritérium', x: 'Podle příznaku <b>v</b> se pozná, zda je součet použitelný:', items: ['<b>v = 1</b> → došlo k <b>přeplnění</b>: S není součtem A + B a nelze ho v n bitech vyjádřit', '<b>v = 0</b> → S vyjadřuje A + B (přenos z nejvyššího řádu se zahazuje)'] },
       { t: 'ex', x: '<b>4 bity: (+5) + (−4):</b> A = 0101, B = 1100. Přenosy: c<sub>0</sub>=0, c<sub>1</sub>=0, c<sub>2</sub>=0, c<sub>3</sub>=1, c<sub>4</sub>=1. S = 0001. v = c<sub>4</sub> ⊕ c<sub>3</sub> = 1 ⊕ 1 = 0 → výsledek platí: <b>+1</b>.' },
       { t: 'ex', x: '<b>4 bity: (+5) + (+4):</b> A = 0101, B = 0100 → S = 1001, přenosy c<sub>3</sub> = 1, c<sub>4</sub> = 0 → v = 1 → <b>přeplnění</b> (správně 9 se do −8…7 nevejde; 1001 by se četlo jako −7).' },
+      { t: 'ex', x: '<b>8 bitů: X = −117, Y = −32 (typ testové úlohy).</b> 117 = 0111 0101 → negace 1000 1010 → +1 → X = <b>1000 1011</b>; 32 = 0010 0000 → 1101 1111 → +1 → Y = <b>1110 0000</b>. Přenos vznikne jen v nejvyšším řádu (1 + 1).' },
+      { t: 'grid', head: ['řád', '8', '7', '6', '5', '4', '3', '2', '1', '0'], rows: [
+        ['C (carry)', '<b>1</b>', '<b>0</b>', '0', '0', '0', '0', '0', '0', '0'],
+        ['X = −117', '', '1', '0', '0', '0', '1', '0', '1', '1'],
+        ['Y = −32', '', '1', '1', '1', '0', '0', '0', '0', '0'],
+        ['S (sum)', '', '0', '1', '1', '0', '1', '0', '1', '1']
+      ] },
+      { t: 'p', x: '<b>SUM = 0110 1011</b> (6B<sub>16</sub>), <b>CARRY = 1 0000 0000</b>, v = c<sub>8</sub> ⊕ c<sub>7</sub> = 1 ⊕ 0 = 1 → <b>neplatný</b> (přetečení): −149 je pod −128, S by se četlo jako +107.' },
       { t: 'ex', x: '<b>8 bitů: 100 + 50 = 150</b> přeteče (rozsah ≤ 127): 0110 0100 + 0011 0010 = 1001 0110 (−106).' },
       { t: 'tip', x: 'Přetečení nastane jen při sčítání dvou čísel <b>stejného znaménka</b>, které dá opačné znaménko. Čísla opačného znaménka nikdy nepřetečou.' }
     ] },
@@ -116,6 +125,7 @@ registerTopic({
     { q: 'Spočtěte −20 div 4 v 8 bitech.', a: '−20 = 11101100 → posun o 2 vpravo se znaménkovou 1: 11111011 = −5.' },
     { q: 'Jak se ukládají čísla v přímém kódu? Uložte −6 ve 4 bitech.', a: 'Interval ⟨−2<sup>n−1</sup> + 1, 2<sup>n−1</sup> − 1⟩; záporné x se uloží jako x′ = 2<sup>n−1</sup> − x. −6: 8 + 6 = 14 = 1110 (první bit znaménko, zbytek absolutní hodnota; existují dvě nuly).' },
     { q: 'Co je kód s posunutou nulou? Uložte −3 ve 4 bitech.', a: 'x′ = x + báze posunutí, báze = 2<sup>n−1</sup> − 1 (IEEE 754). Pro n = 4: báze 7, interval ⟨−7, 8⟩; −3 → 4 = 0100.' },
+    { q: 'V 8bitovém doplňkovém kódu sečtěte X = −117 a Y = −32. Určete SUM, CARRY a platnost.', a: 'X = 1000 1011, Y = 1110 0000 → SUM = 0110 1011, CARRY = 1 0000 0000 (c<sub>8</sub> … c<sub>0</sub>), v = 1 ⊕ 0 = 1 → neplatný (−149 se do −128 … 127 nevejde).' },
     { q: 'Jak se odčítá v doplňkovém kódu?', a: 'x − y = x + d(y): odečítané se nahradí svým doplňkem (negace bitů + 1) a čísla se sečtou; platnost se ověří v = c<sub>n</sub> ⊕ c<sub>n−1</sub>.' },
     { q: 'V 6bitovém doplňkovém kódu sečtěte 18 + 15. Je výsledek platný?', a: '010010 + 001111 = 100001, c<sub>6</sub> = 0, c<sub>5</sub> = 1 → v = 1 → přeplnění (33 se do ⟨−32, 31⟩ nevejde).' },
     { q: 'Spočtěte −29 div 8 a −29 mod 8 posunem v 8 bitech.', a: '−29 = 11100011 → posun o 3 vpravo se znaménkovou 1: 11111100 = −4; odsunuté bity 011 = 3 (−4 · 8 + 3 = −29).' }
