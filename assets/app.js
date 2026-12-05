@@ -36,15 +36,17 @@ const figcap = (h, c) => h || c ? `<figcaption><span class="fn"></span>${h ? `<b
 const LBL = { tip: 'Zapamatuj si', warn: 'Pozor', ex: 'Příklad' };
 // tabulka hodnot; sloupce s binárními čísly se kreslí jako bitové buňky (jako v diagramech).
 // Sloupec je binární, když ≥ 75 % jeho buněk tvoří jen 0/1 (aspoň 2 číslice, mezery = skupiny) a hlavička zmiňuje „bin“/„kód“,
-// nebo některá hodnota začíná nulou (desítková čísla 10, 100 tak zůstanou čísly). Má-li tabulka záporná čísla, první bit je znaménko → zvýraznění.
+// nebo některá hodnota začíná nulou (desítková čísla 10, 100 tak zůstanou čísly), případně má stejnou hlavičku jako binární sloupec. Má-li tabulka záporná čísla, první bit je znaménko → zvýraznění.
 const isBin = c => /^[01]{2,}( [01]+)*$/.test(c);
 const bits = (c, sg) => `<span class="bits">${[...c].map((d, i) => d === ' ' ? '<i class="gap"></i>' : `<i${sg && !i ? ' class="s"' : ''}>${d}</i>`).join('')}</span>`;
 function grid(b) {
   const v = c => String(c ?? '').trim();
-  const bin = b.head.map((h, j) => {
+  const cols = b.head.map((h, j) => {
     const cs = b.rows.map(r => v(r[j])).filter(c => c && !/^[—–-]$/.test(c)), n = cs.filter(isBin).length;
-    return n >= 2 && n >= cs.length * 0.75 && (/bin|kód|kod/i.test(h) || cs.some(c => isBin(c) && c[0] === '0'));
+    return { all: n >= 2 && n >= cs.length * 0.75, hint: /bin|kód|kod/i.test(h) || cs.some(c => isBin(c) && c[0] === '0') };
   });
+  // tabulka rozdělená na poloviny vedle sebe: sloupec se stejnou hlavičkou jako binární sloupec je také binární
+  const bin = cols.map((c, j) => c.all && (c.hint || cols.some((d, k) => d.all && d.hint && b.head[k] === b.head[j])));
   const sg = b.rows.some(r => r.some(c => /^[−-]\s?\d/.test(v(c))));
   const cell = (c, j) => !bin[j] ? c : isBin(v(c)) ? bits(v(c), sg) : String(c ?? '').replace(/\b[01]{4,}\b/g, m => bits(m, sg));
   return `<div class="tbl${bin.some(Boolean) ? ' bin' : ''}"><table><tr>${b.head.map(h => `<th>${h}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map((c, j) => `<td>${cell(c, j)}</td>`).join('')}</tr>`).join('')}</table></div>`;
