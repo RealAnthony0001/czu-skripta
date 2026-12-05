@@ -11,6 +11,7 @@ assets/app.js           společný engine (vykreslení témat, hledání, karti�
 assets/style.css        styly (tmavý/světlý motiv přes CSS proměnné); vzhled řídí DESIGN.md
 assets/fonts/           self-hostované IBM Plex Sans / Serif / Mono (woff2 + fonts.css, OFL)
 assets/dg.js            SVG helpery pro diagramy (DG)
+assets/dg-net.js        realistické ilustrace (NET, z cvut-skripta): počítače, deska, čipy, RAM, disk, AP, okna, soubory, osoby, telefon …; styly .nv-* v style.css
 <předmět>/index.html    stránka předmětu: window.SUBJECT + seznam <script> s tématy
 <předmět>/topics/NN-*.js   jedno téma = jeden soubor, volá registerTopic({...})
 <předmět>/diagrams.js   SVG diagramy předmětu (const UPP / ZPN …)
@@ -20,6 +21,7 @@ assets/repo.js          tlačítko v horní liště s odkazem na GitHub repozit�
 assets/map.js           společný engine myšlenkové mapy (#/mapa, widget 'mapa'): MINDMAP(kostra)
 <předmět>/wg*.js         widgety předmětu (window.WIDGETS[name]), načtené před topics/*.js
 <předmět>/map.js         kostra mapy: MINDMAP({ h, c, x, kids: [{ h, c, x, kids: ['id-tématu', …] }] }); sekce a pojmy se berou z témat; vzor upp/map.js
+tools/dgshot.sh         vyrenderuje vybrané diagramy předmětu v obou motivech (`tools/dgshot.sh upp UPP /tmp/out hddDiagram …`, SHOT = cesta ke zkompilovanému shot.swift)
 tools/shot.swift        render HTML → PNG (WebKit) pro kontrolu diagramů a stránek (`SHOT_W`/`SHOT_H` = okno, `SHOT_DELAY` v s, `stránka.html#/id` = téma)
 tools/ppt2txt.py        textová extrakce starých .ppt (bez závislostí)
 ```

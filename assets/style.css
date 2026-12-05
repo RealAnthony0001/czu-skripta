@@ -400,6 +400,58 @@ button.qw-b{font:14px var(--mono);padding:3px 9px;min-width:32px;justify-content
 .dg svg:not(.nv) circle{stroke-width:2}.dg svg:not(.nv) rect.b,.dg svg:not(.nv) rect.fA,.dg svg:not(.nv) rect.fD,.dg svg:not(.nv) rect.fW,.dg svg:not(.nv) rect.fE{stroke-width:1.4}.dg svg:not(.nv) .b{stroke:var(--dvs)}
 .dg svg:not(.nv) .ln{stroke:var(--dvs);stroke-width:2;stroke-linecap:round}.dg svg:not(.nv) .lA,.dg svg:not(.nv) .lD,.dg svg:not(.nv) .lW{stroke-width:2.3;stroke-linecap:round}
 
+/* ── realistické ilustrace (assets/dg-net.js, NET – převzato z cvut-skripta) ─ */
+:root{--dvb:oklch(0.31 0.008 250);--dvf:oklch(0.24 0.008 250);--dvs:oklch(0.52 0.012 250);--dvo:oklch(0.12 0.006 250);--scr:oklch(0.14 0.012 250);--scrt:oklch(0.86 0.06 160)}
+[data-theme=light]{--dvb:oklch(0.93 0.004 250);--dvf:oklch(0.80 0.006 250);--dvs:oklch(0.58 0.012 250);--dvo:oklch(0.30 0.01 250);--scr:oklch(0.22 0.014 250);--scrt:oklch(0.90 0.06 160)}
+.dg svg.nv{font:13px var(--sans)}
+.nv .nv-ar{fill:none;stroke-linecap:round;stroke-linejoin:round}.nv .nv-ds{stroke-dasharray:6 5}
+.nv .nv-cab-o{fill:none;stroke:var(--dvo);stroke-width:7.5;stroke-linecap:round;stroke-linejoin:round}.nv .nv-cab{fill:none;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
+.nv .nv-plug{fill:var(--dvs)}
+.nv .nv-body{fill:var(--dvb);stroke:var(--dvs);stroke-width:1.2}.nv .nv-face{fill:var(--dvf)}
+.nv .nv-port{fill:oklch(0.11 0.005 250);stroke:var(--dvs);stroke-width:.8}.nv .nv-pin{stroke:oklch(0.78 0.12 85);stroke-width:1.2;fill:none}.nv .nv-pin.m{stroke:var(--dvs)}
+.nv .nv-led{fill:var(--ok)}.nv .nv-led.off{fill:var(--dvf)}
+.nv .nv-ant{stroke:var(--dvs);stroke-width:5;stroke-linecap:round}.nv .nv-anttip{fill:var(--dvs)}
+.nv .nv-scr{fill:var(--scr);stroke:var(--dvs);stroke-width:.8}
+.nv text.nv-st{fill:var(--scrt);font:11.5px var(--mono)}.nv text.nv-st.hi{fill:var(--warn)}
+.nv text.nv-name{font:600 14px var(--sans)}.nv text.nv-model{font:11.5px var(--mono);fill:var(--muted)}.nv text.nv-plab{font:10.5px var(--mono);fill:var(--muted);text-anchor:middle}
+.nv text.nv-lab{font:600 13.5px var(--sans)}.nv text.nv-sub{font:12px var(--sans);fill:var(--muted)}.nv text.c{text-anchor:middle}.nv text.e{text-anchor:end}.nv text.mo{font-family:var(--mono)}
+.nv text.nv-lg{font:13.5px var(--sans)}.nv text.bd{font-weight:600}
+.nv .nv-num{stroke:none}.nv circle.nv-num.f-M{fill:var(--muted)}.nv circle.nv-num.f-A{fill:var(--accent)}.nv circle.nv-num.f-D{fill:var(--def)}.nv circle.nv-num.f-W{fill:var(--warn)}.nv circle.nv-num.f-O{fill:var(--ok)}.nv circle.nv-num.f-E{fill:var(--ex)}
+.nv text.nv-numt{font:700 12px var(--sans);fill:var(--bg);text-anchor:middle}
+.nv .nv-reg{stroke-width:1.5;stroke-dasharray:7 5}
+.nv .nv-cloud{fill:var(--panel2);stroke:var(--dvs);stroke-width:1.2}
+.nv .nv-fld{fill:var(--panel2);stroke:var(--line2);stroke-width:1}.nv .nv-fout{fill:none;stroke:var(--dvs);stroke-width:1.2}
+.nv text.nv-fk{font:10.5px var(--sans);fill:var(--muted)}.nv text.nv-fv{font:600 12.5px var(--mono)}
+.nv .nv-pk{stroke-width:1.3}.nv .nv-pkl{fill:none;stroke-width:1.1}
+.nv .nv-win{fill:var(--panel);stroke:var(--dvs);stroke-width:1}.nv .nv-wbar{fill:var(--panel2)}.nv .nv-wsep{stroke:var(--line2)}
+.nv text.nv-wt{font:600 12px var(--sans)}
+.nv text.nv-th{font:600 11.5px var(--sans);fill:var(--muted)}.nv text.nv-td{font:12.5px var(--sans)}.nv text.nv-td.mo{font:12px var(--mono)}.nv text.nv-td.dim{opacity:.4}
+.nv .nv-tr1{stroke:var(--line2)}.nv .nv-tr{stroke:var(--line)}.nv .nv-rowhi{stroke:none}
+.nv .nv-file{fill:var(--panel);stroke:var(--dvs);stroke-width:1.2}.nv .nv-fold{fill:var(--panel2);stroke:var(--dvs);stroke-width:1.2}
+.nv text.nv-bin{font:10px var(--mono);fill:var(--muted)}.nv .nv-txl{fill:var(--line2)}.nv .nv-lock{fill:var(--warn)}.nv .nv-lockb{fill:none;stroke:var(--warn);stroke-width:2.2}
+.nv .nv-chip{fill:oklch(0.2 0.006 250);stroke:var(--dvs);stroke-width:1.2}.nv text.nv-chipt{font:600 12px var(--mono);fill:oklch(0.9 0.004 250);text-anchor:middle}
+.nv .nv-gbg{fill:none;stroke:var(--line);stroke-width:7;stroke-linecap:round}.nv .nv-gv{fill:none;stroke-width:7;stroke-linecap:round}
+.nv .nv-ok{fill:var(--ok)}.nv .nv-no{fill:var(--bad)}.nv text.nv-mkt{font:700 12px var(--sans);fill:var(--bg);text-anchor:middle}
+.nv .nv-hl{stroke:var(--warn);stroke-width:2;opacity:.55}
+.nv .nv-pcb{fill:oklch(0.27 0.04 160);stroke:var(--dvs)}[data-theme=light] .nv .nv-pcb{fill:oklch(0.86 0.05 160)}
+.nv .nv-trace{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.nv .nv-blue{fill:var(--def)}.nv text.nv-on{fill:var(--bg);font:600 14px var(--sans)}
+.nv .nv-plat{fill:oklch(0.62 0.01 250);stroke:var(--dvs)}.nv .nv-arm{stroke:var(--dvs);stroke-width:4;stroke-linecap:round}
+.nv .nv-app{fill:var(--bg);stroke:none}.nv .nv-isl{fill:oklch(0.08 0.004 250)}.nv .nv-bat{fill:none;stroke:var(--muted);stroke-width:1.2}.nv text.nv-tiny{font:10.5px var(--sans)}
+.nv .nv-dim{fill:oklch(0.05 0.004 250);opacity:.55}.nv .nv-cell{fill:var(--panel);stroke:var(--line);stroke-width:1}.nv .nv-gut{fill:var(--panel2)}.nv text.nv-ln{font:11px var(--mono);fill:var(--muted)}
+.nv tspan.t-M{fill:var(--muted)}.nv tspan.t-A{fill:var(--accent)}.nv tspan.t-D{fill:var(--def)}.nv tspan.t-W{fill:var(--warn)}.nv tspan.t-E{fill:var(--ex)}.nv tspan.t-O{fill:var(--ok)}
+/* kód a verzování (BI-GIT): revize, štítky větví, soubory, složky, osoby, repozitáře */
+.nv text.nv-code{font:12.5px var(--mono)}.nv text.nv-tg{font:600 11.5px var(--mono)}.nv text.nv-cmt{font:600 12.5px var(--sans)}.nv text.nv-cmnt{fill:var(--muted);font:11.5px var(--mono)}
+.nv .nv-cm{stroke-width:2}.nv .dim{opacity:.42}.nv .nv-edge{fill:none;stroke:var(--dvs);stroke-width:2.4;stroke-linecap:round}.nv .nv-edge.dim{stroke-dasharray:5 5}
+.nv .nv-tag{stroke-width:1.3}.nv .nv-pers,.nv .nv-db,.nv .nv-dir{stroke-width:1.5}.nv .nv-dbl{fill:none;stroke-width:1.2}.nv .nv-brk{fill:none;stroke-width:1.6}
+
+.nv .nv-wave{fill:none;stroke-width:2.2;stroke-linecap:round} /* vlny Wi-Fi (NET.waves) – v cvut-skripta styl chyběl */
+/* barvy až nakonec – přebijí výchozí výplň dílů (nv-fld, nv-body, nv-chip …) */
+.nv .s-M{stroke:var(--muted)}.nv .s-A{stroke:var(--accent)}.nv .s-D{stroke:var(--def)}.nv .s-W{stroke:var(--warn)}.nv .s-E{stroke:var(--ex)}.nv .s-O{stroke:var(--ok)}
+.nv .f-M{fill:var(--panel2)}.nv .f-A{fill:var(--accent-s)}.nv .f-D{fill:var(--def-s)}.nv .f-W{fill:var(--warn-s)}.nv .f-E{fill:var(--ex-s)}.nv .f-O{fill:var(--ok-s)}
+.nv text.t-M{fill:var(--muted)}.nv text.t-A{fill:var(--accent)}.nv text.t-D{fill:var(--def)}.nv text.t-W{fill:var(--warn)}.nv text.t-E{fill:var(--ex)}.nv text.t-O{fill:var(--ok)}
+.nv .m-M{fill:var(--muted)}.nv .m-A{fill:var(--accent)}.nv .m-D{fill:var(--def)}.nv .m-W{fill:var(--warn)}.nv .m-E{fill:var(--ex)}.nv .m-O{fill:var(--ok)}
+
 /* ── navíc v ČZU Skriptech ──────────────────────────────── */
 /* štítky přednášek P1… (t.lec): odstín podle čísla (--lh), světlost podle motivu */
 :root{--lcl:0.76}[data-theme=light]{--lcl:0.50}

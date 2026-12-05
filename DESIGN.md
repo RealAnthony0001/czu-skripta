@@ -72,7 +72,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - Obecné diagramy: `assets/dg.js` (DG) a třídy `.dg` v `style.css`; bez rámu a pozadí, číslovaný popisek vedle na okraji (široké pod obrázkem)
 - `max-width` z `DG.svg(w, h, body, max)` platí – malé diagramy (strukturogramy) se nenafukují na šířku sloupce
 - Abstraktní diagramy mají sjednocené silnější čáry (`.dg svg:not(.nv)`: hrany 2 px barvou `--dvs`, barevné 2.3 px, obrysy 1.4 px, kružnice 2 px)
-- Realistické ilustrace (`assets/dg-net.js`, NET, z cvut-skripta) zatím nejsou – plán překreslení v `TODO.md`
+- Realistické ilustrace: `assets/dg-net.js` (NET, z cvut-skripta) – kresby zařízení a předmětů (počítač, notebook, deska s čipy, RAM, disk, přístupový bod, okna aplikací, soubory, databáze, osoby, telefon); `svg` s třídou `nv`, barvy přes `s-*`/`f-*`/`t-*`/`m-*`. Používají se jen tam, kde existují reálné objekty; stav po předmětech v `TODO.md`. Čísla kroků ①②③ v kresbě mají v legendě stejnou barvu.
 - Pravidlo čitelnosti: každý diagram vypráví jeden děj; pořadí kroků je očíslované přímo na kresbě a stejná čísla nese popisek. Text v diagramu ≥ 12 px, kontrast plný, šipky ukazují směr toku.
 
 ## Motion
