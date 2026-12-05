@@ -24,7 +24,7 @@ const semPills = t => SEMS ? (t.sem || []).map(n => `<span class="lec sem" title
 const semBar = big => SEMS ? `<div class="sems${big ? ' big' : ''}">${big ? '<span class="lb">Filtr podle cvičení</span>' : ''}<button data-sem="0" class="${curS ? '' : 'on'}">Vše</button>${SEMS.map(x => `<button data-sem="${x.n}" class="${curS === x.n ? 'on' : ''}" title="Cvičení ${x.n}: ${x.h}">${big ? `C${x.n} · ${x.h}` : 'C' + x.n}</button>`).join('')}</div>` : '';
 const gTabs = big => GROUPS ? `<div class="gtabs${big ? ' big' : ''}">${GROUPS.map(g => `<button data-grp="${g.id}" class="${g.id === curG ? 'on' : ''}">${big ? (g.icon || '') + ' ' + g.name : g.short || g.name}${big ? ` <small>${topics.filter(t => !locked(t) && t.group === g.id).length}</small>` : ''}</button>`).join('')}</div>` : '';
 
-const setTheme = t => { document.documentElement.dataset.theme = t; store.set('theme', t); $('#theme').innerHTML = t === 'dark' ? '☀<span class="tl"> Světlý</span>' : '☾<span class="tl"> Tmavý</span>'; $('#theme').title = 'Přepnout motiv' };
+const setTheme = t => { document.documentElement.dataset.theme = t; store.set('theme', t); $('#theme').innerHTML = t === 'dark' ? '☀<span class="thl"> Světlý</span>' : '☾<span class="thl"> Tmavý</span>'; $('#theme').title = 'Přepnout motiv' };
 
 // interaktivní bloky: { t: 'widget', name, title, x } – kód widgetu je v <předmět>/*.js a registruje se do window.WIDGETS[name] = (element, blok) => …
 // tělo rámečku: x = úvodní věta, volitelně items = odrážky (definice, příklady, upozornění)
