@@ -4,7 +4,7 @@
 <script>document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('theme')||'"dark"')</script></head>
 <body>
 <header class="top"><h1>ČZU Skripta</h1><button id="theme" title="Přepnout motiv">◐ Motiv</button></header>
-<main class="home"><div class="grid tlist subjects">
+<main class="home"><nav class="sortbar" aria-label="Řazení předmětů">Řadit: <button class="lnk" data-sort="name">název</button> · <button class="lnk" data-sort="code">kód</button> · <button class="lnk" data-sort="count">počet témat</button></nav><div class="grid tlist subjects">
 <!-- karty předmětů: <a class="tcard" href="predmety/<id>/index.html"> kód, název, popis, počet témat; barva a kresba v assets/style.css -->
 <a class="tcard" href="predmety/zpn/index.html"><div class="lecs"><span class="lec code">EJE17E</span></div><b>Základy právních nauk</b>
 <span class="s">Přednášky a semináře (cvičení 1–6); trestní právo (P11) zatím bez podkladů</span><div class="f">20 z 21 témat</div></a>
@@ -20,6 +20,10 @@
 <span class="s">Lifestyle Intermediate · lekce 1–12, Grammar reference, Review</span><div class="f">42 témat</div></a>
 </div></main>
 <script>$=s=>document.querySelector(s);$('#theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.setItem('theme',JSON.stringify(t))}</script>
+<script>(()=>{let cur='',rev=false;const g=$('.subjects'),cards=[...g.querySelectorAll('.tcard')],v=c=>({name:c.querySelector('b').textContent,code:c.querySelector('.code').textContent,count:parseInt(c.querySelector('.f').textContent)}),
+cmp={name:(a,b)=>v(a).name.localeCompare(v(b).name,'cs'),code:(a,b)=>v(a).code.localeCompare(v(b).code,'cs'),count:(a,b)=>v(b).count-v(a).count||v(a).name.localeCompare(v(b).name,'cs')},
+sort=(k,r)=>{if(!cmp[k])k='name';cur=k;rev=!!r;cards.slice().sort((a,b)=>rev?cmp[k](b,a):cmp[k](a,b)).forEach(c=>g.appendChild(c));document.querySelectorAll('[data-sort]').forEach(b=>{const on=b.dataset.sort===k;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on);b.dataset.dir=on?(rev?'↑':'↓'):'';b.title=on?'Obrátit pořadí':''});try{localStorage.setItem('subjectSort',(rev?'-':'')+k)}catch(e){}};
+document.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>sort(b.dataset.sort,b.dataset.sort===cur&&!rev));let k='name';try{k=localStorage.getItem('subjectSort')||k}catch(e){}sort(k.replace(/^-/,''),k[0]==='-')})()</script>
 <script src="assets/week.js"></script>
 <script src="assets/version.js"></script><script src="assets/repo.js"></script>
 </body></html>
