@@ -4,7 +4,7 @@ registerTopic({
   vocab: [
     { w: 'Úsudek', x: 'Z předpokladů (premis) vyvozujeme závěr; ověřujeme, zda závěr z předpokladů logicky plyne.' },
     { w: 'Premisa (předpoklad)', x: 'Výrok, který bereme jako daný $(v_{1}, \\dots, v_{n})$.' },
-    { w: 'Logický důsledek', x: 'Závěr d, který je pravdivý při každém ohodnocení, v němž jsou pravdivé všechny premisy.' },
+    { w: 'Logický důsledek', x: 'Závěr $d$, který je pravdivý při každém ohodnocení, v němž jsou pravdivé všechny premisy.' },
     { w: 'Booleova algebra', x: 'Algebra na $\\{0, 1\\}$ s operacemi součet (+), součin (·) a doplněk.' },
     { w: 'Fuzzy logika', x: 'Pravdivost je míra z intervalu $\\langle 0, 1\\rangle$, ne jen 0 / 1.' }
   ],
@@ -40,30 +40,30 @@ registerTopic({
       { t: 'grid', head: ['Dvojice formulí', 'Ekvivalentní?'], rows: [
         ['a) $p \\land (q \\land r)$ a $(p \\land q) \\land r$', '<b>ANO</b> – asociativita ∧'],
         ['b) $p \\oplus (q \\oplus r)$ a $(p \\oplus q) \\oplus r$', '<b>ANO</b> – asociativita ⊕'],
-        ['c) p ↓ (q ↓ r) a (p ↓ q) ↓ r', '<b>NE</b> – ↓ není asociativní (liší se např. pro 001, 011)'],
+        ['c) $p \\downarrow (q \\downarrow r)$ a $(p \\downarrow q) \\downarrow r$', '<b>NE</b> – ↓ není asociativní (liší se např. pro 001, 011)'],
         ['d) $p \\to (q \\to r)$ a $(p \\to q) \\to r$', '<b>NE</b> – implikace není asociativní (liší se např. pro 000, 010)'],
         ['e) $p \\leftrightarrow q$ a $(p \\lor q) \\land (\\neg p \\lor \\neg q)$', '<b>NE</b> – pravá strana je ve skutečnosti $p \\oplus q$'],
         ['f) $p \\oplus q$ a $\\neg ((p \\lor \\neg q) \\land (\\neg p \\lor q))$', '<b>ANO</b> – $(p \\lor \\neg q) \\land (\\neg p \\lor q) \\equiv p \\leftrightarrow q$, jeho negace je $p \\oplus q$']
       ] },
-      { t: 'ex', x: '<b>c) kontrolní řádek $(p, q, r) = 001$:</b> $p \\downarrow (q \\downarrow r) = 0$ ↓ (0 ↓ 1) = 0 ↓ $0 = 1$, ale (p ↓ q) ↓ r = (0 ↓ 0) ↓ $1 = 1$ ↓ $1 = 0$ → různé.' }
+      { t: 'ex', x: '<b>c) kontrolní řádek $(p, q, r) = 001$:</b> $p \\downarrow (q \\downarrow r) = 0 \\downarrow (0 \\downarrow 1) = 0 \\downarrow 0 = 1$, ale $(p \\downarrow q) \\downarrow r = (0 \\downarrow 0) \\downarrow 1 = 1 \\downarrow 1 = 0$ → různé.' }
     ] },
     { title: 'Logický důsledek', blocks: [
-      { t: 'def', term: 'Logický důsledek', x: 'Z výroků $P = \\{v_{1}, \\dots, v_{n}\\}$ logicky vyplývá výrok d $(P \\models d)$, právě když <b>pro všechna ohodnocení, při nichž jsou všechny $v_{i}$ pravdivé, je pravdivý i d</b>.', items: ['ekvivalentně: formule $(v_{1} \\land \\dots \\land v_{n}) \\to d$ je <b>tautologie</b>', 'nebo: formule $(v_{1} \\land \\dots \\land v_{n} \\land \\neg d)$ je <b>kontradikce</b>'] },
-      { t: 'svg', title: 'Logický důsledek jako inkluze', x: UPP.consequenceDiagram(), cap: 'Množina ohodnocení, kde platí všechny premisy, leží celá uvnitř množiny ohodnocení, kde platí závěr d – to je $P \\models d$. Bod mimo by byl protipříklad (premisy platí, d ne).' },
+      { t: 'def', term: 'Logický důsledek', x: 'Z výroků $P = \\{v_{1}, \\dots, v_{n}\\}$ logicky vyplývá výrok $d$ $(P \\models d)$, právě když <b>pro všechna ohodnocení, při nichž jsou všechny $v_{i}$ pravdivé, je pravdivý i $d$</b>.', items: ['ekvivalentně: formule $(v_{1} \\land \\dots \\land v_{n}) \\to d$ je <b>tautologie</b>', 'nebo: formule $(v_{1} \\land \\dots \\land v_{n} \\land \\neg d)$ je <b>kontradikce</b>'] },
+      { t: 'svg', title: 'Logický důsledek jako inkluze', x: UPP.consequenceDiagram(), cap: 'Množina ohodnocení, kde platí všechny premisy, leží celá uvnitř množiny ohodnocení, kde platí závěr $d$ – to je $P \\models d$. Bod mimo by byl protipříklad (premisy platí, $d$ ne).' },
       { t: 'flow', title: 'Postup ověření úsudku', steps: [
         { h: 'Pojmenuj výroky', x: 'p: prší, q: vezmu deštník, r: zmoknu …' },
         { h: 'Přelož premisy a závěr', x: '$v_{1}$, $v_{2}$, … a d' },
         { h: 'Sestav tabulku', x: 'sloupce pro všechny premisy a pro d' },
         { h: 'Posuď řádky', x: 've všech řádcích, kde jsou všechny premisy 1, musí být $d = 1$' }
       ] },
-      { t: 'ex', x: '<b>Prší a vezmu si deštník → nezmoknu. Vezmu si deštník. ⇒ nezmoknu?</b> p: prší, q: deštník, r: zmoknu. $v_{1}$: $(p \\land q) \\to \\neg r$, $v_{2}$: q, d: $\\neg r$. Pro $p = 0$, $q = 1$, $r = 1$ jsou obě premisy pravdivé, ale $d = 0$. <b>Neplyne.</b>' },
+      { t: 'ex', x: '<b>Prší a vezmu si deštník → nezmoknu. Vezmu si deštník. ⇒ nezmoknu?</b> p: prší, q: deštník, r: zmoknu. $v_{1}$: $(p \\land q) \\to \\neg r$, $v_{2}$: $q$, d: $\\neg r$. Pro $p = 0$, $q = 1$, $r = 1$ jsou obě premisy pravdivé, ale $d = 0$. <b>Neplyne.</b>' },
       { t: 'warn', x: 'Úsudek může mít pravdivé premisy i závěr a přesto být <b>neplatný</b>. Logika zkoumá jen <b>vztah</b> premis a závěru, ne jejich pravdivost ve skutečnosti.' }
     ] },
     { title: 'Úsudky ze cvičení 2 – řešení', blocks: [
       { t: 'grid', head: ['Úsudek', 'Formalizace', 'Plyne?'], rows: [
         ['a) Buď je examinátor shovívavý, nebo je kurz neužitečný. Examinátor není shovívavý. ⇒ kurz není užitečný?', 'p: shovívavý, q: kurz neužitečný · $p \\oplus q$, $\\neg p$ ⊢ q', '<b>ANO</b>'],
-        ['b) Jestliže neprší nebo si vezmu deštník, nezmoknu. Prší. ⇒ nezmoknu?', '$(\\neg p \\lor q) \\to \\neg r$, p ⊢ $\\neg r$', '<b>NE</b> $(p = 1, q = 0, r = 1)$'],
-        ['c) Nebude pršet. Spadnu do potoka. Když spadnu do potoka, budu mokrý. ⇒ když nebude pršet, budu mokrý?', '$\\neg p$, q, $q \\to r$ ⊢ $\\neg p \\to r$', '<b>ANO</b>'],
+        ['b) Jestliže neprší nebo si vezmu deštník, nezmoknu. Prší. ⇒ nezmoknu?', '$(\\neg p \\lor q) \\to \\neg r$, $p$ ⊢ $\\neg r$', '<b>NE</b> $(p = 1, q = 0, r = 1)$'],
+        ['c) Nebude pršet. Spadnu do potoka. Když spadnu do potoka, budu mokrý. ⇒ když nebude pršet, budu mokrý?', '$\\neg p$, $q$, $q \\to r$ ⊢ $\\neg p \\to r$', '<b>ANO</b>'],
         ['d) Jestliže sním houby a není mi dobře, vyhledám lékaře. ⇒ jestliže sním houby a je mi dobře, nevyhledám lékaře?', '$(p \\land \\neg q) \\to r$ ⊢ $(p \\land q) \\to \\neg r$', '<b>NE</b> (premisa nic neříká o případu „je mi dobře“)'],
         ['e) Není pravda, že Petr hraje fotbal i hokej. Petr nehraje fotbal. ⇒ hraje hokej?', '$\\neg (p \\land q)$, $\\neg p$ ⊢ q', '<b>NE</b> $(p = 0, q = 0)$'],
         ['f) Je doma, nebo ve škole. Je-li doma, hraje hry. ⇒ nehraje-li hry, je ve škole?', '$p \\lor q$, $p \\to r$ ⊢ $\\neg r \\to q$', '<b>ANO</b> (obměna implikace)'],
@@ -90,10 +90,10 @@ registerTopic({
     { q: 'Kdy jsou dvě formule tautologicky ekvivalentní?', a: 'Když generují stejnou pravdivostní funkci (mají stejný výsledný sloupec); ekvivalentně když je formule $A \\leftrightarrow B$ tautologie.' },
     { q: 'Napište De Morganovy zákony.', a: '$\\neg (a \\lor b) \\equiv \\neg a \\land \\neg b$ (negace disjunkce je konjunkce negací) a $\\neg (a \\land b) \\equiv \\neg a \\lor \\neg b$ (negace konjunkce je disjunkce negací).' },
     { q: 'Vyjádřete implikaci a ekvivalenci pomocí ¬, ∧, ∨.', a: '$a \\to b \\equiv \\neg a \\lor b$; $a \\leftrightarrow b \\equiv (a \\to b) \\land (b \\to a) \\equiv (\\neg a \\lor b) \\land (\\neg b \\lor a)$.' },
-    { q: 'Co je logický důsledek? Jak ho ověříme?', a: 'Z premis $v_{1}$…$v_{n}$ plyne d, pokud je d pravdivé při každém ohodnocení, kde jsou všechny premisy pravdivé. Ověříme tabulkou: $(v_{1} \\land \\dots \\land v_{n}) \\to d$ musí být tautologie (nebo $v_{1} \\land \\dots \\land v_{n} \\land \\neg d$ kontradikce).' },
-    { q: 'Plyne z „Jestliže prší, nezmoknu, když si vezmu deštník. Prší. Vezmu si deštník.“ závěr „nezmoknu“?', a: 'Formalizace $(p \\land q) \\to \\neg r$, p, q ⊢ $\\neg r$. Jediný řádek s pravdivými premisami je $p = 1$, $q = 1$ – a tam musí být $\\neg r = 1$. Plyne.' },
+    { q: 'Co je logický důsledek? Jak ho ověříme?', a: 'Z premis $v_{1}$…$v_{n}$ plyne $d$, pokud je $d$ pravdivé při každém ohodnocení, kde jsou všechny premisy pravdivé. Ověříme tabulkou: $(v_{1} \\land \\dots \\land v_{n}) \\to d$ musí být tautologie (nebo $v_{1} \\land \\dots \\land v_{n} \\land \\neg d$ kontradikce).' },
+    { q: 'Plyne z „Jestliže prší, nezmoknu, když si vezmu deštník. Prší. Vezmu si deštník.“ závěr „nezmoknu“?', a: 'Formalizace $(p \\land q) \\to \\neg r$, $p$, $q$ ⊢ $\\neg r$. Jediný řádek s pravdivými premisami je $p = 1$, $q = 1$ – a tam musí být $\\neg r = 1$. Plyne.' },
     { q: 'Plyne z „Neprší nebo si vezmu deštník → nezmoknu“ a „Neprší“ závěr „nezmoknu“?', a: 'Ano: z $\\neg p$ plyne $\\neg p \\lor q = 1$, tedy $\\neg r$ (modus ponens).' },
-    { q: 'Plyne z „Není pravda, že Petr hraje fotbal i hokej“ a „Petr nehraje fotbal“ závěr „Petr hraje hokej“?', a: 'Ne. Při $p = 0$, $q = 0$ jsou obě premisy pravdivé, ale závěr q je nepravdivý.' },
+    { q: 'Plyne z „Není pravda, že Petr hraje fotbal i hokej“ a „Petr nehraje fotbal“ závěr „Petr hraje hokej“?', a: 'Ne. Při $p = 0$, $q = 0$ jsou obě premisy pravdivé, ale závěr $q$ je nepravdivý.' },
     { q: 'Plyne z „Je doma nebo ve škole; je-li doma, hraje hry“ závěr „nehraje-li hry, je ve škole“?', a: 'Ano. Nehraje-li hry $(\\neg r)$, nemůže být doma $(p \\to r)$, a protože je doma nebo ve škole, je ve škole.' },
     { q: 'Čím se liší fuzzy logika od Booleovy algebry?', a: 'Booleova algebra má hodnoty $\\{0, 1\\}$; fuzzy logika připouští libovolnou hodnotu z intervalu $\\langle 0, 1\\rangle$ jako míru pravdivosti (např. „neznámo“ = 0,5).' }
   ]

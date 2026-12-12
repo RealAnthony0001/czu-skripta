@@ -47,7 +47,7 @@ registerTopic({
         ['9. Časová rezerva', 'plánovat cca <b>60 %</b> času, <b>40 %</b> na mezeru – zvláště před důležitým bodem; téměř nic netrvá tak dlouho, jak si naplánujete'],
         ['10. Uspořádání pracovního místa', 'vytvořit si vlastní systém (jinak vám ho vytvoří někdo jiný), omezit hledání, přehledné složky v počítači, zálohovat']
       ] },
-      { t: 'tip', x: 'Zkratka: <b>P-D-N-P · NE · B-I-R-$R \\cdot M$</b> – priority, delegování, nástroje, plánování, NE, bleskově, informovanost, rušení, rezerva, místo.' }
+      { t: 'tip', x: 'Zkratka: <b>P-D-N-P · NE · B-I-R-R · M</b> – priority, delegování, nástroje, plánování, NE, bleskově, informovanost, rušení, rezerva, místo.' }
     ] },
     { title: 'Pět omylů D. Wetmora a planning fallacy', blocks: [
       { t: 'table', head: ['Omyl', 'Důsledek / náprava'], rows: [

@@ -3,10 +3,10 @@ registerTopic({
   summary: 'Výrok, logické spojky (∧ ∨ ¬ → ↔ ⊕ ↑ ↓), pravdivostní funkce a tabulky, vyhodnocování formulí, tautologie, kontradikce a splnitelnost – s vyřešenými příklady ze cvičení.',
   vocab: [
     { w: 'Výrok', x: 'Oznamovací věta, o které lze rozhodnout, zda je pravdivá, nebo nepravdivá („Prší.“). Otázka ani přání výrokem není.' },
-    { w: 'Elementární výrok', x: 'Dále nedělitelný, značí se malými písmeny p, q, r …' },
+    { w: 'Elementární výrok', x: 'Dále nedělitelný, značí se malými písmeny $p$, $q$, $r$ …' },
     { w: 'Složený výrok (formule)', x: 'Elementární výroky spojené spojkami a závorkami, značí se velkými písmeny A, B …' },
     { w: 'Pravdivostní hodnota', x: '1 (pravda, true) a 0 (nepravda, false).' },
-    { w: 'Ohodnocení', x: 'Přiřazení hodnoty 0/1 každé proměnné; formule o n proměnných má $2^{n}$ ohodnocení.' }
+    { w: 'Ohodnocení', x: 'Přiřazení hodnoty 0/1 každé proměnné; formule o $n$ proměnných má $2^{n}$ ohodnocení.' }
   ],
   key: [
     '<b>Výrok</b> je věta, o které lze říct pravda / nepravda. „Kéž by pršelo!“ ani „Kolik je hodin?“ výroky nejsou.',
@@ -31,8 +31,8 @@ registerTopic({
       { t: 'p', x: 'V Booleově algebře odpovídají: logický součet (+) = ∨ (OR), logický součin (·) = ∧ (AND), doplněk (¬) = negace (NON).' }
     ] },
     { title: 'Pravdivostní funkce', blocks: [
-      { t: 'def', term: 'Pravdivostní funkce', x: '$f(p_{1}, \\dots, p_{n})$ je zobrazení $\\{0, 1\\}^{n} \\to \\{0, 1\\}$.', items: ['pro každou kombinaci n dvouhodnotových proměnných dává výstup 0 nebo 1', 'každá formule generuje pravdivostní funkci', 'zapisuje se <b>pravdivostní tabulkou</b>'] },
-      { t: 'grid', head: ['a', 'b', '$a \\land b$', '$a \\lor b$', '$a \\to b$', '$a \\leftrightarrow b$', '$a \\oplus b$', 'a ↑ b', 'a ↓ b'], rows: [
+      { t: 'def', term: 'Pravdivostní funkce', x: '$f(p_{1}, \\dots, p_{n})$ je zobrazení $\\{0, 1\\}^{n} \\to \\{0, 1\\}$.', items: ['pro každou kombinaci $n$ dvouhodnotových proměnných dává výstup 0 nebo 1', 'každá formule generuje pravdivostní funkci', 'zapisuje se <b>pravdivostní tabulkou</b>'] },
+      { t: 'grid', head: ['a', 'b', '$a \\land b$', '$a \\lor b$', '$a \\to b$', '$a \\leftrightarrow b$', '$a \\oplus b$', '$a \\uparrow b$', '$a \\downarrow b$'], rows: [
         ['0', '0', '0', '0', '1', '1', '0', '1', '1'],
         ['0', '1', '0', '1', '1', '0', '1', '1', '0'],
         ['1', '0', '0', '1', '0', '0', '1', '1', '0'],
@@ -77,7 +77,7 @@ registerTopic({
     'Považovat implikaci za symetrickou nebo ji vyhodnotit jako 0 při $a = 0$.',
     'Vyhodnocovat zleva doprava bez ohledu na závorky; ¬ se váže nejtěsněji.',
     'Říct, že tautologie není splnitelná – tautologie splnitelná <b>je</b>.',
-    'Zapomenout na řádky: pro n proměnných musí být $2^{n}$ řádků.'
+    'Zapomenout na řádky: pro $n$ proměnných musí být $2^{n}$ řádků.'
   ],
   qa: [
     { q: 'Co je výrok? Uveďte příklad a protipříklad.', a: 'Oznamovací věta, o které lze rozhodnout, zda je pravdivá. Příklad: „Číslo 8 je liché.“ (nepravdivý výrok). Výrokem není „Kéž by pršelo!“ ani „Kolik je hodin?“.' },
@@ -87,6 +87,6 @@ registerTopic({
     { q: 'Jak se vyhodnocuje logická formule?', a: 'Sestaví se pravdivostní tabulka; pořadí vyhodnocení určují závorky (od vnitřních k vnějším) a priorita spojek – unární (¬) má vyšší prioritu než binární.' },
     { q: 'Je formule $(p \\to q) \\to p$ tautologie, kontradikce, nebo splnitelná?', a: 'Pravdivostní funkce 0011 (pro 00, 01, 10, 11) → splnitelná, není tautologie ani kontradikce.' },
     { q: 'Je $((p \\oplus q) \\land \\neg r) \\uparrow (p \\land (q \\lor r))$ tautologie?', a: 'Ano – výsledný sloupec je samé 1: konjunkce obou stran nikdy nenastane najednou, proto je NAND vždy pravdivý.' },
-    { q: 'Co je pravdivostní funkce?', a: 'Zobrazení $\\{0, 1\\}^{n} \\to \\{0, 1\\}$, které každé kombinaci hodnot n proměnných přiřadí 0 nebo 1; zapisuje se pravdivostní tabulkou.' }
+    { q: 'Co je pravdivostní funkce?', a: 'Zobrazení $\\{0, 1\\}^{n} \\to \\{0, 1\\}$, které každé kombinaci hodnot $n$ proměnných přiřadí 0 nebo 1; zapisuje se pravdivostní tabulkou.' }
   ]
 });

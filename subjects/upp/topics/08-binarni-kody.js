@@ -9,7 +9,7 @@ registerTopic({
     { w: 'SEC / DED', x: 'Single Error Correcting – oprava 1 chyby / Double Error Detecting – detekce 2 chyb.' }
   ],
   key: [
-    '<b>$d(X, Y) = \\sum |x_{i} - y_{i}|$</b> = počet bitů, ve kterých se X a Y liší.',
+    '<b>$d(X, Y) = \\sum |x_{i} - y_{i}|$</b> = počet bitů, ve kterých se $X$ a $Y$ liší.',
     '<b>$d_{\\text{min}} \\ge 1$</b> kód · <b>≥ 2</b> zabezpečující (detekuje $d_{\\text{min}} - 1$ chyb) · <b>≥ 3</b> samoopravný (opraví $(d_{\\text{min}} - 1)$ div 2 chyb).',
     '<b>Paritní bit</b> zvýší $d_{\\text{min}}$ z 1 na 2: sudá parita → počet 1 sudý, lichá → lichý.',
     '<b>Hammingův kód (SEC):</b> $d_{\\text{min}} = 3$; paritní bity na pozicích 1, 2, 4, 8, …; podmínka <b>$m + k + 1 \\le 2^{k}$</b>.',
@@ -17,8 +17,8 @@ registerTopic({
   ],
   sections: [
     { title: 'Hammingova vzdálenost', blocks: [
-      { t: 'p', x: 'Binární kódová slova délky n lze chápat jako body (vrcholy jednotkové krychle) v n-rozměrném prostoru. Vzdálenost bodů = nejmenší počet hran na cestě mezi nimi.' },
-      { t: 'def', term: 'Hammingova vzdálenost', x: '$d(X, Y) = \\sum_{i=1}^{n} |x_{i} - y_{i}|$ – <b>počet bitů, ve kterých se X a Y liší</b>.' },
+      { t: 'p', x: 'Binární kódová slova délky $n$ lze chápat jako body (vrcholy jednotkové krychle) v n-rozměrném prostoru. Vzdálenost bodů = nejmenší počet hran na cestě mezi nimi.' },
+      { t: 'def', term: 'Hammingova vzdálenost', x: '$d(X, Y) = \\sum_{i=1}^{n} |x_{i} - y_{i}|$ – <b>počet bitů, ve kterých se $X$ a $Y$ liší</b>.' },
       { t: 'def', term: 'Minimální kódová vzdálenost', x: '$d_{\\text{min}} = \\min d(X_{i}, X_{j})$ pro všechny dvojice <b>různých</b> kódových slov kódu K $(i \\ne j)$.' },
       { t: 'svg', title: '3bitová slova jako vrcholy krychle', x: UPP.cubeDiagram(), cap: 'Sudá parita vybere každý druhý vrchol – žádná dvě vybraná slova nejsou sousední, proto $d_{\\text{min}} = 2$.' },
       { t: 'ex', x: '<b>Příklad:</b> $X = 0110$, $Y = 1100$ → liší se na 1. a 3. pozici → $d(X, Y) = 2$. Kód $\\{000, 011, 101, 110\\}$ má $d_{\\text{min}} = 2$ (liší se vždy $v \\ge 2$ bitech) – je zabezpečující (sudá parita).' }
@@ -29,7 +29,7 @@ registerTopic({
       { t: 'tip', x: 'Paritní bit: $d_{\\text{min}} = 2$ → detekce 1 chyby, ale <b>nelze opravit</b> (nevíme kde). Hammingův kód: $d_{\\text{min}} = 3$ → detekce 2, oprava 1 chyby.' }
     ] },
     { title: 'Paritní bit (zabezpečující kód)', blocks: [
-      { t: 'p', x: 'Kódy s $d_{\\text{min}} = 1$ se rozšíří o <b>paritní bit p</b>: $X\' = (x_{1}, \\dots, x_{n}, p)$.' },
+      { t: 'p', x: 'Kódy s $d_{\\text{min}} = 1$ se rozšíří o <b>paritní bit $p$</b>: $X\' = (x_{1}, \\dots, x_{n}, p)$.' },
       { t: 'versus', cols: [
         { h: 'Sudá parita', items: ['počet jedniček v $X\'$ je <b>sudý</b>', '$p = x_{1} \\oplus x_{2} \\oplus \\dots \\oplus x_{n}$'] },
         { h: 'Lichá parita', items: ['počet jedniček v $X\'$ je <b>lichý</b>', '$p = \\neg (x_{1} \\oplus \\dots \\oplus x_{n})$'] }
@@ -74,17 +74,17 @@ registerTopic({
         ['A 1011, B 0001, C 0110, D 1111 <small>(slajd C03)</small>', 'AB 2, AC 3, AD 1, BC 3, BD 3, CD 2', '<b>1</b>', 'jen kód (A a D se liší v 1 bitu)'],
         ['P 000011, Q 111111, R 001010', 'PQ 4, PR 2, QR 4', '<b>2</b>', 'zabezpečující'],
         ['R 00000, S 11111, T 00011, U 11100', 'RS 5, RT 2, RU 3, ST 3, SU 2, TU 5', '<b>2</b>', 'zabezpečující'],
-        ['X 10100, Y 00101, Z 10010', 'XY 2, XZ 2, YZ 4', '<b>2</b>', 'zabezpečující'],
+        ['X 10100, $Y$ 00101, Z 10010', 'XY 2, XZ 2, YZ 4', '<b>2</b>', 'zabezpečující'],
         ['A 100, B 111, C 101', 'AB 2, AC 1, BC 1', '<b>1</b>', 'jen kód']
       ] },
-      { t: 'ex', x: '<b>Úprava kódu na samoopravný:</b> X 10100, Y 00101, Z 10010 má $d_{\\text{min}} = 2$. Změníme X na <b>11100</b>: $d(X, Y) = 3$, $d(X, Z) = 3$, $d(Y, Z) = 4$ → $d_{\\text{min}} = \\boldsymbol{3}$ – samoopravný kód (opraví $(3 - 1)$ div $2 = 1$ chybu).' },
+      { t: 'ex', x: '<b>Úprava kódu na samoopravný:</b> $X$ 10100, $Y$ 00101, Z 10010 má $d_{\\text{min}} = 2$. Změníme $X$ na <b>11100</b>: $d(X, Y) = 3$, $d(X, Z) = 3$, $d(Y, Z) = 4$ → $d_{\\text{min}} = \\boldsymbol{3}$ – samoopravný kód (opraví $(3 - 1)$ div $2 = 1$ chybu).' },
       { t: 'ex', x: '<b>Paritní bit při přenosu přes RS-232:</b> znak „@“ má v ASCII kód $64 = 0100\\ 0000$ (jedna jednička). <b>Lichá parita:</b> počet jedniček už je lichý → $p = 0$, přenese se 0100 0000 <b>0</b>. <b>Sudá parita:</b> $p = 1$ → 0100 0000 <b>1</b>.' },
       { t: 'ex', x: '<b>4bitový zabezpečující kód pro 8 objektů A–H:</b> osm objektů potřebuje 3 datové bity $(2^{3} = 8)$ a čtvrtý je sudá parita: A 0000, B 0011, C 0101, D 0110, E 1001, F 1010, G 1100, H 1111 (všechna slova mají sudý počet jedniček → $d_{\\text{min}} = 2$). Řešení ze cvičení používá stejnou množinu slov v jiném pořadí (A 0000, B 0011, C 1100, D 1010, E 0101, F 0110, G 1001, H 1111).' },
       { t: 'ex', x: '<b>Lze pro objekty P, Q, R, S, T realizovat 5bitový a 6bitový samoopravný kód?</b> Podle podmínky $m + k + 1 \\le 2^{k}$ pro 5 bitů vyjde nejvýše $m = 2$ datové bity $(k = 3)$ → <b>4 kódová slova &lt; 5</b> – 5bitový kód <b>nelze</b>. Pro 6 bitů je $m = 3$, $k = 3$ $(3 + 3 + 1 = 7 \\le 8)$ → až 8 slov – <b>lze</b>. Například P 000000, Q 000111, R 111000, S 011011, T 101101 (všechny vzájemné vzdálenosti ≥ 3).' },
       { t: 'warn', x: 'Ve slajdu cvičení je u 6bitového kódu předvyplněno P 000000, Q 000111, R 111000, T 111111 a S zůstává prázdné. K této čtveřici <b>žádné šesté slovo s $d \\ge 3$ ke všem čtyřem neexistuje</b> – T musí být zvoleno jinak (např. 101101 jako výše).' }
     ] },
     { title: 'Kolik kódových slov lze vytvořit (cvičení)', blocks: [
-      { t: 'p', x: 'Pro délku slova n bitů (kód, zabezpečující kód, samoopravný kód, SEC DED kód):' },
+      { t: 'p', x: 'Pro délku slova $n$ bitů (kód, zabezpečující kód, samoopravný kód, SEC DED kód):' },
       { t: 'ul', items: [
         '<b>kód $(d_{\\text{min}} \\ge 1)$:</b> všechna slova, tedy <b>$2^{n}$</b>,',
         '<b>zabezpečující $(d_{\\text{min}} \\ge 2)$:</b> $n - 1$ datových bitů + paritní bit → <b>$2^{n - 1}$</b>,',
@@ -129,7 +129,7 @@ registerTopic({
     { q: 'Co je Hammingova vzdálenost? Určete $d(0110, 1100)$.', a: 'Počet bitů, ve kterých se dvě kódová slova liší. 0110 a 1100 se liší na 1. a 3. pozici → $d = 2$.' },
     { q: 'Co je minimální kódová vzdálenost a jak rozděluje kódy?', a: '$d_{\\text{min}}$ = nejmenší vzdálenost mezi dvěma různými kódovými slovy. $d_{\\text{min}} \\ge 1$ kód, ≥ 2 zabezpečující (detekuje $d_{\\text{min}} - 1$ chyb), ≥ 3 samoopravný (opraví $(d_{\\text{min}} - 1)$ div 2 chyb).' },
     { q: 'Kolik chyb detekuje a opraví kód s $d_{\\text{min}} = 5$?', a: 'Detekuje $d_{\\text{min}} - 1 = 4$ chyby a opraví $(5 - 1)$ div $2 = 2$ chyby.' },
-    { q: 'Jak se konstruuje zabezpečující kód pomocí paritního bitu?', a: 'Ke slovu X = ($x_{1}$…$x_{n}$) se přidá bit p tak, aby počet jedniček byl sudý $(p = x_{1} \\oplus \\dots \\oplus x_{n})$ nebo lichý $(p = \\neg (x_{1} \\oplus \\dots \\oplus x_{n}))$.' },
+    { q: 'Jak se konstruuje zabezpečující kód pomocí paritního bitu?', a: 'Ke slovu X = ($x_{1}$…$x_{n}$) se přidá bit $p$ tak, aby počet jedniček byl sudý $(p = x_{1} \\oplus \\dots \\oplus x_{n})$ nebo lichý $(p = \\neg (x_{1} \\oplus \\dots \\oplus x_{n}))$.' },
     { q: 'Doplňte sudý paritní bit k datům 1011001.', a: 'Data mají 4 jedničky (sudý počet) → $p = 0$, slovo 10110010.' },
     { q: 'Jaká podmínka platí pro počet paritních bitů k samoopravného kódu a kolik jich je třeba pro 8 datových bitů?', a: '$m + k + 1 \\le 2^{k}$. Pro $m = 8$ je $k = 4$ $(13 \\le 16)$; pro $m = 4$ je $k = 3$.' },
     { q: 'Na jakých pozicích jsou paritní bity v Hammingově kódu?', a: 'Na pozicích rovných mocnině dvou: 1, 2, 4, 8, 16, …; ostatní pozice obsazují datové bity.' },

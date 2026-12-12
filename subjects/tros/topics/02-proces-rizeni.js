@@ -63,7 +63,7 @@ registerTopic({
       { t: 'timeline', title: 'Časová posloupnost přípravy nového projektu', items: [
         { when: '$t_{0}$', h: 'Informace', x: 'permanentní analýza trhu – nejen informace, ale i čas (náskok před konkurencí)' },
         { when: '$t_{2}$', h: 'Rozhodování ve fázi plánování', x: 'doba závisí na schvalování (zasedá-li představenstvo měsíčně, prodlužuje se)' },
-        { when: 't₃', h: 'Kontrola varianty plánu', x: 'informaci o rozhodnutí lze předběžně využít při posuzování zdrojů' },
+        { when: '$t_{3}$', h: 'Kontrola varianty plánu', x: 'informaci o rozhodnutí lze předběžně využít při posuzování zdrojů' },
         { when: 't₄–t₆', h: 'Organizování', x: 'plán organizačního uspořádání, rozhodnutí o zdrojích a případně o změně struktur, kontrola a schválení' },
         { when: 't₇–t₉', h: 'Operativní řízení', x: 'harmonogram, schválení postupu, kontrola reálnosti; operativní řízení trvá po celou dobu projektu' }
       ] },

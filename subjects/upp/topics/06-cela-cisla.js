@@ -3,7 +3,7 @@ registerTopic({
   summary: 'Kódování celých čísel v doplňkovém kódu, výpočet doplňku (negace + 1), sčítání pomocí přenosů a detekce přetečení, násobení a dělení mocninou dvojky posuvem bitů.',
   vocab: [
     { w: 'Číslo s pevnou řádovou čárkou', x: 'Celé číslo (kladné i záporné) uložené v 1–4 bajtech.' },
-    { w: 'Doplňkový kód', x: 'Způsob uložení znaménkových celých čísel: záporné X se uloží jako $X + 2^{n}$.' },
+    { w: 'Doplňkový kód', x: 'Způsob uložení znaménkových celých čísel: záporné $X$ se uloží jako $X + 2^{n}$.' },
     { w: 'Doplněk d(x)', x: 'Číslo, pro které $x + d(x) = 0$, tedy $d(x) = -x$.' },
     { w: 'Přenos (Carry)', x: 'Bit $c_{i}$, který se přenáší do vyššího řádu při sčítání.' },
     { w: 'Přeplnění (overflow)', x: 'Výsledek se nevejde do zvoleného počtu bitů.' }
@@ -17,10 +17,10 @@ registerTopic({
   ],
   sections: [
     { title: 'Doplňkový kód', blocks: [
-      { t: 'def', term: 'Doplňkový kód', x: 'Pro celé číslo X a délku kódového slova n platí:', items: ['je-li $X \\ge 0$, pak <b>$X\' = X$</b>', 'je-li $X \\lt 0$, pak <b>$X\' = X + 2^{n}$</b>', 'kódové slovo $X\'$ (desítkové číslo) se převede do dvojkové soustavy'] },
+      { t: 'def', term: 'Doplňkový kód', x: 'Pro celé číslo $X$ a délku kódového slova $n$ platí:', items: ['je-li $X \\ge 0$, pak <b>$X\' = X$</b>', 'je-li $X \\lt 0$, pak <b>$X\' = X + 2^{n}$</b>', 'kódové slovo $X\'$ (desítkové číslo) se převede do dvojkové soustavy'] },
       { t: 'versus', cols: [
         { h: 'Vlastnosti', items: ['nezáporné číslo: první bit zleva <b>0</b>', 'záporné číslo: první bit zleva <b>1</b>', 'vhodný pro aritmetické operace (sčítá se stejně)'] },
-        { h: 'Rozsah n bitů', items: ['$-2^{n - 1}$ … $2^{n - 1} - 1$', '8 b: −128 … +127', '4 b: −8 … +7'] }
+        { h: 'Rozsah $n$ bitů', items: ['$-2^{n - 1}$ … $2^{n - 1} - 1$', '8 b: −128 … +127', '4 b: −8 … +7'] }
       ] },
       { t: 'svg', title: '4bitový doplňkový kód na kruhu', x: UPP.wheelDiagram(), cap: 'Přičítání 1 = krok po směru hodinových ručiček. Přechod ze 7 (0111) na −8 (1000) je přeplnění.' },
       { t: 'grid', head: ['Číslo X', 'Kód $X\'$ (8 bitů)'], rows: [
@@ -28,7 +28,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Doplněk čísla (změna znaménka)', blocks: [
-      { t: 'def', term: 'Doplněk d(x)', x: '$x + d(x) = 0$, tedy $d(x) = -x$.', items: ['v binárním zápisu x <b>zaměníme všechny 0 za 1 a 1 za 0</b>', 'pak <b>binárně přičteme 1</b>'] },
+      { t: 'def', term: 'Doplněk d(x)', x: '$x + d(x) = 0$, tedy $d(x) = -x$.', items: ['v binárním zápisu $x$ <b>zaměníme všechny 0 za 1 a 1 za 0</b>', 'pak <b>binárně přičteme 1</b>'] },
       { t: 'ex', x: '<b>$d(53)$:</b> $53 = 0011\\ 0101$ → negace $1100\\ 1010 \\to +1 = \\boldsymbol{1100\\ 1011} = -53$.<br><b>$d(-53)$:</b> 1100 1011 → negace $0011\\ 0100 \\to +1 = \\boldsymbol{0011\\ 0101} = 53$. Dvojí doplněk dává původní číslo.' },
       { t: 'tip', x: 'Rychlé čtení záporného čísla: zneguj bity, přičti 1 a výsledek označ minus. $1111\\ 1100 \\to 0000\\ 0011 + 1 = 0000\\ 0100 = 4$ → hodnota <b>−4</b>.' }
     ] },
@@ -39,9 +39,9 @@ registerTopic({
         { h: 'Součet S', x: '$s_{i} = a_{i} \\oplus b_{i} \\oplus c_{i}$' },
         { h: 'Validace', x: '$v = c_{n} \\oplus c_{n - 1}$' }
       ] },
-      { t: 'warn', x: '<b>SUM a CARRY v testu:</b> SUM = řetězec S (n bitů), CARRY = <b>celý řetězec přenosů $C = c_{n}$ … $c_{0}$</b> ($n + 1$ bitů, poslední je vždy $c_{0} = 0$), ne jen přenos z nejvyššího řádu. Oba jsou podle slajdu binární řetězce; uváděj je <b>binárně i šestnáctkově</b> (bity se seskupí po čtveřicích zprava, CARRY má 9 bitů → 3 hex. číslice: 1 $0000\\ 0000 = 100_{16}$).' },
-      { t: 'widget', name: 'dopln', how: ['Vyber počet bitů a zadej čísla x a y; operaci + nebo −.', 'Kroky ukazují zakódování operandů, sčítání po bitech s přenosy, příznak přetečení $v = c_{n} \\oplus c_{n - 1}$ a výsledek.', 'Odčítání $x - y$ se počítá jako $x + (-y)$.', 'Poslední krok shrne odpověď ve tvaru testu: SUM a CARRY (celý řetězec C) binárně i šestnáctkově a platnost.'], sol: '<b>$100 + 50$ v 8 bitech:</b> $01100100 + 00110010 = 10010110$, $c_{8} = 0$, $c_{7} = 1$ → $v = 1$ = <b>přetečení</b> (150 se do rozsahu −128 … 127 nevejde). <b>$5 - 3$ ve 4 bitech:</b> $0101 + 1101 = (1)0010 = 2$; přenos z nejvyššího řádu se zahodí, $v = 0$ → výsledek je správný.', title: 'Sčítání a odčítání v doplňkovém kódu s příznakem přetečení' },
-      { t: 'def', term: 'Validační kritérium', x: 'Podle příznaku <b>v</b> se pozná, zda je součet použitelný:', items: ['<b>$v = 1$</b> → došlo k <b>přeplnění</b>: S není součtem $A + B$ a nelze ho v n bitech vyjádřit', '$\\boldsymbol{v = 0} \\to S$ vyjadřuje $A + B$ (přenos z nejvyššího řádu se zahazuje)'] },
+      { t: 'warn', x: '<b>SUM a CARRY v testu:</b> SUM = řetězec S ($n$ bitů), CARRY = <b>celý řetězec přenosů $C = c_{n}$ … $c_{0}$</b> ($n + 1$ bitů, poslední je vždy $c_{0} = 0$), ne jen přenos z nejvyššího řádu. Oba jsou podle slajdu binární řetězce; uváděj je <b>binárně i šestnáctkově</b> (bity se seskupí po čtveřicích zprava, CARRY má 9 bitů → 3 hex. číslice: 1 $0000\\ 0000 = 100_{16}$).' },
+      { t: 'widget', name: 'dopln', how: ['Vyber počet bitů a zadej čísla $x$ a $y$; operaci + nebo −.', 'Kroky ukazují zakódování operandů, sčítání po bitech s přenosy, příznak přetečení $v = c_{n} \\oplus c_{n - 1}$ a výsledek.', 'Odčítání $x - y$ se počítá jako $x + (-y)$.', 'Poslední krok shrne odpověď ve tvaru testu: SUM a CARRY (celý řetězec C) binárně i šestnáctkově a platnost.'], sol: '<b>$100 + 50$ v 8 bitech:</b> $01100100 + 00110010 = 10010110$, $c_{8} = 0$, $c_{7} = 1$ → $v = 1$ = <b>přetečení</b> (150 se do rozsahu −128 … 127 nevejde). <b>$5 - 3$ ve 4 bitech:</b> $0101 + 1101 = (1)0010 = 2$; přenos z nejvyššího řádu se zahodí, $v = 0$ → výsledek je správný.', title: 'Sčítání a odčítání v doplňkovém kódu s příznakem přetečení' },
+      { t: 'def', term: 'Validační kritérium', x: 'Podle příznaku <b>v</b> se pozná, zda je součet použitelný:', items: ['<b>$v = 1$</b> → došlo k <b>přeplnění</b>: S není součtem $A + B$ a nelze ho v $n$ bitech vyjádřit', '$\\boldsymbol{v = 0} \\to S$ vyjadřuje $A + B$ (přenos z nejvyššího řádu se zahazuje)'] },
       { t: 'ex', x: '<b>4 bity: $(+5) + (-4)$:</b> $A = 0101$, $B = 1100$. Přenosy: $c_{0} = 0$, $c_{1} = 0$, $c_{2} = 0$, $c_{3} = 1$, $c_{4} = 1$. $S = 0001$. $v = c_{4} \\oplus c_{3} = 1 \\oplus 1 = 0$ → výsledek platí: <b>+1</b>.' },
       { t: 'ex', x: '<b>4 bity: $(+5) + (+4)$:</b> $A = 0101$, $B = 0100$ → $S = 1001$, přenosy $c_{3} = 1$, $c_{4} = 0$ → $v = 1$ → <b>přeplnění</b> (správně 9 se do −8…7 nevejde; 1001 by se četlo jako −7).' },
       { t: 'ex', x: '<b>8 bitů: $X = -117$, $Y = -32$ (typ testové úlohy).</b> $117 = 0111\\ 0101$ → negace $1000\\ 1010 \\to +1 \\to X = \\boldsymbol{1000\\ 1011}$; $32 = 0010\\ 0000$ → $1101\\ 1111 \\to +1 \\to Y = \\boldsymbol{1110\\ 0000}$. Přenos vznikne jen v nejvyšším řádu $(1 + 1)$.' },
@@ -57,18 +57,18 @@ registerTopic({
     ] },
     { title: 'Násobení a dělení mocninou dvojky', blocks: [
       { t: 'versus', cols: [
-        { h: 'Násobení $S = X \\cdot 2^{k}$', items: ['binární řetězec X se <b>posune o k míst vlevo</b>', 'zprava se doplní vždy <b>0</b>', 'pozor na přeplnění'] },
-        { h: 'Dělení $D = X$ div $2^{k}$', items: ['řetězec X se <b>posune o k míst vpravo</b>', 'zleva se doplní <b>kopie znaménkového bitu $x_{n - 1}$</b>', '$M = X \\bmod 2^{k}$ = odsunutých k bitů'] }
+        { h: 'Násobení $S = X \\cdot 2^{k}$', items: ['binární řetězec $X$ se <b>posune o k míst vlevo</b>', 'zprava se doplní vždy <b>0</b>', 'pozor na přeplnění'] },
+        { h: 'Dělení $D = X$ div $2^{k}$', items: ['řetězec $X$ se <b>posune o k míst vpravo</b>', 'zleva se doplní <b>kopie znaménkového bitu $x_{n - 1}$</b>', '$M = X \\bmod 2^{k}$ = odsunutých k bitů'] }
       ] },
-      { t: 'svg', title: 'Dělení mocninou dvojky = posun vpravo', x: UPP.shiftDiagram(), cap: '$X = -20$ v doplňkovém kódu posunutý o 2 místa vpravo dá X div $4 = -5$: zleva se doplní kopie znaménkového bitu a dva odsunuté bity vpravo jsou zbytek (mod).' },
+      { t: 'svg', title: 'Dělení mocninou dvojky = posun vpravo', x: UPP.shiftDiagram(), cap: '$X = -20$ v doplňkovém kódu posunutý o 2 místa vpravo dá $X$ div $4 = -5$: zleva se doplní kopie znaménkového bitu a dva odsunuté bity vpravo jsou zbytek (mod).' },
       { t: 'ex', x: '<b>−20 div 4:</b> $-20 = 1110\\ 1100$ → posun o 2 vpravo, zleva 1: $1111\\ 1011 = \\boldsymbol{-5}$, zbytek (odsunuté bity) $00 = 0$.<br><b>−13 div 4:</b> $-13 = 1111\\ 0011$ → $1111\\ 1100 = \\boldsymbol{-4}$, zbytek $11 = 3$ $(-4 \\cdot 4 + 3 = -13)$.' },
       { t: 'p', x: 'Výsledek podílu nemusí být celé číslo – v doplňkovém kódu proto počítáme jen celočíselné dělení (<b>div</b>) a zbytek (<b>mod</b>); u záporných čísel se zaokrouhluje <b>dolů</b>.' }
     ] },
     { title: 'Přímý kód a kód s posunutou nulou (cvičení)', blocks: [
       { t: 'p', x: 'Kromě doplňkového kódu se pro čísla s pevnou řádovou čárkou probírají ještě dva kódy. <b>Kód s posunutou nulou</b> se používá pro <b>exponent</b> v IEEE 754.' },
       { t: 'versus', cols: [
-        { h: 'Přímý kód (n bitů)', items: ['interval <b>$\\langle -2^{n - 1} + 1, 2^{n - 1} - 1\\rangle$</b>', '$x\' = x$ pro $0 \\le x \\le 2^{n - 1} - 1$', '$x\' = \\boldsymbol{2^{n - 1} - x}$ pro $-2^{n - 1} + 1 \\le x \\le 0$', 'první bit = znaménko, zbytek = absolutní hodnota; existují <b>dvě nuly</b> – 000…0 kladná, 100…0 záporná'] },
-        { h: 'Kód s posunutou nulou (n bitů)', items: ['$x\'$ = <b>x + báze posunutí</b>; pro IEEE 754 je báze <b>$2^{n - 1} - 1$</b>', 'interval $\\boldsymbol{\\langle -2^{n - 1} + 1, 2^{n - 1}\\rangle } \\to \\langle 0, 2^{n} - 1\\rangle$', 'kladná čísla mají první bit 1, záporná 0'] }
+        { h: 'Přímý kód ($n$ bitů)', items: ['interval <b>$\\langle -2^{n - 1} + 1, 2^{n - 1} - 1\\rangle$</b>', '$x\' = x$ pro $0 \\le x \\le 2^{n - 1} - 1$', '$x\' = \\boldsymbol{2^{n - 1} - x}$ pro $-2^{n - 1} + 1 \\le x \\le 0$', 'první bit = znaménko, zbytek = absolutní hodnota; existují <b>dvě nuly</b> – 000…0 kladná, 100…0 záporná'] },
+        { h: 'Kód s posunutou nulou ($n$ bitů)', items: ['$x\'$ = <b>x + báze posunutí</b>; pro IEEE 754 je báze <b>$2^{n - 1} - 1$</b>', 'interval $\\boldsymbol{\\langle -2^{n - 1} + 1, 2^{n - 1}\\rangle } \\to \\langle 0, 2^{n} - 1\\rangle$', 'kladná čísla mají první bit 1, záporná 0'] }
       ] },
       { t: 'grid', head: ['x', 'Přímý kód', 'Doplňkový kód', 'Posunutá nula (báze 7)'], rows: [
         ['8', '—', '—', '1111'],
@@ -114,16 +114,16 @@ registerTopic({
     'Při dělení posunem vpravo doplnit zleva vždy 0 – u záporných čísel se doplňuje znaménkový bit.'
   ],
   qa: [
-    { q: 'Jak se ukládají záporná celá čísla v počítači?', a: 'V doplňkovém kódu: záporné X se uloží jako $X\' = X + 2^{n}$, kde n je délka kódového slova, a převede se do dvojkové soustavy. První bit zleva je pak 1.' },
+    { q: 'Jak se ukládají záporná celá čísla v počítači?', a: 'V doplňkovém kódu: záporné $X$ se uloží jako $X\' = X + 2^{n}$, kde $n$ je délka kódového slova, a převede se do dvojkové soustavy. První bit zleva je pak 1.' },
     { q: 'Jaký je rozsah čísel v 8bitovém doplňkovém kódu?', a: '−128 … +127 (obecně $-2^{n - 1}$ … $2^{n - 1} - 1$).' },
     { q: 'Jak získáme doplněk čísla? Najděte −53 v 8 bitech.', a: 'Zneguj všechny bity a přičti 1. $53 = 00110101$ → $11001010 \\to +1 = 11001011 = -53$.' },
     { q: 'Jak funguje sčítání dvou čísel v doplňkovém kódu?', a: 'Spočtou se přenosy $c_{i + 1}$ (1, pokud aspoň dvě z $a_{i}$, $b_{i}$, $c_{i}$ jsou 1; $c_{0} = 0$), součet $s_{i} = a_{i} \\oplus b_{i} \\oplus c_{i}$ a ověří se $v = c_{n} \\oplus c_{n - 1}$.' },
-    { q: 'Kdy dojde k přeplnění?', a: 'Když $v = c_{n} \\oplus c_{n - 1} = 1$; výsledek nelze vyjádřit v n bitech a S není součtem $A + B$.' },
+    { q: 'Kdy dojde k přeplnění?', a: 'Když $v = c_{n} \\oplus c_{n - 1} = 1$; výsledek nelze vyjádřit v $n$ bitech a S není součtem $A + B$.' },
     { q: 'Sečtěte ve 4bitovém doplňkovém kódu (+5) a (−4).', a: '$0101 + 1100 = 0001$ (+1). Přenosy $c_{3} = c_{4} = 1$ → $v = 0$, bez přeplnění.' },
     { q: 'Sečtěte ve 4bitovém doplňkovém kódu (+5) a (+4).', a: '$0101 + 0100 = 1001$; $v = 1$ → přeplnění (9 se do rozsahu −8…7 nevejde).' },
     { q: 'Jak se násobí a dělí mocninou dvojky v doplňkovém kódu?', a: 'Násobení $2^{k}$: posun o k míst vlevo, zprava nuly. Dělení $2^{k}$: posun o k míst vpravo, zleva kopie znaménkového bitu; odsunuté bity tvoří zbytek (mod).' },
     { q: 'Spočtěte −20 div 4 v 8 bitech.', a: '$-20 = 11101100$ → posun o 2 vpravo se znaménkovou 1: $11111011 = -5$.' },
-    { q: 'Jak se ukládají čísla v přímém kódu? Uložte −6 ve 4 bitech.', a: 'Interval $\\langle -2^{n - 1} + 1, 2^{n - 1} - 1\\rangle$; záporné x se uloží jako $x\' = 2^{n - 1} - x$. −6: $8 + 6 = 14 = 1110$ (první bit znaménko, zbytek absolutní hodnota; existují dvě nuly).' },
+    { q: 'Jak se ukládají čísla v přímém kódu? Uložte −6 ve 4 bitech.', a: 'Interval $\\langle -2^{n - 1} + 1, 2^{n - 1} - 1\\rangle$; záporné $x$ se uloží jako $x\' = 2^{n - 1} - x$. −6: $8 + 6 = 14 = 1110$ (první bit znaménko, zbytek absolutní hodnota; existují dvě nuly).' },
     { q: 'Co je kód s posunutou nulou? Uložte −3 ve 4 bitech.', a: '$x\' = x$ + báze posunutí, báze = $2^{n - 1} - 1$ (IEEE 754). Pro $n = 4$: báze 7, interval $\\langle -7, 8\\rangle$; $-3 \\to 4 = 0100$.' },
     { q: 'V 8bitovém doplňkovém kódu sečtěte $X = -117$ a $Y = -32$. Určete SUM, CARRY a platnost.', a: '$X = 1000\\ 1011$, $Y = 1110\\ 0000$ → SUM = $0110\\ 1011 = \\mathrm{6B}_{16}$, CARRY = 1 $0000\\ 0000 = 100_{16}$ ($c_{8}$ … $c_{0}$), $v = 1 \\oplus 0 = 1$ → neplatný (−149 se do −128 … 127 nevejde).' },
     { q: 'Jak se odčítá v doplňkovém kódu?', a: '$x - y = x + d(y)$: odečítané se nahradí svým doplňkem (negace bitů + 1) a čísla se sečtou; platnost se ověří $v = c_{n} \\oplus c_{n - 1}$.' },

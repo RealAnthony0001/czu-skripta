@@ -64,7 +64,7 @@ registerTopic({
     ] },
     { title: 'Kompetence subsystémů – výpočet', blocks: [
       { t: 'def', term: 'Kompetence subsystému', x: 'Schopnost nebo předpoklad zvládnout určitou funkci, úkol, očekávané chování.', items: ['měří se číslem <b>0–1</b>', 'kompetence subsystémů zajišťují kompetenci celého systému', '<b>součet = 1</b>, je-li OS správně nastaven'] },
-      { t: 'law', ref: '$K_{i,j}$ = $\\text{PR}_{i}$ × $\\text{SP}_{j}$', x: '$\\text{PR}_{i}$ = 1 / (počet hierarchických úrovní) – pravomoc pro i-tý stupeň; $\\text{SP}_{j}$ = 1 / (počet subsystémů na dané úrovni) – sféra působnosti. Hierarchické postavení klesá se vzdáleností od ŘSS.' },
+      { t: 'law', ref: '$K_{i,j} = \\text{PR}_{i} \\cdot \\text{SP}_{j}$', x: '$\\text{PR}_{i}$ = 1 / (počet hierarchických úrovní) – pravomoc pro i-tý stupeň; $\\text{SP}_{j}$ = 1 / (počet subsystémů na dané úrovni) – sféra působnosti. Hierarchické postavení klesá se vzdáleností od ŘSS.' },
       { t: 'svg', title: 'Kompetence subsystémů 1. řádu (5 hierarchických úrovní)', x: TROS.kompetenceGrid(), cap: 'U každého ze subsystémů je jeho kompetence K podle úrovně v hierarchii (ŘSS a OSS po 0,200, MOS, EIS, EES a TS1 po 0,100, PS2, PS1 a TS2 po 0,067); barva rozlišuje lidské, smíšené a hmotné prvky.' },
       { t: 'table', head: ['Úroveň', 'Subsystémy', 'PR', 'SP', 'K'], rows: [
         ['1 (hlavní)', 'ŘSS', '0,2', '$1/1 = 1{,}000$', '0,200'],

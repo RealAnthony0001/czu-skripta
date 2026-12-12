@@ -52,7 +52,7 @@ registerTopic({
         ['peta-', 'P', '$10^{15}$', '$2^{50}$']
       ] },
       { t: 'warn', x: 'Zlomkové předpony (mili-, mikro-, piko-) se pro informatické jednotky <b>nepoužívají</b> – nemají smysl (nelze mít polovinu bitu).' },
-      { t: 'ex', x: '1 MB = 1 048 576 $B = 8\\ 388\\ 608$ b. Hexadecimální výpis paměti zobrazuje každý bajt jako dvojici hex cifer (např. <code>4F 4B</code>).' }
+      { t: 'ex', x: '1 MB = 1 048 576 B = 8 388 608 b. Hexadecimální výpis paměti zobrazuje každý bajt jako dvojici hex cifer (např. <code>4F 4B</code>).' }
     ] },
     { title: 'Kódování a dekódování', blocks: [
       { t: 'def', term: 'Kód', x: 'Prosté (vzájemně jednoznačné) zobrazení množiny kódovaných objektů $\\{x_{i}\\}$ do množiny kódových slov $\\{x\'_{i} = k(x_{i})\\}$.', items: ['kódová slova jsou <b>binární řetězce</b>', 'mají-li délku n, lze vytvořit <b>$2^{n}$</b> různých kódových slov'] },
