@@ -7,6 +7,7 @@ Statický web bez build kroku a bez závislostí: HTML + JS soubory, otevře se 
 index.html              rozcestník předmětů (karty)
 TODO.md                 rozpracované a plánované úkoly (plán překreslení diagramů)
 DESIGN.md               design systém (tokeny, typografie, rozvržení, komponenty) – zdroj pravdy pro vzhled
+assets/search.js        společné hledání na rozcestníku a v předmětech, načíst před app.js
 assets/app.js           společný engine (vykreslení témat, hledání, kartičky)
 assets/style.css        styly (tmavý/světlý motiv přes CSS proměnné); vzhled řídí DESIGN.md
 assets/fonts/           self-hostované IBM Plex Sans / Serif / Mono (woff2 + fonts.css, OFL)
@@ -55,8 +56,8 @@ src_materials/<předmět>/extracted/   textová extrakce, 1 soubor .txt na origi
 2. `subjects/<id>/index.html` – zkopíruj `subjects/upp/index.html` a uprav:
    - `<title>`, nadpis v `<header>` a kód v `<span class="code">`,
    - `window.SUBJECT = { id, code, name, desc, lockDraft: true }` (`id` = název složky; je i klíčem v localStorage),
-   - pořadí skriptů: `../../assets/app.js`, `../../assets/math.js` (předmět se vzorci, spolu s `math: true` v `SUBJECT`), `../../assets/dg.js`, `../../assets/dg-net.js` (realistické ilustrace), `diagrams.js` (má-li diagramy), `../../assets/map.js` + `map.js` (myšlenková mapa), pak `topics/*.js`.
-3. Kartu do kořenového `index.html` – stejný kompaktní seznam (`.grid.tlist`) jako témata v předmětu: `<a class="tcard" href="subjects/<id>/index.html"><div class="lecs"><span class="lec code">KÓD</span></div><b>název</b><span class="s">podklady (přednášky, co chybí)</span><div class="f">N témat</div></a>` (do `assets/style.css` přidej kartě odstín v bloku „barvy předmětů“ a kresbu v bloku „kresby předmětů“ – tahové SVG 200×80 jako data URI v `--art`, reálný motiv předmětu; bez ikony, bez štítku stavu a bez školy/fakulty). Hledání napříč předměty (`loadOthers` v `app.js`) bere odkazy `a.tcard` z této stránky.
+   - pořadí skriptů: `../../assets/search.js`, `../../assets/app.js`, `../../assets/math.js` (předmět se vzorci, spolu s `math: true` v `SUBJECT`), `../../assets/dg.js`, `../../assets/dg-net.js` (realistické ilustrace), `diagrams.js` (má-li diagramy), `../../assets/map.js` + `map.js` (myšlenková mapa), pak `topics/*.js`.
+3. Kartu do kořenového `index.html` – stejný kompaktní seznam (`.grid.tlist`) jako témata v předmětu: `<a class="tcard" href="subjects/<id>/index.html"><div class="lecs"><span class="lec code">KÓD</span></div><b>název</b><span class="s">podklady (přednášky, co chybí)</span><div class="f">N témat</div></a>` (do `assets/style.css` přidej kartě odstín v bloku „barvy předmětů“ a kresbu v bloku „kresby předmětů“ – tahové SVG 200×80 jako data URI v `--art`, reálný motiv předmětu; bez ikony, bez štítku stavu a bez školy/fakulty). Hledání napříč předměty (`SEARCH.load` v `assets/search.js`) bere odkazy `a.tcard` z této stránky.
 4. `subjects/<id>/diagrams.js` (viz „Diagramy“) – aspoň jeden diagram na téma tam, kde je co zobrazit (postupy, vztahy množin, schémata, tabulky převodů); do `index.html` ho dej před `topics/*.js`.
 5. `subjects/<id>/map.js` – myšlenková mapa: větve podle logiky předmětu, v nich id témat (téma mimo kostru spadne do větve „Ostatní“). Pojmy v uzlech se generují z témat.
 6. Přidej předmět do seznamu „Předměty“ výše.

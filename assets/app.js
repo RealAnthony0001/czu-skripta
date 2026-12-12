@@ -141,8 +141,8 @@ function home() {
 }
 // myšlenková mapa (#/mapa): widget 'mapa' z <předmět>/map.js – kostra předmětu + sekce a pojmy z témat
 const mapHTML = () => `<header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> <span>mapa</span></div><h2>Myšlenková mapa</h2><p>Klikni na uzel – rozbalí se a vpravo dole uvidíš vysvětlení a odkaz do kapitoly. Najetím myší se ukáže krátký popis.</p></header>${block({ t: 'widget', name: 'mapa' })}`;
-// hledání: bez ohledu na diakritiku a velikost písmen, víceslovný dotaz = všechna slova ve stejné části; fold() drží délku textu (kvůli zvýraznění)
-const fold = x => [...x].map(c => c.length > 1 ? c : c.normalize('NFD')[0].toLowerCase()).join('');
+// hledání (assets/search.js): bez ohledu na diakritiku a velikost písmen, víceslovný dotaz = všechna slova ve stejné části
+const fold = SEARCH.fold;
 // nálezy v tématech tohoto předmětu (volá se i z iframe ostatních předmětů, viz loadOthers)
 function findHits(q) {
   const flat = v => typeof v === 'string' || typeof v === 'number' ? v : v && typeof v === 'object' ? Object.entries(v).filter(([k]) => k !== 't').map(([, y]) => flat(y)).join(' ') : ''; // klíč t = typ bloku (def, svg …), ne text; // rekurzivně: bloky mají vnořené objekty (cols, steps, kids …)
@@ -155,27 +155,18 @@ function findHits(q) {
     ...(t.qa || []).map(x => ['Otázky', strip(x.q + ' ' + x.a), ''])
   ].filter(([, x]) => x && ok(x)) })).filter(h => h.parts.length || ok(strip(h.t.title))).map(h => ({ ...h, tm: ok(strip(h.t.title)) })).sort((a, b) => b.tm - a.tm || b.parts.length - a.parts.length); // nejdřív téma s dotazem v názvu, pak podle počtu nálezů
 }
-// ostatní předměty: seznam z kořenového index.html, každý se jednou načte do skrytého iframe (shortcut: nefunguje z file://, tam se hledá jen v tomto předmětu)
-let others;
-const loadOthers = () => others ||= fetch('../../index.html').then(r => r.text())
-  .then(t => [...new DOMParser().parseFromString(t, 'text/html').querySelectorAll('a.tcard')].map(a => a.getAttribute('href')).filter(h => h.split('/').at(-2) !== SUBJECT.id))
-  .then(hs => Promise.all(hs.map(h => new Promise(res => { const f = Object.assign(document.createElement('iframe'), { hidden: true, src: '../../' + h, onload: () => res({ win: f.contentWindow, base: '../../' + h }), onerror: () => res(null) }); document.body.append(f); }))))
-  .then(r => r.filter(x => x?.win.SUBJECT && x.win.findHits)).catch(() => []);
+// rozsah hledání: 'all' = všechny předměty (aktuální první), 'here' = jen tento předmět; volba platí pro všechny předměty
+const scope = () => store.get('searchScope', 'all');
+const loadOthers = () => scope() === 'all' && SEARCH.load('../../', SUBJECT.id);
 let othersDone;
 function search(q) {
-  const draw = (groups, loading) => {
-    const mark = (() => { const re = new RegExp(fold(q).split(/\s+/).filter(Boolean).map(reEsc).join('|'), 'g');
-      return x => { const f = fold(x), m = f.search(re), st = Math.max(0, m - 50), seg = x.slice(st, m + 110), fs = f.slice(st, m + 110); let o = '', i = 0; for (const r of fs.matchAll(re)) { o += esc(seg.slice(i, r.index)) + '<mark>' + esc(seg.slice(r.index, r.index + r[0].length)) + '</mark>'; i = r.index + r[0].length; } return (st ? '…' : '') + o + esc(seg.slice(i)) + (x.length > m + 110 ? '…' : ''); }; })();
-    const all = groups.flatMap(g => g.hits), n = all.reduce((a, h) => a + h.parts.length, 0);
-    return `<h2 style="margin-top:0">Hledání: „${esc(q)}“</h2><p class="mu">${all.length ? `${n} nálezů v ${all.length} tématech – klikni na nález a skočíš přímo do sekce.` : ''}</p>`
-      + groups.filter(g => g.hits.length).map(g => `<div class="gh">${g.name} <span class="mu">· ${g.hits.length}</span></div>` + g.hits.map(({ t, parts }) => `<div class="card"><a href="${g.base}#/${t.id}"><b>${t.title}</b></a>${parts.length ? ` <span class="mu">· ${parts.length}×</span>` : ''}${parts.slice(0, 4).map(([sec, x, id]) => `<div class="hit"><a href="${g.base}#/${t.id}" ${g.base ? '' : `data-sec="${id}" `}class="hl"><b>${sec}</b>: ${mark(x)}</a></div>`).join('')}${parts.length > 4 ? `<div class="hit mu">… a dalších ${parts.length - 4}</div>` : ''}</div>`).join('')).join('')
-      + (loading ? '<p class="mu">Načítám ostatní předměty…</p>' : all.length ? '' : '<p>Nic nenalezeno. Zkus kratší nebo jiné slovo (hledá se i bez diakritiky).</p>');
-  };
-  const mine = { name: SUBJECT.name, base: '', hits: findHits(q) }, withOthers = os => [mine, ...os.map(o => ({ name: o.win.SUBJECT.name, base: o.base, hits: o.win.findHits(q) }))];
-  if (othersDone) return draw(withOthers(othersDone), false);
-  loadOthers().then(os => { othersDone = os; if (window._q === q) $('#main').innerHTML = draw(withOthers(os), false); });
-  return draw([mine], true);
+  const here = scope() === 'here', top = `<div class="gtabs big scope" role="tablist" aria-label="Rozsah hledání"><button data-scope="all" class="${here ? '' : 'on'}" aria-selected="${!here}">Všechny předměty</button><button data-scope="here" class="${here ? 'on' : ''}" aria-selected="${here}">Jen ${SUBJECT.name}</button></div>`;
+  const mine = { name: SUBJECT.name, code: SUBJECT.code, base: '', hits: findHits(q) };
+  if (here) return SEARCH.html(q, [mine], { top });
+  loadOthers().then(os => { othersDone = os; return SEARCH.find(os, q); }).then(gs => { if (window._q === q && scope() === 'all' && location.hash.startsWith('#/?q=')) $('#main').innerHTML = SEARCH.html(q, [mine, ...gs], { top }); });
+  return SEARCH.html(q, [mine], { loading: !othersDone, top });
 }
+const qPh = () => scope() === 'here' ? 'Hledat v předmětu   /' : 'Hledat ve všech skriptech   /';
 function nav() {
   const nd = topics.filter(t => !locked(t) && inG(t));
   const ct = topics.find(t => location.hash === '#/' + t.id && !locked(t));
@@ -278,6 +269,7 @@ function route() {
   }
 }
 document.addEventListener('click', e => {
+  const sc = e.target.closest('[data-scope]'); if (sc) { store.set('searchScope', sc.dataset.scope); $('#q').placeholder = qPh(); route(); return; }
   const gt = e.target.closest('[data-grp]'); if (gt) { setG(gt.dataset.grp); const t = topics.find(x => '#/' + x.id === location.hash); if (t?.group && t.group !== curG) location.hash = '#/'; route(); return; }
   const sb = e.target.closest('[data-sem]'); if (sb) { curS = +sb.dataset.sem; store.set(semKey, curS); route(); return; }
   const g = e.target.closest('[data-go]'), qa = e.target.dataset.qa, f = e.target.dataset.fc;
@@ -304,7 +296,7 @@ addEventListener('DOMContentLoaded', () => {
   $('#theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
   if (window.QUIZZES) { const b = document.createElement('button'); b.id = 'quizbtn'; b.onclick = () => location.hash = location.hash.startsWith('#/kviz') ? '#/' : '#/kviz'; $('#theme').before(b); }
   // hledání v liště (jedno pole, nepřekresluje se při psaní); na mobilu se otevírá tlačítkem 🔍
-  { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: 'Hledat ve skriptech   /', onfocus: () => loadOthers(), oninput: e => { window._q = e.target.value.trim(); if (window._q.length > 1) location.hash = '#/?q=' + encodeURIComponent(window._q); else if (location.hash.startsWith('#/?q=')) location.hash = '#/'; } });
+  { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: qPh(), 'aria-label': 'Hledat ve skriptech', onfocus: () => loadOthers(), oninput: e => { window._q = e.target.value.trim(); if (window._q.length > 1) location.hash = '#/?q=' + encodeURIComponent(window._q); else if (location.hash.startsWith('#/?q=')) location.hash = '#/'; } });
     const b = Object.assign(document.createElement('button'), { id: 'sbtn', textContent: '⌕', title: 'Hledat', onclick: () => { document.body.classList.toggle('srch'); i.focus(); } });
     $('.top h1').after(i); i.before(b); }
   addEventListener('keydown', e => { const i = $('#q'), a = document.activeElement, typing = /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);
