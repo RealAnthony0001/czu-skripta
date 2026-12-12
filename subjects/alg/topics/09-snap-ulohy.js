@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Řešené příklady', blocks: [
+      { t: 'p', x: 'Za všemi obrazci stojí jedna myšlenka: když želva obejde uzavřený obrazec a vrátí se do původního směru, otočila se dohromady o 360°. U pravidelného $n$-úhelníku se otáčí $n$-krát stejně, v každém rohu tedy o $360/n$ stupňů. Je to vnější úhel, ne vnitřní – u trojúhelníku se proto otáčí o 120°, i když vnitřní úhel má 60°. Kružnice je jen mnohoúhelník s tolika stranami, že už rohy nejsou vidět.' },
       { t: 'svg', title: 'Obrazce želvy', x: ALG.zelva(), cap: 'Vlevo čtverec, uprostřed šestiúhelník, vpravo čtyři čtverce kolem jednoho bodu. Červený trojúhelník je želva v místě, kde začíná. Pod obrazcem je skript: v každém rohu se želva otočí o stejný úhel a za celý obrazec dohromady o 360°.' },
       { t: 'ex', x: '<b>Př. 1 – čtverec s hranou 100 kroků.</b> a) Jen posuň a otoč: 4 × (posuň 100, otoč 90°) = 8 bloků pod sebou. b) S cyklem: opakuj 4 × (posuň 100, otoč 90°) – kratší a hrana se mění na jednom místě. c) Totéž s cyklem for $i = 1$ až 4.' },
       { t: 'ex', x: '<b>Př. 2 – šestiúhelník a kružnice:</b> šestiúhelník = opakuj 6 × (posuň s, otoč 60°); kružnice = opakuj 360 × (posuň s, otoč 1°). Hranu zvol tak, aby se obrazec vešel na scénu; při kružnici zapni turbo mód.' },
@@ -29,6 +30,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Neřešené příklady (nápovědy doplněny)', blocks: [
+      { t: 'p', x: 'Složitější obrázek rozděl na díly, které už umíš, a mezi nimi želvu přesuň se zvednutým perem. Pohlídej si hlavně to, kde želva po dokončení dílu stojí a kam se dívá, protože odtud začíná kreslit další. Osvědčené pravidlo je vrátit ji po každém dílu na začátek a do původního směru – díly se pak dají skládat v libovolném pořadí.' },
       { t: 'ul', items: [
         '<b>Domeček</b>: čtverec (opakuj 4 × posuň, otoč 90°) a na něm rovnostranný trojúhelník jako střecha (otočení o 120°); okno a dveře jako menší obdélníky – přesun bez kreslení (pero nahoru).',
         '<b>Rovnostranný trojúhelník s vepsanou a opsanou kružnicí</b>: opakuj 3 × (posuň a, otoč 120°). Poloměr vepsané kružnice je $\\frac{a}{2\\sqrt{3}}$, opsané $\\frac{a}{\\sqrt{3}}$; pro $a = 100$ asi 28,9 a 57,7 kroku.',

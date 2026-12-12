@@ -16,6 +16,8 @@ registerTopic({
   ],
   sections: [
     { title: 'Vlastnosti algoritmů', blocks: [
+      { t: 'p', x: 'Algoritmus je přesný návod, podle kterého dojde k výsledku i ten, kdo úloze vůbec nerozumí – typicky počítač. Aby to fungovalo, nesmí v návodu zůstat nic na domyšlení: musí být jasné, z jakých kroků se skládá, který krok přijde po kterém a že postup jednou skončí. Kuchařský recept s pokynem „přidej přiměřeně soli“ proto algoritmus není, dokud neřekneme, kolik to je.' },
+      { t: 'p', x: 'Následující vlastnosti slouží jako kontrolní seznam. Když některá chybí, postup nejde spolehlivě provést: bez konečnosti výpočet nikdy nevydá výsledek, bez determinovanosti by dva lidé se stejným návodem dostali různé výsledky a bez elementárnosti by počítač nevěděl, co má s krokem dělat.' },
       { t: 'svg', title: 'Pět vlastností algoritmu', x: ALG.vlastnosti(), cap: 'Každý kruh je jedna povinná vlastnost: tučně název, pod ním stručně, co znamená. Postup, kterému kterákoli z nich chybí, není algoritmus.' },
       { t: 'def', term: 'Konečnost', x: 'Algoritmus musí vždy skončit.', items: ['Počet kroků do ukončení není pevný a nemusí být předem známý.', 'Je ale vždy konečný.'] },
       { t: 'def', term: 'Zobecnitelnost', x: 'Algoritmus neřeší úlohu pro jeden konkrétní vstup, ale celou skupinu úloh.', items: ['Např. algoritmus pro násobení čísel nemůže fungovat jen pro čísla 3 a 5.', 'Řešená oblast je dána zadáním algoritmu.'] },
@@ -25,6 +27,8 @@ registerTopic({
       { t: 'ex', x: 'Návod „míchej, dokud to není dobré“ porušuje determinovanost i konečnost – „dobré“ není jednoznačná podmínka a nic nezaručuje, že míchání skončí.' }
     ] },
     { title: 'Stavební kameny a proměnné', blocks: [
+      { t: 'p', x: 'Na zápis libovolného algoritmu stačí tři způsoby, jak kroky uspořádat: provést je po sobě, vybrat mezi nimi podle podmínky, nebo je opakovat. Složitější programy vznikají jen jejich vnořováním – uvnitř cyklu je větvení, uvnitř větve další cyklus. Když se učíš číst cizí algoritmus, hledej proto nejdřív tyto tři tvary a teprve potom jednotlivé příkazy.' },
+      { t: 'p', x: 'Aby se podmínky měly podle čeho rozhodovat, potřebuje si algoritmus něco pamatovat. K tomu slouží proměnné: pojmenovaná místa, jejichž obsah se během výpočtu mění. Cyklus bez změny proměnné v podmínce by buď neproběhl vůbec, nebo by nikdy neskončil.' },
       { t: 'svg', title: 'Sekvence, selekce, iterace ve vývojovém diagramu', x: ALG.kameny(), cap: 'Vlevo sekvence (kroky za sebou), uprostřed selekce (kosočtverec rozdělí výpočet na větev „+“ a „−“, které se pak spojí), vpravo iterace (dokud podmínka platí, provádí se příkaz a šipka se vrací zpět na podmínku; při „−“ cyklus končí).' },
       { t: 'ul', items: [
         '<b>Sekvence</b> – příkazy za sebou.',
@@ -34,6 +38,7 @@ registerTopic({
       { t: 'def', term: 'Proměnné', x: 'Slouží k uložení dat v průběhu provádění algoritmu.', items: ['Zachycují <b>vnitřní stav</b> algoritmu.', 'Podle vnitřního stavu se rozhoduje, jaký krok bude následovat (determinovanost).'] }
     ] },
     { title: 'Algoritmické úlohy', blocks: [
+      { t: 'p', x: 'Úlohy se dělí podle toho, co je jejich výsledkem. Pojmenovat typ úlohy se vyplatí hned na začátku, protože napoví, jaký postup zkusit: při vyhledávání stačí data jednou projít a pamatovat si dosud nejlepší prvek, při řazení se prvky navíc porovnávají a přemisťují mezi sebou a při optimalizaci vybíráme nejlepší z mnoha přípustných řešení. Stejná data tak mohou vést k různým algoritmům – záleží na otázce.' },
       { t: 'icons', title: 'Typy úloh z přednášky', items: [
         { i: '🔢', h: 'Řadicí', x: 'seřadit prvky podle velikosti (např. tři čísla od nejmenšího)' },
         { i: '🔍', h: 'Vyhledávací', x: 'najít prvek (nejmenší číslo, hledaný prvek v řadě)' },

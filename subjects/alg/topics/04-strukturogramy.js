@@ -15,6 +15,8 @@ registerTopic({
   ],
   sections: [
     { title: 'Od vývojových diagramů ke strukturogramům', blocks: [
+      { t: 'p', x: 'Vývojový diagram ukazuje tok výpočtu šipkami. U krátkého algoritmu je to názorné, u delšího se ale šipky kříží a přestává být vidět, kde začíná a končí cyklus. Šipka navíc může vést kamkoli, takže nic nebrání nepřehledným skokům.' },
+      { t: 'p', x: 'Strukturogram šipky nemá. Algoritmus je jeden obdélník rozdělený na menší a každá konstrukce zabírá souvislou plochu s jedním vstupem nahoře a jedním výstupem dole. Díky tomu je na první pohled vidět, co do cyklu nebo do větve patří, a zápis se dá mechanicky přepsat do kódu.' },
       { t: 'svg', title: 'Sekvence, selekce a dva typy cyklů', x: ALG.prechody(), cap: 'Čtyři základní tvary. Sekvence = obdélníky pod sebou. Selekce = hlavička s podmínkou, z níž diagonály vymezí sloupec „+“ (podmínka platí) a „−“ (neplatí). U cyklů ukazuje svislý pruh vlevo, co se opakuje: podmínka v řádku nad tělem = test před tělem (while), podmínka pod tělem = test po těle (do-while).' },
       { t: 'versus', title: 'Cyklus s podmínkou na začátku × na konci', cols: [
         { h: 'Na začátku (while)', items: ['nejdřív test, pak tělo', 'tělo se nemusí provést ani jednou', 've strukturogramu: podmínka nahoře', 'kód: <span class="mo">while (podmínka) { … }</span>'] },
@@ -28,6 +30,7 @@ registerTopic({
       { t: 'svg', title: 'Jak takový diagram přepsat (doplněno)', x: ALG.problem(), cap: 'Vlevo diagram ze slajdu – podmínka je uprostřed smyčky. Vpravo strukturogram se stejným chováním: příkaz 1 se provede před cyklem a pak znovu na konci každého průchodu, takže podmínka může být v hlavičce cyklu while.' }
     ] },
     { title: 'Pravidla a přepis do kódu', blocks: [
+      { t: 'p', x: 'Přepis strukturogramu do kódu je převod tvaru na tvar: obdélník je příkaz, hlavička s diagonálami je <b>if</b>, svislý pruh je cyklus a vnoření obdélníků odpovídá vnoření složených závorek. Postupuj zvenku dovnitř – nejdřív napiš celou konstrukci i s oběma závorkami a teprve potom doplň její tělo. Nestane se ti pak, že příkaz za cyklem omylem skončí uvnitř.' },
       { t: 'svg', title: 'Složený strukturogram ze slajdu a jeho kód', x: ALG.pravidla(), cap: 'Vlevo strukturogram ze slajdů 8 a 12, vpravo stejný algoritmus v kódu (zápis jako v C#). Každý obdélník je jeden příkaz zakončený středníkem, větve selekce a těla cyklů jsou v blocích { }. Větev „+“ obsahuje příkaz 3 a cyklus s příkazem 7, větev „−“ vnořenou selekci; za selekcí je příkaz 8 a nakonec cyklus do-while s příkazem 9.' },
       { t: 'ol', items: [
         'Čte se <b>shora dolů</b>; po dokončení bloku se pokračuje blokem pod ním.',

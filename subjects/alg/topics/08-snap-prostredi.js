@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Želví grafika a původ Snap!', blocks: [
+      { t: 'p', x: 'Želví grafika učí programovat tak, že je výsledek hned vidět. Želva má polohu a směr a rozumí jen několika pokynům: jdi o kus dopředu, otoč se, polož nebo zvedni pero. Pokyny jsou vztažené k ní samotné, ne k souřadnicím na papíře, takže si každý může postup zkusit vlastníma nohama. Právě na tuto myšlenku jazyka Logo navazuje i Snap!.' },
       { t: 'timeline', title: 'Od Loga ke Snap!', items: [
         { when: '1967', h: 'Logo', x: 'princip želví grafiky; návrh Wally Feurzeig, Seymour Papert, Cynthia Solomon (MIT), vyvinuto v Bolt, Beranek and Newman, Cambridge (Massachusetts)' },
         { when: '80. léta', h: 'Apple Logo', x: 'implementace na Apple II Plus a Apple IIe' },
@@ -43,6 +44,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Bloky a skripty', blocks: [
+      { t: 'p', x: 'V blokovém jazyce se program nepíše, ale skládá. Hlavní výhoda je v tom, že tvar bloku nedovolí udělat syntaktickou chybu: podmínka se vejde jen do šestihranného otvoru, hodnota jen do oválného a příkaz jen pod jiný příkaz. Chyby v logice ti Snap! samozřejmě neodhalí, ale nemusíš hledat chybějící závorku. Pojmy, které se na blocích naučíš, jsou stejné jako v textových jazycích.' },
       { t: 'svg', title: 'Tři tvary bloků', x: ALG.typyBloku(), cap: 'Tvar bloku prozrazuje jeho roli. Příkaz má výstupky a zapadá do skriptu jako dílek puzzle; funkce je zaoblená a vkládá se do políček jiných bloků; podmínka má špičaté konce a patří do selekce (když) nebo do cyklu while.' },
       { t: 'ul', items: [
         'Skripty se skládají z bloků, které do sebe zapadají jako <b>puzzle</b>; bloky jsou rozdělené do kategorií.',
@@ -52,6 +54,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Proměnné, selekce a cykly', blocks: [
+      { t: 'p', x: 'Snap! používá tytéž stavební kameny, které už znáš ze strukturogramů: proměnné, větvení a cykly. Nová je hlavně otázka, odkud je proměnná vidět. Platí jednoduché pravidlo – proměnná má být dostupná jen tam, kde ji opravdu potřebuješ. Čím méně skriptů ji může měnit, tím snáz se hledá, který z nich ji změnil špatně.' },
       { t: 'versus', title: 'Globální × lokální proměnná', cols: [
         { h: 'Globální', items: ['platí ve všech skriptech', 'vytvoří se tlačítkem „Vytvoř proměnnou“ pro všechny objekty'] },
         { h: 'Lokální', items: ['platí jen v bloku / skriptu / funkci', 'mimo něj neexistuje'] }
@@ -65,6 +68,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Nastavení a ukládání', blocks: [
+      { t: 'p', x: 'Projekt ve Snap! běží v prohlížeči a sám od sebe se nikam trvale neukládá. Než začneš pracovat, rozmysli si proto, kde má zůstat: úložiště prohlížeče patří k jednomu počítači a účtu, kdežto soubor XML nebo cloud si otevřeš kdekoli. Některé cykly navíc nejsou v základní nabídce a je potřeba nejdřív načíst knihovnu – když blok nemůžeš najít, zkus ji jako první.' },
       { t: 'ul', items: [
         '<b>Nastavení</b> (ozubené kolo): volba jazyka, <b>turbo mód</b>, velikost bloků.',
         '<b>Knihovny</b>: Soubor → Knihovny… (např. „Iteration, composition“; u přepisu strukturogramů pomůže „APL primitives“).',

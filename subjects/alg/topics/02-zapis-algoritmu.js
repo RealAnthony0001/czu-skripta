@@ -16,6 +16,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Tři způsoby zápisu', blocks: [
+      { t: 'p', x: 'Tentýž algoritmus jde zapsat různě přesně. Slovní popis je srozumitelný každému, ale snadno v něm zůstane nejasnost. Programovací jazyk je naprosto přesný, jenže svazuje pravidly, která s myšlenkou algoritmu nesouvisejí. Pseudokód a grafické zápisy stojí mezi nimi: zachytí přesné pořadí kroků a podmínky, ale neřeší středníky ani názvy knihovních funkcí. Proto se algoritmus nejdřív navrhne v nich a do konkrétního jazyka se přepíše až nakonec.' },
       { t: 'table', head: ['Zápis', 'Co to je', 'Příklady z přednášky'], rows: [
         ['Textový popis', 'textové příkazy a dotazy', 'udělej krok · otoč se o 90 stupňů · mám před sebou překážku? · dokud je počet kroků &lt; 10, dělej…'],
         ['Pseudokód', 'mezistupeň mezi textovým popisem, grafickým zápisem a kódem v konkrétním jazyce; standardizované příkazy a operace', 'krok · když (měsíc=12) pak (něco) jinak (něco jiného) · dokud (počet_kroků&lt;10) dělej (něco)'],

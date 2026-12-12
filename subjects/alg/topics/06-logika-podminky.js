@@ -25,6 +25,7 @@ registerTopic({
       { t: 'tip', x: '„Svět se dělí do 10 skupin: na ty, kdo znají dvojkovou soustavu, a na ty, kdo ji neznají.“ ($10_{2} = 2$.) A proč programátoři pletou Halloween s Vánocemi: <b>31 OCT = 25 DEC</b>, protože $3 \\cdot 8 + 1 = 25 = 2 \\cdot 10 + 5$.' }
     ] },
     { title: 'xor po bitech', blocks: [
+      { t: 'p', x: 'Operace xor se ptá, zda se dva bity liší. Na klíč se proto dá dívat jako na seznam pokynů: kde má jedničku, tam se bit zprávy převrátí, kde má nulu, zůstane. Převrátit dvakrát znamená vrátit se na začátek, takže druhý xor se stejným klíčem zprávu obnoví. Na tom stojí jednoduché šifrování – k zašifrování i dešifrování slouží stejná operace i stejný klíč a bez znalosti klíče není poznat, které bity se převrátily.' },
       { t: 'svg', title: 'Dvojí xor stejným klíčem', x: ALG.xorSifra(), cap: 'Zpráva 100111 se xorem s klíčem 000010 změní na 100101 (převrátí se bit, kde má klíč jedničku). Druhý xor stejným klíčem bit převrátí zpět a vznikne původní 100111. Proto platí: $c = a$ xor $b \\Rightarrow c$ xor $b = a$.' },
       { t: 'ul', items: [
         '1011 xor $0001 = 1010$ a 1010 xor $0001 = 1011$ (z tabule 2026).',
@@ -32,6 +33,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Podmínky v programu', blocks: [
+      { t: 'p', x: 'Podmínka v programu je výrok, který se vyhodnotí na pravda, nebo nepravda. Od matematické logiky se liší tím, že záleží na pořadí: počítač čte části zleva a skončí, jakmile je výsledek jasný. U <b>and</b> stačí první nepravda, u <b>or</b> první pravda. Není to jen úspora času – první část podmínky může chránit druhou, která by jinak skončila chybou. Proto se test „není to nula?“ píše vždy před dělení.' },
       { t: 'svg', title: 'Zkrácené vyhodnocení', x: ALG.zkraceni(), cap: 'And se vyhodnocuje zleva. Když první část (b &lt;&gt; 0) neplatí, je celý výraz nepravdivý a druhá část – dělení a / b – se už nepočítá. Pořadí podmínek tedy chrání před dělením nulou.' },
       { t: 'ul', items: [
         '<span class="mo">když b &lt;&gt; 0 and a / b &gt; 3</span> – pro $a = 3$, $b = 1$ platí ($3 \\gt 3$? ne → nepravda), pro $b = 0$ se dělení vůbec neprovede.',
@@ -56,6 +58,7 @@ registerTopic({
       { t: 'p', x: 'Ve variantě z roku 2025 byly krajní body otevřené ($a \\gt 3$, $a \\gt 2$ and $a \\lt 4$ …) – rozhoduje obrázek v zadání: plný bod = ≥ / ≤, prázdný bod = &gt; / &lt;.' }
     ] },
     { title: 'Oblasti v rovině', blocks: [
+      { t: 'p', x: 'Nakreslený útvar je množina bodů a podmínka je její popis: pro každý bod $(x, y)$ řekne, jestli do útvaru patří. Rovnice popisuje čáru, nerovnice část roviny na jedné její straně. Spojka <b>and</b> vybírá body, které splňují obě podmínky (průnik), <b>or</b> body, které splňují aspoň jednu (sjednocení). Útvar proto nejdřív rozlož na jednoduché části, popiš každou zvlášť a výsledek ověř dosazením jednoho bodu uvnitř a jednoho venku.' },
       { t: 'svg', title: 'Čtyři typy oblastí', x: ALG.rovina(), cap: 'Úsečka (8), kříž bez průsečíku (11), trojúhelník (13) a rámeček s otvorem (14). Prázdné kroužky jsou body, které do množiny nepatří.' },
       { t: 'grid', head: ['Úloha', 'Útvar', 'Podmínka'], rows: [
         ['7', 'svislá přímka (na ose bod)', '$x = 3$'],

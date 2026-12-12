@@ -30,6 +30,7 @@ registerTopic({
       { t: 'warn', x: 'Pozor na rozdíl $\\boldsymbol{F(x) + 1} \\times \\boldsymbol{F(x + 1)}$: u $x = 7$ je $F(7) + 1 = 2$, ale $F(8) = 8$.' }
     ] },
     { title: 'Neřešené příklady (řešení doplněno a ověřeno)', blocks: [
+      { t: 'p', x: 'Cizí strukturogram se nečte odhadem, ale trasováním: napiš si tabulku se sloupcem pro každou proměnnou a po každém provedeném příkazu zapiš novou hodnotu. Podmínku cyklu vyhodnoť vždy znovu a s aktuálními hodnotami. Největší chyby vznikají na krajích – v prvním průchodu a ve chvíli, kdy podmínka poprvé neplatí – proto jim věnuj nejvíc pozornosti.' },
       { t: 'ul', items: [
         '<b>Př. 1</b>: $a = 1$, $b = 3$; dokud $a \\lt b$: piš *, když a == 2 pak $b = b + 1$, $a = a + 1$. Průběh: $a = 1$ → *, $a = 2$ → *, $b = 4$, $a = 3$ → *, $a = 4$ → $4 \\lt 4$ neplatí. <b>3 hvězdičky</b> (program N1 ve widgetu).',
         '<b>Př. 2</b>: místo ??? doplň <span class="mo">11 − a</span> – pro $a = 1$ … 10 vypíše 10, 9, …, 1 (program N2 ve widgetu).',

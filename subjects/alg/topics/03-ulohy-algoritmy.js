@@ -35,6 +35,7 @@ registerTopic({
       { t: 'tip', x: 'Stačí zkoušet dělitele do $\\sqrt{n}$: když $n = d \\cdot e$ a obě čísla by byla větší než $\\sqrt{n}$, byl by součin větší než n.' }
     ] },
     { title: 'Neřešené příklady (navržená řešení doplněna)', blocks: [
+      { t: 'p', x: 'Všechny tyto úlohy mají společnou kostru: projít řadu čísel v cyklu a s každým něco udělat. Liší se tím, co si algoritmus mezi jednotlivými čísly pamatuje – počet, součet, nebo dosud největší hodnotu. Než začneš psát, odpověz si na tři otázky: jakou má proměnná hodnotu před prvním číslem, jak se po každém čísle změní a podle čeho poznáš konec řady.' },
       { t: 'ul', items: [
         '<b>Př. 1 – sudá čísla:</b> načítej čísla a vypiš jen ta, pro která platí <span class="mo">x mod 2 == 0</span>. (Zadání neříká, jak řada končí – např. nulou jako u průměru.)',
         '<b>Př. 2 – kolik čísel je z intervalu ⟨min, max⟩:</b> pocet = 0; pro každé x: když <span class="mo">x &gt;= min and x &lt;= max</span>, pak pocet = pocet + 1; piš pocet. Interval je uzavřený, proto ≥ a ≤.',

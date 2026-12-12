@@ -22,6 +22,7 @@ registerTopic({
       { t: 'tip', x: 'Proč funkce (doplněno): stejný podprogram (Platba) lze volat z více míst, každou část lze navrhnout a otestovat zvlášť a hlavní program zůstane krátký a čitelný.' }
     ] },
     { title: 'Funkce FA a FB – trasování', blocks: [
+      { t: 'p', x: 'Když jedna funkce volá druhou, volající se zastaví a čeká na výsledek. Počítač si musí pamatovat, kde přesně volající funkce přestala a jaké měly její proměnné hodnoty, a k tomu používá zásobník: každé volání přidá nahoru nový rámec a každé „vrať“ ho zase odebere. Proměnná $x$ ve funkci FA je proto jiná než $x$ ve funkci FB, i když se jmenují stejně. Při trasování začínej vždy nejvnitřnějším voláním – dokud neznáš jeho výsledek, nejde dopočítat to vnější.' },
       { t: 'widget', name: 'strukt', title: 'Program s funkcemi', p: 'p5', list: ['p5', 'r5'],
         fig: ALG.prog('p5'), figcap: 'Hlavní program dvakrát něco vypíše. $\\mathrm{FA}(x)$ sečte $x + (x - 1) + \\dots + 1$ (cyklus, dokud $x \\gt 0$). $\\mathrm{FB}(x)$ pro $x \\lt 4$ vrátí $\\mathrm{FA}(x - 2)$, jinak 5 – zde je „+“ vlevo jako na tabuli.',
         how: ['Program „P5“ je příklad z přednášky, „Ř5“ úloha ze cvičení s funkcí F.', 'Krok = jeden blok hlavního programu; co se při něm spočítalo uvnitř funkcí, ukazuje modrý rámeček vpravo (např. $\\mathrm{FA}(3) = 6$).', 'Pořadí v rámečku odpovídá pořadí volání – u $\\mathrm{FA}(\\mathrm{FB}(3))$ je nejdřív vidět $\\mathrm{FA}(1)$ a $\\mathrm{FB}(3)$, teprve pak vnější $\\mathrm{FA}(1)$.'],
