@@ -69,6 +69,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Koupě nemovitosti: katastr a vklad', blocks: [
+      { t: 'p', x: 'Při koupi nemovitosti evidované v katastru je důležité rozlišit podpis kupní smlouvy a vklad vlastnického práva. Smlouva zachycuje dohodu stran a slouží jako podklad pro zápis. V časovém přehledu proto sleduj zvlášť převod vlastnictví a okamžik uvolnění kupní ceny z úschovy.' },
       { t: 'svg', title: 'Koupě nemovitosti krok za krokem', x: ZPN.koupeNemovitosti(), cap: 'Šest kroků od prověření nemovitosti po vlastnictví kupujícího. Žlutě je smlouva, růžově úschova ceny, červeně řízení v katastru, modře výsledek. Peníze se uvolní až podle podmínek smlouvy – nikoli hned po podpisu.' },
       { t: 'def', term: 'Katastr nemovitostí', x: 'Veřejný seznam k evidenci nemovitých věcí na území ČR a právních vztahů k nim.', items: ['eviduje soupis, popis, geometrické zobrazení a polohu nemovitostí podle katastrálních území', 'vedou ho správní orgány: ČÚZK (ústřední správní úřad), zeměměřický úřad, zeměměřické a katastrální inspektoráty a katastrální úřady', 'zákon č. 256/2013 Sb. o katastru nemovitostí a prováděcí vyhlášky (357/2013, 358/2013; vzor formuláře návrhu: 359/2013 Sb.)'] },
       { t: 'table', head: ['Zásada katastru', 'Obsah'], rows: [

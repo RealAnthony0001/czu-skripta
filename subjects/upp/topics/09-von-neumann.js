@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Koncepce konstrukce počítače', blocks: [
+      { t: 'p', x: 'Procesor potřebuje při výpočtu získat instrukci i údaje, se kterými bude pracovat. Obě schémata se liší v tom, kde je hledá. U von Neumannovy koncepce sdílejí program a data jednu paměť, u harvardské má každý z nich paměť vlastní.' },
       { t: 'versus', cols: [
         { h: 'Von Neumannovo schéma', items: ['jedna elektronická paměť pro <b>program i data</b>', 'publikováno 1945 (EDVAC)'] },
         { h: 'Harvardské schéma', items: ['<b>oddělená paměť</b> pro data a pro program'] }

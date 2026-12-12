@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Ústavní právo a Ústava ČR', blocks: [
+      { t: 'p', x: 'Ústavní právo určuje, které orgány vykonávají státní moc a jaké mají pravomoci. Při čtení Ústavy ČR proto sleduj, komu konkrétní rozhodnutí přísluší a které další orgány se na něm podílejí. Členění Ústavy pomáhá dohledat pravidla pro jednotlivé složky státní moci.' },
       { t: 'def', term: 'Ústavní právo', x: 'Soubor právních norem regulujících nejdůležitější právní vztahy ve státě:', items: ['uspořádání státu', 'rozdělení a výkon státní moci', 'základní práva a svobody občanů'] },
       { t: 'nums', title: 'Ústava ČR v číslech', items: [
         { n: '1/1993', u: 'Sb.', x: 'Ústava ČR' },
@@ -201,6 +202,7 @@ registerTopic({
       { t: 'tip', x: 'Přechodná a závěrečná ustanovení: čl. 112 (co tvoří ústavní pořádek a co se ruší), čl. 113 (Ústava účinná od 1. 1. 1993).' }
     ] },
     { title: 'Listina základních práv a svobod', blocks: [
+      { t: 'p', x: 'Listina popisuje základní práva a svobody z pohledu jejich nositelů. Při čtení jednotlivých ustanovení si všimni, zda se v nich mluví o každém, nebo výslovně o občanovi. Toto rozlišení určuje, komu dané právo náleží.' },
       { t: 'ul', items: [
         'Vyhlášena <b>ústavním zákonem č. 2/1993 Sb.</b> (původně v ČSFR ú. z. č. 23/1991 Sb.); vyhlášení je deklaratorní.',
         'Vychází z Všeobecné deklarace lidských práv (1948) a Mezinárodních paktů o občanských a politických právech a o hospodářských, sociálních a kulturních právech (1966).',

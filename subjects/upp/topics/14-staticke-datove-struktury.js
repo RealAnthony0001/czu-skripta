@@ -63,6 +63,7 @@ registerTopic({
       { t: 'ex', x: '<b>Pascal:</b> <code>var A: boolean; B: char; G, H, I: real;</code> → <code>A := false; B := \'X\'; G := 59.697; H := 3.18E06; I := G;</code> $(H = 3{,}18 \\cdot 10^{6})$.' }
     ] },
     { title: 'Složené datové struktury – přehled', blocks: [
+      { t: 'p', x: 'Cena a název zboží patří k sobě, přesto má každá položka jiný typ. Do záznamu je můžeme spojit a vybírat je podle jména. Když naopak ukládáme řadu hodnot stejného typu do pole, vybíráme jednotlivou hodnotu podle indexu.' },
       { t: 'p', x: 'Složené struktury vznikají z jednoduchých typů, ale i ze složených <b>hierarchickým skládáním</b>.' },
       { t: 'tree', root: { h: 'Složené datové struktury', kids: [
         { h: 'Homogenní', x: 'položky stejného druhu', kids: [

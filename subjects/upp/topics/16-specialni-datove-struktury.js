@@ -81,6 +81,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Od souborů k databázím', blocks: [
+      { t: 'p', x: 'Když si každý program vede vlastní soubor zákazníků, může být stejná adresa uložená několikrát. Při stěhování pak stačí jednu kopii přehlédnout a programy začnou uvádět různé adresy. Sdílená databáze umožňuje více aplikacím pracovat s týmž údajem.' },
       { t: 'p', x: 'Soubory dat se navrhují podle potřeb konkrétních programů, což přináší problémy:' },
       { t: 'table', head: ['Problém', 'Podstata'], rows: [
         ['<b>redundance</b>', 'opakovaný (nadbytečný) výskyt informace ve více souborech'],

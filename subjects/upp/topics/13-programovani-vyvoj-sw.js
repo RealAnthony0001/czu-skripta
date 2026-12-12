@@ -90,6 +90,7 @@ registerTopic({
       { t: 'svg', title: 'Tři komponenty aplikace a obsluha události', x: UPP.tiersDiagram(), cap: 'Komponenty spolu komunikují přes jednotné rozhraní; GUI program na událost reaguje připojeným obslužným podprogramem.' }
     ] },
     { title: 'Metodika vývoje aplikací a UML', blocks: [
+      { t: 'p', x: 'Při vývoji aplikace je potřeba převést požadavky uživatele do podoby, podle které lze program vytvořit. Analýza vyjasňuje, co má aplikace umět, návrh popisuje, jak to zajistit. Diagramy UML umožňují ukázat jednotlivé části návrhu a jejich vztahy ještě před zápisem programu.' },
       { t: 'p', x: 'Vývoj by měl být podpořen metodikou. Tvorba aplikací se obvykle člení do tří částí:' },
       { t: 'flow', steps: [
         { h: 'Zadání projektu', x: 'požadavky zákazníka, záměr a konceptuální návrh řešení' },

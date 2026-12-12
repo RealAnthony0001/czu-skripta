@@ -29,6 +29,7 @@ registerTopic({
       { t: 'tip', x: 'Paritní bit: $d_{\\text{min}} = 2$ → detekce 1 chyby, ale <b>nelze opravit</b> (nevíme kde). Hammingův kód: $d_{\\text{min}} = 3$ → detekce 2, oprava 1 chyby.' }
     ] },
     { title: 'Paritní bit (zabezpečující kód)', blocks: [
+      { t: 'p', x: 'Příjemce může odhalit chybu, pokud předem ví, zda má být počet jedniček sudý, nebo lichý. Odesílatel proto doplní takový bit, aby dohodnutá parita vyšla. Změna jediného bitu ji obrátí, ale dvě změny ji vrátí zpět a kontrola je nezachytí.' },
       { t: 'p', x: 'Kódy s $d_{\\text{min}} = 1$ se rozšíří o <b>paritní bit $p$</b>: $X\' = (x_{1}, \\dots, x_{n}, p)$.' },
       { t: 'versus', cols: [
         { h: 'Sudá parita', items: ['počet jedniček v $X\'$ je <b>sudý</b>', '$p = x_{1} \\oplus x_{2} \\oplus \\dots \\oplus x_{n}$'] },
@@ -69,6 +70,7 @@ registerTopic({
       { t: 'warn', x: 'SEC <b>chybu ve dvou bitech opraví špatně</b>. Proto se používá <b>SEC DED</b>: SEC kód rozšířený o bit celkové parity (sudá / lichá) – umí navíc <b>detekovat chybu ve dvou bitech</b>.' }
     ] },
     { title: 'Příklady ze cvičení: vzdálenosti, parita, návrh kódů', blocks: [
+      { t: 'p', x: 'Při porovnání dvou stejně dlouhých slov počítáme pozice, na kterých se bity liší. Pro celý kód je rozhodující nejbližší dvojice, protože právě mezi jejími slovy stačí k záměně nejméně změn. Nestačí tedy porovnat první slovo se všemi ostatními.' },
       { t: 'p', x: '<b>Hammingovy vzdálenosti a $d_{\\text{min}}$</b> – zapíšeme všechny dvojice a vezmeme nejmenší vzdálenost:' },
       { t: 'grid', head: ['Kód', 'Vzdálenosti', '$d_{\\text{min}}$', 'Druh'], rows: [
         ['A 1011, B 0001, C 0110, D 1101', 'AB 2, AC 3, AD 2, BC 3, BD 2, CD 3', '<b>2</b>', 'zabezpečující'],
@@ -85,6 +87,7 @@ registerTopic({
       { t: 'warn', x: 'Ve slajdu cvičení je u 6bitového kódu předvyplněno P 000000, Q 000111, R 111000, T 111111 a S zůstává prázdné. K této čtveřici <b>žádné šesté slovo s $d \\ge 3$ ke všem čtyřem neexistuje</b> – T musí být zvoleno jinak (např. 101101 jako výše).' }
     ] },
     { title: 'Kolik kódových slov lze vytvořit (cvičení)', blocks: [
+      { t: 'p', x: 'Každá další volná bitová pozice zdvojnásobí počet možných slov. Kontrolní bity ale nemůžeme volit nezávisle, protože jejich hodnoty určuje pravidlo kódu. Než začneš počítat, rozliš celkovou délku slova a počet bitů, do kterých lze uložit vlastní zprávu.' },
       { t: 'p', x: 'Pro délku slova $n$ bitů (kód, zabezpečující kód, samoopravný kód, SEC DED kód):' },
       { t: 'ul', items: [
         '<b>kód $(d_{\\text{min}} \\ge 1)$:</b> všechna slova, tedy <b>$2^{n}$</b>,',

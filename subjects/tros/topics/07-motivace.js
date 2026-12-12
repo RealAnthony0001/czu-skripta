@@ -85,6 +85,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Motivační teorie', blocks: [
+      { t: 'p', x: 'Stejná odměna může jednoho pracovníka povzbudit a druhého zklamat. Podle Adamse záleží i na tom, jak člověk porovná svůj výkon a odměnu s kolegy. Herzberg zase rozlišuje, co odstraňuje nespokojenost a co člověka přímo motivuje k práci.' },
       { t: 'table', head: ['Teorie', 'Podstata'], rows: [
         ['<b>Adamsova teorie spravedlnosti</b>', 'motivaci zvyšuje pocit spravedlnosti: odměna je adekvátní výkonu a adekvátní vůči kolegům'],
         ['<b>Alderferova ERG</b>', 'rozšíření Maslowa na tři stupně: <b>E</b>xistence (mzda, jistota), <b>R</b>elatedness (vztahy, uznání), <b>G</b>rowth (seberealizace, růst); neuspokojení růstových potřeb zvyšuje význam vztahových a existenčních'],

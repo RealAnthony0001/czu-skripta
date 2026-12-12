@@ -25,6 +25,7 @@ registerTopic({
       { t: 'svg', title: 'Značky vývojového diagramu', x: ALG.symboly(), cap: 'Pět značek ze slajdu. Ovál začíná a končí algoritmus, kosočtverec obsahuje podmínku a větví výpočet, obdélník je příkaz nebo načtení dat, obdélník se svislými pruhy volá podprogram (funkci) a očíslovaný kroužek spojuje přerušené šipky.' }
     ] },
     { title: 'Úloha: nejmenší ze tří čísel', blocks: [
+      { t: 'p', x: 'Ze tří čísel stačí nejprve porovnat dvě. Větší z nich už nemůže být menší než obě zbývající čísla, takže do dalšího porovnání stačí vzít menší hodnotu. Při rovnosti je jedno, kterou z obou stejných hodnot ponecháme.' },
       { t: 'p', x: 'Zadání: máš čísla a, b, c a máš rozhodnout, jaká je hodnota nejmenšího z nich.' },
       { t: 'svg', title: 'Řešení vývojovým diagramem (doplněno)', x: ALG.minTri(), cap: 'Do proměnné min se nejdřív uloží a. Pak se postupně porovná b a c: je-li číslo menší než dosavadní min, přepíše ho („+“ vpravo). Nakonec se vypíše min. Stačí dvě porovnání.' },
       { t: 'ex', x: '$a = 7$, $b = 3$, $c = 5$: min = $7 \\to 3 \\lt 7$, min = $3 \\to 5 \\lt 3$ neplatí → vypíše se <b>3</b>.' }

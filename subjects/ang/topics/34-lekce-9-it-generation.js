@@ -21,6 +21,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Word Focus: Telephoning phrasal verbs (s. 92–93)', blocks: [
+      { t: 'p', x: 'Při telefonování často potřebuješ pojmenovat přesný okamžik hovoru. Spojení <i>pick up the phone</i> znamená zvednout telefon, zatímco <i>phone someone back</i> znamená zavolat někomu zpátky. Uč se celé spojení i s místem pro osobu, které voláš.' },
       { t: 'p', x: 'Čtyři mluvčí radí, jak volat anglicky. Z jejich tipů vznikla slovesa:' },
       { t: 'grid', head: ['Frázové sloveso', 'Příklad z nahrávky'], rows: [
         ['<b>pick up</b>', 'If you know what you’re going to say before you pick up the phone, it makes it easier.'],

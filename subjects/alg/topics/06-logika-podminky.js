@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Operátory and, or, xor', blocks: [
+      { t: 'p', x: 'Když program testuje dvě podmínky, záleží na tom, kolik jich musí platit. Pro <b>and</b> musí platit obě, pro <b>or</b> stačí alespoň jedna a pro <b>xor</b> právě jedna. Rozdíl mezi posledními dvěma operátory proto uvidíš až v řádku, kde jsou oba vstupy pravdivé.' },
       { t: 'grid', head: ['a', 'b', 'a or b', 'a and b', 'a xor b'], rows: [['0', '0', '0', '0', '0'], ['0', '1', '1', '0', '1'], ['1', '0', '1', '0', '1'], ['1', '1', '1', '1', '0']] },
       { t: 'svg', title: 'Vennovy diagramy', x: ALG.venn(), cap: 'Barevně je vyznačeno, kdy je výsledek pravdivý: or = celé obě množiny, and = jen jejich průnik, xor = obě množiny kromě průniku (platí právě jedna podmínka).' },
       { t: 'p', x: 'Na tabuli se or zapisuje i jako „sčítání“ a and jako „násobení“: $0 + 1 = 1$, $1 + 0 = 1$, $0 + 0 = 0$, <b>$1 + 1 = 1$</b>; $0 \\cdot 1 = 0$, $1 \\cdot 0 = 0$, $0 \\cdot 0 = 0$, $1 \\cdot 1 = 1$.' },

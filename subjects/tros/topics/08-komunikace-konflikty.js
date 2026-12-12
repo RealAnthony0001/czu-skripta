@@ -47,6 +47,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Verbální a neverbální komunikace', blocks: [
+      { t: 'p', x: 'Slovy sdělujeme obsah zprávy, ale příjemce zároveň sleduje výraz tváře, gesta a držení těla. Souhlas vyslovený s úsměvem může vyznít jinak než stejná věta doprovázená zamračením. Při výkladu jednotlivých gest proto vezmi v úvahu celý rozhovor.' },
       { t: 'ul', items: [
         '<b>Formy:</b> verbální (písemná, ústní) a neverbální (řeč těla). Slova mají <b>denotativní</b> (slovníkový) a <b>konotativní</b> (emocionální) význam; technika řeči = dýchání, fonace (tvorba zvuku v hlasivkách), artikulace (vyslovování hlásek); gramatika a rétorika.',
         '<b>Paralingvistika:</b> rychlost, hlasitost, tónová výška, barva hlasu, intonace, přízvuk, důraz, pauzy, chyby v řeči, nefunkční zvuky („ehm“), parazitická slova. Tichá řeč bývá znakem úzkosti, nejistoty a nedostatku sebedůvěry; hlasitost není známkou kvality, spíše přesná artikulace a smysluplné frázování.',

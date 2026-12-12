@@ -121,6 +121,7 @@ registerTopic({
       { t: 'tip', x: 'Odpovědnost EU (čl. 340) a odpovědnost státu (Francovich) mají <b>stejné tři podmínky</b>: norma chrání jednotlivce + závažné porušení + příčinná souvislost. Liší se tím, kdo odpovídá a kde se žaluje.' }
     ] },
     { title: 'Dopady na veřejnou správu a samosprávu', blocks: [
+      { t: 'p', x: 'Unijní právo se promítá i do rozhodování obcí a krajů. Při použití českého předpisu musí úřad zohlednit jeho vztah k pravidlům EU. Při výkladu těchto pravidel je pro něj důležitá také judikatura Soudního dvora EU.' },
       { t: 'p', x: 'Orgány veřejné správy (včetně <b>obcí a krajů</b>) jsou povinny:' },
       { t: 'ul', items: [
         'zajistit <b>plnou účinnost a přednost</b> unijního práva',

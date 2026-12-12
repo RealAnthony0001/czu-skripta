@@ -31,6 +31,7 @@ registerTopic({
       { t: 'p', x: 'V Booleově algebře odpovídají: logický součet (+) = ∨ (OR), logický součin (·) = ∧ (AND), doplněk (¬) = negace (NON).' }
     ] },
     { title: 'Pravdivostní funkce', blocks: [
+      { t: 'p', x: 'U složeného výroku nás zajímá, jak jeho pravdivost závisí na pravdivosti jednotlivých částí. Každý řádek tabulky představuje jednu možnou kombinaci vstupů. Ve sloupci zvolené spojky pak přečteme jedinou výslednou hodnotu pro tuto kombinaci.' },
       { t: 'def', term: 'Pravdivostní funkce', x: '$f(p_{1}, \\dots, p_{n})$ je zobrazení $\\{0, 1\\}^{n} \\to \\{0, 1\\}$.', items: ['pro každou kombinaci $n$ dvouhodnotových proměnných dává výstup 0 nebo 1', 'každá formule generuje pravdivostní funkci', 'zapisuje se <b>pravdivostní tabulkou</b>'] },
       { t: 'grid', head: ['a', 'b', '$a \\land b$', '$a \\lor b$', '$a \\to b$', '$a \\leftrightarrow b$', '$a \\oplus b$', '$a \\uparrow b$', '$a \\downarrow b$'], rows: [
         ['0', '0', '0', '0', '1', '1', '0', '1', '1'],

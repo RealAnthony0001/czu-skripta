@@ -115,6 +115,7 @@ registerTopic({
       ], x: 'Stromečkový strukturogram je jako obsah knihy – ukazuje, z čeho se úloha skládá (kapitoly a podkapitoly), ale ne v jakém pořadí se kroky dějí. Plošný strukturogram je jako samotný text: čteš ho shora dolů a vnořené obdélníky odpovídají vnořeným cyklům a podmínkám. Proto je plošný lepší do publikací, stromečkový pro postupné zjemňování návrhu. Oba mají společné to hlavní: nedovolí nakreslit „spaghetti“ algoritmus, protože existují jen tři povolené stavební kameny.' }
     ] },
     { title: 'Příklady ze cvičení: MOD, mocnina, posloupnost', blocks: [
+      { t: 'p', x: 'U cyklu sleduj hodnotu, která se po každém průchodu mění. Při výpočtu zbytku opakovaným odečítáním se například průběžná hodnota zmenšuje o dělitele. Jakmile je menší než dělitel, další odečtení by vedlo k zápornému číslu a cyklus končí.' },
       { t: 'ex', x: '<b>MOD A, B</b> – zbytek po celočíselném dělení A číslem B (A, B celá kladná, načtená ze vstupu). Postup: od A odečítáme B tak dlouho, dokud zbytek není menší než B.' },
       { t: 'svg', title: 'MOD A, B: vývojový diagram a plošný strukturogram', x: UPP.modFlowDiagram(), cap: 'Cyklus je ve vývojovém diagramu slučovací + rozhodovací blok se zpětnou šipkou; ve strukturogramu vnořený obdélník pod „dokud“.' },
       { t: 'grid', head: ['Pseudokód', 'C++'], rows: [

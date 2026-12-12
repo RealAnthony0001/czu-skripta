@@ -18,6 +18,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Podmínkové věty – úvod', blocks: [
+      { t: 'p', x: 'V podmínkovém souvětí jedna část říká, za jaké podmínky něco nastane, druhá popisuje výsledek. Zkus si nejprve najít část s <i>if</i> a pak se zeptat, co z ní plyne. Při volbě času záleží na tom, zda popisuješ obecné pravidlo, nebo konkrétní možnost do budoucna.' },
       { t: 'p', x: 'Podmínkové věty mají dvě nebo víc vět spojených slovem <i>if</i>. Používáme je ve dvou druzích situací:' },
       { t: 'ol', items: [
         '<b>Normální situace</b>, kde používáme normální slovesné tvary: <i>If we charge for parking, more employees will cycle to work.</i> · <i>Life is more interesting if you have a lot of friends.</i> · <i>If it’s not the right size, bring it back.</i> · <i>If you’re going to buy a new car, you should get a fuel-efficient one.</i>',

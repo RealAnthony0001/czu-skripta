@@ -62,6 +62,7 @@ registerTopic({
       { t: 'tip', x: 'U jazyků „začíná na …“ stačí jednou ověřit začátek a pak zůstat v přijímací pasti; u „končí na …“ si automat musí pamatovat, kolik z konce vzoru má právě přečteno, a umět se správně vracet.' }
     ] },
     { title: 'Regulární jazyky a operace s nimi', blocks: [
+      { t: 'p', x: 'Jazyk je množina slov a automat rozhoduje, která slova do ní patří. Při spojování dvou jazyků proto nejprve určíme, jak má vypadat přijímané slovo. U sjednocení stačí, aby ho přijal alespoň jeden z původních automatů, zatímco u průniku ho musí přijmout oba.' },
       { t: 'def', term: 'Regulární jazyk', x: 'jazyk $L$, ke kterému existuje konečný automat $A$ s $L = L(A)$.' },
       { t: 'grid', head: ['Operace', 'Výsledek', 'Konstrukce / příklad z přednášky'], rows: [
         ['doplněk $L\' = \\Sigma^{*} \\setminus L$', 'regulární', 'prohoď přijímající a nepřijímající stavy (slova neobsahující 001)'],

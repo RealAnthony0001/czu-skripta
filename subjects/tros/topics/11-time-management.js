@@ -52,6 +52,7 @@ registerTopic({
       { t: 'tip', x: 'Zkratka: <b>P-D-N-P · NE · B-I-R-R · M</b> – priority, delegování, nástroje, plánování, NE, bleskově, informovanost, rušení, rezerva, místo.' }
     ] },
     { title: 'Pět omylů D. Wetmora a planning fallacy', blocks: [
+      { t: 'p', x: 'Při plánování můžeme podcenit čas potřebný na úkol i přecenit význam toho, kolik položek za den odškrtneme. První chybu odhalíš porovnáním odhadu se skutečnou dobou práce. Druhou poznáš podle toho, že přes všechnu aktivitu zůstal nejdůležitější úkol nedokončený.' },
       { t: 'table', head: ['Omyl', 'Důsledek / náprava'], rows: [
         ['1. Začít den bez jasného plánu', 'neúměrně se rozvine rutina; často je potřeba víc lidí; podívat se, jak to dělají jinde'],
         ['2. Nevyrovnanost v osobním životě', 'přepracovanost → problémy v rodině, zdraví, nespokojenost'],

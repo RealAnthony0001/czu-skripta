@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Monitory: CRT a LCD (LED)', blocks: [
+      { t: 'p', x: 'Obraz na monitoru vzniká z jednotlivých bodů. U CRT rozsvěcuje místa na stínítku elektronový paprsek, zatímco u LCD tekuté krystaly regulují průchod světla z podsvícení. Označení LED u těchto LCD monitorů upřesňuje, co je zdrojem tohoto světla.' },
       { t: 'p', x: 'Monitor je důležitá součást <b>rozhraní mezi uživatelem a počítačem</b>.' },
       { t: 'versus', cols: [
         { h: 'CRT (Cathode Ray Tube)', items: ['stejný princip jako televizní obrazovky; <b>vzduchoprázdná elektronka</b>', 'po zahřátí <b>katody</b> se emituje proud elektronů o vysoké rychlosti k druhému konci; paprsek se zaostřuje a vychyluje <b>cívkami</b>', 'obrazovka je uvnitř pokryta <b>fosforem</b> – po zásahu elektrony se bod rozsvítí', 'barvy: <b>tři katody</b> pro zelenou, modrou a červenou (RGB)'] },

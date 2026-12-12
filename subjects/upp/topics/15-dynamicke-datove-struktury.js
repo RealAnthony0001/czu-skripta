@@ -39,6 +39,7 @@ registerTopic({
       { t: 'ex', x: '<b>Pascal (cvičení):</b> <code>var U, V: ^integer;</code> → <code>new(U); new(V); U^ := −33; V^ := 57; … dispose(U); dispose(V);</code> (přidělení a uvolnění míst, uložení hodnot na adresy U a V).' }
     ] },
     { title: 'Operace s ukazateli – příklad ze cvičení', blocks: [
+      { t: 'p', x: 'Ukazatel uchovává adresu a na této adrese leží vlastní hodnota. Při čtení přiřazení se proto nejprve podívej na jeho levou stranu. Hvězdička před ukazatelem v zápisu C++ znamená, že přepisuješ obsah cílového místa, zatímco přiřazením přímo do ukazatele měníš adresu.' },
       { t: 'p', x: 'Proměnné U a V jsou ukazatele na integer, <code>*U = −33</code>, <code>*V = 57</code>. Co znamenají následující operace?' },
       { t: 'table', head: ['Operace', 'Význam', 'Výsledek $(U \\to -33, V \\to 57)$'], rows: [
         ['<code>U^ := V^</code> (C++ <code>*u = *v</code>)', 'obsah místa, kam ukazuje U (−33), se nahradí <b>obsahem</b> místa, kam ukazuje V (57)', 'ukazatele ukazují dál na <b>různá místa</b>, ale obě mají obsah 57'],
@@ -49,6 +50,7 @@ registerTopic({
       { t: 'tip', x: '(Doplněno) Po přiřazení <code>v = u</code> už nikdo neukazuje na původní buňku, kterou vytvořilo <code>new int(2)</code> – zůstala alokovaná a nedostupná (únik paměti). Před přepsáním ukazatele je proto vhodné paměť uvolnit příkazem <code>delete</code>.' }
     ] },
     { title: 'Dynamická struktura: ukazatel na záznam', blocks: [
+      { t: 'p', x: 'Pokud ukazatel odkazuje na záznam, je třeba nejprve určit záznam a pak vybrat jeho položku. V C++ lze oba kroky zapsat pomocí šipky. Je-li vybraná položka sama ukazatelem na další záznam, můžeme po těchto odkazech postupně procházet celý řetězec.' },
       { t: 'p', x: 'Proměnná <code>US</code> je ukazatel na záznam typu <code>Typ_S</code>:' },
       { t: 'ex', x: '<code>struct Typ_S { int Info; char Znak; };</code><br><code>Typ_S *US; US = new Typ_S;</code><br>Přístup k položkám: <code>(*US).Info</code> je ekvivalentní <code>US-&gt;Info</code>, <code>(*US).Znak</code> ≡ <code>US-&gt;Znak</code>.' },
       { t: 'def', term: 'Rozšíření o ukazatel Dalsi – rekurzivní definice typu', x: 'Přidáním položky <code>Typ_S *Dalsi;</code> do definice <code>Typ_S</code> vznikne <b>rekurzivní definice typu</b>.', items: ['položka datového typu odkazuje na definici téhož typu, obvykle formou ukazatele', 'pak lze řetězit: <code>US = new Typ_S; US-&gt;Dalsi = new Typ_S;</code> – a vzniká seznam'] }

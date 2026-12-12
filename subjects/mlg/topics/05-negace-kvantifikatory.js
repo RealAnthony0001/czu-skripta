@@ -35,6 +35,7 @@ registerTopic({
       { t: 'warn', x: 'Negace implikace $(A \\Rightarrow B)$ je <b>$A \\land \\neg B$</b>, ne $\\neg A \\Rightarrow \\neg B$. Proto se v negaci výroku „(∀x)(předpoklad ⇒ závěr)“ objeví „(∃x)(předpoklad ∧ ¬závěr)“, tedy <b>existuje prvek, který předpoklad splňuje, ale závěr ne</b>.' }
     ] },
     { title: 'Negace vět (výrokové spojky)', blocks: [
+      { t: 'p', x: 'Negace musí být pravdivá právě v těch případech, kdy původní věta neplatí. U výroku „prší a fouká“ stačí k jeho vyvrácení, aby alespoň jeden z obou dějů nenastal. Věta „neprší a nefouká“ je proto příliš silná. Přehlíží třeba situaci, kdy prší, ale vítr se ani nehne.' },
       { t: 'p', x: 'Klíč uvádí vždy jednu z možných formulací; negace téže věty lze vyjádřit více způsoby.' },
       { t: 'grid', head: ['Původní věta', 'Formálně', 'Negace'], rows: [
         ['(a) Nebude-li pršet, nezmoknem.', '$\\neg P \\Rightarrow \\neg Z$', 'Nebude pršet a zmoknem.   $(\\neg P \\land Z)$'],

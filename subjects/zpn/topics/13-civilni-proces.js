@@ -123,6 +123,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Žaloba a její druhy', blocks: [
+      { t: 'p', x: 'Druh žaloby poznáš podle toho, jakého rozhodnutí se žalobce domáhá. Požadavek na zaplacení dlužné částky směřuje k uložení povinnosti něco splnit. U určovací žaloby má soud naopak vyslovit, zda tu určité právo nebo právní vztah je, či není.' },
       { t: 'p', x: 'Řízení je <b>zahájeno dnem, kdy soudu došel návrh</b> na zahájení řízení (žaloba).' },
       { t: 'versus', title: 'Obecné náležitosti podání × náležitosti žaloby', x: 'Každé podání soudu musí obsahovat základní údaje, aby bylo jasné, komu je určeno, od koho je a o co jde. Žaloba k nim přidává to, co soud potřebuje k rozhodnutí sporu: přesně označené strany, popis rozhodných skutečností s důkazy a petit – přesnou formulaci toho, co má soud výrokem rozhodnout. Žaloba „ať soused zaplatí, co dluží“ nestačí; petit musí znít např. „Žalovaný je povinen zaplatit žalobci 50 000 Kč do tří dnů od právní moci rozsudku“.', cols: [
         { h: 'Obecné (§ 42 odst. 4 OSŘ)', items: ['kterému soudu je určeno', 'kdo je činí', 'které věci se týká a co sleduje', 'podpis a datum'] },

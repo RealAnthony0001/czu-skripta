@@ -25,6 +25,7 @@ registerTopic({
       ], x: 'U některých vět je jedno, jestli použiješ <i>will</i>, nebo <i>going to</i> – třeba věk příští rok. Rozdíl vznikne tam, kde záleží na tom, <b>kdy ses rozhodl</b> a jak moc je to jisté. Rozhodnutí v okamžiku mluvení je <i>will</i>, předem hotový záměr je <i>going to</i>, pevná domluva je present continuous a nejistota je <i>might / may</i>.' }
     ] },
     { title: 'The modal verb will', blocks: [
+      { t: 'p', x: 'Když zazvoní telefon a ty se právě rozhodneš, že ho vezmeš, řekneš <i>I’ll answer it.</i> Zkrácené <i>’ll</i> zastupuje <i>will</i> a po něm následuje základní tvar slovesa. Z kontextu poznáš, zda mluvčí právě něco slíbil, rozhodl se, nebo odhaduje budoucí vývoj.' },
       { t: 'p', x: '<i>Will</i> používáme:' },
       { t: 'ol', items: [
         '<b>při předpovědích:</b> <i>In the future, people will retire at seventy.</i> · <i>Chinese will become an important language for business.</i>',

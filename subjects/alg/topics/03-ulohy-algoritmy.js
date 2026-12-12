@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Řešené příklady – zadání a řešení (řešení doplněno)', blocks: [
+      { t: 'p', x: 'Při převodu slovního zadání na algoritmus nejprve urči, co má být na konci hotové. Pak odliš kroky, které provedeš vždy, od těch, o nichž rozhoduje podmínka. U opakovaných kroků si polož ještě jednu otázku. Podle čeho poznáš, že už můžeš skončit?' },
       { t: 'p', x: 'Podklady obsahují jen zadání řešených příkladů; postupy níže jsou dopočítané a ověřené skriptem.' },
       { t: 'ex', x: '<b>Př. 1 – každodenní činnost.</b> Algoritmus zapiš slovně v bodech a najdi v něm selekci a iteraci. Např. příprava čaje: 1. napusť vodu do konvice; 2. <i>dokud voda nevře, čekej</i> (iterace); 3. dej sáček do hrnku a zalij; 4. <i>když chceš sladký čaj, přidej cukr</i> (selekce); 5. vyjmi sáček. Krok „uvař vodu“ vypadá jako jeden příkaz, ale při zdrobnění se v něm objeví cyklus (čekání).' },
       { t: 'flow', title: 'Př. 2 – seřazení tří čísel třemi porovnáními', steps: [

@@ -44,6 +44,7 @@ registerTopic({
       ] },
     ] },
     { title: 'Slovesa se změnou významu: stop, try, remember', blocks: [
+      { t: 'p', x: 'Ve větě <i>She stopped talking</i> mluvčí přestala mluvit. Ve větě <i>She stopped to talk</i> přerušila jinou činnost, aby si mohla popovídat. Tvar po <i>stop</i> tedy rozlišuje činnost, která skončila, a důvod, proč se člověk zastavil.' },
       { t: 'p', x: 'Některá slovesa mohou následovat <i>to</i> + základní tvar i <i>-ing</i>, ale <b>význam se změní</b>.' },
       { t: 'versus', title: 'Se změnou významu: to × -ing', cols: [
         { h: 'sloveso + <i>to</i> + základní tvar', items: ['We <b>stopped to have</b> lunch. (přerušili jsme činnost, abychom něco jiného udělali)', '<b>Try to be</b> on time for the meeting. (snaž se)', '<b>Remember to take</b> your toothbrush! (nezapomeň to udělat)'] },

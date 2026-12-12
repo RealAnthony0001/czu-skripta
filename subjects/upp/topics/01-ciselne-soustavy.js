@@ -35,6 +35,7 @@ registerTopic({
       { t: 'tip', x: 'Mocniny dvojky do $2^{12}$ a záporné mocniny do $2^{-5}$ se naučit zpaměti – ušetří čas v písemce.' }
     ] },
     { title: 'Z libovolné soustavy do desítkové', blocks: [
+      { t: 'p', x: 'Hodnotu číslice určuje i její poloha. Na místě jednotek má váhu jedna a s každým posunem doleva se váha násobí základem soustavy. Ve dvojkové soustavě proto jednička na třetím místě zprava přispěje k výsledku čtyřmi jednotkami.' },
       { t: 'p', x: 'Zapíšeme rozvoj čísla a sečteme. Použijeme mocniny základu <b>té soustavy, ze které převádíme</b>.' },
       { t: 'grid', head: ['Zadání', 'Rozvoj', 'Výsledek'], rows: [
         ['$(5713)_{8}$', '$5 \\cdot 8^{3} + 7 \\cdot 8^{2} + 1 \\cdot 8^{1} + 3 \\cdot 8^{0} = 2560 + 448 + 8 + 3$', '<b>$(3019)_{10}$</b>'],
@@ -72,6 +73,7 @@ registerTopic({
       { t: 'warn', x: 'Skupiny se tvoří <b>od binární čárky doprava/doleva</b>, u celých čísel zprava. Dělení „zleva“ dává špatný výsledek, když počet bitů není násobkem 3 / 4.' }
     ] },
     { title: 'Desetinná čísla do dvojkové soustavy', blocks: [
+      { t: 'p', x: 'Za dvojkovou čárkou má první místo váhu jedné poloviny, druhé jedné čtvrtiny a každé další opět polovinu předchozí váhy. Vynásobením zlomkové části dvěma posuneme první bit před čárku. Tento bit si poznamenáme a dál pracujeme jen se zbytkem za čárkou.' },
       { t: 'p', x: 'Celou a desetinnou část převádíme zvlášť. Celou část jako výše. <b>Desetinnou část</b> dvěma způsoby:' },
       { t: 'versus', cols: [
         { h: 'Způsob I – odečítání', items: ['odečítej záporné mocniny dvojky 0,5; 0,25; 0,125; 0,0625 …', 'u každé mocniny zapiš 1 (vejde se) nebo 0', 'skonči při nulovém zbytku nebo požadované přesnosti'] },

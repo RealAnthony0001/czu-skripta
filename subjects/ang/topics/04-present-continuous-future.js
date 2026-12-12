@@ -37,6 +37,7 @@ registerTopic({
       { t: 'p', x: 'V učebnici (lekce 2) se tyto formy trénují v rozhovoru na letišti v Hongkongu: cestující vyprávějí o svých plánech (<i>Definite plans</i> × <i>Possibilities</i>), takže vedle <i>going to</i> a present continuous se objevuje i <i>might</i> pro nejisté plány.' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'I při domluvě na zítřek tvoříme present continuous pomocí <i>am, is, are</i> a slovesa s koncovkou <i>-ing</i>. Ve větě <i>We’re meeting tomorrow</i> ukazuje na budoucnost slovo <i>tomorrow</i>. V otázce přesuneme pomocné sloveso před podmět a dostaneme <i>Are we meeting tomorrow?</i>' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [
         ['Kladná', '<b>am / is / are + sloveso-ing</b>', 'We’re meeting at 3.30 on Thursday.'],
         ['Záporná', 'záporný tvar slovesa <i>be</i> + <b>-ing</b>', 'I’m not seeing him on Friday.'],
