@@ -21,6 +21,7 @@ assets/repo.js          tlačítko v horní liště s odkazem na GitHub repozit�
 assets/map.js           společný engine myšlenkové mapy (#/mapa, widget 'mapa'): MINDMAP(kostra)
 subjects/<předmět>/wg*.js         widgety předmětu (window.WIDGETS[name]), načtené před topics/*.js
 subjects/<předmět>/map.js         kostra mapy: MINDMAP({ h, c, x, kids: [{ h, c, x, kids: ['id-tématu', …] }] }); sekce a pojmy se berou z témat; vzor subjects/upp/map.js
+docs/screenshots/       snímky stránek pro README.md (webp, šířka 1800 px)
 tools/dgshot.sh         vyrenderuje vybrané diagramy předmětu v obou motivech (`tools/dgshot.sh upp UPP /tmp/out hddDiagram …`, SHOT = cesta ke zkompilovanému shot.swift)
 tools/shot.swift        render HTML → PNG (WebKit) pro kontrolu diagramů a stránek (`SHOT_W`/`SHOT_H` = okno, `SHOT_DELAY` v s, `stránka.html#/id` = téma)
 tools/ppt2txt.py        textová extrakce starých .ppt (bez závislostí)
