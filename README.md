@@ -12,6 +12,8 @@ A static website that turns lectures into clear topics with diagrams, worked exa
 ![JavaScript](https://img.shields.io/badge/JavaScript-no%20build-3f3f46?style=flat-square&logo=javascript&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-3f3f46?style=flat-square)
 
+**English** · [Čeština](docs/README.cs.md)
+
 [Features](#features) · [Subjects](#subjects) · [Screenshots](#screenshots) · [Getting started](#getting-started) · [More](#more)
 
 <br>
