@@ -171,7 +171,10 @@ function nav() {
   const nd = topics.filter(t => !locked(t) && inG(t));
   const ct = topics.find(t => location.hash === '#/' + t.id && !locked(t));
   $('#side').innerHTML = `<div class="shead">${gTabs()}${semBar()}<div class="prog"><i style="width:${nd.length ? nd.filter(t => done.has(t.id)).length / nd.length * 100 : 0}%"></i></div>
-  <a href="#/" class="${!location.hash.slice(2) ? 'cur' : ''}"><span class="n">⌂</span>Přehled</a>${window.WIDGETS?.mapa ? `<a href="#/mapa" class="${location.hash === '#/mapa' ? 'cur' : ''}"><span class="n">◇</span>Myšlenková mapa</a>` : ''}</div><div class="snav"><div class="grp">Témata</div>
+  <a href="#/" class="${!location.hash.slice(2) ? 'cur' : ''}"><span class="n">⌂</span>Přehled</a>${window.WIDGETS?.mapa ? `<a href="#/mapa" class="${location.hash === '#/mapa' ? 'cur' : ''}"><span class="n">◇</span>Myšlenková mapa</a>` : ''}
+  <a href="#/anki" class="${/^#\/anki(\/|$)/.test(location.hash) ? 'cur' : ''}"><span class="n">▤</span>Anki</a>
+  ${window.QUIZZES?.length ? `<a href="#/kviz" class="${/^#\/kviz(\/|$)/.test(location.hash) ? 'cur' : ''}"><span class="n">?</span>Kvízy</a>` : ''}
+  </div><div class="snav"><div class="grp">Témata</div>
   ${topics.map((t, i) => !inG(t) || !inS(t) ? '' : locked(t) ? `<a class="lock" title="Nedodělané – chybí podklady"><span class="n">${num(i)}</span>${t.title}</a>` : `<a href="#/${t.id}" class="${location.hash === '#/' + t.id ? 'cur' : ''}" title="${t.title}"><span class="n">${num(i)}</span><span class="tt">${t.title}</span>${lecPills(t)}${done.has(t.id) ? '<span class="ok">✔</span>' : ''}</a>${ct === t ? tocHTML(t) : ''}`).join('')}</div>`;
   const sn = $('#side .snav'), cur = sn?.querySelector('a.cur'); // aktuální téma ať je v seznamu vidět
   if (cur && (cur.offsetTop < sn.scrollTop || cur.offsetTop + cur.offsetHeight > sn.scrollTop + sn.clientHeight)) sn.scrollTop = cur.offsetTop - sn.clientHeight / 3;
@@ -254,8 +257,6 @@ function route() {
   if (isAnki) h === 'anki' ? ankiList() : ankiDeck(h.slice(5)); else
   if (isQz) { qu ? (qz = { qu, queue: [] }, qzRender()) : qzList(); } else
   m.innerHTML = q ? search(h.slice(3)) : i >= 0 ? topicHTML(topics[i], i) : h === 'mapa' && window.WIDGETS?.mapa ? mapHTML() : home();
-  $('#ankibtn').textContent = isAnki ? 'Skripta' : 'Anki';
-  if (window.QUIZZES) $('#quizbtn').textContent = isQz ? 'Skripta' : 'Kvízy';
   $$('.wg').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
   document.title = (i >= 0 ? topics[i].title + ' – ' : '') + SUBJECT.name;
   if (!q && document.activeElement !== $('#q')) window._q = '';
@@ -292,9 +293,7 @@ const ankiTxt = () => {
 const ankiDl = () => Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([ankiTxt()], { type: 'text/plain' })), download: `anki-${SUBJECT.id}.txt` }).click();
 addEventListener('DOMContentLoaded', () => {
   topics = T.sort((a, b) => a.order - b.order);
-  { const b = Object.assign(document.createElement('button'), { id: 'ankibtn', title: 'Kartičky otázka → odpověď (zkoušení i stažení do Anki)', onclick: () => location.hash = location.hash.startsWith('#/anki') ? '#/' : '#/anki' }); $('#theme').before(b); }
   $('#theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
-  if (window.QUIZZES) { const b = document.createElement('button'); b.id = 'quizbtn'; b.onclick = () => location.hash = location.hash.startsWith('#/kviz') ? '#/' : '#/kviz'; $('#theme').before(b); }
   // hledání v liště (jedno pole, nepřekresluje se při psaní); na mobilu se otevírá tlačítkem 🔍
   { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: qPh(), 'aria-label': 'Hledat ve skriptech', onfocus: () => loadOthers(), oninput: e => { window._q = e.target.value.trim(); if (window._q.length > 1) location.hash = '#/?q=' + encodeURIComponent(window._q); else if (location.hash.startsWith('#/?q=')) location.hash = '#/'; } });
     const b = Object.assign(document.createElement('button'), { id: 'sbtn', textContent: '⌕', title: 'Hledat', onclick: () => { document.body.classList.toggle('srch'); i.focus(); } });
