@@ -26,6 +26,7 @@ docs/README.cs.md       česká verze README.md – při změně upravuj obě z�
 docs/screenshots/       snímky stránek pro README.md (webp, šířka 1800 px)
 tools/dgshot.sh         vyrenderuje vybrané diagramy předmětu v obou motivech (`tools/dgshot.sh upp UPP /tmp/out hddDiagram …`, SHOT = cesta ke zkompilovanému shot.swift)
 tools/shot.swift        render HTML → PNG (WebKit) pro kontrolu diagramů a stránek (`SHOT_W`/`SHOT_H` = okno, `SHOT_DELAY` v s, `stránka.html#/id` = téma)
+tools/vyklad.js         audit výkladu: próza, definice, obrázky a příklady na téma (`node tools/vyklad.js`; s id předmětu vypíše i sekce bez odstavce)
 tools/ppt2txt.py        textová extrakce starých .ppt (bez závislostí)
 ```
 
@@ -108,6 +109,12 @@ Texty jsou HTML (`<b>`, `<sub>`, `<sup>`, `<i>`). Bloky v `blocks` (`t` = typ):
 | `widget` | `name`, `title`, `fig`, `figcap`, `how`, `sol`, `cap` + libovolné parametry (`alg`, `k`, `m`, `items`, `pairs` …) | interaktivní prvek; kód ve `subjects/<předmět>/*.js` (před `topics/*.js`, po `../../assets/wg.js`) se registruje `WG.reg(name, (element, blok) => WG.app(element, {…}))`; styly s předponou `qw-` v `style.css`; vzory: `mlg/qm-widget.js` (Quine–McCluskey, vlastní UI), `mlg/wg-graf.js` (krokování nad grafy), `upp/wg-data.js` (převodníky), `ang/wg.js` (kvíz s daty přímo v bloku) |
 
 Pravidla obsahu:
+- **Výklad před příklady.** Skripta mají vysvětlovat, ne jen ukazovat: diagramy, příklady a widgety výklad doplňují, nikdy ho nenahrazují. V každé sekci:
+  - začni souvislým textem (`p`, 3–6 vět), který řekne, o jakou úlohu jde, proč nás zajímá a jakou má pojem intuici;
+  - každý klíčový pojem, větu nebo pravidlo dej do `def` s úplnou formulací (předpoklady i závěr);
+  - za definici přidej vysvětlení, jak ji číst a použít, kdy pravidlo selže a jak se liší od podobného pojmu;
+  - teprve potom příklad, diagram nebo widget.
+  Sekce složená jen z obrázku, příkladu a odrážek je nedokončená; kontroluje `node tools/vyklad.js <předmět>` (výjimka: téma „O předmětu“ a čisté seznamy).
 - Fakta jen z podkladů. Je-li ve slajdech chyba, napiš správnou verzi a přidej `warn` s vysvětlením („Slajd uvádí…, správně…“).
 - Obsah mimo podklady označ v nadpisu sekce „(doplněno)“; celé téma bez podkladů má `src: 'doplneno'` (zůstane zamčené, nevidí se).
 - Příklady počítej a ověř (u čísel nejlépe skriptem), ne odhadem.
@@ -143,6 +150,7 @@ V `subjects/<předmět>/diagrams.js` uvnitř `const XXX = (() => { const { svg, 
 Vzhled („učebnice s okrajem“, převzatý z cvut-skripta) popisuje `DESIGN.md` – při změně `style.css` nebo vykreslování v `app.js` ho udržuj aktuální. `tip` a `warn` se vykreslí jako marginálie na okraji, `svg` jako číslovaný obrázek s popiskem (`title` + `cap`), slovníček jde na okraj vedle „V kostce“ (`key`).
 
 ## Ověření změn
+- `node tools/vyklad.js <předmět>` – žádná sekce bez souvislého výkladu.
 - `node --check assets/app.js`; témata předmětu načíst v `node:vm` s `registerTopic` (odhalí chybějící čárky).
 - Spustit `python3 -m http.server` a projít hlavní stránku i téma; po změně CSS/JS může prohlížeč držet starou verzi v cache.
 
