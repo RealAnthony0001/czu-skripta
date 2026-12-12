@@ -52,7 +52,7 @@ registerTopic({
         ['postorder', '$L(x)$ $R(x)$ $x$', 'postfixová – operátor za operandy']
       ] },
       { t: 'widget', fig: MLG.vyrazStrom(), figcap: 'Kořen je operace, která se provádí poslední; listy jsou čísla a proměnné.', name: 'pruchod', how: ['Vyber pořadí průchodu: preorder (uzel, levý, pravý), inorder (levý, uzel, pravý), postorder (levý, pravý, uzel).', 'Strom výrazu: kořen je operace provedená naposled, listy jsou čísla a proměnné.', 'Šipkami ◀ ▶ (nebo klávesami ← →) procházíš kroky; pod obrázkem je vždy <b>co se děje, proč a co se změnilo</b>.', 'Vpravo se postupně píše výstup – prefixový, infixový nebo postfixový zápis.'], sol: 'Výraz $x \\cdot (x + 2) + (x - 3)$ : 5: <b>prefix</b> (preorder) + · $x + x$ 2 : − $x$ 3 5, <b>postfix</b> (postorder) $x$ $x$ 2 + · $x$ $3 - 5$ : +; <b>infix</b> (inorder) potřebuje závorky.', title: 'Průchod stromem výrazu x · (x + 2) + (x − 3) : 5 (Cvičení 5, úloha 4a)' },
-      { t: 'ex', x: '<b>Úloha $5(a)$: $(3x + 2) \\cdot (5 - x)$.</b> Kořen ·, vlevo + (s podstromem $3 \\cdot x$ a 2), vpravo − (5 a $x$).<br>Prefix: <b>· + · 3 $x$ $2 - 5$ $x$</b> · Postfix: <b>3 x · 2 + 5 x − ·</b>' },
+      { t: 'ex', x: '<b>Úloha $5(a)$: $(3x + 2) \\cdot (5 - x)$.</b> Kořen ·, vlevo + (s podstromem $3 \\cdot x$ a 2), vpravo − (5 a $x$).<br>Prefix: <b>· + · 3 x 2 − 5 x</b> · Postfix: <b>3 x · 2 + 5 x − ·</b>' },
       { t: 'ex', x: '<b>Vyhodnocení prefixu (úloha 6a): · + 6 : 8 4 − · 2 5 + 3 6</b> (jednociferná čísla).<br>Operátor bere dva následující celé výrazy: · ( + 6 (8 : 4) ) ( − (2 · 5) (3 + 6) ), tedy $(6 + 2) \\cdot (10 - 9) = \\boldsymbol{8}$.' },
       { t: 'grid', head: ['Úloha 6', 'Výsledek'], rows: [
         ['(a) · + 6 : 8 4 − · 2 5 + 3 6', '8'],

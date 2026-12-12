@@ -26,7 +26,7 @@ registerTopic({
       ] },
       { t: 'svg', title: 'Přehled pravidel negace', x: MLG.negace(), cap: 'Zleva doprava ekvivalence: $\\neg (A \\land B) \\equiv \\neg A \\lor \\neg B$, $\\neg (A \\lor B) \\equiv \\neg A \\land \\neg B$, $\\neg (A \\Rightarrow B) \\equiv A \\land \\neg B$, $\\neg (\\forall x)\\varphi \\equiv (\\exists x)\\neg \\varphi$, $\\neg (\\exists x)\\varphi \\equiv (\\forall x)\\neg \\varphi$.' },
       { t: 'flow', title: 'Postup negace kvantifikovaného výroku', steps: [
-        { h: 'Obrať všechny kvantifikátory', x: 'každé ∀ → $\\exists a$ každé ∃ → ∀ (počet i pořadí zůstane)' },
+        { h: 'Obrať všechny kvantifikátory', x: 'každé ∀ → $\\exists$ a každé ∃ → ∀ (počet i pořadí zůstane)' },
         { h: 'Znegovat samotné tvrzení na konci', x: 'implikace → konjunkce předpokladu a negovaného závěru; ∧ ↔ ∨; relace obrať' },
         { h: 'Ověř smysl', x: 'původní výrok a jeho negace nesmí být oba pravdivé ani oba nepravdivé' }
       ] },

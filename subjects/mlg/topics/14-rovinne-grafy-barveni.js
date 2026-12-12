@@ -11,7 +11,7 @@ registerTopic({
     { w: 'chromatické číslo χ(G)', x: 'nejmenší k, pro které existuje k-obarvení' }
   ],
   key: [
-    '<b>$K_{5}$</b> a <b>$K_{3}$,₃</b> nejsou rovinné; graf je rovinný, právě když neobsahuje podgraf homeomorfní s $K_{5}$ ani s $K_{3}$,₃ (Kuratowski).',
+    '<b>$K_{5}$</b> a <b>$K_{3,3}$</b> nejsou rovinné; graf je rovinný, právě když neobsahuje podgraf homeomorfní s $K_{5}$ ani s $K_{3,3}$ (Kuratowski).',
     'Pro rovinný graf: <b>$v + s = e + k + 1$</b> (vrcholy + státy = hrany + komponenty + 1); pro souvislý $v + s = e + 2$.',
     'Existuje <b>přesně pět pravidelných map</b> – odpovídají pěti pravidelným mnohostěnům.',
     '$\\chi (D_{n}) = 1$, $\\chi (K_{n}) = n$, $\\chi$(sudé kružnice) = 2, $\\chi$(liché kružnice) = 3, $\\chi$(strom s hranou) = 2.',
@@ -20,9 +20,9 @@ registerTopic({
   sections: [
     { title: 'Rovinné a nerovinné grafy', blocks: [
       { t: 'def', term: 'Rovinný graf', x: 'Graf, pro který existuje diagram v rovině, ve kterém se hrany neprotínají (kromě společných vrcholů).', items: ['rovinnost je vlastnost grafu, ne konkrétního obrázku', '$K_{4}$ nakreslený jako čtverec s úhlopříčkami se kříží, ale jde překreslit bez křížení'] },
-      { t: 'svg', title: 'K₄ je rovinný, K₅ a K₃,₃ ne', x: MLG.rovinne(), cap: '$K_{4}$ lze nakreslit bez křížení hran (rovinný), $K_{5}$ a $K_{3}$,₃ ne – to jsou základní nerovinné grafy.' },
-      { t: 'law', ref: 'Kuratowského věta', x: 'Graf je rovinný, právě když neobsahuje žádný podgraf homeomorfní s $K_{5}$ ani s $K_{3}$,₃. (Homeomorfní = převoditelné zcelováním a dělením hran, tedy „stejné až na vrcholy stupně 2 vložené do hran“.)' },
-      { t: 'tip', x: '$K_{3}$,₃ je známá hádanka „tři domy a tři zdroje (voda, plyn, elektřina)“ – nejde je propojit bez křížení. Dva zakázané grafy stačí: každý nerovinný graf v sobě některý z nich „ukrývá“.' }
+      { t: 'svg', title: 'K₄ je rovinný, K₅ a K₃,₃ ne', x: MLG.rovinne(), cap: '$K_{4}$ lze nakreslit bez křížení hran (rovinný), $K_{5}$ a $K_{3,3}$ ne – to jsou základní nerovinné grafy.' },
+      { t: 'law', ref: 'Kuratowského věta', x: 'Graf je rovinný, právě když neobsahuje žádný podgraf homeomorfní s $K_{5}$ ani s $K_{3,3}$. (Homeomorfní = převoditelné zcelováním a dělením hran, tedy „stejné až na vrcholy stupně 2 vložené do hran“.)' },
+      { t: 'tip', x: '$K_{3,3}$ je známá hádanka „tři domy a tři zdroje (voda, plyn, elektřina)“ – nejde je propojit bez křížení. Dva zakázané grafy stačí: každý nerovinný graf v sobě některý z nich „ukrývá“.' }
     ] },
     { title: 'Eulerova formule a mapy', blocks: [
       { t: 'law', ref: 'Eulerova formule', x: 'Pro rovinný diagram grafu platí <b>$v + s = e + k + 1$</b>, kde v je počet vrcholů, s počet států (včetně vnějšího), $e$ počet hran a k počet komponent. Pro souvislý graf $(k = 1)$ tedy $v + s = e + 2$.' },
@@ -48,7 +48,7 @@ registerTopic({
         ['rovinný graf', '≤ 4', 'věta o čtyřech barvách']
       ] },
       { t: 'p', x: 'Barvení řeší úlohy „kdo nesmí být spolu“: rozdělení lidí do pokojů, rozvrh (předměty se společnými studenty nesmí být ve stejný čas), fáze semaforů na křižovatce. Vrcholy jsou objekty, hrany konflikty a barvy skupiny.' },
-      { t: 'widget', fig: MLG.barveniPriklady(), figcap: 'Sousední vrcholy nikdy nemají stejnou barvu; počet použitých barev je u těchto grafů nejmenší možný.', name: 'barveni', how: ['Vyber graf a klikáním na vrcholy je obarvuj (barva se přepíná v cyklu).', 'Hrana se stejnou barvou na obou koncích se zbarví červeně a objeví se hlášení o konfliktu.', 'Vpravo je počet použitých barev a známé chromatické číslo $\\chi$; cíl je obarvit <b>nejmenším možným počtem barev</b>.'], sol: '<b>$C_{5}$</b> (lichá kružnice) $\\chi = 3$, <b>$C_{6}$</b> (sudá kružnice) $\\chi = 2$, <b>$K_{4}$</b> $\\chi = 4$, <b>$K_{3}$,₃</b> $\\chi = 2$. <b>Kolo</b> ($C_{5}$ + střed) $\\chi = 4$: pět vrcholů kružnice potřebuje 3 barvy a střed, který sousedí se všemi, čtvrtou.', title: 'Zkus si obarvit graf', cap: 'Kliknutím na vrchol měníš barvu. Správné obarvení nesmí mít stejnou barvu na koncích žádné hrany; hledej nejmenší možný počet barev.' },
+      { t: 'widget', fig: MLG.barveniPriklady(), figcap: 'Sousední vrcholy nikdy nemají stejnou barvu; počet použitých barev je u těchto grafů nejmenší možný.', name: 'barveni', how: ['Vyber graf a klikáním na vrcholy je obarvuj (barva se přepíná v cyklu).', 'Hrana se stejnou barvou na obou koncích se zbarví červeně a objeví se hlášení o konfliktu.', 'Vpravo je počet použitých barev a známé chromatické číslo $\\chi$; cíl je obarvit <b>nejmenším možným počtem barev</b>.'], sol: '<b>$C_{5}$</b> (lichá kružnice) $\\chi = 3$, <b>$C_{6}$</b> (sudá kružnice) $\\chi = 2$, <b>$K_{4}$</b> $\\chi = 4$, <b>$K_{3,3}$</b> $\\chi = 2$. <b>Kolo</b> ($C_{5}$ + střed) $\\chi = 4$: pět vrcholů kružnice potřebuje 3 barvy a střed, který sousedí se všemi, čtvrtou.', title: 'Zkus si obarvit graf', cap: 'Kliknutím na vrchol měníš barvu. Správné obarvení nesmí mít stejnou barvu na koncích žádné hrany; hledej nejmenší možný počet barev.' },
       { t: 'ex', x: '<b>Jedenáct chlapečků (přednáška):</b> vrcholy = chlapci, hrana = „nechtějí spolu bydlet“. Adam, Bořík a Fanoušek se navzájem nesnášejí (trojúhelník), proto $\\chi \\ge 3$. Tři pokoje stačí: <b>{Adam, Cyril, Karlík, Viktor}</b>, <b>{Bořík, Lukášek, Martínek, Zdeněk}</b>, <b>{Davídek, Fanoušek, Pavlík}</b>. Instruktoři potřebují <b>3 pokoje</b>.' },
       { t: 'tip', x: 'Dolní odhad $\\chi$ dává největší úplný podgraf (trojúhelník ⇒ aspoň 3) nebo lichá kružnice; horní odhad dá libovolné konkrétní obarvení. Když se rovnají, máš výsledek.' }
     ] }
@@ -61,7 +61,7 @@ registerTopic({
     'Myslet si, že každá kružnice jde obarvit dvěma barvami – liché ne.'
   ],
   qa: [
-    { q: 'Které dva grafy jsou „zakázané“ v Kuratowského větě?', a: '$K_{5}$ a $K_{3}$,₃.' },
+    { q: 'Které dva grafy jsou „zakázané“ v Kuratowského větě?', a: '$K_{5}$ a $K_{3,3}$.' },
     { q: 'Jak zní Eulerova formule pro souvislý rovinný graf?', a: '$v + s = e + 2$.' },
     { q: 'Kolik existuje pravidelných map?', a: 'Pět (čtyřstěn, krychle, osmistěn, dvanáctistěn, dvacetistěn).' },
     { q: 'Jaké je chromatické číslo $C_{5}$?', a: '3.' },

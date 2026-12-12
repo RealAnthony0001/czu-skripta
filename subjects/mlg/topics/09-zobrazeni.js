@@ -22,7 +22,7 @@ registerTopic({
     { title: 'Zobrazení', blocks: [
       { t: 'def', term: 'Zobrazení z A do B', x: 'Relace $F$ na množinách $A$ a $B$ taková, že $(\\forall x \\in A)(\\forall y, z \\in B)\\,((x, y) \\in F \\land (x, z) \\in F \\Rightarrow y = z)$.', items: ['obraz prvku $x$ značíme $F(x)$', 'je-li navíc $D(F) = A$, mluvíme o zobrazení <b>$A$ do $B$</b> (bez „z“)', 'zobrazení množiny $A$ do $\\mathbb{R}$ se nazývá (reálná) <b>funkce</b>'] },
       { t: 'svg', title: 'Typy zobrazení', x: MLG.zobrazeniTypy(), cap: 'Čtyři šipkové diagramy $A \\to B$: není zobrazení (a má dva obrazy), prosté (ne na), na (ne prosté) a bijekce (prosté i na – páry 1 : 1).' },
-      { t: 'ex', x: '<b>Disponent účtu</b> (k $D$ $u \\Leftrightarrow k$ je disponentem účtu u) <b>není zobrazení</b> – jeden klient může disponovat více účty.' },
+      { t: 'ex', x: '<b>Disponent účtu</b> ($k\\,D\\,u$ ⇔ $k$ je disponentem účtu u) <b>není zobrazení</b> – jeden klient může disponovat více účty.' },
       { t: 'grid', head: ['Relace (přednáška)', 'Zobrazení?', 'Proč'], rows: [
         ['$\\{(x, y) \\mid 2y = x\\}$ na $\\mathbb{Z}$', 'ano', '$y = x/2$ je nejvýš jedno; obraz mají jen sudá $x$'],
         ['$\\{(x, y) \\mid \\text{x dělí y}\\}$ na $\\mathbb{Z}$', 'ne', '2 dělí 2 i 4 – dva obrazy'],
