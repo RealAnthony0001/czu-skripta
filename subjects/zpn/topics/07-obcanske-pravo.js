@@ -26,6 +26,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Cíle, struktura a rekodifikace', blocks: [
+      { t: 'p', x: 'Občanský zákoník upravuje běžný život: vlastnictví, rodinu, dědění i smlouvy. Předchozí zákoník vznikl v době, která soukromému vlastnictví a svobodě jednotlivce příliš nepřála, a i po mnoha změnách zůstával nesourodý. Nový zákoník se proto vrátil ke starší evropské tradici a soustředil roztříštěnou úpravu na jedno místo. Uspořádání do částí jde od obecného ke zvláštnímu: nejdřív pravidla společná všem, potom jednotlivé oblasti.' },
       { t: 'nums', title: 'NOZ v číslech', items: [
         { n: '89/2012', u: 'Sb.', x: 'zákon č. 89/2012 Sb. – nový občanský zákoník' },
         { n: '1. 1. 2014', u: '', x: 'účinnost (přijat byl už v roce 2012)' },
@@ -84,6 +85,7 @@ registerTopic({
       { t: 'warn', x: 'Slajdy uvádějí různé počty zrušených předpisů („238“ i „více než 100“). Počet si nezapamatovávej – důležité je vědět, které klíčové předpisy NOZ nahradil (občanský a obchodní zákoník, zákon o rodině, o vlastnictví bytů, o sdružování občanů, o o.p.s.).' }
     ] },
     { title: 'Zásady soukromého práva (§ 1–9 NOZ)', blocks: [
+      { t: 'p', x: 'Zásady jsou základní myšlenky, na kterých zákoník stojí. Mají i praktický význam: pomáhají vyložit nejasné ustanovení a řešit situaci, na kterou zákon výslovně nepamatuje. Hlavní myšlenkou je svoboda – co není zakázáno, je dovoleno a lidé si své vztahy uspořádají sami. Ostatní zásady tuto svobodu vyvažují, aby ji nikdo nezneužíval: chrání slabší stranu, poctivost, dobré mravy a důvěru v dané slovo.' },
       { t: 'law', ref: '§ 1 NOZ', x: 'Soukromé právo tvoří ustanovení upravující vzájemná práva a povinnosti osob; jeho uplatňování je nezávislé na uplatňování práva veřejného. <b>Nezakazuje-li to zákon výslovně, mohou si osoby ujednat práva a povinnosti odchylně od zákona.</b> Zakázána jsou ujednání porušující <b>dobré mravy, veřejný pořádek nebo právo týkající se postavení osob</b> (včetně ochrany osobnosti).' },
       { t: 'icons', title: 'Základní zásady NOZ', items: [
         { i: '🤝', h: 'Autonomie vůle', x: 'smluvní svoboda; základ je <b>konsenzus</b>, zákon je <i>ultima ratio</i>; omezení jen zákonem (ochrana slabší strany)' },
@@ -102,6 +104,7 @@ registerTopic({
       { t: 'warn', x: 'Slajdy zdůrazňují, že NOZ <b>výslovně neobsahuje zásadu rovnosti stran</b> (dřívější absolutizace rovnosti zastírala přirozenou nerovnost). Zákon vychází z autonomie vůle a ochrany slabší strany.' }
     ] },
     { title: 'Nové pojmy NOZ', blocks: [
+      { t: 'p', x: 'Nový zákoník přinesl pojmy, které starší úprava neznala nebo na ně zapomněla. Většina z nich řeší konkrétní potíž: co s plotem na hranici pozemků, jak postavit dům na cizí půdě, jak vyčlenit majetek pro vnuky. Nauč se je proto vždy spolu se situací, pro kterou vznikly. Definici si pak snadno odvodíš, kdežto samotný název často mnoho nenapoví.' },
       { t: 'icons', title: 'Nemovitosti a sousedství', items: [
         { i: '🧱', h: 'Rozhrady', x: 'ploty, zdi, meze, strouhy na hranici pozemků' },
         { i: '🪹', h: 'Přivlastnění', x: 'nabytí věci, která nikomu nepatří (opuštěná), dovoluje-li to zákon' },
@@ -152,6 +155,7 @@ registerTopic({
       { t: 'tip', x: 'Vlastnictví = právo k věci (věc ti patří), absolutní. Pohledávka z kupní smlouvy je naopak relativní – působí jen vůči prodávajícímu. Proto se vlastnictví hájí vůči komukoli, pohledávka jen vůči dlužníkovi.' }
     ] },
     { title: 'Omezení vlastnického práva a sousedská práva', blocks: [
+      { t: 'p', x: 'Vlastník smí s věcí nakládat podle svého, ale ne bez hranic. Jeho svoboda končí tam, kde začíná právo souseda nebo důležitý zájem všech. Typickým příkladem jsou hluk, kouř nebo stín, které se přes hranici pozemku šíří samy. Právo tady hledá míru: běžné obtěžování musí soused snést, nepřiměřené ne. Zásah ve veřejném zájmu je možný také, ale jen za přísných podmínek a za náhradu.' },
       { t: 'ul', items: [
         '<b>Se souhlasem vlastníka:</b> věc přenechá na přechodnou dobu jinému nebo k ní zřídí věcné břemeno.',
         '<b>Ze zákona:</b> jen ve veřejném zájmu, který nelze uspokojit jinak, na nezbytnou dobu a v nezbytné míře, za <b>plnou náhradu</b> odpovídající míře dotčení (zpravidla v penězích, lze i jinak, ujednají-li strany). Ve stavu nouze či naléhavého veřejného zájmu lze vlastníkovu věc použít, nelze-li cíle dosáhnout jinak.',
@@ -211,6 +215,7 @@ registerTopic({
       ] } }
     ] },
     { title: 'Držba', blocks: [
+      { t: 'p', x: 'Držba je něco jiného než vlastnictví. Vlastnictví je právo, držba skutečnost: kdo s věcí zachází jako se svou. Obvykle je vlastník i držitelem, ale zloděj je držitelem také, jen vlastníkem není. Nájemce naopak věc sice má u sebe, ale ví, že je cizí, a proto ji jako vlastník nedrží. Rozlišovat to má smysl, protože právo pokojný stav chrání a poctivému držiteli dovolí stát se po určité době vlastníkem.' },
       { t: 'def', term: 'Držba', x: 'Faktická vláda nad věcí, kterou držitel ovládá a má vůli být jejím vlastníkem.', items: ['dva prvky: faktická moc nad věcí + vůle vykonávat právo pro sebe', 'držitelem je ten, kdo vykonává právo pro sebe', 'objektem je právo, které lze právním jednáním převést a které připouští trvalý nebo opakovaný výkon; osobní právo předmětem držby ani vydržení není'] },
       { t: 'table', head: ['Znak držby', 'Obsah'], rows: [
         ['<b>Řádná</b>', 'zakládá se na platném právním důvodu; kdo se ujme držby bezprostředně bez rušení cizí držby, z vůle předchozího držitele nebo na základě výroku orgánu veřejné moci'],

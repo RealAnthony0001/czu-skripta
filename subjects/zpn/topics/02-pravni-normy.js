@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Pojem, mody normativnosti, znaky', blocks: [
+      { t: 'p', x: 'Právní norma je jedno konkrétní pravidlo chování, zákon je text, ve kterém jsou taková pravidla zapsaná. Norma nepopisuje, jak se lidé chovají, ale jak se chovat mají, a proto ji nevyvrátí, že ji někdo porušil. Důležitá je i obecnost: míří na všechny, kdo se ocitnou v popsané situaci, ne na jmenovitě určenou osobu. Tím se liší od soudního rozhodnutí, které řeší jeden případ.' },
       { t: 'def', term: 'Právní norma', x: 'Obecně závazné pravidlo lidského chování stanovené nebo uznané státem (resp. mezinárodním společenstvím států).', items: ['jeho porušení stát sankcionuje (resp. sankcionují instituce vytvořené státy)', 'je základní jednotkou normativního právního aktu', 'každá norma má <b>preskriptivní</b> (předpisující) charakter'] },
       { t: 'icons', title: '4 znaky právní normy', items: [
         { i: '⚖️', h: 'Závaznost', x: 'stanovuje oprávnění a povinnosti' },
@@ -69,6 +70,7 @@ registerTopic({
       { t: 'tip', x: 'Postup u příkladů „určete H–D–S“: 1) najděte adresáta a podmínky (hypotéza), 2) co má/nesmí/může (dispozice), 3) co hrozí při porušení (sankce) – když v textu není, řekněte, že plyne z jiné normy.' }
     ] },
     { title: 'Druhy právních norem', blocks: [
+      { t: 'p', x: 'Normy se třídí proto, že z jejich druhu plyne, co s nimi lze dělat. Nejpraktičtější je dělení na kogentní a dispozitivní: od dispozitivní se strany mohou dohodou odchýlit a platí jen tehdy, když si nic jiného neujednaly, od kogentní se odchýlit nelze. Než tedy do smlouvy napíšeš něco jiného, než stojí v zákoně, musíš vědět, o který druh jde. Jednu normu lze přitom zařadit podle každého hlediska zvlášť.' },
       { t: 'tree', title: 'Podle způsobu vymezení pravidla chování', root: { h: 'Právní normy', kids: [
         { h: 'Přikazující', x: 'ukládají jednat určitým způsobem – např. přeprav. osoba na motocyklu užívá přilbu' },
         { h: 'Zakazující', x: 'ukládají zdržet se – např. nesmí vyhazovat předměty z vozidla' },
@@ -116,6 +118,7 @@ registerTopic({
       { t: 'tip', x: 'Absolutní imunita = nelze stíhat vůbec (nebo za určitý okruh jednání); relativní = lze po splnění podmínky (souhlas orgánu). Absolutní = <b>indemnita</b>.' }
     ] },
     { title: 'Platnost, účinnost, publikace', blocks: [
+      { t: 'p', x: 'Aby se lidé mohli zákonem řídit, musejí mít možnost se s ním nejdřív seznámit. Proto se předpisy vyhlašují ve Sbírce a mezi vyhlášením a dnem, kdy začnou zavazovat, bývá odstup. Platnost znamená, že předpis už existuje, účinnost, že podle něj vznikají práva a povinnosti. Při řešení případu je rozhodující účinnost – zpravidla se použije předpis účinný v době, kdy k události došlo, i když byl mezitím změněn.' },
       { t: 'svg', title: 'Platnost a účinnost na časové ose', x: ZPN.validityTimeline(), cap: 'Norma platí od vyhlášení ve Sbírce, účinná je až od dne určeného v předpisu (jinak 15. den po vyhlášení). Mezi tím už platí, ale ještě se jí není nutné řídit.' },
       { t: 'versus', title: 'Platnost × účinnost', x: 'Platnost a účinnost jsou dvě fáze „života“ předpisu. Dnem vyhlášení ve Sbírce se předpis stává platným – existuje, je součástí právního řádu a každý se s ním může seznámit, ale ještě se jím nikdo řídit nemusí. Účinným se stává dnem uvedeným v předpisu, jinak patnáctým dnem po vyhlášení, a teprve od té chvíle zakládá práva a povinnosti a dá se vymáhat. Mezidobí dává lidem i úřadům čas připravit se na změnu. Oba okamžiky mohou splynout, pokud předpis nabývá účinnosti dnem vyhlášení.', cols: [
         { h: 'Platnost', items: ['nastává dnem vyhlášení (publikace)', 'norma je v právním řádu, lze se seznámit s obsahem', 'zaniká derogací'] },

@@ -48,6 +48,7 @@ registerTopic({
       { t: 'tip', x: 'Absolutní = <b>proti všem</b> (vlastním dům – kdokoli ho musí respektovat). Relativní = <b>proti jednomu</b> (dlužím ti 5 000 Kč – jen já ti musím platit). Pramenem závazkového práva je hlavně OZ; doplňují ho zvláštní zákony (např. o spotřebitelském úvěru, zákoník práce) a podzákonné předpisy (např. nařízení vlády 351/2013 Sb. o úrocích z prodlení).' }
     ] },
     { title: 'Zásady smluvního práva', blocks: [
+      { t: 'p', x: 'Smlouva je nástroj, kterým si lidé sami vytvářejí pravidla závazná jen pro ně. Aby to fungovalo, musí platit dvě věci zároveň: svoboda rozhodnout se, zda, s kým a o čem se dohodnu, a povinnost danou dohodu dodržet. Bez svobody by smlouva byla jen příkazem, bez závaznosti jen nezávazným přáním. Ostatní zásady obě myšlenky zpřesňují a brání tomu, aby je jedna strana obrátila proti druhé.' },
       { t: 'table', head: ['Zásada', 'Obsah'], rows: [
         ['<b>Pacta sunt servanda</b> (§ 3 odst. 2 písm. d)', 'smlouvy se musí dodržovat – bez toho by uzavírání smluv nemělo smysl'],
         ['<b>Dobrá víra a poctivost</b> (§ 6, 7)', 'povinnost jednat poctivě; nikdo se nemůže dovolávat vlastní nepoctivosti'],
@@ -81,6 +82,7 @@ registerTopic({
       { t: 'ex', x: 'Eshop vystaví notebook za 20 000 Kč. Zákazník napíše: „Beru ho, ale s dopravou zdarma.“ Jde o akceptaci s dodatkem, tedy o <b>novou nabídku</b> – smlouva zatím nevznikla. Teprve když prodejce souhlasí, je smlouva uzavřena.' }
     ] },
     { title: 'Před uzavřením: jednání, neúplná smlouva, změna okolností', blocks: [
+      { t: 'p', x: 'Smlouva nevzniká najednou, předchází jí jednání. I v této době platí pravidla: nikdo nemusí smlouvu uzavřít, ale nesmí jednání jen předstírat ani zamlčet důležité informace. Další instituty řeší, co dělat, když se strany na něčem nedohodly nebo když se po uzavření změnily poměry. Obecně platí, že smlouva trvá a riziko změny nese každý sám; zákon zasahuje jen u podstatných a nepředvídatelných změn.' },
       { t: 'table', head: ['Institut', 'Obsah'], rows: [
         ['<b>Informační povinnost</b> (§ 1728)', 'při dodržení dobré víry může každý vést jednání bez povinnosti smlouvu uzavřít a neodpovídá za její neuzavření; zákaz předstíraného jednání; strany si sdělí všechny skutkové a právní okolnosti'],
         ['<b>Předsmluvní odpovědnost</b> (§ 1729)', 'bezdůvodné ukončení jednání je nepoctivé; nepoctivá strana nahradí škodu. Podmínka: jednání dospělo tak daleko, že se uzavření jevilo jako vysoce pravděpodobné. Výše je omezena ztrátou z obdobných případů (nemusí se prokazovat ztráta z konkrétní smlouvy); nárok na náklady i ušlý zisk'],
@@ -111,6 +113,7 @@ registerTopic({
       { t: 'p', x: '<b>Společné dluhy a pohledávky</b> <i>(doplněno)</i>: u více dlužníků je dluh buď <b>solidární</b> (věřitel může chtít celé plnění po kterémkoli), nebo <b>dílčí</b> (každý jen svůj podíl).' }
     ] },
     { title: 'Zánik závazku a prodlení', blocks: [
+      { t: 'p', x: 'Závazek vzniká proto, aby zanikl – nejlépe tím, že dlužník řádně a včas splní. Ostatní způsoby přicházejí na řadu, když se splnit nedá, nemusí nebo nechce: strany se dohodnou, vzájemné dluhy se započtou, jedna strana smlouvu ukončí. Prodlení znamená, že se neplnilo včas. Závazek tím nekončí, ale věřitel získává další práva, například na úrok z prodlení nebo za určitých podmínek na odstoupení.' },
       { t: 'table', head: ['Způsob zániku', 'Obsah', 'Příklad'], rows: [
         ['<b>Splnění</b>', 'řádné a včasné splnění dluhu', 'zaplacení kupní ceny'],
         ['<b>Dohoda</b>', 'strany si ujednají zánik, aniž vznikne nový závazek', 'dohoda o zrušení nájmu'],

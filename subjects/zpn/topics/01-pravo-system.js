@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Pojem a historie práva', blocks: [
+      { t: 'p', x: 'Kde žije víc lidí pohromadě, vznikají spory a s nimi potřeba pravidel. Pravidla dává i morálka, náboženství nebo slušné chování, právo se od nich ale liší tím, že jeho dodržení může vynutit stát. Z historie je vidět, jak se k tomu došlo: nejdřív platilo to, co se dělalo odjakživa, potom se zvyky začaly zapisovat, aby byly pro všechny stejné a předem známé. Právo se přitom nevyčerpává textem zákona – stejně důležité je, jak se používá a zda ho lidé považují za spravedlivé.' },
       { t: 'ul', items: [
         'Právo vzniklo jako <b>historický fenomén</b>, když se společnost začala organizovat a potřebovala vnitřní řád.',
         'Pravidla byla původně <b>nepsaná a zvyková</b>, postupně se z nich staly závazné a státem vynutitelné <b>právní normy</b>; dnes má právo psanou formu.',
@@ -62,6 +63,7 @@ registerTopic({
       { t: 'tip', x: 'Mnemotechnika: kontinent = <b>kodex</b> (předpis), ostrov = <b>případ</b> (precedent), islám = <b>šaría</b>.' }
     ] },
     { title: 'Dualismus práva', blocks: [
+      { t: 'p', x: 'Slovo „právo“ má několik významů a právníci je rozlišují pomocí dvojic. Nejsou to různé druhy práva ležící vedle sebe, ale různé otázky, které lze položit k témuž pravidlu. U pravidla, že kupující musí zaplatit cenu, se můžeme ptát, zda je součástí zákona, komu dává nárok, zda říká, co má kdo udělat, nebo jak se toho domoci, a zda jsou si strany rovny. Každá otázka odpovídá jedné dvojici.' },
       { t: 'tree', title: 'Dualismus = „dvojí pohled na právo“', root: { h: 'Dualismus práva', kids: [
         { h: 'Přirozené × pozitivní' },
         { h: 'Objektivní × subjektivní', x: 'co je právo × co smím já' },
@@ -90,6 +92,7 @@ registerTopic({
       { t: 'svg', title: 'Absolutní × relativní právo', x: ZPN.absRel(), cap: 'Vlevo působí právo vůči všem, vpravo jen mezi věřitelem a dlužníkem.' }
     ] },
     { title: 'Prameny práva', blocks: [
+      { t: 'p', x: 'Pramen práva odpovídá na praktickou otázku: kde se dočtu, co platí? V Česku hlavně v zákonech a dalších psaných předpisech, v anglosaských zemích mají velký význam také rozsudky. Rozlišovat prameny je důležité proto, že nemají stejnou sílu. Odporuje-li vyhláška zákonu, přednost má zákon, a odporuje-li zákon ústavě, přednost má ústava. Kdo hledá odpověď na právní otázku, musí proto vědět nejen co je někde napsáno, ale i kde.' },
       { t: 'def', term: 'Pramen práva', x: 'Forma objektivního práva, která obsahuje právní normy.', items: ['liší se podle právního systému a kultury', 'každý stát má unikátní kombinaci pramenů'] },
       { t: 'tree', title: 'Čtyři základní prameny', root: { h: 'Prameny práva', kids: [
         { h: 'Normativní právní akty', x: 'soubory norem vydané orgánem veřejné moci v náležité formě; výsledek legislativního procesu' },
@@ -132,6 +135,7 @@ registerTopic({
       { t: 'warn', x: 'Pozor: zákon <b>není</b> totéž co právní předpis. Právní předpis je širší pojem (zákony, nařízení, vyhlášky…). Zákon je jen jeden z druhů předpisů.' }
     ] },
     { title: 'Mezinárodní právo a právo EU', blocks: [
+      { t: 'p', x: 'Český zákon platí na území Česka, jenže obchod, cestování i rodinné vztahy hranice překračují. Mezinárodní právo veřejné upravuje vztahy mezi státy samotnými, mezinárodní právo soukromé pomáhá určit, podle práva kterého státu se posoudí například smlouva s cizincem. Právo EU stojí stranou: členské státy na Unii přenesly část pravomocí, takže některé její předpisy platí u nás přímo, aniž by je musel schválit český parlament.' },
       { t: 'icons', title: 'Mezinárodní právo a EU', items: [
         { i: '🌐', h: 'Mezinárodní právo veřejné', x: 'vztahy mezi státy a mezinárodními organizacemi' },
         { i: '🧳', h: 'Mezinárodní právo soukromé', x: 'mezinárodní vztahy soukromých osob – které právo se použije a který soud je příslušný' },

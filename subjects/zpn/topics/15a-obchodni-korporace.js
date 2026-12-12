@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Právní formy podnikání', blocks: [
+      { t: 'p', x: 'Volba formy je hlavně rozhodnutí o riziku. Živnostník začne rychle a levně, ale za dluhy ručí vším, co má. Společnost s ručením omezeným osobní majetek chrání lépe, zato přináší více formalit. Osobní společnosti stojí na důvěře mezi společníky, kteří za dluhy ručí sami, kapitálové na vloženém majetku. Při srovnávání si proto všímej tří věcí: kdo ručí, kolik je třeba vložit a kdo rozhoduje.' },
       { t: 'svg', title: 'Formy podnikání v ČR', x: ZPN.formyPodnikani(), cap: 'Každý řádek je jedna forma: zda je právnickou osobou, kdo ručí za dluhy a jaký je minimální základní kapitál. Červeně OSVČ a osobní společnosti (ručí se osobně), modře kapitálové společnosti a družstvo (ručí společnost svým majetkem).' },
       { t: 'table', head: ['Forma', 'Statutární orgán', 'Nejvyšší orgán', 'Kontrolní orgán', 'Fakultativní orgány'], rows: [
         ['<b>OSVČ</b> (živnostník)', 'podnikatel', 'podnikatel', 'není', 'nejsou'],
@@ -63,6 +64,7 @@ registerTopic({
       { t: 'p', x: '<b>Úrovně úpravy</b> podle obecnosti: obecná ustanovení OZ o právnických osobách (§ 118–209) a korporacích (§ 210–213) → obecná úprava obchodních korporací v ZOK (§ 1–94) → konkrétní formy (např. s.r.o. § 132–242). ZOK se oproti dřívější úpravě podrobněji věnuje výkonu funkce, odměňování, kontrole rozhodování manažerů a jejich odpovědnosti.' }
     ] },
     { title: 'Založení a vznik, zrušení a zánik', blocks: [
+      { t: 'p', x: 'Společnost se nerodí v jediném okamžiku. Založením se zakladatelé dohodnou, že ji chtějí a jaká bude, vznikem, tedy zápisem do rejstříku, se z ní stane samostatná osoba. Mezitím ještě neexistuje, takže kdo jejím jménem jedná, zavazuje se zatím sám. Stejná dvojice je i na konci: zrušením se rozhodne, že má skončit, a zaniká teprve výmazem, až jsou vypořádány její dluhy a majetek.' },
       { t: 'svg', title: 'Založení × vznik obchodní společnosti', x: ZPN.zalozeniVznik(), cap: 'Časová osa: založení (modře) uzavřením společenské smlouvy, oranžový úsek je lhůta 6 měsíců na podání návrhu, vznik (červeně) zápisem do obchodního rejstříku. Pod osou, co platí v každém okamžiku; dole následek zmeškání lhůty a pořadí zrušení a zániku.' },
       { t: 'ul', items: [
         '<b>Založení</b> = uzavření <b>společenské smlouvy</b> (nebo zakladatelské listiny) podle obecných pravidel o smlouvách – konsensus všech společníků; podpisy <b>úředně ověřené</b>. U s.r.o. a a.s. forma <b>notářského zápisu</b>.',
@@ -104,6 +106,7 @@ registerTopic({
       { t: 'p', x: '<b>Rezervní fond</b> se povinně zřizuje u kapitálových společností; lze ho použít ke krytí ztrát; tvoří se ze zisku běžného období po zdanění nebo z jiných vlastních fondů.' }
     ] },
     { title: 'Společenská smlouva, zakladatelská listina, stanovy', blocks: [
+      { t: 'p', x: 'Zakladatelský dokument je „ústavou“ společnosti: určuje, jak se jmenuje, co dělá, kdo do ní co vložil a jak se rozhoduje. Název se liší podle počtu zakladatelů a druhu korporace, účel zůstává stejný. Protože dokument zavazuje i budoucí společníky a spoléhají na něj obchodní partneři, vyžaduje se u něj přísnější forma a ukládá se ve veřejně přístupné sbírce listin.' },
       { t: 'table', head: ['Dokument', 'Kdy a v jaké formě'], rows: [
         ['<b>Společenská smlouva</b>', 'jí zakládají korporaci <b>alespoň dva</b> společníci; písemně s úředně ověřenými podpisy všech zakladatelů; u <b>kapitálové společnosti veřejná listina</b>; u družstva se přijímá na <b>ustavující schůzi</b>; u a.s. jsou její součástí stanovy'],
         ['<b>Zakladatelská listina</b>', 'jediný zakladatel; forma notářského zápisu; stejné podstatné části jako společenská smlouva; v praxi u s.r.o., a.s., v.o.s. či družstva'],
@@ -137,6 +140,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Podrobnosti k jednotlivým formám (Cvičení 5)', blocks: [
+      { t: 'p', x: 'U každé formy se vyplatí sledovat stejnou otázku: co může věřitel od společníků žádat, když společnost neplatí? U komanditní společnosti závisí odpověď na tom, který společník to je, u společnosti s ručením omezeným na tom, zda jsou vklady splacené. Pravidla o splácení vkladů, o komanditní sumě i o názvu firmy slouží k tomu, aby si to věřitel mohl předem zjistit z rejstříku.' },
       { t: 'def', term: 'Komanditní suma (k.s.)', x: 'Částka zapsaná do obchodního rejstříku, do níž konkrétní <b>komanditista</b> ručí za dluhy společnosti, určí-li to společenská smlouva.', items: [
         'jinak komanditista ručí společně a nerozdílně do výše svého <b>nesplaceného vkladu</b> podle zápisu v OR',
         'komanditní suma se realizuje <b>mimo vkladovou povinnost</b>',

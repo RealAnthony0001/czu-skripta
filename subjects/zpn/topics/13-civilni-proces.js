@@ -45,6 +45,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Soustava soudů', blocks: [
+      { t: 'p', x: 'Soudů je víc stupňů proto, aby chybu jednoho mohl napravit jiný. Většina sporů začíná u okresního soudu, odvolání řeší soud krajský; složitější věci začínají rovnou u krajského a odvolání pak patří soudu vrchnímu. Nejvyšší soud už znovu nezjišťuje, co se stalo, ale dbá na to, aby soudy rozhodovaly jednotně. Spory s úřady mají vlastní větev, v jejímž čele stojí Nejvyšší správní soud.' },
       { t: 'svg', title: 'Soustava soudů ČR', x: ZPN.soustavaSoudu(), cap: 'Vlevo obecné soudy od nejnižšího (okresní, modře) po Nejvyšší soud; vpravo správní soudnictví. Šipky ukazují, kam míří opravný prostředek proti rozhodnutí nižšího soudu. Text vedle krajských a okresních soudů říká, kdy rozhodují v 1. stupni.' },
       { t: 'ul', items: [
         '<b>Nejvyšší soud</b> a <b>Nejvyšší správní soud</b> – oba v Brně.',
@@ -183,6 +184,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Opravné prostředky', blocks: [
+      { t: 'p', x: 'Klíčovým okamžikem je právní moc. Do té doby rozhodnutí není konečné a účastník se může bránit řádným opravným prostředkem, typicky odvoláním. Po právní moci se na rozhodnutí musí dát spolehnout, takže ho lze zpochybnit jen výjimečně a z přísně vymezených důvodů. U každého prostředku se proto ptej na tři věci: proti čemu směřuje, v jaké lhůtě se podává a kdo o něm rozhoduje.' },
       { t: 'svg', title: 'Řádné × mimořádné opravné prostředky', x: ZPN.opravneCivil(), cap: 'Časová osa od doručení rozhodnutí: oranžový úsek je 15denní lhůta k odvolání, po ní nastává právní moc (červeně), růžový úsek je lhůta k plnění a po ní vykonatelnost. Dole: řádné prostředky míří proti nepravomocnému rozhodnutí, mimořádné proti pravomocnému.' },
       { t: 'table', head: ['Řádný prostředek', 'Proti čemu'], rows: [
         ['<b>Odvolání</b>', 'proti rozsudku nebo usnesení'],
@@ -238,6 +240,7 @@ registerTopic({
       { t: 'p', x: 'Poplatek za rozhodčí řízení u tuzemských sporů s předmětem do 50 000 000 Kč činí podle slajdů <b>5 % z hodnoty sporu</b>, minimálně <b>11 000 Kč</b>; na seznamu rozhodců jsou odborníci z práva a ekonomiky.' }
     ] },
     { title: 'Terminologie po rekodifikaci', blocks: [
+      { t: 'p', x: 'Nový občanský zákoník změnil řadu zavedených slov, ale ve starších učebnicích, rozsudcích i v běžné řeči se s dřívějšími výrazy dál setkáš. U většiny dvojic se změnil hlavně název, význam zůstal podobný. Tabulku používej jako slovníček a v odpovědích se drž nových pojmů.' },
       { t: 'table', head: ['Nový pojem (NOZ)', 'Dříve'], rows: [
         ['<b>právní osobnost</b>', 'způsobilost k právům a povinnostem'],
         ['<b>svéprávnost</b>', 'způsobilost k právním úkonům'],

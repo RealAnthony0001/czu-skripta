@@ -118,6 +118,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Smlouva o dílo', blocks: [
+      { t: 'p', x: 'Podstatou smlouvy o dílo je výsledek. Objednatel neplatí za to, že někdo pracuje, ale za opravené auto nebo postavený plot, a zhotovitel nese riziko, že to bude trvat déle nebo stát víc, než čekal. Tím se liší od pracovní smlouvy. Od kupní smlouvy se liší tím, že věc teprve vzniká nebo se upravuje podle přání objednatele. Nejčastější spory se týkají ceny a kvality, proto je dobré obojí popsat co nejpřesněji.' },
       { t: 'def', term: 'Smlouva o dílo (§ 2586)', x: '<b>Zhotovitel</b> provede na svůj náklad a nebezpečí pro objednatele dílo, <b>objednatel</b> dílo převezme a zaplatí cenu.', items: ['dílem je zhotovení určité věci (nespadá-li pod kupní smlouvu), údržba, oprava nebo úprava věci, nebo činnost s jiným výsledkem (§ 2587); vždy i zhotovení, údržba, oprava nebo úprava stavby', 'písemná forma se nevyžaduje', 'zhotovitel je nově oprávněn zhotovenou věc prodat, jestliže ji objednatel včas nepřevezme'] },
       { t: 'ul', items: [
         '<b>Podstatné náležitosti:</b> označení stran, vymezení díla, závazek provést dílo na vlastní náklad a nebezpečí, závazek objednatele dílo převzít a zaplatit cenu.',

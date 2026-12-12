@@ -138,6 +138,7 @@ registerTopic({
       { t: 'p', x: '<b>Státní zastupitelství</b> (čl. 80, zákon č. 283/1993 Sb.): zejména zastupuje veřejnou žalobu v trestním řízení. Podle slajdů je řazeno k orgánům moci výkonné.' }
     ] },
     { title: 'Moc soudní a Ústavní soud', blocks: [
+      { t: 'p', x: 'Soud rozhoduje spory a o vině, a proto na něj nikdo nesmí tlačit – ani vláda, ani parlament. Tomu slouží záruky nezávislosti: soudce je jmenován bez časového omezení, nelze ho kvůli rozhodnutí odvolat a nesmí zároveň zastávat jiné mocenské funkce. Ústavní soud stojí mimo soustavu obecných soudů. Nepřezkoumává, zda soudy správně použily běžný zákon, ale zda nebyla porušena ústava a základní práva.' },
       { t: 'ul', items: [
         'Ústavou zaručena <b>nezávislost</b> výkonu soudcovské funkce (čl. 81); při rozhodování je soudce <b>vázán pouze zákonem</b>.',
         '<b>Soudce</b>: bezúhonný občan, ukončené právnické vysokoškolské vzdělání, praxe justičního čekatele, odborná justiční zkouška, neslučitelnost funkcí. Jmenuje ho <b>prezident</b> bez časového omezení.'
@@ -260,6 +261,7 @@ registerTopic({
       { t: 'warn', x: 'Svoboda vyznání, projevu, shromažďování a sdružování nejsou neomezená – lze je omezit zákonem v případech stanovených Listinou (např. čl. 14 odst. 3 uvádí taxativní důvody pro omezení pohybu a pobytu). Povinnosti lze ukládat jen na základě zákona (čl. 4).' }
     ] },
     { title: 'Ochránce práv a subjekty ústavního práva', blocks: [
+      { t: 'p', x: 'Člověk, kterému úřad neodpovídá nebo s ním zachází nespravedlivě, se vždy nemusí nebo nemůže soudit. Ochránce práv nabízí mírnější cestu: případ prošetří a úřadu doporučí nápravu. Rozhodnutí úřadu sám zrušit nemůže, jeho síla spočívá ve zveřejnění a v autoritě. Druhá část sekce ukazuje, kdo všechno v ústavním právu vystupuje. Vedle státu a jeho orgánů to jsou i jednotlivci, kteří jsou nositeli základních práv.' },
       { t: 'versus', title: 'Veřejný ochránce práv × Evropský veřejný ochránce práv', x: 'Oba ochránci pomáhají lidem proti špatně fungujícím úřadům, liší se tím, na které úřady dosáhnou. Český veřejný ochránce práv prošetřuje postup českých úřadů včetně jejich nečinnosti, dohlíží na zacházení s lidmi omezenými na svobodě a pomáhá obětem diskriminace. Evropský veřejný ochránce práv vyšetřuje stížnosti na nesprávný postup institucí a orgánů Evropské unie, například Evropské komise. Ani jeden nemůže rozhodnutí úřadu zrušit ani změnit – mají jen doporučovací pravomoc a jejich síla spočívá v autoritě a v tom, že úřady musí na jejich zjištění reagovat.', cols: [
         { h: 'Veřejný ochránce práv (ombudsman)', items: [
           'V ČR od roku 2000',

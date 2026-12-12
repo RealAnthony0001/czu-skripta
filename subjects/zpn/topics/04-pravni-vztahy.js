@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Právní vztah, předpoklady a prvky', blocks: [
+      { t: 'p', x: 'Lidé mezi sebou mají mnoho vztahů, ale jen některé jsou právní. Přátelství právo neupravuje; půjčíš-li však kamarádovi peníze, vznikne vztah, ve kterém máš právo na jejich vrácení a on povinnost je vrátit. K jeho vzniku jsou potřeba dvě věci: pravidlo, které na situaci pamatuje, a událost, která pravidlo „spustí“. Při rozboru příkladu se proto vždy ptej, kdo jsou účastníci, čeho se vztah týká a jaká práva a povinnosti z něj plynou.' },
       { t: 'def', term: 'Právní vztah', x: 'Společenský vztah mezi nejméně dvěma konkrétně určenými subjekty, upravený právní normou.', items: ['účastníci jsou nositeli vzájemně spjatých subjektivních práv a povinností', 'veškeré vztahy mezi subjekty jsou společenské; teprve regulace právní normou z nich dělá právní'] },
       { t: 'tree', title: 'Předpoklady a prvky právního vztahu', root: { h: 'Právní vztah', kids: [
         { h: '2 předpoklady', kids: [
@@ -46,6 +47,7 @@ registerTopic({
       { t: 'ex', x: 'Převod nemovitosti: norma = občanský zákoník, skutečnost = uzavření kupní smlouvy (a zápis do katastru), subjekty = prodávající a kupující, objekt = nemovitost, obsah = povinnost předat a převést vlastnictví × povinnost zaplatit cenu.' }
     ] },
     { title: 'Právní skutečnosti a jejich členění', blocks: [
+      { t: 'p', x: 'Samotný zákon nikomu konkrétní právo nedá, musí se něco stát. Právní skutečnost je právě taková událost, se kterou norma spojuje následek: podpis smlouvy, narození, škoda, uplynutí času. Třídí se podle dvou otázek – závisela na vůli člověka a byla v souladu s právem? Z odpovědi plynou různé následky: z dovoleného jednání vznikají práva a povinnosti, které si strany zvolily, z protiprávního povinnost nést následky.' },
       { t: 'def', term: 'Právní skutečnost', x: 'Okolnost právně významná – právní norma s ní spojuje vznik, změnu nebo zánik právního vztahu.', items: ['tj. subjektivních práv a právních povinností'] },
       { t: 'svg', title: 'Právní skutečnosti: vůle × soulad s právem', x: ZPN.factsDiagram(), cap: 'Dvě osy – závislost na vůli a soulad s právem – dávají čtyři druhy právních skutečností (právní jednání, protiprávní jednání, právní událost, protiprávní stav); zvláštní je konstitutivní rozhodnutí.' },
       { t: 'tree', title: 'Čtyři druhy + konstitutivní rozhodnutí', root: { h: 'Právní skutečnosti', kids: [
@@ -69,6 +71,7 @@ registerTopic({
       { t: 'warn', x: 'Záměna: <b>protiprávní jednání</b> (projev vůle, vědomé chování) × <b>protiprávní stav</b> (nezávislý na vůli). Smrt a narození jsou <b>právní události</b>, ne právní jednání. Rozhodnutí soudu je samostatný druh (konstitutivní), ne právní jednání účastníků.' }
     ] },
     { title: 'Fyzické osoby (subjekt)', blocks: [
+      { t: 'p', x: 'Fyzická osoba je každý člověk a právo u ní rozlišuje, co může mít a co může sama udělat. Vlastnit dům může i novorozenec, ale prodat ho sám nemůže, protože nedokáže posoudit následky. Schopnost samostatně jednat proto přichází postupně s věkem a rozumovou vyspělostí. Omezit ji u dospělého smí jedině soud, a to jen v jeho zájmu a v nezbytném rozsahu. Za toho, kdo sám jednat nemůže, jedná zástupce.' },
       { t: 'versus', title: 'Způsobilosti fyzické osoby', x: 'Tři způsobilosti odpovídají na tři různé otázky. Právní osobnost: může člověk vůbec mít práva a povinnosti? Ano, každý od narození do smrti – i novorozenec může být vlastníkem nebo dědicem. Svéprávnost: může je sám vlastním jednáním získávat a zavazovat se? Plně až od 18 let; nezletilý jedná sám jen v záležitostech přiměřených svému věku, jinak za něj jednají rodiče. Deliktní způsobilost: odpovídá za škodu nebo protiprávní čin, který způsobil? U škody rozhoduje, zda byl schopen ovládnout své jednání a posoudit jeho následky. Novorozenec tak má právní osobnost, ale není svéprávný ani deliktně způsobilý.', cols: [
         { h: 'Právní osobnost (§ 15 odst. 1)', items: ['způsobilost mít práva a povinnosti', 'od narození do smrti', 'nelze omezit, odejmout ani se jí vzdát', 'počaté dítě = narozené, vyhovuje-li to jeho zájmům a narodí-li se živé (§ 23)'] },
         { h: 'Svéprávnost (§ 15 odst. 2)', items: ['způsobilost nabývat práva a zavazovat se vlastním právním jednáním', 'plná od 18 let (zletilost)', 'dříve: přiznání soudem od 16 let (§ 37: schopen se sám živit, souhlas zák. zástupce) nebo uzavření manželství', 'nezletilý svéprávný k jednáním přiměřeným rozumové a volní vyspělosti'] },
@@ -116,6 +119,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Právnické osoby (subjekt)', blocks: [
+      { t: 'p', x: 'Právnická osoba je výtvor práva: zákon umožňuje, aby se na organizaci hledělo, jako by byla osobou. Má vlastní majetek, uzavírá smlouvy svým jménem a trvá, i když se její členové vymění. Praktický důsledek je velký – za dluhy společnosti odpovídá především společnost, ne automaticky lidé, kteří za ní stojí. Protože sama nemá vůli ani ruce, jednají za ni lidé v jejích orgánech.' },
       { t: 'def', term: 'Právnická osoba (§ 20)', x: 'Organizovaná jednotka, o níž zákon stanoví, že má právní osobnost (nebo jejíž právní osobnost uznává).', items: ['umělý útvar vytvořený právem, aby sloužil zájmům lidí – soukromým (běžná banka) nebo veřejným (ČNB)', 'právnickou osobou je i <b>stát</b> (§ 21)', 'PO veřejného práva se řídí hlavně zvláštními zákony (obce, ČNB, veřejné vysoké školy)'] },
       { t: 'tree', title: 'Typy právnických osob', root: { h: 'Právnická osoba', kids: [
         { h: 'Korporace (§ 210 an.)', x: 'základ = osobní složka, členové (corpus)', kids: [
@@ -146,6 +150,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Zastoupení a opatrovnictví', blocks: [
+      { t: 'p', x: 'Ne všechno můžeme nebo chceme vyřídit sami. Zástupce jedná místo zastoupeného a následky jeho jednání dopadají přímo na zastoupeného, jako by jednal sám. Proto je důležité, odkud oprávnění pochází a jak daleko sahá: může ho dát zastoupený sám plnou mocí, zákon (rodiče za dítě), nebo soud. Kdo se zástupcem jedná, měl by si rozsah oprávnění ověřit, protože jeho překročení vyvolává otázku, kdo je vlastně vázán.' },
       { t: 'def', term: 'Zastoupení', x: 'Kdo je oprávněn právně jednat jménem jiného, je jeho zástupcem.', items: ['práva a povinnosti z jednání vznikají <b>přímo zastoupenému</b>', 'zastoupit nemůže ten, jehož zájmy jsou v rozporu se zájmy zastoupeného', 'u smluvního zastoupení jen pokud zastoupený o rozporu věděl či musel vědět'] },
       { t: 'icons', title: 'Druhy zastoupení', items: [
         { i: '📝', h: 'Smluvní (plná moc)', x: 'strany se ujednají; zmocnitel vymezí rozsah' },

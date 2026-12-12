@@ -40,6 +40,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Počítání času a lhůt (§ 605–608 OZ)', blocks: [
+      { t: 'p', x: 'Čas v právu rozhoduje o tom, zda ještě můžeš něco udělat, nebo už je pozdě, a chyba o jediný den může znamenat prohru. Pravidla proto musejí být stejná pro všechny. Začátek se počítá až následujícím dnem, aby nezáleželo na hodině, kdy k události došlo. Konec, který připadne na víkend nebo svátek, se posouvá, protože tehdy by se nedalo nic vyřídit. U každého příkladu nejdřív urči, co lhůtu spustilo, a teprve potom počítej.' },
       { t: 'flow', title: 'Postup při počítání lhůty', steps: [
         { h: '1. Rozhodná skutečnost', x: 'najdi událost, od které se počítá' },
         { h: '2. Začátek', x: 'lhůta začne dnem následujícím' },
@@ -82,6 +83,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Promlčení (§ 609 an.)', blocks: [
+      { t: 'p', x: 'Po letech se ztrácejí doklady a svědci zapomínají, takže by soud těžko zjišťoval pravdu. Právo proto motivuje věřitele, aby svůj nárok uplatnil včas. Promlčený dluh nezmizí. Dlužník ho může dobrovolně zaplatit a peníze pak nedostane zpět. Pokud ale platit nechce, stačí mu u soudu namítnout promlčení a věřitel neuspěje. Všimni si, že aktivní musí být dlužník – soud ho na promlčení sám neupozorní.' },
       { t: 'def', term: 'Promlčení', x: 'Doba, po kterou lze právo úspěšně uplatnit u soudu.', items: ['uplynutím promlčecí doby <b>právo nezaniká</b>, jen se oslabuje jeho vymahatelnost', 'dlužník může odepřít plnění', 'zbývá tzv. <b>naturální obligace</b> (dluh existuje, ale nelze jej vynutit)'] },
       { t: 'ol', items: [
         '<b>Námitka dlužníka:</b> soud k promlčení přihlédne <b>jen na námitku</b> osoby, které se týká (zpravidla žalovaný). Nenamítne-li, soud právo žalobci přizná (a právo přiznané rozhodnutím se pak promlčuje 10 let).',
@@ -116,6 +118,7 @@ registerTopic({
       { t: 'warn', x: 'Slajd uvádí, že po nenamítnutí promlčení je nárok „vymahatelný dalších 10 let“ – přesněji: právo přiznané pravomocným rozhodnutím soudu se promlčuje v 10leté době. Dále: slajd mluví o „promlčení do 3 let od seznámení se s důvodem neplatnosti“ u relativní neplatnosti – jde o promlčecí dobu uplatnění tohoto práva (viz téma Právní jednání).' }
     ] },
     { title: 'Prekluze', blocks: [
+      { t: 'p', x: 'U některých práv nestačí, že se časem oslabí, po uplynutí lhůty mají zaniknout úplně. Důvodem je potřeba rychlé jistoty: prodávající má vědět, do kdy ještě může přijít reklamace. Protože právo už neexistuje, soud k tomu přihlédne sám a kdo po lhůtě plnil, plnil bez důvodu a může žádat vrácení. Prekluze je výjimka, nastává jen tam, kde ji zákon výslovně stanoví.' },
       { t: 'def', term: 'Prekluze (propadná lhůta)', x: 'V soukromém právu znamená nejen zánik nároku, ale <b>úplný zánik samotného práva</b> uplynutím lhůty.', items: ['označuje se jako propadná lhůta'] },
       { t: 'ul', items: [
         'K prekluzi soud přihlíží <b>z úřední povinnosti</b> (bez námitky).',
@@ -130,6 +133,7 @@ registerTopic({
       { t: 'ex', x: 'Pepa koupil 10. 3. 2024 notebook a po 26 měsících (v květnu 2026) uplatní reklamaci vady, která existovala při převzetí. Lhůta pro uplatnění práva z vadného plnění (24 měsíců) je <b>prekluzivní</b> – právo zaniklo. Prodejce nemusí reklamaci řešit (soud by k prekluzi přihlédl sám). Pokud by mu ale prodejce přesto „uznal“ a vyplatil kompenzaci, jde o plnění bez právního důvodu – bezdůvodné obohacení.' }
     ] },
     { title: 'Promlčení × prekluze', blocks: [
+      { t: 'p', x: 'Obě úpravy trestají nečinnost, ale různě přísně, a záměna je častou chybou. Pomůže jednoduchá otázka: existuje právo ještě po uplynutí doby? U promlčení ano, jen ho nelze proti vůli dlužníka vynutit. U prekluze ne. Z toho se dají odvodit všechny ostatní rozdíly – zda je nutná námitka a zda si věřitel smí nechat to, co dostal opožděně.' },
       { t: 'svg', title: 'Co zbude po uplynutí doby', x: ZPN.promlceniDiagram(), cap: 'Po promlčení právo trvá a dlužník může namítnout promlčení (soud jen na námitku); po prekluzi právo zaniklo a soud k tomu přihlédne sám. Plnění po promlčení nelze žádat zpět, po prekluzi se vrací jako bezdůvodné obohacení.' },
       { t: 'versus', title: 'Promlčení × prekluze', x: 'Obě instituce dopadají na toho, kdo své právo dlouho neuplatňuje, ale s různou přísností. Promlčením právo nezanikne, jen se oslabí: dlužník může odmítnout plnit, pokud promlčení u soudu namítne; když nenamítne, soud věřiteli vyhoví, a když dlužník promlčený dluh dobrovolně zaplatí, nemůže peníze chtít zpět. Prekluzí právo zanikne úplně: soud k tomu přihlédne sám, i když to nikdo nenamítá, a co bylo plněno po prekluzi, je bezdůvodné obohacení, které se musí vrátit. Promlčení tedy dává dlužníkovi možnost bránit se, prekluze rychle a definitivně uzavírá právní stav.', cols: [
         { h: 'Promlčení', items: ['Právo trvá, ztrácí vymahatelnost (naturální obligace).', 'Soud přihlíží jen na námitku dlužníka.', 'Plnění po uplynutí není bezdůvodné obohacení – nelze vrátit.', 'Obecně 3 roky / 10 let objektivně; lze ujednat 1–15 let.', 'Stavění a neklid ano – běh se může obnovit.', 'Cíl: ochrana dlužníka a právní jistoty; věřitel nesmí být pasivní.'] },

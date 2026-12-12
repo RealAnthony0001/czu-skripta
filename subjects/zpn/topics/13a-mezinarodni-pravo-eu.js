@@ -24,6 +24,7 @@ registerTopic({
   ],
   sections: [
     { title: 'MPV × MPS', blocks: [
+      { t: 'p', x: 'Názvy obou odvětví se liší jediným slovem, jejich obsah ale velmi. Pomůže otázka, kdo proti komu stojí. Jednají-li spolu státy, jde o mezinárodní právo veřejné. Jde-li o běžný soukromý vztah, například koupi nebo manželství, do kterého vstoupila cizina, jde o mezinárodní právo soukromé. To druhé zpravidla samo neřekne, kdo má pravdu, jen určí, který soud a podle jakého práva to rozhodne.' },
       { t: 'svg', title: 'Mezinárodní právo veřejné × soukromé', x: ZPN.mpvMps(), cap: 'Vlevo MPV: vztah mezi státy (a mezinárodními organizacemi), jeho prameny a jus cogens. Vpravo MPS: soukromý vztah s cizím prvkem (český spotřebitel a německý e-shop) a tři otázky, které MPS řeší, s předpisy EU v závorkách.' },
       { t: 'versus', title: 'Mezinárodní právo veřejné × soukromé', x: 'Obě odvětví mají v názvu „mezinárodní“, ale řeší jiné vztahy. Mezinárodní právo veřejné upravuje vztahy mezi státy, mezinárodními organizacemi a jen omezeně jednotlivci – například smlouvu o hranicích nebo odpovědnost státu za agresi. Mezinárodní právo soukromé se týká běžných soukromých vztahů, v nichž je nějaký cizí prvek, a odpovídá na otázky, který soud spor rozhodne, podle jakého práva a zda se uzná rozhodnutí z ciziny. Když ČR uzavře s Německem smlouvu o dálnici, jde o MPV; když si Čech koupí zboží z německého e-shopu a reklamuje ho, řeší se otázky MPS.', cols: [
         { h: 'MPV', items: ['vztahy mezi <b>státy</b> a dalšími subjekty MP', 'prameny: smlouvy, obyčej, obecné zásady', 'spory: jednání, mediace, arbitráž, MSD, sankce RB OSN'] },
@@ -31,6 +32,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Mezinárodní právo veřejné', blocks: [
+      { t: 'p', x: 'Nad státy nestojí žádný světový zákonodárce ani policie. Pravidla si proto státy vytvářejí samy tím, že se k nim zaváží smlouvou nebo je dlouhodobě dodržují v přesvědčení, že musejí. Vynucování je slabší než uvnitř státu a opírá se o vzájemný zájem, diplomatický tlak, sankce a mezinárodní soudy. Přesto většina pravidel funguje, protože každý stát potřebuje, aby je dodržovali i ostatní.' },
       { t: 'def', term: 'Mezinárodní právo veřejné (MPV)', x: 'Soubor právních norem upravujících vztahy mezi <b>státy</b> a dalšími subjekty mezinárodního práva.', items: [
         'cílem je <b>mírové soužití</b>, spolupráce, ochrana lidských práv a řešení sporů'
       ] },
@@ -63,6 +65,7 @@ registerTopic({
       { t: 'ex', x: 'Stát jednostranně <b>znárodní majetek zahraničního investora bez náhrady</b>. Vzniká odpovědnost státu za protiprávní čin a investor může stát žalovat před rozhodčím soudem (např. <b>ICSID</b>).' }
     ] },
     { title: 'Mezinárodní právo soukromé', blocks: [
+      { t: 'p', x: 'Koupíš-li zboží v německém e-shopu a přijde vadné, vzniknou tři otázky: u kterého soudu se máš domáhat práva, podle jakého práva soud rozhodne a zda se rozsudek uzná i v druhém státě. Mezinárodní právo soukromé na ně odpovídá právě v tomto pořadí. Rozhodným právem může být i právo cizí, takže český soud někdy rozhoduje podle německého zákona. V Evropské unii tyto otázky z velké části sjednocují nařízení.' },
       { t: 'def', term: 'Mezinárodní právo soukromé (MPS)', x: 'Upravuje <b>soukromoprávní vztahy s mezinárodním prvkem</b> – alespoň jeden prvek je cizí.', items: [
         'cizí prvek: odlišná státní příslušnost účastníků, místo uzavření smlouvy, místo plnění nebo vznik škody v jiném státě',
         'MPS určuje: <b>mezinárodní příslušnost soudů</b>, <b>rozhodné právo</b>, <b>uznání a výkon</b> cizích rozhodnutí',
@@ -82,6 +85,7 @@ registerTopic({
       { t: 'ex', x: '<b>Český spotřebitel</b> uzavře smlouvu s <b>německým e-shopem</b>. Příslušnost podle <b>Brusel I bis</b> má soud v <b>ČR</b> (ochrana spotřebitele). Rozhodné právo podle <b>Řím I</b> může být <b>české</b>, pokud jde o ochranu spotřebitele.' }
     ] },
     { title: 'Právo Evropské unie', blocks: [
+      { t: 'p', x: 'Aby na společném trhu platila stejná pravidla, nemohou si je státy měnit každý po svém. Právo EU proto má ve své oblasti přednost před právem členských států a části z něj se lze dovolat přímo před českým soudem. Základem jsou smlouvy, na kterých se státy dohodly, a z nich odvozené předpisy. U těch je důležité rozlišovat nařízení, které platí rovnou, a směrnici, která určí cíl a způsob provedení nechá na státech.' },
       { t: 'svg', title: 'Prameny a zásady práva EU', x: ZPN.pravoEU(), cap: 'Vlevo hierarchie pramenů: primární právo (smlouvy) nad sekundárním (akty orgánů EU); pod nimi rozdíl mezi nařízením, směrnicí a nezávaznými akty. Vpravo pět základních zásad a dva příklady ze slajdů – přednost a přímý účinek. Dole dva pilíře soudní ochrany.' },
       { t: 'versus', title: 'Primární × sekundární právo EU', x: 'Primární právo tvoří smlouvy, na nichž Unie stojí – určují, co EU smí a jak funguje. Sekundární právo jsou akty, které orgány EU vydávají na základě těchto smluv. Nejdůležitější rozdíl uvnitř sekundárního práva je mezi nařízením, které platí přímo ve všech státech stejně jako zákon, a směrnicí, která stanoví cíl a stát ji musí převést do vlastního zákona. GDPR je nařízení – platí v ČR přímo; pravidla o právech spotřebitelů přicházejí ze směrnic, a proto je najdeme převzatá v občanském zákoníku.', cols: [
         { h: 'Primární právo', items: ['Smlouva o EU (SEU)', 'Smlouva o fungování EU (SFEU)', 'Listina základních práv EU', 'přístupové smlouvy'] },

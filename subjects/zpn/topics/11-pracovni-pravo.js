@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Pojem, funkce a prameny pracovního práva', blocks: [
+      { t: 'p', x: 'Zaměstnanec a zaměstnavatel uzavírají smlouvu, ale nejsou ve stejném postavení. Zaměstnanec na výdělku obvykle závisí, pracuje podle pokynů a jednotlivě má malou vyjednávací sílu. Kdyby platila úplná smluvní volnost, horší podmínky by mu mohly být snadno vnuceny. Pracovní právo proto stanoví minimum, pod které se strany dohodou dostat nesmějí. Odtud plyne i to, že je jeho nejdůležitější funkcí ochrana.' },
       { t: 'def', term: 'Pracovní právo', x: 'Soubor právních norem upravujících společenské vztahy vznikající nebo související s <b>výkonem závislé práce</b>.', items: ['samostatné právní odvětví, řazené k tzv. „sociálním právům“', 'upravuje tři oblasti: <b>individuální</b> pracovní právo, <b>kolektivní</b> pracovní právo a <b>právní úpravu zaměstnanosti</b>'] },
       { t: 'icons', title: 'Funkce pracovního práva', items: [
         { i: '🛡️', h: 'Ochranná', x: 'nejdůležitější a převažující – chrání zaměstnance' },

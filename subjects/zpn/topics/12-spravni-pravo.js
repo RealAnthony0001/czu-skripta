@@ -24,6 +24,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Správa: pojem, veřejná × soukromá', blocks: [
+      { t: 'p', x: 'Spravovat znamená soustavně se o něco starat: plánovat, rozhodovat, kontrolovat. Vlastník domu spravuje svůj majetek ve vlastním zájmu a může dělat vše, co zákon nezakazuje. Úřad spravuje věci veřejné v zájmu všech a smí dělat jen to, k čemu ho zákon výslovně zmocňuje. Tento rozdíl je klíčem k celému správnímu právu – úřad má nad občanem moc, a proto musí mít přesně stanovené hranice.' },
       { t: 'def', term: 'Správa', x: 'Záměrná a uvědomělá činnost sledující dosažení určitého cíle – vedení, řízení, péče o určité záležitosti (správa = administrativa).', items: [
         'sleduje krátkodobé i dlouhodobé tvůrčí úkoly a udržuje pořádek ve společnosti',
         'je výkonem určitého oprávnění, obstaráváním a řízením záležitostí'
@@ -130,6 +131,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Formy veřejné správy a záruky zákonnosti', blocks: [
+      { t: 'p', x: 'Úřad nemůže svou vůli projevit libovolně, má k tomu jen určité formy. Jednou vydá pravidlo pro všechny, jindy rozhodne o právech konkrétní osoby nebo uzavře dohodu. Na formě záleží, protože určuje, jak se proti postupu úřadu bránit: rozhodnutí lze napadnout odvoláním, vyhlášku ne. Záruky zákonnosti jsou pak pojistky, které mají zajistit, že se nezákonný postup odhalí a napraví.' },
       { t: 'versus', title: 'Vnější × vnitřní formy realizace VS', x: 'Formy realizace jsou konečným výrazem činnosti správních orgánů. Vnější formy směřují ven ze systému veřejné správy, k občanům a firmám, a zakládají jim práva a povinnosti. Vnitřní formy míří dovnitř systému – adresátem je jiný orgán nebo úředník – a vnější formy jen podporují a doplňují. Povolávací rozkaz doručený občanovi je vnější forma; pokyn vedoucího úřadu, aby referát přijal nového zaměstnance, je vnitřní.', cols: [
         { h: 'Vnější', items: ['směřují navenek VS', 'např. povolávací rozkaz'] },
         { h: 'Vnitřní', items: ['adresát uvnitř systému VS', 'podpůrné a doplňující k vnějším', 'např. pokyn přednosty vedoucímu referátu'] }
@@ -167,6 +169,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Stádia správního řízení', blocks: [
+      { t: 'p', x: 'Správní řízení je cesta od podnětu k rozhodnutí o něčích právech, například o stavebním povolení. Kroky mají pevné pořadí, aby účastník věděl, kdy se může vyjádřit, kdy předložit důkazy a kdy se bránit. Úřad musí zjistit skutečný stav věci a rozhodnutí odůvodnit. Poslední stádia jsou podmíněná: k přezkoumání dojde, jen když se někdo odvolá, a k výkonu, jen když povinný nesplní dobrovolně.' },
       { t: 'svg', title: 'Pět stádií správního řízení', x: ZPN.spravniStadia(), cap: 'Řízení postupuje zleva doprava: zahájení, zjišťování podkladů, vydání rozhodnutí (modře), přezkoumání opravnými či dozorčími prostředky (oranžově) a výkon rozhodnutí (červeně). Popisky pod boxy upozorňují na pravidla k jednotlivým stádiím; poslední dvě stádia nastat nemusí.' },
       { t: 'table', head: ['Způsob zahájení', 'Zásada', 'Příklad'], rows: [
         ['<b>Na návrh účastníka</b>', 'dispoziční', 'žádost o přijetí na školu'],
@@ -243,6 +246,7 @@ registerTopic({
       { t: 'p', x: '<b>Exekuční správní orgán</b> pro nepeněžité plnění je orgán, který vydal rozhodnutí v 1. stupni (popř. schválil smír) a je orgánem moci výkonné; jinak obecní úřad (rozhodl-li orgán obce), krajský úřad (rozhodl-li orgán kraje) nebo obecní úřad obce s rozšířenou působností.' }
     ] },
     { title: 'Lhůty a soudní přezkum (doplněno)', blocks: [
+      { t: 'p', x: 'Lhůty chrání občana před tím, aby úřad rozhodoval donekonečna, a soudní přezkum před tím, aby úřad měl poslední slovo. Obrana má pevné pořadí: nejdřív se využijí prostředky uvnitř veřejné správy, tedy hlavně odvolání, a teprve potom se lze obrátit na nezávislý soud. Ten zpravidla nerozhoduje místo úřadu, ale nezákonné rozhodnutí zruší a věc mu vrátí.' },
       { t: 'ul', items: [
         'Správní orgán vydá rozhodnutí <b>bez zbytečného odkladu</b>, nejpozději do <b>30 dnů</b> od zahájení řízení, ve zvlášť složitých případech do <b>60 dnů</b> (§ 71 správního řádu).',
         'Proti nečinnosti orgánu se lze bránit žádostí o <b>opatření proti nečinnosti</b> u nadřízeného orgánu (§ 80).',

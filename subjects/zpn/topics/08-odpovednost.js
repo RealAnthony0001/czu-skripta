@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Pojem a druhy odpovědnosti', blocks: [
+      { t: 'p', x: 'Odpovědnost odpovídá na otázku, co se stane, když někdo poruší svou povinnost. Cíl může být dvojí. Soukromé právo chce napravit následek: poškozený má být na tom tak, jako by ke škodě nedošlo. Veřejné právo chce potrestat a odradit. Jeden čin proto může mít více následků najednou – řidič, který zavinil nehodu, dostane pokutu nebo trest a kromě toho musí zaplatit opravu cizího auta.' },
       { t: 'def', term: 'Právní odpovědnost', x: 'Povinnost strpět <b>nepříznivý následek (sankci)</b> za porušení právní povinnosti.', items: ['<b>reparační</b> podoba: náhrada, napravení stavu (soukromé právo)', '<b>represivní</b> podoba: trest, pokuta (veřejné právo)'] },
       { t: 'table', head: ['Hledisko', 'Soukromoprávní', 'Veřejnoprávní'], rows: [
         ['Hlavní předpis', 'občanský zákoník 89/2012 Sb. (§ 2894 an.), zákoník práce', 'přestupkový zákon 250/2016 Sb., trestní zákoník 40/2009 Sb., zvláštní zákony (správní delikty)'],
@@ -71,6 +72,7 @@ registerTopic({
       { t: 'def', term: 'Prevenční povinnost', x: 'Každý je povinen počínat si při svém jednání tak, aby nedocházelo k nedůvodným újmám.', items: ['základ deliktní odpovědnosti i bez porušení konkrétního zákazu', 'viz též obecná prevenční povinnost v předpokladech odpovědnosti'] }
     ] },
     { title: 'Škoda, újma a způsob náhrady', blocks: [
+      { t: 'p', x: 'Újma je každá ztráta, kterou člověk utrpí, škoda jen ta část, která se dá vyjádřit v penězích. Rozbité auto je škoda, bolest nebo ztráta blízkého je nemajetková újma. Rozlišení je důležité, protože škoda se nahrazuje vždy, když jsou splněny podmínky, nemajetková újma jen tehdy, když to stanoví zákon nebo si to strany ujednaly. Do škody patří i to, co poškozený nevydělal, ačkoli by jinak vydělal.' },
       { t: 'table', head: ['Pojem', 'Význam', 'Příklad'], rows: [
         ['Újma (obecně)', 'zastřešující pojem – majetková i nemajetková', '–'],
         ['Škoda (majetková újma)', 'újma objektivně vyčíslitelná v penězích', 'rozbité auto, ztráta příjmu'],
@@ -89,6 +91,7 @@ registerTopic({
       { t: 'warn', x: 'Škoda <b>musí být prokázána a vyčíslena</b> poškozeným (ten nese důkazní břemeno). Hypotetická, zcela nejistá ztráta (např. ušlý zisk bez dokladů) nestačí. <b>Promlčení</b> práva na náhradu: obecně 3 roky od vědomosti o škodě a škůdci, nejdéle 10 let od vzniku (u úmyslně způsobené škody 15 let).' }
     ] },
     { title: 'Náhrada při újmě na zdraví, usmrcení a peněžité dávky', blocks: [
+      { t: 'p', x: 'Zdraví ani život nejde vrátit, náhrada je proto vždy jen přibližná. Zákon se snaží pokrýt všechny stránky: bolest, trvalé následky, náklady léčby i ušlý výdělek. Při usmrcení myslí také na blízké osoby, které přišly o člena rodiny a často i o zdroj obživy. Pevné tabulky nejsou rozhodující, výše se určuje podle okolností konkrétního případu a podle zásad slušnosti.' },
       { t: 'ul', items: [
         '<b>Újma na přirozených právech člověka:</b> vznikne-li povinnost nahradit újmu na přirozených právech (ochrana osobnosti), nahradí škůdce škodu i nemajetkovou újmu, kterou tím způsobil.',
         '<b>Ublížení na zdraví</b> (zlomenina, amputace, ochrnutí…): škůdce odčiní újmu peněžitou náhradou, která plně vyvažuje vytrpěné bolesti a další nemajetkové újmy; je-li překážkou lepší budoucnosti, nahradí i <b>ztížení společenského uplatnění</b>.',
@@ -133,6 +136,7 @@ registerTopic({
       { t: 'ex', x: 'Pepa se ubytuje v hotelu za 2 000 Kč na noc a z pokoje mu zmizí fotoaparát za 50 000 Kč. Hotel hradí škodu jen do <b>200 000 Kč</b> (stonásobek 2 000 Kč) – to pokryje celou škodu. Při škodě 300 000 Kč by hradil max. 200 000 Kč, ledaže Pepa věc dal do úschovy nebo škodu zavinil hotel či jeho pracovník.' }
     ] },
     { title: 'Smluvní × mimosmluvní odpovědnost, předpisy', blocks: [
+      { t: 'p', x: 'Povinnost můžeš porušit dvěma způsoby: nedodržet to, co jsi slíbil ve smlouvě, nebo porušit zákon vůči někomu, s kým žádnou smlouvu nemáš. U smlouvy si strany riziko předem zvolily, a kdo slib nesplní, odpovídá v zásadě bez ohledu na zavinění. U cizích osob se naopak zavinění zpravidla vyžaduje. Při řešení příkladu proto začni otázkou, zda mezi škůdcem a poškozeným byla smlouva.' },
       { t: 'table', head: ['', 'Smluvní', 'Mimosmluvní (deliktní)'], rows: [
         ['Povinnost', 'vzniklá ze smlouvy', 'vyplývá ze zákona, z absolutního práva, z prevence nebo dobrých mravů'],
         ['Vztah', 'strany se znají (věřitel × dlužník)', 'cizí osoby (poškozený × škůdce)'],

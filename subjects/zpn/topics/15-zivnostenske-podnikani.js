@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Základní pojmy podnikání', blocks: [
+      { t: 'p', x: 'Ne každý, kdo si přivydělá, je podnikatel. Zákon vyžaduje několik znaků najednou: samostatnost, vlastní účet a odpovědnost, soustavnost a snahu o zisk. Prodej starého kola znakem soustavnosti neprojde a práce podle pokynů nadřízeného není samostatná. Na určení záleží, protože podnikatel má jiné povinnosti než běžný občan a ve vztahu ke spotřebiteli se na něj kladou přísnější nároky.' },
       { t: 'table', head: ['Pojem', 'Význam'], rows: [
         ['<b>Podnikání</b>', 'činnost vykonávaná samostatně, na vlastní účet a odpovědnost, soustavně, za účelem dosažení zisku (§ 420 odst. 1 OZ)'],
         ['<b>Podnikatel</b>', 'osoba, která podnikání vykonává – fyzická (OSVČ, živnostník) nebo právnická (např. s.r.o., a.s.)'],
@@ -46,6 +47,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Správa živností: prameny a pojem živnosti', blocks: [
+      { t: 'p', x: 'Právo podnikat patří k ústavně zaručeným svobodám, stát ho ale může zákonem omezit, když je třeba chránit zákazníky, zdraví nebo bezpečnost. Živnostenský zákon je právě takovým omezením: stanoví, které činnosti jsou živností a co je potřeba k jejich provozování splnit. Některé činnosti z něj vyjímá, protože mají vlastní přísnější nebo odlišnou úpravu. U každé činnosti proto nejdřív zjisti, zda živností vůbec je.' },
       { t: 'law', ref: 'Listina základních práv a svobod, čl. 26', x: 'Každý má právo na svobodnou volbu povolání a přípravu k němu, jakož i právo podnikat a provozovat jinou hospodářskou činnost.' },
       { t: 'ul', items: [
         '<b>Prameny</b>: zákon č. 455/1991 Sb., o živnostenském podnikání; zákon č. 570/1991 Sb., o živnostenských úřadech; zákon č. 18/2004 Sb., o uznávání odborné kvalifikace; nařízení vlády č. 278/2008 Sb. (obsahové náplně jednotlivých živností); zákon č. 500/2004 Sb., správní řád; zákon č. 250/2016 Sb., o odpovědnosti za přestupky; občanský zákoník.',
@@ -56,6 +58,7 @@ registerTopic({
       { t: 'def', term: 'Živnost', x: 'Soustavná činnost provozovaná za podmínek stanovených živnostenským zákonem:', items: ['<b>samostatně</b>', '<b>vlastním jménem</b>', '<b>na vlastní odpovědnost</b>', '<b>za účelem dosažení zisku</b>', 'provozovat ji lze <b>jen na základě živnostenského oprávnění</b>', 'živností <b>není</b> např. činnost lékařů, advokátů, soudních exekutorů'] }
     ] },
     { title: 'Podmínky a překážky provozování živnosti', blocks: [
+      { t: 'p', x: 'Podmínky jsou odstupňované podle rizika. Prodávat knihy může skoro každý, protože chybou nikoho neohrozí, kdežto elektrikář musí prokázat, že své práci rozumí. Všeobecné podmínky proto platí pro všechny, zvláštní jen pro náročnější živnosti. Překážky fungují opačně: brání podnikat tomu, kdo by jinak podmínky splnil, ale v minulosti závažně selhal nebo je v situaci, která by ohrozila věřitele.' },
       { t: 'versus', title: 'Všeobecné × zvláštní podmínky', x: 'Všeobecné podmínky musí splnit každý, kdo chce provozovat jakoukoli živnost: být plně svéprávný a bezúhonný. Zvláštní podmínky přistupují jen u některých živností – řemeslných, vázaných a koncesovaných – a spočívají v odborné nebo jiné způsobilosti. Proto si volnou živnost (např. maloobchod) může ohlásit každý svéprávný a bezúhonný člověk, kdežto na řeznictví už potřebuje doklad o vyučení v oboru.', cols: [
         { h: 'Všeobecné', items: ['<b>plná svéprávnost</b> – lze ji nahradit přivolením soudu k souhlasu zákonného zástupce nezletilého se samostatným podnikáním', '<b>bezúhonnost</b>'] },
         { h: 'Zvláštní', items: ['<b>odborná způsobilost</b> – znalosti a dovednosti ze vzdělání, praxe, jejich kombinace nebo zkoušky', '<b>jiná způsobilost</b> – jiné než všeobecné podmínky a odborná způsobilost', 'vyžaduje ji ŽZ nebo zvláštní předpis'] }
@@ -95,6 +98,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Kontrola, přestupky, úřady a rejstřík', blocks: [
+      { t: 'p', x: 'Povolení podnikat by nemělo smysl, kdyby nikdo nezjišťoval, zda se pravidla dodržují. Živnostenské úřady proto vedou evidenci podnikatelů, přijímají ohlášení, kontrolují provozovny a za porušení ukládají pokuty. Pro běžného zákazníka je nejužitečnější rejstřík: může si v něm ověřit, že ten, komu svěřuje zakázku, má příslušné oprávnění.' },
       { t: 'ul', items: [
         '<b>Živnostenská kontrola</b>: provádějí ji živnostenské úřady podle zákona č. 255/2012 Sb., o kontrole; fakticky zpravidla obecní ŽÚ, jejichž zaměstnanci se musí prokázat pověřením nebo průkazem.',
         'ŽÚ kontrolují plnění povinností podle <b>ŽZ i jiných předpisů</b> vztahujících se k živnostenskému podnikání; kontrolují podnikatele i osoby, které podnikají <b>bez oprávnění</b>.',
@@ -111,6 +115,7 @@ registerTopic({
       { t: 'def', term: 'Živnostenský rejstřík', x: 'Informační systém veřejné správy (zákon č. 365/2000 Sb.).', items: ['správce: Živnostenský úřad ČR – jeho působnost vykonává MPO; provozovatelé: obecní a krajské ŽÚ', 'vede se elektronicky; z velké většiny je <b>veřejným seznamem</b> – dálkový přístup na www.rzp.cz', '<b>neveřejné</b> jsou jen údaje o sankcích a pokutách, adresy pro doručování a rodná čísla FO'] }
     ] },
     { title: 'Podnikání mimo živnostenský zákon', blocks: [
+      { t: 'p', x: 'Živnostenský zákon neupravuje všechno podnikání. Lékaři, advokáti nebo architekti mají vlastní zákony, protože se od nich vyžaduje vysoká odbornost a dohled profesní komory, a vlastní režim má i zemědělství. Neznamená to volnější podmínky, často je tomu naopak. Znaky podnikání zůstávají stejné, liší se jen předpis, podle kterého oprávnění vzniká, a úřad nebo komora, které na ně dohlížejí.' },
       { t: 'def', term: 'Svobodná povolání', x: 'Podnikání fyzické osoby na základě <b>jiného než živnostenského zákona</b>.', items: [
         'nejčastěji příjmy podle autorského zákona nebo zvláštních předpisů',
         'vykonávají je jen <b>fyzické osoby, přímo</b>; formou PO jen za stanovených podmínek, kdy rozhoduje výkon FO (např. advokacie formou obchodní společnosti)',

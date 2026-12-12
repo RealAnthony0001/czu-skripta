@@ -45,6 +45,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Předpoklady dědění', blocks: [
+      { t: 'p', x: 'Smrtí člověka jeho majetek ani dluhy nezmizí, musí je někdo převzít. Aby se určitá osoba stala dědicem, musí být splněno několik podmínek najednou: zůstavitel zemřel, něco po něm zůstalo, dědic je k dědění způsobilý a existuje důvod, proč má dědit právě on. Při řešení příkladu je procházej jednu po druhé, protože stačí, aby jedna chyběla. Dědění přitom není povinnost a dědic může dědictví odmítnout.' },
       { t: 'svg', title: 'Čtyři předpoklady dědění', x: ZPN.predpokladyDedeni(), cap: 'Horní řada: čtyři předpoklady, které musí platit zároveň; teprve pak dědic dědí. Červený box: dědická nezpůsobilost vyřadí jinak způsobilého dědice (3. předpoklad). Oranžový box: i dědic, který splní všechny předpoklady, může dědictví odmítnout.' },
       { t: 'flow', title: '1) Smrt zůstavitele – co následuje', steps: [
         { h: 'Prohlídka zemřelého', x: 'Lékař prohlédne zemřelého a konstatuje smrt.' },
@@ -64,6 +65,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Závěť', blocks: [
+      { t: 'p', x: 'Závěť dává zůstaviteli možnost rozhodnout o svém majetku jinak, než by to udělal zákon. Protože začne působit až ve chvíli, kdy se ho už nikdo nemůže zeptat, jak to myslel, klade zákon důraz na formu. Přísné požadavky na podpis, datum a svědky mají zaručit, že jde opravdu o jeho poslední vůli a že ji nikdo nepodstrčil. Zůstavitel ji může kdykoli změnit. Jeho volnost ale omezuje právo potomků na povinný díl.' },
       { t: 'def', term: 'Závěť', x: 'Odvolatelný projev vůle, kterým zůstavitel pro případ své smrti <b>osobně</b> zůstavuje jedné či více osobám podíl na pozůstalosti, případně i odkaz.', items: [
         'vyžaduje <b>písemnou formu</b>',
         '<b>pořizovací způsobilost</b>: plná svéprávnost (výjimky u veřejné listiny – viz níže)',
@@ -87,6 +89,7 @@ registerTopic({
       { t: 'ex', x: 'Pepa napíše závěť na počítači, vytiskne ji a podepíše; svědky nemá. Holografní závěť to není (není celá psaná jeho rukou) a alografní také ne (chybí dva současně přítomní svědci). Kdyby jako svědka přizval syna, kterému závěť něco zanechává, nepomůže to – dědic svědkem být nemůže.' }
     ] },
     { title: 'Dědická smlouva', blocks: [
+      { t: 'p', x: 'Závěť dědici žádnou jistotu nedává, zůstavitel ji může druhý den přepsat. Kdo chce jistotu, například výměnou za péči ve stáří, uzavře dědickou smlouvu, kterou zůstavitel sám jednostranně nezruší. Protože jde o silný závazek, vyžaduje zákon přísnější formu a nedovoluje takto rozhodnout o celé pozůstalosti. Za života může zůstavitel se svým majetkem v zásadě dál nakládat.' },
       { t: 'law', ref: '§ 1582 OZ', x: 'Dědickou smlouvou povolává zůstavitel druhou smluvní stranu nebo třetí osobu za dědice nebo odkazovníka a druhá strana to přijímá.' },
       { t: 'versus', title: 'Závěť × dědická smlouva', x: 'Závěť je jednostranný projev vůle a zůstavitel ji může kdykoli odvolat – nikdo jiný ji „nepřijímá“. Dědická smlouva je dvoustranná: zůstavitel někoho povolá za dědice a ten to přijme, takže zůstavitel ji nemůže sám libovolně zrušit. Proto zákon u smlouvy žádá přísnější formu – veřejnou listinu – a nedovolí jí rozdělit celý majetek: čtvrtina pozůstalosti musí zůstat volná. Babička tedy může závětí odkázat byt komukoli a za rok to změnit; když totéž sjedná dědickou smlouvou s vnukem, který se zaváže o ni pečovat, vnuk se na to může spolehnout.', cols: [
         { h: 'Závěť', items: ['jednostranný projev vůle', 'kdykoli odvolatelná', 'písemná forma (soukromá i veřejná listina)', 'může pořídit o celé pozůstalosti'] },
@@ -109,6 +112,7 @@ registerTopic({
         sol: '<b>Paní E.</b>, bezdětné manželství, bez závěti: potomci nejsou, takže dědí <b>2. třída</b> – manželka a rodiče zůstavitele (a spolužijící osoby). Žijí-li oba rodiče: stejné díly by byly ⅓, manželka ale musí mít nejméně ½ → <b>manželka ½, každý z rodičů ¼</b>. Nežije-li žádný z rodičů ani spolužijící, dědí manželka sama. <b>Tři děti, jedno vyděděné</b> (bez vlastních dětí): 1. třída – manželka a dvě děti, <b>každý ⅓</b>; má-li vyděděné dítě děti, nabývají jeho ¼ ony a ostatní mají po ¼. <b>Tetička</b> ze společné domácnosti: při dětech nedědí (1. třída spolužijící nezná); v bezdětném případě dědí ve 2. třídě vedle manželky a rodičů – manželka ½, tetička a oba rodiče každý ⅙.' }
     ] },
     { title: 'Vydědění, odmítnutí a odevzdání dědictví', blocks: [
+      { t: 'p', x: 'Tři pojmy popisují tři různé okamžiky. Vydědit může zůstavitel ještě za života, ale jen potomka a jen z důvodů, které zákon uvádí – pouhá neshoda nestačí. Odmítnout dědictví může dědic po smrti zůstavitele, obvykle kvůli dluhům. Odevzdáním pak soud řízení uzavře a potvrdí, kdo a v jakém rozsahu dědictví nabyl. Vždy si proto ujasni, kdo úkon dělá a kdy.' },
       { t: 'def', term: 'Vydědění', x: 'Projev vůle zůstavitele, kterým zbaví neopomenutelného dědice jeho práva, v případě, že dědic:', items: ['neposkytl zůstaviteli potřebnou pomoc v nouzi,', 'o zůstavitele neprojevuje opravdový zájem, jaký by projevovat měl,', 'byl odsouzen pro trestný čin spáchaný za okolností svědčících o jeho zvrhlé povaze,', 'vede trvale nezřízený život.'] },
       { t: 'versus', title: 'Vydědění × dědická nezpůsobilost', x: 'Obojí vede k tomu, že určitá osoba nedědí, ale liší se tím, kdo o tom rozhoduje. Vydědění je rozhodnutí samotného zůstavitele – musí ho projevit a zákon mu dovolí vydědit neopomenutelného dědice jen z vyjmenovaných důvodů. Dědická nezpůsobilost nastává sama ze zákona, když se dědic dopustí úmyslného trestného činu proti zůstaviteli nebo jeho blízkým či činu proti jeho poslední vůli; zůstavitel ji naopak může jen výslovně prominout. Syn, který se o otce dlouhodobě nezajímá, bude dědit, dokud ho otec nevydědí; syn, který zfalšuje otcovu závěť, nedědí, i kdyby otec nic neudělal.', cols: [
         { h: 'Vydědění', items: ['projev vůle zůstavitele', 'jen ze 4 zákonných důvodů', 'týká se neopomenutelného dědice'] },
@@ -120,6 +124,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Otázky ze semináře k zamyšlení', blocks: [
+      { t: 'p', x: 'Otázky míří na to, jak pravidla z předchozích sekcí fungují dohromady. Odpověď nezačínej paragrafem, ale zájmem: kdo chce čeho dosáhnout a kdo tím může být poškozen? Věřitel chce své peníze, potomek povinný díl a dědic nechce platit víc, než zdědil. Teprve potom hledej institut, který daný zájem chrání.' },
       { t: 'ul', items: [
         'Jak uplatníte pohledávku za dlužníkem, který zemřel?',
         'Jaké jsou možnosti převodu nemovitosti na třetí osobu, aniž by vznikl podíl neopominutelnému dědici?',
@@ -146,6 +151,7 @@ registerTopic({
       { t: 'p', x: 'Závěť může obsahovat i <b>vedlejší doložky</b>: <b>podmínku</b> (její splnění musí nastat až po smrti zůstavitele – např. vystudování vysoké školy), <b>doložku času</b> (váže se k události, která v budoucnu nastat musí) a <b>příkaz</b> (dědic má určitým způsobem konat).' }
     ] },
     { title: 'Povinný díl, zřeknutí se dědictví a dluhy (V. seminář)', blocks: [
+      { t: 'p', x: 'Dědické právo vyvažuje dva zájmy: svobodu zůstavitele a ochranu potomků. Povinný díl je kompromis – potomkovi zaručuje jen část toho, co by dostal ze zákona, nezletilému větší, protože je na pomoci závislejší. Dostane ho v penězích, ne jako podíl na konkrétních věcech. Vedle toho je třeba pamatovat na dluhy. Přecházejí na dědice také, a soupis pozůstalosti ho chrání před tím, aby platil ze svého.' },
       { t: 'nums', title: 'Povinný díl neopomenutelného dědice', items: [
         { n: '¾', u: 'zákonného podílu', x: '<b>nezletilý</b> potomek' },
         { n: '¼', u: 'zákonného podílu', x: '<b>zletilý</b> potomek' }
@@ -169,6 +175,7 @@ registerTopic({
       { t: 'warn', x: 'Slajd o dědických titulech uvádí, že úprava „rozlišuje dva právní tituly“, a hned vyjmenuje tři. Správně jsou <b>tři</b>: dědická smlouva, závěť, zákon (§ 1476 OZ).' }
     ] },
     { title: 'Řízení o pozůstalosti (doplněno)', blocks: [
+      { t: 'p', x: 'Kdo a co zdědil, se musí úředně zjistit, jinak by například katastr nevěděl, koho zapsat jako vlastníka. Řízení začíná bez návrhu a jeho praktickou část vede notář, který jedná jménem soudu: zjišťuje majetek, dluhy a okruh dědiců a pomáhá jim k dohodě. Pro dědice je nejdůležitější rozhodnutí, zda dědictví přijme a zda si vyhradí soupis pozůstalosti, protože na tom závisí rozsah jeho odpovědnosti za dluhy.' },
       { t: 'ul', items: [
         'Přesné paragrafy k dluhům: s <b>výhradou soupisu</b> hradí dědic dluhy jen do výše ceny nabytého dědictví (§ 1706 OZ), bez ní v plném rozsahu (§ 1704 OZ).',
         'Řízení o pozůstalosti upravuje zákon č. 292/2013 Sb. (hlava III); vede je <b>soud</b>, úkony v něm provádí <b>notář jako soudní komisař</b>.'

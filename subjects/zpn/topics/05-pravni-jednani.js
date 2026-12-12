@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Pojem, náležitosti a způsoby právního jednání', blocks: [
+      { t: 'p', x: 'Právní jednání je způsob, jak si člověk vlastní vůlí zakládá práva a povinnosti: koupí jízdenku, vypoví smlouvu, sepíše závěť. Musí v něm být obojí, vůle i její projev. Nevyslovené přání právo nevidí a projev bez vůle, například ze žertu nebo při divadelní hře, nezavazuje. Většina jednání nepotřebuje zvláštní formu. I kývnutí nebo nastoupení do tramvaje může být projevem vůle, pokud je z okolností jasné, co znamená.' },
       { t: 'law', ref: '§ 545 OZ', x: '„Právní jednání vyvolává právní následky, které jsou v něm vyjádřeny, jakož i právní následky plynoucí ze zákona, dobrých mravů, zvyklostí a zavedené praxe stran.“' },
       { t: 'ul', items: [
         'Právní jednání = právní skutečnost: <b>vědomé, volní chování</b> – projev vůle ve vnějším světě (zákon jej přesně nedefinuje). Příklad: i rozhodnutí valné hromady či jediného společníka.',
@@ -49,6 +50,7 @@ registerTopic({
       { t: 'law', ref: '§ 546 OZ', x: 'Právně jednat lze konáním nebo opomenutím; výslovně nebo jiným způsobem nevzbuzujícím pochybnost o tom, co jednající osoba chtěla projevit. Vznik, změnu či zánik práv lze vázat na <b>podmínku</b>.' }
     ] },
     { title: 'Druhy právních jednání', blocks: [
+      { t: 'p', x: 'Dělení odpovídá na praktické otázky. Stačí k výsledku vůle jednoho, nebo se musí shodnout víc osob? Nastanou účinky za života, nebo až po smrti? Dostane druhá strana něco na oplátku? Odpovědi rozhodují o tom, jaká pravidla se použijí: závěť lze kdykoli změnit, protože je jednostranná, kdežto smlouvu jedna strana sama měnit nemůže. Jedno jednání přitom patří do každého dělení zvlášť.' },
       { t: 'tree', title: 'Druhy podle tří hledisek', root: { h: 'Druhy právních jednání', kids: [
         { h: 'Počet stran', x: 'dvou- a vícestranné vznikají <b>konsenzem</b> (smlouva)', kids: [
           { h: 'Jednostranné', x: 'výpověď, závěť, vydědění' },
@@ -84,6 +86,7 @@ registerTopic({
       { t: 'tip', x: 'Nominátní = „má jméno“ v zákoně (kupní, nájem, dílo). Inominátní = vymyslí si strany, ale v mezích zákona (§ 1746 odst. 2).' }
     ] },
     { title: 'Forma a výklad právního jednání', blocks: [
+      { t: 'p', x: 'Základním pravidlem je volnost formy – i ústní smlouva je platná. Písemnou formu zákon vyžaduje tam, kde je v sázce hodně nebo kde je třeba mít jistotu, typicky u nemovitostí. I když povinná není, vyplatí se, protože ústní dohodu se těžko prokazuje. Je-li obsah sporný, přichází na řadu výklad. Nehledá se při něm jen význam slov, ale především to, co jednající skutečně chtěl a co druhá strana musela vědět.' },
       { t: 'law', ref: '§ 559 OZ', x: 'Každý má právo zvolit si libovolnou formu (ústní, písemnou), není-li omezen zákonem nebo ujednáním stran. Zákonná forma je kogentní.' },
       { t: 'icons', title: 'Písemná forma – § 560 až 564', items: [
         { i: '🏠', h: '§ 560', x: 'písemně <b>zřízení, převod, změna i zrušení věcného práva k nemovité věci</b>; projevy všech na téže listině' },
@@ -107,6 +110,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Zdánlivé právní jednání', blocks: [
+      { t: 'p', x: 'Některé projevy jednáním vůbec nejsou, jen tak vypadají. Chybí u nich základ: vůle, její vážnost nebo srozumitelný obsah. Podpis vynucený vedením ruky není projevem vůle a nabídka „prodám ti Měsíc“ není vážná. Rozdíl proti neplatnosti je zásadní. Neplatné jednání vzniklo, ale má vadu; zdánlivé nevzniklo, takže není co rušit a soud k němu nepřihlíží, aniž by to někdo musel navrhnout.' },
       { t: 'def', term: 'Zdánlivé (nicotné) právní jednání (§ 551–554)', x: 'O právní jednání vůbec nejde – chybí náležitost nutná pro jeho vznik.', items: ['hledí se na ně, jako by <b>jednáno nebylo</b>; nepřihlíží se k němu (§ 554)', 'odpovídá dřívější „nicotnosti“'] },
       { t: 'icons', title: 'Kdy je jednání jen zdánlivé', items: [
         { i: '🚫', h: '§ 551', x: 'chybí <b>vůle jednající osoby</b>' },
@@ -118,6 +122,7 @@ registerTopic({
       { t: 'warn', x: 'Zdánlivé jednání <b>není totéž co absolutní neplatnost</b>, i když slajdy obě věci slučují („nepřihlíží se“ = „absolutní neplatnost“). Zdánlivé jednání vůbec nevzniklo (chybí náležitost pro vznik), neplatné vzniklo, ale trpí vadou. Zdánlivé jednání nelze „namítat“ – prostě neexistuje.' }
     ] },
     { title: 'Neplatnost: absolutní × relativní', blocks: [
+      { t: 'p', x: 'Jednání může vzniknout, a přesto mít vadu, kvůli které nemá mít zamýšlené následky. Zákon se k tomu staví zdrženlivě: kde to jde, snaží se jednání zachovat, aby lidé mohli na dohody spoléhat. Rozhodující otázka zní, koho porušené pravidlo chrání. Chrání-li všechny, například dobré mravy nebo veřejný pořádek, je jednání neplatné samo o sobě. Chrání-li jen určitou osobu, je na ní, zda se neplatnosti dovolá.' },
       { t: 'law', ref: '§ 574 an. – zásada favor negotii', x: 'Na právní jednání je třeba <b>spíše hledět jako na platné než neplatné</b>.' },
       { t: 'ul', items: [
         'Neplatné jednání s náležitostmi jiného platného jednání platí jako toto jiné (<b>konverze</b>).',
@@ -176,6 +181,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Následky neplatnosti, konverze, konvalidace, ratihabice, relativní neúčinnost', blocks: [
+      { t: 'p', x: 'Z neplatného jednání nevznikne to, co strany chtěly. Často už ale něco proběhlo: peníze byly zaplaceny, věc předána. Základní následek proto je vrátit, co si strany daly, a nahradit škodu, pokud ji někdo zavinil. Zákon zároveň zná několik způsobů, jak vadné jednání zachránit. Může platit jako jiné jednání, jehož požadavky splňuje, vada se může dodatečně odstranit, nebo ho může schválit ten, kdo měl souhlas dát.' },
       { t: 'flow', title: 'Následky neplatnosti (§ 586 an.)', steps: [
         { h: 'Bez zamýšlených následků', x: 'neplatné jednání je nevyvolává' },
         { h: 'Vrácení plnění', x: 'bezdůvodné obohacení / vydání' },
@@ -203,6 +209,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Jednání fyzické a právnické osoby', blocks: [
+      { t: 'p', x: 'Vždy si polož otázku, zda osoba, která projevila vůli, byla oprávněna se takto zavázat. U člověka záleží na svéprávnosti, u právnické osoby na tom, kdo za ni smí jednat. Firma sama nic nepodepíše, dělá to jednatel, člen představenstva nebo pověřený zaměstnanec. Druhá strana do vnitřních pravidel společnosti nevidí, a proto ji zákon chrání, pokud se spolehla na údaje ve veřejném rejstříku.' },
       { t: 'nums', title: 'Svéprávnost fyzické osoby', items: [
         { n: '18', u: 'let', x: 'plná svéprávnost' },
         { n: '16', u: 'let', x: 'dříve jen při přiznání soudem' }

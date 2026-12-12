@@ -28,6 +28,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Členění: od zákona k písmenu', blocks: [
+      { t: 'p', x: 'Velký zákon má tisíce paragrafů a bez pevného členění by se v něm nedalo vyznat. Uspořádání funguje jako adresa: část a hlava určí oblast, paragraf konkrétní pravidlo, odstavec a písmeno jeho přesné místo. Členění má význam i při výkladu. Pravidla v obecné části se použijí na celý zákon, kdežto pravidla zařazená v jedné hlavě se zpravidla týkají jen jejího tématu. Když paragrafu nerozumíš, podívej se proto, pod jakým nadpisem stojí.' },
       { t: 'pyramid', title: 'Úrovně zákona (shora dolů)', levels: [
         { h: 'Zákon', x: 'celý předpis, např. 89/2012 Sb. (podklady)' },
         { h: 'Část', x: 'ČÁST PRVNÍ … PÁTÁ – jen u velkých zákonů (doplněno)' },
@@ -45,6 +46,7 @@ registerTopic({
       { t: 'tip', x: 'Ústava a Listina se nečlení na paragrafy, ale na <b>články</b> (<b>čl.</b> 2 odst. 3 Ústavy). Paragraf = zákon, článek = ústavní dokument.' }
     ] },
     { title: 'Jak se zákon cituje', blocks: [
+      { t: 'p', x: 'Citace slouží k tomu, aby druhý našel přesně totéž pravidlo, které máš na mysli. Musí proto obsahovat dvě věci: ze kterého předpisu pravidlo je a kde v něm stojí. Samotné číslo paragrafu nestačí, protože § 5 má skoro každý zákon. Název předpisu je jen pomůcka, jednoznačné je jeho číslo a rok vyhlášení. Používáš-li jeden zákon opakovaně, můžeš na začátku zavést zkratku a dál psát jen ji.' },
       { t: 'svg', title: 'Anatomie citace', x: ZPN.citation(), cap: 'Citace jde od nejmenší jednotky (paragraf) k předpisu, v němž leží. Barvy odlišují úroveň; šipka ukazuje směr čtení.' },
       { t: 'grid', head: ['Citace', 'Jak ji číst'], rows: [
         ['zákon č. 89/2012 Sb., občanský zákoník', 'číslo 89 vyhlášené v roce 2012 ve Sbírce, název občanský zákoník'],
@@ -55,6 +57,7 @@ registerTopic({
       { t: 'warn', x: 'Nepleť <b>část zákona</b> (ČÁST PRVNÍ) s <b>částkou Sbírky</b> (číslovaný „sešit“, ve kterém se předpisy vyhlašují). Částky se číslují chronologicky v každém roce a předpis nelze přečíslovat, jen zrušit a nahradit.' }
     ] },
     { title: 'Příklad: rozbor § 605–607 OZ', blocks: [
+      { t: 'p', x: 'Na třech krátkých paragrafech si ukážeme, jak zákon číst. Postup je vždy stejný: najdi, za jakých podmínek se pravidlo použije, co v takovém případě nařizuje a zda říká, co se stane při porušení. Potom se podívej na sousední ustanovení, protože pravidla na sebe navazují a výjimka bývá hned vedle. Všímej si i drobných slov jako „nebo“, „zpravidla“ a „nejméně“ – často na nich závisí výsledek.' },
       { t: 'law', ref: '§ 607', x: 'Připadne-li poslední den lhůty na sobotu, neděli nebo svátek, je posledním dnem lhůty nejblíže následující pracovní den.' },
       { t: 'ex', x: 'Rozbor jednoho paragrafu: <b>§ 607</b> nemá odstavce ani písmena, je to jedna věta.', items: ['<b>Hypotéza</b>: připadne-li poslední den lhůty na sobotu, neděli nebo svátek', '<b>Dispozice</b>: posledním dnem lhůty je nejblíže následující pracovní den', '<b>Sankce</b>: v ustanovení není – je to pomocné pravidlo, jak lhůtu spočítat; následek (zmeškání lhůty) plyne z jiných norem', '<b>§ 605</b> má dva odstavce: (1) začátek lhůty ve dnech, (2) konec lhůty v týdnech, měsících a letech; cituje se <i>§ 605 odst. 2 OZ</i>'] },
       { t: 'tip', x: 'Stavba normy z tématu o právních normách (hypotéza – dispozice – sankce) se v zákoně nehledá po částech zákona, ale po <b>větách</b> jednoho nebo několika paragrafů.' }

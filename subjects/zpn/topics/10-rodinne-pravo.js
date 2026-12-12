@@ -46,6 +46,7 @@ registerTopic({
       { t: 'warn', x: 'Slajd uvádí zákon o sociálně-právní ochraně dětí jako „č. 359/199 Sb.“ – jde o překlep, správně <b>č. 359/1999 Sb.</b>' }
     ] },
     { title: 'Manželství: vznik, překážky, neplatnost', blocks: [
+      { t: 'p', x: 'Manželství není jen osobní slib, ale právní svazek, se kterým zákon spojuje řadu následků: společné jmění, vzájemnou vyživovací povinnost i dědické právo. Proto přesně stanoví, jak vzniká a kdo do něj vstoupit nemůže. Obřad má zajistit, že je souhlas svobodný, vážný a veřejný. Závažnost vady pak určuje následek – někdy manželství vůbec nevznikne, jindy vznikne a soud ho může prohlásit za neplatné.' },
       { t: 'def', term: 'Manželství', x: 'Trvalý svazek muže a ženy založený způsobem, který stanoví zákon.', items: ['hlavní účel: <b>založení rodiny, řádná výchova dětí a vzájemná podpora a pomoc</b>'] },
       { t: 'flow', title: 'Podmínky vzniku manželství', steps: [
         { h: 'Projev vůle', x: 'souhlasný a úplný projev vůle <b>svéprávného muže a svéprávné ženy</b>; za jednoho snoubence může projev vůle učinit i <b>zmocněnec</b>' },
@@ -81,6 +82,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Zánik manželství a rozvod', blocks: [
+      { t: 'p', x: 'Manželství má být trvalé, ale zákon nikoho nenutí zůstat ve vztahu, který už nefunguje. Podmínkou rozvodu je hluboký, trvalý a nenapravitelný rozvrat, ne vina jednoho z manželů. Nejdůležitější jsou přitom otázky, které zůstanou po rozvodu: péče o děti, majetek a bydlení. Na nich záleží, jak bude řízení probíhat. Pozor na to, že se úprava rozvodu od 1. 1. 2026 mění – viz sekce o novele.' },
       { t: 'ul', items: ['Manželství zaniká: <b>smrtí</b>, <b>prohlášením za mrtvého</b>, <b>rozvodem</b>.', 'Předpokladem rozvodu je <b>vážný rozvrat</b> mezi manžely, který má za následek, že manželství nemůže plnit své základní funkce a společenský účel.'] },
       { t: 'versus', title: 'Nesporný × sporný rozvod (úprava do 31. 12. 2025)', x: 'Rozdíl je v tom, zda se manželé na rozvodu shodnou. Při nesporném rozvodu oba souhlasí a předloží soudu dohody o majetku, bydlení, výživě a dětech; soud pak příčiny rozvratu nezkoumá do hloubky. Při sporném rozvodu jeden z manželů nesouhlasí a soud manželství rozvést nemusí – např. pokud by tomu bránily vážné důvody (nemoc, postižené dítě); žijí-li ale manželé odděleně 3 roky, soud je zpravidla rozvede. Pepa a Marie, kteří jsou svoji dva roky, sedm měsíců žijí odděleně a na všem se dohodli, by se podle této úpravy rozvedli nesporně.', cols: [
         { h: 'Nesporný', items: ['manželství trvalo nejméně <b>1 rok</b>', 'manželé spolu nežijí nejméně <b>6 měsíců</b>', 'druhý manžel se k návrhu připojí', 'dohoda o vypořádání majetku, o bydlení a případné výživě', 'soudem schválená dohoda o poměrech nezletilých dětí'] },
@@ -119,6 +121,7 @@ registerTopic({
       { t: 'warn', x: 'Novela 268/2025 Sb. od 1. 1. 2026 <b>upouští od formálního rozlišení výlučné, společné a střídavé péče</b>; soud rozhoduje o rozsahu péče každého z rodičů podle okolností případu.' }
     ] },
     { title: 'Vyživovací povinnost', blocks: [
+      { t: 'p', x: 'Rodina je první, kdo má pomoci člověku, který se sám neuživí. Vyživovací povinnost proto vzniká ze zákona, bez jakékoli dohody. Její rozsah vychází ze dvou stran: z potřeb toho, kdo výživné dostává, a z možností toho, kdo ho platí. U dětí je měřítko přísnější, mají právo na stejnou životní úroveň jako rodiče. Povinnost nekončí osmnáctými narozeninami, ale ve chvíli, kdy se dítě dokáže živit samo.' },
       { t: 'tip', x: 'Vyživovací povinnost a právo na výživné <b>nejsou součástí rodičovské odpovědnosti</b>; jejich trvání <b>nezávisí na nabytí zletilosti ani svéprávnosti</b>.' },
       { t: 'table', head: ['Vyživovací povinnost', 'Pravidlo'], rows: [
         ['<b>Rodičů vůči dětem</b>', 'trvá i po zletilosti, dokud se dítě nemůže samo živit'],
@@ -130,6 +133,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Registrované partnerství', blocks: [
+      { t: 'p', x: 'Partnerství dalo soužití dvou osob stejného pohlaví právní rámec, aby si partneři nemuseli každou otázku řešit zvláštní smlouvou. Vzniká podobně jako manželství souhlasným prohlášením a podobné jsou i překážky, které mu brání. Při učení proto postupuj srovnáváním: u každého pravidla si řekni, zda je stejné jako u manželství, nebo v čem se liší.' },
       { t: 'def', term: 'Registrované partnerství (zák. č. 115/2006 Sb.)', x: 'Institut, který upravuje soužití dvojic <b>stejného pohlaví</b>.', items: [
         'vzniká souhlasným, svobodným a úplným prohlášením dvou osob stejného pohlaví, že spolu vstupují do partnerství',
         'prohlášení se činí <b>osobně před matričním úřadem</b>',
@@ -160,6 +164,7 @@ registerTopic({
       { t: 'ex', x: 'Pepa podniká jako OSVČ a se souhlasem Marie použil k podnikání peníze ze SJM na nákup dodávky. Na Pepu je prohlášen konkurz. Dohodu o vypořádání SJM už s Marií sám platně uzavřít nemůže – oprávnění má insolvenční správce – a dodávka jako část SJM použitá k podnikání se souhlasem manželky spadne do majetkové podstaty.' }
     ] },
     { title: 'Novela rodinného práva od 1. 1. 2026 (zák. č. 268/2025 Sb.)', blocks: [
+      { t: 'p', x: 'Novela vychází ze zkušenosti, že dlouhý a konfliktní rozvod nejvíc poškozuje děti. Místo toho, aby soud zkoumal, proč se manželství rozpadlo, podporuje dohodu a spojuje související řízení do jednoho. U každé změny si všímej, co platilo předtím a jaký problém měla změna odstranit. Pro řešení příkladu je rozhodující i datum – starší případy se mohou posuzovat podle dřívější úpravy.' },
       { t: 'table', head: ['Oblast', 'Co se mění'], rows: [
         ['<b>Rozvod</b>', 'ruší se rozlišení sporného a nesporného rozvodu; nový <b>smluvený rozvod</b> – dohodnou-li se manželé na rozvodu a na poměrech nezletilých dětí, soud <b>nezkoumá příčiny rozvratu</b>; řízení o rozvodu a o poměrech k dítěti se spojují do jednoho; ruší se povinné <b>6 měsíců odděleného soužití</b>; při dohodě se nevyžaduje osobní výslech manželů'],
         ['<b>Péče o dítě</b>', 'upouští se od rozlišování výlučné, společné a střídavé péče; soud určí <b>rozsah péče</b> každého rodiče podle okolností případu'],
