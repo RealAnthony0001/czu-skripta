@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Dosažitelné stavy', blocks: [
+      { t: 'p', x: 'Automat může obsahovat stavy, do kterých se výpočet z počátečního stavu nikdy nedostane. Na přijímaná slova nemají vliv, jen zbytečně zvětšují tabulku, a tak se při zjednodušování odstraní jako první. Postup je stejný jako hledání souvislé části grafu: začni v počátečním stavu a přidávej vše, kam vede šipka. Pokud mezi dosažitelnými stavy není žádný přijímající, automat nepřijme vůbec žádné slovo.' },
       { t: 'def', term: 'Dosažitelnost', x: 'Stav $q$ je <b>dosažitelný</b>, existuje-li slovo $w$, nad kterým výpočet skončí v $q$.', items: ['automat je dosažitelný, jsou-li dosažitelné všechny jeho stavy', 'nedosažitelné stavy („hospody, do kterých nevede cesta“) jazyk neovlivní a lze je vyškrtnout'] },
       { t: 'flow', title: 'Hledání dosažitelné části', steps: [
         { h: 'Začni počátečním stavem', x: 'označ ho' },
@@ -33,6 +34,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Ekvivalentní stavy a minimální automat', blocks: [
+      { t: 'p', x: 'Dva stavy jsou ekvivalentní, když na nich do budoucna nezáleží: ať po nich přečteme jakýkoli zbytek slova, dopadne výpočet z obou stejně. Takové stavy lze sloučit do jednoho. Algoritmus postupuje opatrně z druhé strany – nejdřív předpokládá, že jsou stejné všechny přijímající a všechny nepřijímající stavy, a skupiny rozděluje, jakmile najde znak, který dva stavy odvede do různých skupin. Když už není co rozdělit, skupiny jsou stavy minimálního automatu.' },
       { t: 'def', term: 'Maximální faktorizace', x: 'Stavy $q_{1}$, $q_{2}$ jsou ekvivalentní $(q_{1} \\sim q_{2})$, přijímají-li automaty $(Q, \\Sigma , \\delta , q_{1}, F)$ a $(Q, \\Sigma , \\delta , q_{2}, F)$ stejný jazyk.', items: ['automat $A$/∼ = ($Q$/∼, $\\Sigma$, $\\delta$/∼, $[q_{0}]$∼, $F$/∼) je <b>maximální faktorizace</b> $A$'] },
       { t: 'law', ref: 'Věty', x: 'Maximální faktorizace přijímá stejný jazyk jako $A$; je-li $A$ dosažitelný, je to <b>minimální automat</b> pro $L(A)$. Dva redukované automaty přijímající stejný jazyk jsou stejné až na přejmenování stavů. Dva automaty jsou ekvivalentní, právě když jsou maximální faktorizace jejich dosažitelných částí shodné až na přejmenování.' },
       { t: 'flow', title: 'Algoritmus (postupné zjemňování)', steps: [

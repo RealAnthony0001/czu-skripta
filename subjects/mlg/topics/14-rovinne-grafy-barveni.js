@@ -19,12 +19,14 @@ registerTopic({
   ],
   sections: [
     { title: 'Rovinné a nerovinné grafy', blocks: [
+      { t: 'p', x: 'Na plošném spoji se vodiče nesmějí křížit, stejně jako se nesmějí křížit hrany v rovinném diagramu. Otázka je, zda graf <b>jde</b> bez křížení nakreslit, ne zda je tak nakreslený právě teď. Jeden povedený obrázek rovinnost dokáže, ale sto nepovedených ji nevyvrátí – k tomu je potřeba věta. Kuratowski ukázal, že za každou nerovinností stojí jeden ze dvou malých grafů, $K_5$ nebo $K_{3,3}$, případně s vrcholy přidanými doprostřed hran.' },
       { t: 'def', term: 'Rovinný graf', x: 'Graf, pro který existuje diagram v rovině, ve kterém se hrany neprotínají (kromě společných vrcholů).', items: ['rovinnost je vlastnost grafu, ne konkrétního obrázku', '$K_{4}$ nakreslený jako čtverec s úhlopříčkami se kříží, ale jde překreslit bez křížení'] },
       { t: 'svg', title: 'K₄ je rovinný, K₅ a K₃,₃ ne', x: MLG.rovinne(), cap: '$K_{4}$ lze nakreslit bez křížení hran (rovinný), $K_{5}$ a $K_{3,3}$ ne – to jsou základní nerovinné grafy.' },
       { t: 'law', ref: 'Kuratowského věta', x: 'Graf je rovinný, právě když neobsahuje žádný podgraf homeomorfní s $K_{5}$ ani s $K_{3,3}$. (Homeomorfní = převoditelné zcelováním a dělením hran, tedy „stejné až na vrcholy stupně 2 vložené do hran“.)' },
       { t: 'tip', x: '$K_{3,3}$ je známá hádanka „tři domy a tři zdroje (voda, plyn, elektřina)“ – nejde je propojit bez křížení. Dva zakázané grafy stačí: každý nerovinný graf v sobě některý z nich „ukrývá“.' }
     ] },
     { title: 'Eulerova formule a mapy', blocks: [
+      { t: 'p', x: 'Nakreslíme-li souvislý graf bez křížení, rozdělí rovinu na oblasti – státy – a počet těchto oblastí nezávisí na tom, jak jsme kreslili. Dá se to vidět postupným stavěním: samotný vrchol má jeden stát, takže $v + s = 2$. Hrana k novému vrcholu zvětší o jedna $v$ i $e$, hrana mezi dvěma už propojenými vrcholy rozdělí jeden stát na dva, tedy zvětší o jedna $s$ i $e$. Rovnost $v + s = e + 2$ se proto nikdy neporuší. Formule slouží k dopočítání chybějícího údaje a k důkazům, že určitý graf rovinný být nemůže.' },
       { t: 'law', ref: 'Eulerova formule', x: 'Pro rovinný diagram grafu platí <b>$v + s = e + k + 1$</b>, kde v je počet vrcholů, s počet států (včetně vnějšího), $e$ počet hran a k počet komponent. Pro souvislý graf $(k = 1)$ tedy $v + s = e + 2$.' },
       { t: 'def', term: 'Mapa', x: 'Diagram souvislého rovinného grafu, kde:', items: ['(1) žádný vrchol nemá stupeň menší než 3', '(2) každý stát má hranici aspoň ze tří hran', '(3) každá hrana odděluje dva státy', '(4) dva státy mají nejvýš jednu společnou hranu', 'mapa je <b>pravidelná</b>, mají-li všechny vrcholy stejný stupeň k a všechny státy hranici ze stejného počtu $n$ hran'] },
       { t: 'grid', head: ['Pravidelná mapa', 'k (stupeň)', '$n$ (hran státu)', 'v', '$e$', 's'], rows: [

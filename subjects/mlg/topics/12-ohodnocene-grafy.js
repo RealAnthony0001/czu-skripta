@@ -23,6 +23,7 @@ registerTopic({
       { t: 'p', x: 'Typická úloha: kolik kabelu, potrubí nebo silnic minimálně potřebujeme, aby bylo propojeno všechno se vším (ne nutně napřímo).' }
     ] },
     { title: 'Kruskalův a Jarníkův algoritmus', blocks: [
+      { t: 'p', x: 'Chceme propojit všechna místa co nejlevněji. Vyzkoušet všechny kostry nejde, jejich počet roste příliš rychle. Oba algoritmy proto stavějí kostru po jedné hraně a pokaždé vezmou nejlevnější, která nevytvoří kružnici. Proč je to bezpečné: když vrcholy rozdělíme na dvě části, musí je nějaká hrana spojit, a nejlevnější z takových hran se vždycky vyplatí použít. Kruskal přitom spojuje mnoho malých stromů najednou, Jarník nechává růst jediný strom z počátečního vrcholu.' },
       { t: 'flow', title: 'Kruskalův algoritmus', steps: [
         { h: 'Začni lesem bez hran', x: 'každý vrchol je zatím samostatná komponenta' },
         { h: 'Seřaď hrany od nejlehčí', x: 'při stejné váze na pořadí nezáleží (může vzniknout jiná, stejně dobrá kostra)' },
@@ -39,6 +40,7 @@ registerTopic({
       { t: 'tip', x: 'Oba algoritmy jsou <b>hladové</b> – v každém kroku berou to nejlevnější, co jde, a nikdy se nevracejí. U minimální kostry to (výjimečně) vede k optimu. Jarník je pohodlnější na obrázku (roste jeden strom), Kruskal se seznamem hran.' }
     ] },
     { title: 'Nejkratší cesty a Dijkstrův algoritmus', blocks: [
+      { t: 'p', x: 'Dijkstrův algoritmus si lze představit jako vodu, která se z počátečního vrcholu rozlévá po hranách stejnou rychlostí. Vrcholy zaplavuje v pořadí podle vzdálenosti a ten, kam voda dorazila, už má svou vzdálenost konečnou. Proto se v každém kroku uzavírá vrchol s nejmenší hodnotou: jakákoli jiná cesta do něj by vedla přes vzdálenější vrchol, a byla by tedy delší. Úvaha stojí na tom, že jsou ohodnocení hran kladná – se zápornou hranou by se delší cesta mohla dodatečně zkrátit a algoritmus by selhal.' },
       { t: 'def', term: 'Strom nejkratších cest z v', x: 'Kostra grafu $G$, ve které je vzdálenost vrcholu v od všech ostatních vrcholů stejná jako v $G$.', items: ['je to grafické vyjádření nejkratších cest z v do všech vrcholů'] },
       { t: 'flow', title: 'Dijkstrův algoritmus (tabulka)', steps: [
         { h: 'Inicializace', x: 'start 0, ostatní ∞, předchůdci neznámí' },

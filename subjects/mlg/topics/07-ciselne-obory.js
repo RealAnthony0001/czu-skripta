@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Číselné obory', blocks: [
+      { t: 'p', x: 'Číselné obory vznikaly postupně, pokaždé kvůli rovnici, která v dosavadním oboru neměla řešení. V přirozených číslech nejde vyřešit $x + 5 = 3$, proto přibyla záporná čísla. V celých číslech nejde $2x = 1$, proto přibyly zlomky. Žádný zlomek nemá druhou mocninu 2, proto jsou potřeba iracionální čísla, a protože druhá mocnina reálného čísla není nikdy záporná, pro rovnici $x^2 = -1$ přibyla čísla komplexní. Každý nový obor ten předchozí obsahuje, takže pravidla, která znáš, dál platí.' },
       { t: 'grid', head: ['Obor', 'Popis', 'Příklady'], rows: [
         ['$\\mathbb{N}$ přirozená', '$\\{0, 1, 2, 3, \\dots\\}$', '0, 7, 100'],
         ['$\\mathbb{Z}$ celá', '$\\{\\dots, -2, -1, 0, 1, 2, \\dots\\}$', '−3, 0, 5'],
@@ -43,6 +44,8 @@ registerTopic({
       { t: 'tip', x: 'Nakresli si obě množiny nad sebe na číselnou osu a krajní body vyznač plným (patří) nebo prázdným (nepatří) kolečkem. Výsledek pak jen opíšeš.' }
     ] },
     { title: 'Komplexní čísla', blocks: [
+      { t: 'p', x: 'Komplexní čísla přidávají k reálné ose druhý směr. Číslo $a + bi$ si představ jako bod v rovině: $a$ říká, jak daleko jít doprava, $b$ jak daleko nahoru. Počítá se s nimi jako s běžnými výrazy s proměnnou $i$, jen se každé $i^2$ nahradí číslem $-1$. Při dělení vadí $i$ ve jmenovateli, a proto se zlomek rozšíří komplexně sdruženým číslem – součin $(c + di)(c - di) = c^2 + d^2$ už je reálný.' },
+      { t: 'p', x: 'Stejný bod jde popsat i jinak: vzdáleností od počátku a úhlem od kladné reálné osy. To je goniometrický tvar. Hodí se k násobení, protože vzdálenosti se násobí a úhly sčítají, kdežto algebraický tvar je pohodlnější pro sčítání.' },
       { t: 'def', term: 'Komplexní číslo', x: '$z = a + b \\cdot i$, kde a, $b \\in \\mathbb{R}$ a <b>$i^{2} = -1$</b>.', items: ['a je reálná část, $b$ imaginární část', 'komplexní číslo odpovídá bodu (a, $b$) v Gaussově rovině'] },
       { t: 'grid', head: ['Operace', 'Pravidlo', '$18 - i$ a $3 + 2i$ (přednáška)'], rows: [
         ['součet', 'sečti reálné a imaginární části zvlášť', '$21 + i$'],

@@ -15,6 +15,8 @@ registerTopic({
   ],
   sections: [
     { title: 'Pravidla negace', blocks: [
+      { t: 'p', x: 'Negace výroku je výrok, který platí právě tehdy, když původní neplatí. Nestačí tedy říct „něco jiného“ – oba výroky dohromady musí pokrýt všechny možnosti a nesmí platit současně. Opakem věty „všichni přišli“ proto není „nikdo nepřišel“, protože mohla přijít jen část lidí; správná negace zní „aspoň jeden nepřišel“.' },
+      { t: 'p', x: 'Pravidla v tabulce vyjadřují jedinou myšlenku. „Pro všechna“ je vlastně dlouhá konjunkce a „existuje“ dlouhá disjunkce, takže De Morganovy zákony platí i pro kvantifikátory: negace projde dovnitř a cestou $\\forall$ vymění za $\\exists$ a naopak. Pozor jen na implikaci, jejíž negace není další implikace, ale konjunkce – slib je porušen jedině tehdy, když předpoklad nastal a závěr ne.' },
       { t: 'grid', head: ['Původní výrok', 'Negace'], rows: [
         ['$A \\land B$', '$\\neg A \\lor \\neg B$'],
         ['$A \\lor B$', '$\\neg A \\land \\neg B$'],
@@ -43,6 +45,7 @@ registerTopic({
       { t: 'tip', x: 'Negace věty „Kdyby $A$, tak $B$“ je „<b>$A$ a přitom ne $B$</b>“. Negace věty s „nebo“ je věta s „a“ a naopak – a tvrzení uvnitř se samo znegují (starý → nový).' }
     ] },
     { title: 'Negace matematických výroků s kvantifikátory', blocks: [
+      { t: 'p', x: 'U matematických výroků se negace vytváří mechanicky: projdi zápis zleva doprava, každý kvantifikátor vyměň za opačný a teprve na konci neguj samotné tvrzení. Obor proměnné se přitom nemění – z „pro každé $x$ z $\\mathbb{R}$“ se stane „existuje $x$ z $\\mathbb{R}$“, ne „mimo $\\mathbb{R}$“. Negace je užitečná hlavně při vyvracení: obecné tvrzení vyvrátíš jediným protipříkladem, a právě existenci protipříkladu jeho negace tvrdí.' },
       { t: 'grid', head: ['', 'Výrok', 'Negace'], rows: [
         ['(a)', '$(\\forall x \\in R)(x^{2} \\gt 0)$', '$(\\exists x \\in R)(x^{2} \\le 0)$'],
         ['(b)', '$(\\forall x, y \\in R)((x \\gt y) \\Rightarrow (x^{2} \\gt y^{2}))$', '$(\\exists x, y \\in R)((x \\gt y) \\land (x^{2} \\le y^{2}))$'],
@@ -56,6 +59,7 @@ registerTopic({
       { t: 'ex', x: '<b>Rozbor ($g$)</b> je definice spojitosti funkce $f$ v bodě a: „ke každému $\\varepsilon$ existuje $\\delta$ tak, že…“. Negace (funkce <b>není</b> spojitá v a): „existuje $\\varepsilon$, ke kterému pro <b>každé</b> $\\delta$ najdeme $x$, které je od a blíž než $\\delta$, ale hodnota $f(x)$ se od $f(a)$ liší aspoň o $\\varepsilon$“.' }
     ] },
     { title: 'Negace vět o světě', blocks: [
+      { t: 'p', x: 'Běžná řeč kvantifikátory a spojky skrývá, proto větu nejdřív přelož do logiky, zneguj ji podle pravidel a pak přelož zpět. Přímé negování citem vede k typickým chybám, třeba že opakem slova „každý“ je „žádný“. Výsledek zkontroluj otázkou: může nastat situace, ve které platí obě věty, nebo ve které neplatí ani jedna? Pokud ano, není to negace.' },
       { t: 'grid', head: ['Původní věta', 'Negace'], rows: [
         ['(a) Každý programátor uvažuje logicky.', 'Existuje programátor, který neuvažuje logicky.'],
         ['(b) Aspoň jeden student PEF nemá rád matematiku.', 'Všichni studenti PEF mají rádi matematiku.'],

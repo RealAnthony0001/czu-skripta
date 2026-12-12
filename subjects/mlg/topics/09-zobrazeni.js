@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Zobrazení', blocks: [
+      { t: 'p', x: 'Zobrazení je relace, u které se dá mluvit o „výsledku“: zadáš prvek a dostaneš nejvýš jednu odpověď. Proto se zakazuje, aby z jednoho prvku vedly dvě šipky – u vztahu „datum narození člověka“ je odpověď jednoznačná, u vztahu „kamarád člověka“ ne. Opačný směr definice neomezuje, do jednoho prvku může vést šipek kolik chce: mnoho lidí se narodilo ve stejný den. Běžná funkce $y = f(x)$ je zobrazení mezi číselnými množinami.' },
       { t: 'def', term: 'Zobrazení z A do B', x: 'Relace $F$ na množinách $A$ a $B$ taková, že $(\\forall x \\in A)(\\forall y, z \\in B)\\,((x, y) \\in F \\land (x, z) \\in F \\Rightarrow y = z)$.', items: ['obraz prvku $x$ značíme $F(x)$', 'je-li navíc $D(F) = A$, mluvíme o zobrazení <b>$A$ do $B$</b> (bez „z“)', 'zobrazení množiny $A$ do $\\mathbb{R}$ se nazývá (reálná) <b>funkce</b>'] },
       { t: 'svg', title: 'Typy zobrazení', x: MLG.zobrazeniTypy(), cap: 'Čtyři šipkové diagramy $A \\to B$: není zobrazení (a má dva obrazy), prosté (ne na), na (ne prosté) a bijekce (prosté i na – páry 1 : 1).' },
       { t: 'ex', x: '<b>Disponent účtu</b> ($k\\,D\\,u$ ⇔ $k$ je disponentem účtu u) <b>není zobrazení</b> – jeden klient může disponovat více účty.' },
@@ -33,6 +34,7 @@ registerTopic({
       { t: 'tip', x: 'Nakresli si graf relace v rovině: zobrazení to je, když každá svislá přímka protne graf <b>nejvýš jednou</b>.' }
     ] },
     { title: 'Prosté zobrazení, zobrazení „na“ a bijekce', blocks: [
+      { t: 'p', x: 'Definice zobrazení hlídá jen šipky, které z prvků vycházejí. Tyto tři pojmy se dívají na druhou stranu, tedy kolik šipek končí v prvcích množiny $B$: prosté znamená nejvýš jednu, „na“ aspoň jednu a bijekce přesně jednu. Vlastnost „na“ přitom závisí na tom, jakou množinu $B$ zvolíme. Funkce $x^2$ není na $\\mathbb{R}$, protože záporná čísla nikdy nevyjdou, ale na množinu nezáporných čísel už je. Bijekce spáruje prvky obou množin beze zbytku, a proto se dá obrátit.' },
       { t: 'def', term: 'Prosté (injektivní)', x: '$(\\forall x, y \\in A)\\,F(x) = F(y) \\Rightarrow x = y$.' },
       { t: 'def', term: 'Na (surjektivní)', x: '$(\\forall y \\in B)(\\exists x \\in A)\\,F(x) = y$.' },
       { t: 'def', term: 'Bijekce (vzájemně jednoznačné)', x: '$D(F) = A$, $F$ je prosté a zobrazuje $A$ na $B$.' },
@@ -57,6 +59,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Inverzní relace a inverzní funkce', blocks: [
+      { t: 'p', x: 'Inverze odpovídá na obrácenou otázku: znám výsledek, z čeho vznikl? Relaci lze obrátit vždy, prostě se otočí všechny šipky. Aby ale výsledek byl zase funkce, nesmí do žádného prvku vést dvě šipky – jinak by z něj po otočení vedly dvě a odpověď by nebyla jednoznačná. Proto jde invertovat jen prostá funkce. Například $x^2$ na celém $\\mathbb{R}$ inverzi nemá, protože číslo 4 vzniklo z 2 i z $-2$; pomůže omezit se na $x \\ge 0$.' },
       { t: 'def', term: 'Inverzní relace', x: '$R^{-1} = \\{(y, x) \\in B \\times A \\mid (x, y) \\in R\\}$, tj. $x$ $R^{-1}$ $y \\Leftrightarrow y$ $R$ $x$.', items: ['<b>věta:</b> inverzní relace k zobrazení $F$ je zobrazení, právě když je $F$ prosté'] },
       { t: 'flow', title: 'Jak najít inverzní funkci', steps: [
         { h: 'Ověř, že $f$ je prostá', x: 'jinak inverzní funkce neexistuje (jen inverzní relace)' },
@@ -77,6 +80,7 @@ registerTopic({
       { t: 'warn', x: 'U $f(x) = 5 - \\sqrt{x + 1}$ platí inverze $x^{2} - 10x + 24$ jen pro $x \\le 5$ (na oboru hodnot původní funkce) – mimo něj by nebyla prostá. Vždy uváděj $D(f^{-1}) = H(f)$.' }
     ] },
     { title: 'Mohutnost množin', blocks: [
+      { t: 'p', x: 'U konečných množin porovnáš velikost spočítáním prvků, u nekonečných to nejde. Pomůže starší způsob než počítání: párování. Když každému divákovi připadne právě jedno křeslo a žádné nezbude, je jich stejně, i když jejich počet neznáš. Bijekce je přesně takové párování. Výsledky bývají překvapivé – sudých čísel je „stejně“ jako všech přirozených, protože je spáruje předpis $n \\mapsto 2n$. Že nejsou všechna nekonečna stejná, ukazují až reálná čísla.' },
       { t: 'def', term: 'Mohutnost', x: 'Porovnání velikosti množin pomocí zobrazení:', items: ['$|A| \\le |B|$, právě když existuje <b>prosté</b> zobrazení $A$ do $B$', '$|A| = |B|$, právě když existuje <b>bijekce</b> $A$ na $B$', 'mohutnost konečné množiny je počet jejích prvků'] },
       { t: 'def', term: 'Spočetná množina', x: 'Množina je konečná, nebo existuje bijekce $f : \\mathbb{N} \\to A$.', items: ['nekonečné spočetné množiny jsou nejmenší nekonečné množiny', 'dají se seřadit do posloupnosti'] },
       { t: 'ul', items: [

@@ -24,6 +24,7 @@ registerTopic({
       { t: 'p', x: 'Představ si potrubí: kapacita je průměr trubky, tok množství vody. Ve spojích se voda neztrácí ani nevzniká, jen ze zdroje vytéká a do stoku přitéká.' }
     ] },
     { title: 'Řezy a maximální tok', blocks: [
+      { t: 'p', x: 'Kolik vody proteče potrubím ze zdroje do spotřebiče, určuje jeho nejužší místo. V síti ale nejužším místem nebývá jediná hrana, nýbrž skupina hran, které dohromady oddělují zdroj od spotřebiče – řez. Každý tok musí řezem projít, takže nemůže být větší než jeho kapacita. Fordova–Fulkersonova věta říká, že největší tok se nejmenšímu řezu přesně rovná. Je to i pohodlná kontrola výsledku: najdeš-li tok a řez stejné velikosti, víš, že lepší tok neexistuje.' },
       { t: 'def', term: 'Řez', x: 'Pro $A \\subseteq V$ je řez $R(A)$ množina hran, které začínají ve vrcholu z $A$ a končí mimo $A$.', items: ['obsahuje-li $A$ zdroj a ne stok, řez <b>odděluje zdroj od spotřebiče</b>', 'kapacita řezu = součet kapacit jeho hran (hrany vedoucí zpět do $A$ se nepočítají)'] },
       { t: 'law', ref: 'Věta (Ford–Fulkerson)', x: 'Velikost maximálního toku sítí je rovna kapacitě minimálního řezu oddělujícího zdroj od spotřebiče.' },
       { t: 'flow', title: 'Hledání maximálního toku (postup z řešeného příkladu)', steps: [

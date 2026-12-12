@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Les, strom a listy', blocks: [
+      { t: 'p', x: 'Strom je nejúspornější způsob, jak propojit všechny vrcholy: je souvislý, ale nemá žádnou hranu navíc. Odeber libovolnou hranu a rozpadne se, přidej libovolnou a vznikne kružnice. Z toho plyne i to, že mezi každými dvěma vrcholy vede právě jedna cesta. Věty níže říkají, že stačí ověřit dvě ze tří vlastností – souvislost, neexistenci kružnic a počet hran $n - 1$ – a třetí už platí sama. To se hodí v úlohách, kde spočítat hrany je snazší než hledat kružnice.' },
       { t: 'def', term: 'Les a strom', x: 'Graf je <b>les</b>, neobsahuje-li žádnou kružnici.', items: ['<b>strom</b> je les, který je navíc souvislý', 'vrcholy stupně 1 jsou <b>listy</b>'] },
       { t: 'law', ref: 'Věty o stromech', x: 'Buď $G$ graf s $n$ vrcholy. Má-li méně než $n - 1$ hran, není souvislý; má-li více než $n - 1$ hran, obsahuje kružnici. Důsledek: <b>strom s $n$ vrcholy má $n - 1$ hran</b>. Má-li $G$ právě $n - 1$ hran, jsou ekvivalentní: $G$ je souvislý ⇔ $G$ je acyklický ⇔ $G$ je strom. Strom s aspoň dvěma vrcholy má aspoň dva listy.' },
       { t: 'tip', x: 'Proč $n - 1$? Strom postavíš tak, že začneš jedním vrcholem a každý další připojíš jednou hranou. Hrana navíc by spojila dva už propojené vrcholy a vznikla by kružnice; hrana méně by nějaký vrchol odpojila.' }
@@ -29,6 +30,7 @@ registerTopic({
       { t: 'p', x: 'Kostra existuje jen u souvislého grafu. Z jednoho grafu jich obvykle vybereme mnoho – liší se tím, které hrany vynecháme.' }
     ] },
     { title: 'Kostry K₄ a další příklady', blocks: [
+      { t: 'p', x: 'Kostra ponechá všechny vrcholy grafu a vybere z něj jen tolik hran, aby zůstal souvislý. Jeden graf mívá koster mnoho. Při jejich počítání je důležité rozlišit dvě otázky: kolik je různých koster, když jsou vrcholy pojmenované, a kolik různých tvarů, když na jménech nezáleží. Praktický význam je přímočarý: počet hran mimo kostru udává, kolik spojení můžeme nejvýš zrušit, aby síť zůstala propojená.' },
       { t: 'svg', title: 'Kostry grafu K₄', x: MLG.kostryK4(), cap: 'Každá kostra má 3 hrany. Hvězdu určuje středový vrchol (4 možnosti), cestu pořadí vrcholů ($4!/2 = 12$ možností).' },
       { t: 'ex', x: '<b>Všechny kostry $K_{4}$ (přednáška):</b> $K_{4}$ má 6 hran a kostra 3 z nich. Ze všech 20 trojic hran je kostrou 16 (zbylé 4 trojice tvoří trojúhelník). Neizomorfní jsou jen dva typy: <b>hvězda</b> (4 kostry) a <b>cesta</b> (12 koster).' },
       { t: 'ex', x: '<b>Volejbalová síť $120 \\times 12$ ok (Hora):</b> uzly sítě jsou vrcholy, provázky hrany. Vrcholů je $121 \\cdot 13 = 1573$, hran $120 \\cdot 13 + 121 \\cdot 12 = 3012$. Síť se nerozpadne, dokud zůstane souvislá, a nejmenší souvislý faktor je kostra s $1573 - 1 = 1572$ hranami. Přestřihnout tedy můžeme nejvýš <b>$3012 - 1572 = 1440$</b> provázků – přesně tolik, kolik má síť ok.' },

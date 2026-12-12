@@ -25,6 +25,7 @@ registerTopic({
       { t: 'p', x: 'Izomorfismus funguje stejně jako u neorientovaných grafů, jen musí zachovat i směr: (a, $b$) je hrana $G_{1} \\Leftrightarrow (I(a), I(b))$ je hrana $G_{2}$. Sled, tah, cesta a kružnice se definují stejně, ale hranami se smí jít jen <b>po směru</b>.' }
     ] },
     { title: 'Silná a slabá souvislost', blocks: [
+      { t: 'p', x: 'V neorientovaném grafu stačí jeden druh souvislosti, protože kam dojdu, odtud se i vrátím. Se šipkami to neplatí, a proto se ptáme dvakrát: dá se všude dojet, když pravidla jednosměrek dodržíme, a drží graf pohromadě aspoň tehdy, když je ignorujeme? Silnou souvislost ověříš tak, že z jednoho vrcholu dojdeš po šipkách do všech ostatních a ze všech ostatních zase do něj.' },
       { t: 'versus', title: 'Silně × slabě souvislý', cols: [
         { h: 'Silně souvislý', items: ['z <b>každého</b> vrcholu do <b>každého</b> po směru šipek', 'např. orientovaná kružnice', 'jednosměrky, po kterých se dá všude dojet i zpátky'] },
         { h: 'Slabě souvislý', items: ['souvislý, když šipky „zapomeneme“', 'např. $a \\to b$ ← $c$', 'silnice existují, ale jednosměrky mohou bránit návratu'] }
@@ -36,6 +37,7 @@ registerTopic({
       { t: 'p', x: 'Eulerovský orientovaný graf bez vrcholů stupně (0, 0) musí být slabě souvislý (Cvičení 5, úloha 2: grafy a) a $c$) jedním tahem nakreslit jdou, $b$) ne).' }
     ] },
     { title: 'Kořenové a binární stromy', blocks: [
+      { t: 'p', x: 'Když ve stromu zvolíme jeden vrchol jako kořen a všechny hrany nasměrujeme od něj, vznikne hierarchie: rodokmen, organizační struktura nebo složky na disku. Do každého vrcholu pak vede z kořene jediná cesta, takže každý kromě kořene má právě jednoho předchůdce. Důležité je i to, že část stromu pod libovolným vrcholem je zase kořenový strom. Díky tomu jde většinu úloh na stromech řešit stejně: vyřeš je zvlášť pro levý a pravý podstrom a výsledky spoj.' },
       { t: 'def', term: 'Kořenový strom', x: 'Orientovaný graf s vrcholem v (kořenem), pro který platí:', items: ['z v vede orientovaná cesta do všech ostatních vrcholů', 'do v nekončí žádná hrana', 'do každého vrcholu a ≠ v vede z v <b>právě jedna</b> orientovaná cesta'] },
       { t: 'ul', items: [
         'Kořenový strom má <b>právě jeden kořen</b>; bez šipek je to obyčejný strom.',
@@ -46,6 +48,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Procházení stromu a notace výrazů', blocks: [
+      { t: 'p', x: 'Výraz se závorkami je ve skutečnosti strom: v uzlech jsou operace, v listech čísla a operace prováděná naposled je kořen. Trojice průchodů se liší jen tím, kdy vypíšeme samotný uzel – před podstromy, mezi nimi, nebo po nich. U prefixu a postfixu je z pořadí jednoznačně poznat, které operandy ke které operaci patří, a proto nepotřebují závorky. Postfix se navíc snadno vyhodnocuje strojem: čísla se ukládají na zásobník a operace si vždy vezme dvě poslední.' },
       { t: 'grid', head: ['Pořadí', 'Zápis', 'Notace výrazu'], rows: [
         ['inorder', '$L(x)$ $x$ $R(x)$', 'infixová – běžný zápis, potřebuje závorky'],
         ['preorder', '$x$ $L(x)$ $R(x)$', 'prefixová (polská) – operátor před operandy'],

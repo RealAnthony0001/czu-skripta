@@ -32,6 +32,7 @@ registerTopic({
       { t: 'ex', x: 'Na $A = \\{1, 2, 3, 4\\}$: $x\\,R\\,y \\Leftrightarrow x \\le y$ dává $R = \\{(1, 1), (1, 2), (1, 3), (1, 4), (2, 2), (2, 3), (2, 4), (3, 3), (3, 4), (4, 4)\\}$; $x\\,S\\,y \\Leftrightarrow x = y^{2}$ dává $S = \\{(1, 1), (4, 2)\\}$.' }
     ] },
     { title: 'Vlastnosti relací', blocks: [
+      { t: 'p', x: 'Vlastnosti relací popisují, jak se chovají dvojice v celé množině, ne jedna konkrétní dvojice. Tři z nich mají tvar implikace, a tak se porušují jen tehdy, když jejich předpoklad opravdu nastane: relace bez jediné šipky je proto symetrická, antisymetrická i tranzitivní. K vyvrácení stačí jeden protipříklad, k potvrzení je nutné projít všechny možnosti. Antisymetrie není opak symetrie – relace může mít obě vlastnosti (například rovnost) i žádnou z nich.' },
       { t: 'grid', head: ['Vlastnost', 'Definice', 'Jak to poznat v grafu relace'], rows: [
         ['reflexivní', '$(\\forall x \\in A)$ $x\\,R\\,x$', 'u <b>každého</b> prvku smyčka'],
         ['symetrická', '$x\\,R\\,y \\Rightarrow y\\,R\\,x$', 'ke každé šipce i šipka zpět'],
@@ -59,6 +60,7 @@ registerTopic({
       { t: 'ex', x: '<b>Dělitelnost na $\\mathbb{Z}$ (přednáška):</b> $a \\mid b$ je reflexivní a tranzitivní, ale <b>není antisymetrická</b> – $2 \\mid -2$ i $-2 \\mid 2$, a přitom $2 \\ne -2$. Na $\\mathbb{Z}$ to tedy uspořádání není (na $\\mathbb{N}$ by bylo). Relace $(a \\mid b \\land b \\mid a)$ platí, právě když $a = \\pm b$, a je to <b>ekvivalence</b>.' }
     ] },
     { title: 'Ekvivalence a třídy ekvivalence', blocks: [
+      { t: 'p', x: 'Ekvivalence je přesné vyjádření toho, že jsou dva prvky „z určitého pohledu stejné“: mají stejnou barvu, stejný zbytek po dělení třemi nebo stejnou pravdivostní tabulku. Takový pohled množinu rozdělí na skupiny, které se nepřekrývají a dohromady ji celou pokryjí. Platí to i obráceně – každé rozdělení na skupiny určuje ekvivalenci „být ve stejné skupině“. Proto místo jednotlivých dvojic stačí zapsat třídy a místo celé třídy pracovat s jedním jejím zástupcem.' },
       { t: 'def', term: 'Ekvivalence', x: 'Relace, která je <b>reflexivní, symetrická a tranzitivní</b>.', items: ['rozdělí nosnou množinu na disjunktní části – <b>třídy ekvivalence</b>', 'prvky jedné třídy jsou spolu v relaci všechny navzájem'] },
       { t: 'flow', title: 'Doplnění relace na ekvivalenci nejmenším počtem dvojic', steps: [
         { h: 'Reflexivita', x: 'přidej $(x, x)$ pro každý prvek, který ji ještě nemá' },
@@ -75,6 +77,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Uspořádání a Hasseho diagram', blocks: [
+      { t: 'p', x: 'Uspořádání říká, co je před čím, menší než co nebo součástí čeho. Od ekvivalence se liší jedinou vlastností: místo symetrie má antisymetrii, takže dva různé prvky nemohou být navzájem „menší“. Není přitom nutné, aby se daly porovnat všechny dvojice – množiny $\\{1\\}$ a $\\{2\\}$ neporovná inkluze ani v jednom směru. Hasseho diagram kreslí jen to, co si nejde domyslet: smyčky plynou z reflexivity a delší vztahy z tranzitivity, takže by obrázek jen zaplnily.' },
       { t: 'def', term: 'Uspořádání', x: 'Relace <b>reflexivní, antisymetrická a tranzitivní</b>.', items: ['také „částečné uspořádání“ – některé dvojice prvků nemusí být srovnatelné'] },
       { t: 'def', term: 'Hasseho diagram', x: 'Pravidla kreslení uspořádání:', items: ['„menší“ prvky kreslíme níže než „větší“', 'čáru mezi $a$ a $b$ dáme právě tehdy, když $a \\preceq b$ a mezi nimi neleží žádné jiné $c$ ($a \\preceq c \\preceq b$)', 'vynecháváme smyčky (reflexivita je zřejmá)', 'vynecháváme vztahy, které plynou z tranzitivity'] },
       { t: 'svg', title: 'Hasseho diagram – jídla z přednášky', x: MLG.hasseJidla(), cap: 'Čti zdola nahoru: Hrachová kaše ≼ Šišky s mákem ≼ Rajská ≼ Řízek; Segedín ≼ Rajská.' },

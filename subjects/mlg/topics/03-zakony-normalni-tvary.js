@@ -40,6 +40,7 @@ registerTopic({
       { t: 'warn', x: 'V negaci ekvivalence se nemění jen jedna strana: $\\neg (A \\Leftrightarrow B)$ je <i>ne</i> $(\\neg A \\Leftrightarrow \\neg B)$ (ta je ekvivalentní $A \\Leftrightarrow B$), ale $\\neg A \\Leftrightarrow B$. Totéž pro implikaci: negace $A \\Rightarrow B$ <i>není</i> $\\neg A \\Rightarrow \\neg B$, nýbrž $A \\land \\neg B$.' }
     ] },
     { title: 'Normální tvary – definice', blocks: [
+      { t: 'p', x: 'Stejnou pravdivostní tabulku má nekonečně mnoho různě zapsaných formulí, takže na pohled často nepoznáš, jestli jsou dvě formule ekvivalentní. Normální tvar je domluvený způsob zápisu, který tuto libovůli omezuje: povoluje jen spojky $\\neg$, $\\land$, $\\lor$ a předepisuje, v jakém pořadí mohou být vnořené. Úplný tvar jde ještě dál – každá jeho část odpovídá přesně jednomu řádku tabulky, a proto je až na pořadí členů určený jednoznačně. Porovnat dvě formule pak znamená porovnat dva seznamy.' },
       { t: 'def', term: 'Literál', x: 'výroková proměnná a její negace se souhrnně nazývají literály.' },
       { t: 'versus', title: 'Disjunktivní × konjunktivní tvar', cols: [
         { h: 'DNT: disjunkce konjunkcí', items: ['$(A \\land \\neg B) \\lor (\\neg A \\land C) \\lor B$', 'ÚDNT: každá konjunkce obsahuje všechny proměnné', 'čte se jako „aspoň jedna z možností platí“'] },
@@ -48,6 +49,7 @@ registerTopic({
       { t: 'warn', x: 'Úplnost znamená, že <b>každá</b> konjunkce (disjunkce) má <b>každou</b> proměnnou právě jednou. Pro proměnné $A$, $B$, $C$ je $A \\land B \\land \\neg C$ úplná konjunkce, ale $A \\land B$ (chybí $C$) ani $A \\land A \\land C$ (A dvakrát, chybí $B$) úplné nejsou.' }
     ] },
     { title: 'Převod do DNT a KNT', blocks: [
+      { t: 'p', x: 'Převést formuli do normálního tvaru znamená upravovat ji pomocí logických zákonů tak dlouho, až v ní zbudou jen literály spojené předepsaným způsobem. Pořadí kroků není náhodné: dokud je ve formuli implikace, nejde zatáhnout negace dovnitř, a dokud je negace před závorkou, nejde závorku roznásobit. DNT a KNT se liší až posledním krokem – u DNT roznásobuješ $\\land$ přes $\\lor$, u KNT naopak $\\lor$ přes $\\land$. Každý krok je ekvivalence, takže výsledek má stejnou tabulku jako původní formule a dá se podle ní zkontrolovat.' },
       { t: 'svg', title: 'Čtyři kroky převodu', x: MLG.dntPostup(), cap: 'Převod do DNT: ① odstranit ⇒ a ⇔, ② zatáhnout negace (De Morgan, $\\neg \\neg A \\to A$), ③ roznásobit, ④ zjednodušit $(A \\land \\neg A \\to 0, A \\lor A \\to A)$; výsledek je disjunkce konjunkcí literálů.' },
       { t: 'ex', x: '<b>Do DNT:</b> (1) $A\' \\land (B\' \\lor A) \\equiv (A\' \\land B\') \\lor (A\' \\land A) \\equiv (A\' \\land B\') \\lor 0 \\equiv \\boldsymbol{A\' \\land B\'}$' },
       { t: 'ex', x: '(2) $(A\' \\Rightarrow (B \\land C\'))\' \\equiv A\' \\land (B \\land C\')\' \\equiv A\' \\land (B\' \\lor C) \\equiv \\boldsymbol{(A\' \\land B\') \\lor (A\' \\land C)}$' },
