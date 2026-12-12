@@ -26,7 +26,7 @@ docs/README.cs.md       česká verze README.md – při změně upravuj obě z�
 docs/screenshots/       snímky stránek pro README.md (webp, šířka 1800 px)
 tools/dgshot.sh         vyrenderuje vybrané diagramy předmětu v obou motivech (`tools/dgshot.sh upp UPP /tmp/out hddDiagram …`, SHOT = cesta ke zkompilovanému shot.swift)
 tools/shot.swift        render HTML → PNG (WebKit) pro kontrolu diagramů a stránek (`SHOT_W`/`SHOT_H` = okno, `SHOT_DELAY` v s, `stránka.html#/id` = téma)
-tools/vyklad.js         audit výkladu: próza, definice, obrázky a příklady na téma (`node tools/vyklad.js`; s id předmětu vypíše i sekce bez odstavce)
+tools/vyklad.js         audit výkladu: próza, definice, obrázky a příklady na téma (`node tools/vyklad.js`; s id předmětu vypíše i výukové sekce s méně než 100 znaky v odstavcích p, bez započítání délky vzorců)
 tools/ppt2txt.py        textová extrakce starých .ppt (bez závislostí)
 ```
 
