@@ -33,6 +33,7 @@ registerTopic({
       { t: 'tip', x: 'Informace je nehmotná, neenergetická veličina, která <b>snižuje neurčitost (entropii)</b> chování systému; jednotkou je <b>1 bit</b>. Při předávání mezi stupni řízení se informace vždy částečně ztrácí.' }
     ] },
     { title: 'Proč si lidé neporozumí', blocks: [
+      { t: 'p', x: 'Sdělení se cestou dvakrát překládá: mluvčí převádí myšlenku do slov a příjemce slova zpátky do myšlenky. V obou krocích se může něco ztratit, i když se oba snaží. Část příčin je objektivní, například jiný jazyk nebo hluk, část tkví v lidech samotných. Rozdíl je praktický – objektivní překážku odstraníš lepší přípravou nebo volbou jiného prostředku, osobní hlavně trpělivostí a ověřením, zda jsi byl pochopen.' },
       { t: 'versus', cols: [
         { h: 'Objektivní důvody', items: ['používání symbolů', 'různost jazyků', 'kulturní rozdíly', 'osobnostní rozdíly', 'rušení komunikace'] },
         { h: 'Individuální důvody', items: ['konzervativismus', 'předsudky', 'podezřívavost', 'neupřímnost, netaktnost', 'agresivita, konfliktnost', 'nerozlišování příčin a následků'] }
@@ -85,12 +86,14 @@ registerTopic({
       ] }
     ] },
     { title: 'Rady pro sdělování a přijímání informací', blocks: [
+      { t: 'p', x: 'Za úspěch komunikace odpovídají obě strany. Mluvčí má vědět, co chce říct, a přizpůsobit to posluchači; příjemce má opravdu naslouchat a dát najevo, jak sdělení pochopil. Společným jmenovatelem všech rad je zpětná vazba. Věta „rozumíte tomu?“ nestačí, protože většina lidí automaticky přikývne. Spolehlivější je požádat, aby druhý vlastními slovy zopakoval, co má udělat.' },
       { t: 'versus', cols: [
         { h: 'Když sdělujete (ŘP → podřízený)', items: ['zaujměte vlastní stanovisko a to sdělujte (připravenost)', 'využijte ochotu partnera – jak předejít opakování chyby', 'přizpůsobte sdělení příjemci (inteligence, temperament, znalosti, věk, situace)', 'vhodný rozsah – ani málo, ani moc', 'kombinujte ústní s názorným (nakreslete)', 'počítejte s citovou reakcí', 'ověřte pochopení kontrolní otázkou', 'spisovně, bez hantýrky a nadbytku cizích slov'] },
         { h: 'Když přijímáte', items: ['vytvořte atmosféru důvěry (jednání není zkouška)', 'dejte najevo, že informaci potřebujete', 'reagujte – poskytujte zpětnou vazbu', 'buďte aktivní a snažte se porozumět', 'naučte se ptát a naslouchat (ne vyslýchat) – rozhovor ve skutečnosti řídí ten, kdo se ptá', 'vhodným dotazem ověřte, že jste informaci pochopili, teprve potom zaujměte stanovisko'] }
       ], x: 'Dobrý komunikátor se na sdělení připraví, mluví jazykem posluchače a ověřuje, jestli mu rozuměl; dobrý posluchač se aktivně ptá a dává najevo zájem. Obě role se v průběhu rozhovoru střídají, takže se dobré návyky hodí oběma stranám.' }
     ] },
     { title: 'Porady', blocks: [
+      { t: 'p', x: 'Porada je drahá: hodina s deseti lidmi stojí podnik deset pracovních hodin. Vyplatí se proto jen tehdy, když je potřeba něco společně probrat nebo rozhodnout; pouhé oznámení zvládne zpráva. Předem musí být jasné, jakého druhu porada je, protože od toho se odvíjí, kdo má přijít, kdo mluví a co má být výsledkem. Tvůrčí porada vedená jako příkazová žádné nápady nepřinese.' },
       { t: 'table', head: ['Druh porady', 'Charakter a komunikace', 'Pozor'], rows: [
         ['<b>Valná hromada</b>', 'nejvyšší řídící orgán, formální, předepsaná pravidla; sestupná (oznamování, prezentace), zpětná vazba = <b>hlasování</b>', 'program doručen min. měsíc předem; šum = různé zájmy akcionářů; zápis ověřuje notář při volbě orgánů a majetkových účastech'],
         ['<b>Zasedání představenstva</b>', 'kolektivní rozhodování většinou hlasů o strategii; komunikace všemi směry; písemný zápis', 'předseda může mít dva hlasy; šum = prosazování vlastního projektu'],
@@ -101,6 +104,7 @@ registerTopic({
       { t: 'tip', x: 'Cíl porady určuje její charakter: <b>informační</b> (informovanost), <b>řídící</b> (příkazy, odpovědné osoby, termíny, kontrola), <b>konstruktivní</b> (řešení problému a rozhodnutí), <b>tvůrčí</b> (nápady).' }
     ] },
     { title: 'Konflikty a jejich řešení', blocks: [
+      { t: 'p', x: 'Konflikt vzniká všude, kde lidé sdílejí omezené zdroje nebo mají různé cíle, a sám o sobě není selháním. Často naopak ukáže na problém, o kterém se mlčelo. Škodí až tehdy, když se neřeší nebo se řeší špatně. Prvním krokem je rozpoznat, o jaký konflikt jde: spor o věc se dá vyřešit fakty, spor mezi osobami ne, a vnitřní konflikt si musí člověk vyřešit sám v sobě.' },
       { t: 'def', term: 'Konflikt', x: 'Srážka dvou nebo více do určité míry se vylučujících snah, sil, potřeb, zájmů, citů, hodnot nebo aktérů.', items: ['aktéři činí rozhodnutí v rámci stejného systému nebo se musí dělit o společné zdroje', '<b>neexistuje dobrý nebo špatný konflikt, ale jen dobré nebo špatné řešení konfliktu</b>'] },
       { t: 'table', head: ['Typ konfliktu', 'Charakteristika a příklad'], rows: [
         ['<b>Vnitřní (intrapersonální)</b>', 'konflikt pocitů, názorů, motivů; častý u vyšších ŘP: cíl × morálka (zakázka za úplatek). Motivační typy: <b>apetence × apetence</b> (dvě pozitivní varianty), <b>apetence × averze</b>, <b>averze × averze</b> (obě negativní – nejtěžší)'],

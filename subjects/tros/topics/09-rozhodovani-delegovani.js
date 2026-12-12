@@ -29,6 +29,7 @@ registerTopic({
       { t: 'warn', x: 'ŘP musí zvládnout: <b>formulovat problém, posoudit a vybrat nejvhodnější variantu, rozhodnout a převzít odpovědnost za realizaci</b>. <b>Faktor času:</b> horší rozhodnutí včas je lepší než geniální pozdě! Ve snaze zjistit skutečný důvod odchodu pracovníka je „ušlechtilý důvod“ obvykle uváděn na prvním místě, ale zřídka bývá ten pravý.' }
     ] },
     { title: 'Rozhodovací proces: 8 kroků', blocks: [
+      { t: 'p', x: 'Rozhodnout se znamená vybrat mezi variantami. Postup v osmi krocích chrání před nejčastější chybou: sáhnout po prvním nápadu a důvody si k němu najít až potom. Kritéria a jejich váhy se proto stanoví dřív, než se vymýšlejí varianty. Stejně důležitý je začátek, protože špatně pojmenovaný problém vede k dokonalému řešení něčeho jiného. Poslední krok, vyhodnocení, vrací zkušenost do dalšího rozhodování.' },
       { t: 'flow', title: 'Etapy rozhodovacího procesu', steps: [
         { h: 'Identifikace problému', x: 'definovat problém, sebrat a vyhodnotit informace (nový problém × odchylka od cílového chování); zjišťujeme příčiny' },
         { h: 'Stanovení kritérií', x: 'co je důležité pro posouzení variant (výnosová, nákladová, kvantitativní, kvalitativní)' },
@@ -86,6 +87,7 @@ registerTopic({
       { t: 'warn', x: 'Platí zásada: v „I.“ trávit co nejméně času (krize), soustředit se na „II.“. Mnoho lidí dělá úkoly „III.“ v domnění, že jde o „I.“ – a tím zanedbává „II.“.' }
     ] },
     { title: 'Delegování', blocks: [
+      { t: 'p', x: 'Delegovat neznamená zbavit se práce, ale svěřit ji i s pravomocemi, které jsou k ní potřeba. Kdo dostane úkol bez pravomoci, musí se na všechno ptát, a nadřízený nic neušetří. Odpovědnost za výsledek přitom delegujícímu zůstává, jen ji nově sdílí. Proto je nutné předem domluvit cíl, hranice samostatnosti i způsob kontroly. První delegování času spíš ubere, vrátí se až při opakování.' },
       { t: 'def', term: 'Delegování', x: 'Sdílení či přenos <b>povinností a souvisejících pravomocí a odpovědností</b> z nadřízeného, který má právo delegovat, na podřízeného.', items: ['není to jednorázová akce, ale proces mezi delegujícím a delegovaným za účelem splnění cíle', 'delegovaný dočasně přechází z objektu na subjekt řízení'] },
       { t: 'svg', title: 'Přikazování, koučování a delegování', x: TROS.delegovani(), cap: 'Zleva doprava roste samostatnost podřízeného i riziko pro řídícího.' },
       { t: 'ul', items: ['<b>Přikazování</b> – výhody: jednoduchost, rychlost, jednoduchá kontrola · nevýhody: snižuje iniciativu a motivaci, neučí odpovědnosti.', '<b>Koučování</b> – výhody: spoluúčast zvyšuje motivaci, poznání schopností, učení nového pracovníka · nevýhody: časová náročnost; bez následného delegování ztráta motivace.', '<b>Delegování</b> – výhody: více času na strategii, výchova podřízeného, samostatnost, učí nést odpovědnost · nevýhody: riziko výběru špatného delegovaného, zneužití pravomoci.'] },

@@ -34,6 +34,7 @@ registerTopic({
       ], x: 'Teorie je soustava zobecněného poznání, která vysvětluje určité stránky skutečnosti a vzniká z potřeb praxe; praxe (empirie) je zkušenost, dovednost a vědomá, cílevědomá činnost lidí. Jedno bez druhého nefunguje: teorie bez praxe zůstane nepoužitelná a praxe bez teorie se opakuje na vlastních chybách. Dobrý manažer proto kombinuje znalost zákonitostí (věda) s citem pro konkrétní lidi a situace (umění).' }
     ] },
     { title: 'Řízení × management × kybernetika', blocks: [
+      { t: 'p', x: 'Slovo „řízení“ používáme pro auto, letový provoz i firmu a na první pohled tyto věci nic nespojuje. Kybernetika ukázala, že spojuje: pokaždé někdo porovnává skutečnost s cílem a podle rozdílu zasahuje, a k tomu potřebuje informace. Management je totéž použité na podnik, tedy na systém, ve kterém jsou řízenými prvky i lidé. Ti na rozdíl od stroje mají vlastní zájmy, a proto v tomto předmětu hrají velkou roli motivace, komunikace a vedení.' },
       { t: 'ul', items: [
         'Slovo „řízení“ má víc významů: řízení auta (<i>drive</i>), řízení letového provozu (<i>steering</i>), řízení automatu, insolvenční či dědické řízení…',
         '<b>Kybernetické pojetí řízení</b> – obecné zákonitosti řízení strojů i živých organismů.',
@@ -51,10 +52,12 @@ registerTopic({
       ] }
     ] },
     { title: 'Ovládání', blocks: [
+      { t: 'p', x: 'Ovládání je jednosměrné: subjekt vydá příkaz, objekt ho provede a tím vztah končí. Je rychlé a jednoduché a stačí tam, kde je výsledek jistý – třeba při rozsvícení lampy vypínačem. Nikdo ale nezjišťuje, zda se příkaz opravdu splnil. Jakmile může něco selhat nebo se okolí mění, jednosměrné působení přestává stačit a je potřeba přidat kontrolu.' },
       { t: 'svg', title: 'Ovládání – nejjednodušší informační působení', x: TROS.ovladani(), cap: 'Subjekt má svůj program (jak zajistit cílové chování), vydá ovládací příkazy a objekt je provede. Výsledek se nekontroluje.' },
       { t: 'ex', x: '<b>Vojsko:</b> velitel (SŘ) vyhodnotí sílu nepřítele, srovná ji s vlastní silou a rozhodne potichu ustoupit. Vydá příkaz, četa vojáků (objekt) provede tichý ústup = cílové chování.' }
     ] },
     { title: 'Řízení (se zpětnou vazbou)', blocks: [
+      { t: 'p', x: 'Řízení vznikne z ovládání přidáním zpětné vazby. Subjekt nejen přikazuje, ale také zjišťuje, jak to dopadlo, a podle odchylky od cíle upraví další příkaz. Právě uzavřená smyčka dělá rozdíl: učitel, který zadá úkol a nikdy ho neopraví, výuku jen ovládá; řídí ji teprve tehdy, když podle výsledků změní další hodinu. Bez kontroly se chyby hromadí a subjekt o nich ani neví.' },
       { t: 'svg', title: 'Řízení = ovládání + kontrola', x: TROS.rizeni(), cap: 'Kontrola zahrnuje realizaci programu, cílové chování a zjištění odchylek; informace o splnění příkazu se vrací subjektu řízení.' },
       { t: 'flow', title: 'Zavedení nového produktu jako informační působení (podnik)', steps: [
         { h: 'Podnikatelský nápad – nový produkt', x: 'vstupní informace' },
@@ -69,6 +72,7 @@ registerTopic({
       { t: 'ex', x: '<b>Podnik – produkční problém:</b> vedoucí zpracuje dostupné informace, vytvoří plán řešení (rozhodovací proces), rozhodnutí předá jako úkol zodpovědné osobě s termíny. Podřízený má vlastní program (určit zodpovědné, zabezpečit prostředky, termíny). Kontrola produkce ověří, zda je problém vyřešen. Řetěz: vedoucí → podřízený ŘP → výkonný pracovník (úkolování).' }
     ] },
     { title: 'Regulace', blocks: [
+      { t: 'p', x: 'Sledovat každou odchylku osobně je zdlouhavé. Opakující se jednoduché zásahy proto převezme regulační systém: subjekt nastaví, jaký má být cílový stav, a regulátor ho sám udržuje. Termostat je typický příklad – člověk určí teplotu a o zapínání topení se už nestará. V podniku mají podobnou roli pravidla a normy, které řeší běžné situace bez zásahu vedoucího. Ten se pak může věnovat výjimkám.' },
       { t: 'svg', title: 'Regulace – vložení regulačního systému', x: TROS.regulace(), cap: 'Mezi subjekt řízení a řízený systém se vloží regulační systém (regulátor), který sleduje odchylky přes zpětnou vazbu a vrací systém k cílovému stavu; typicky termostat nebo ventilace.' },
       { t: 'ex', x: '<b>Líheň kuřat:</b> SŘ = vedoucí líhně, vstupní informace = požadovaný počet kuřat. Objekty řízení: tepelný agregát, zdroj světla, pás s krmivem, ventilátory. Program: interval požadované teploty, intervaly světlo/tma, čas krmení. Regulační systémy: <b>termostat</b>, zapínání a vypínání světla, režim krmení, ventilace. Vedoucí dělá jen namátkovou kontrolu výsledného chování a kontroluje nastavení (teplota, světlo, vzduch, krmení) = <b>kalibrace</b>.' },
       { t: 'ul', items: [

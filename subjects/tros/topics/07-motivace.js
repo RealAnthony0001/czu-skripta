@@ -56,6 +56,7 @@ registerTopic({
       ], x: 'Dobrý zaměstnanec může být výkonný, ale přesto odejde (vadí mu šéf, nízká základní mzda); jiný zůstane, ale pracuje „na půl plynu“. Řídící pracovník proto potřebuje nástroje na obojí: na výkon spíš stimuly vázané na výsledky, na setrvání jistotu a atmosféru. Benefity (stravenky, 13. plat) výkon skoro nezvyšují, ale tvoří spokojenost a drží lidi ve firmě.' }
     ] },
     { title: 'Stimuly: hmotné, sociální, morální', blocks: [
+      { t: 'p', x: 'Stimul přichází zvenku, motiv je uvnitř člověka. Vedoucí tedy nemůže nikoho přímo motivovat, může jen nabídnout podnět a doufat, že se potká s tím, co pracovník chce. Proto stejná odměna jednoho povzbudí a druhého nechá chladným. Peníze působí silně, ale člověk si na ně rychle zvykne; uznání a dobré vztahy stojí málo a působí déle. V praxi se proto stimuly kombinují.' },
       { t: 'svg', title: 'Motivační proces', x: TROS.motivace(), cap: 'Stimuly (nezávislé proměnné) působí na determinanty chování motivované osobnosti; působení zesiluje nebo zeslabuje osobnost ŘP, situace (trh, podnik, pracovník) a prostředí (skupina, podnik, společnost).' },
       { t: 'table', head: ['Typ stimulu', 'Příklady', 'Zásady'], rows: [
         ['<b>Hmotné (HZI)</b>', '<b>základní mzda</b> (smluvní, motivuje k setrvání), <b>prémie</b> (pohyblivá, za delší období, např. čtvrtletí, % ze mzdy), <b>odměna</b> (jednorázová za mimořádný počin); benefity', 'vázat na to, co může pracovník ovlivnit; jednoduchá pravidla; včasnost; spravedlnost; automatické stejné prémie ztrácejí účinek'],

@@ -41,6 +41,7 @@ registerTopic({
       { t: 'p', x: 'Slovo „výroba“ se nahrazuje výrazem <b>produkce</b>, protože výroba se pojí jen s hmotnou činností a podnik může produkovat i služby.' }
     ] },
     { title: 'Proces řízení: fáze a stádia', blocks: [
+      { t: 'p', x: 'Na stejný proces se dá dívat dvěma způsoby. Časové hledisko se ptá, co přijde dřív a co později: nejdřív plán, pak organizace zdrojů a nakonec každodenní vedení lidí. Věcné hledisko se ptá, jaká činnost právě probíhá: sbíráme informace, rozhodujeme, nebo rozhodnutí uskutečňujeme? Obě hlediska se kříží, protože v každé fázi se projdou všechna stádia. I při plánování je třeba něco zjistit, rozhodnout a provést.' },
       { t: 'def', term: 'Proces řízení', x: 'Informační působení realizované v čase.', items: ['vzhledem k proměnlivému okolí se OS musí měnit, proto je řídící proces <b>nikdy nekončící</b>', 'jeho úkolem je zajišťovat dynamickou rovnováhu OS', 'končí až s koncem OS'] },
       { t: 'versus', title: 'Dvě hlediska procesu řízení', cols: [
         { h: 'Časové: fáze procesu', items: ['<b>Plánování</b> (dlouhodobé cíle, projekt OS)', '<b>Organizování</b> (přiřazení zdrojů, vytvoření OJ)', '<b>Operativní řízení</b> = vedení lidí (realizace chování, odchylky)'] },
@@ -60,6 +61,7 @@ registerTopic({
       { t: 'warn', x: 'Operativní řízení je spjato s <b>vedením lidí</b>: výběr a hodnocení pracovníků, motivace a odměňování, pracovní podmínky, sociální klima, seberealizace. Samostatnou „čtvrtou fází“ vedení lidí není – prostupuje všemi fázemi (skripta DvR).' }
     ] },
     { title: 'Faktor času v procesu řízení', blocks: [
+      { t: 'p', x: 'Každý krok řízení něco trvá a trh mezitím nečeká. Dobré rozhodnutí přijaté pozdě proto může mít horší výsledek než průměrné rozhodnutí přijaté včas. Časová osa ukazuje, že velká část zpoždění nevzniká při práci samotné, ale při čekání – na informace, na schválení, na zasedání. Právě tam se dá čas nejsnáz ušetřit.' },
       { t: 'timeline', title: 'Časová posloupnost přípravy nového projektu', items: [
         { when: '$t_{0}$', h: 'Informace', x: 'permanentní analýza trhu – nejen informace, ale i čas (náskok před konkurencí)' },
         { when: '$t_{2}$', h: 'Rozhodování ve fázi plánování', x: 'doba závisí na schvalování (zasedá-li představenstvo měsíčně, prodlužuje se)' },

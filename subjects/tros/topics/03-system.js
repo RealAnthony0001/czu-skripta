@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Pojem systém', blocks: [
+      { t: 'p', x: 'Systém není věc, ale způsob, jak se na věc díváme. Stejný podnik popíše účetní jako soustavu peněžních toků a personalista jako soustavu lidí a vztahů; oba mají pravdu, jen sledují jiný cíl, a tak vybírají jiné prvky a vazby. Podstatné je, že celek má vlastnosti, které jednotlivé části nemají. Hromada součástek není auto, chybějí jí vazby. Při popisu systému proto vždy nejdřív řekni, k čemu má popis sloužit.' },
       { t: 'def', term: 'Systém', x: '„Systém je určitou abstrakcí reálného objektu, kterou je možné definovat při respektování vytčeného cíle určitými prvky (vlastnostmi) a vazbami mezi nimi.“ (Hron, 2014)', items: ['symbolicky <b>$S = \\{A, R\\}$</b>', 'A je množina prvků', 'R je množina vazeb'] },
       { t: 'ul', items: [
         'konečná množina prvků navzájem propojená konečnou množinou vazeb, spojení je podřízeno určité <b>účelové funkci</b>;',
@@ -45,6 +46,7 @@ registerTopic({
       { t: 'tip', x: 'Strukturu zapisujeme <b>blokovým schématem</b> (prvky a šipky) nebo <b>maticí vazeb</b> (řádky a sloupce = prvky, jednička = existující vazba).' }
     ] },
     { title: 'Rozlišovací úroveň, agregace a integrace', blocks: [
+      { t: 'p', x: 'Na mapě celé republiky jsou města jen body, na plánu města vidíš jednotlivé ulice. Se systémy je to stejné: podle účelu volíme, jak podrobně je zobrazíme. Agregace slučuje prvky do větších celků a pomáhá udržet přehled, desagregace je rozkládá, když potřebujeme najít příčinu problému. Vrcholové vedení pracuje s hrubou úrovní, vedoucí dílny s podrobnou. Ani jedna není lepší, důležité je, aby odpovídala otázce.' },
       { t: 'def', term: 'Rozlišovací úroveň', x: 'Úroveň podrobnosti zobrazení systému.', items: ['o počtu rozlišených prvků (subsystémů) rozhoduje <b>účel, který pozorovatel sleduje</b>', 'mění se procesem agregace / desagregace'] },
       { t: 'svg', title: 'Agregace × desagregace', x: TROS.agregace(), cap: 'Agregace slučuje prvky (A1 + A2 → jeden prvek) a snižuje rozlišovací úroveň; desagregace prvky dělí a úroveň zvyšuje.' },
       { t: 'versus', title: 'Dvě skupiny operací', cols: [
@@ -63,6 +65,7 @@ registerTopic({
       ], x: 'Když stisknete vypínač, rozsvítí se světlo prakticky vždy – deterministický systém. Když ale zvýšíte cenu výrobku, reakce trhu není jednoznačná: s určitou pravděpodobností odběratelé zůstanou, s jinou odejdou. Podnik je proto stochastický a řídící pracovník musí počítat s nejistotou.' }
     ] },
     { title: 'Chování systému', blocks: [
+      { t: 'p', x: 'Chování systému je to, jak odpovídá na podněty. Někdy dopředu víme, jaká reakce přijde, jindy umíme odhadnout jen její pravděpodobnost. U složitých systémů navíc reakce nepřichází hned: podnik na změnu ceny odpoví změnou prodejů až za několik týdnů. S tímto zpožděním je třeba počítat. Řídící pracovník, který na něj zapomene, zasáhne znovu dřív, než se první zásah projeví, a systém rozkolísá.' },
       { t: 'def', term: 'Chování systému', x: 'Transformace vektoru podnětů <b>x</b> do vektoru reakcí <b>y</b> působením operátoru transformace <b>T</b>: <b>$y = T(x)$</b>.', items: ['posloupnost změn bývá označována jako <b>trajektorie</b>'] },
       { t: 'ul', items: [
         'Reakce v čase t je většinou reakcí na podnět z dřívějšího času $t - n$; čím větší a složitější systém, tím větší prodleva n.',

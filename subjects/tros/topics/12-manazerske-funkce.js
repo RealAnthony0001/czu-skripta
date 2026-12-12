@@ -136,6 +136,7 @@ registerTopic({
       { t: 'ex', x: 'Firma změní <b>strategii</b> z levné masové výroby na prémiové výrobky. Bez změny ostatních S to nefunguje: potřebuje jinou <b>strukturu</b> (vývojové oddělení), jiné <b>systémy</b> (sledování kvality), jiný <b>styl</b> řízení (víc prostoru pro nápady), nové <b>schopnosti</b> lidí a <b>spolupráci</b> napříč odděleními. A hlavně musí lidé kvalitu brát jako <b>sdílenou hodnotu</b>.' }
     ] },
     { title: 'Širší historie managementu (doplněno)', blocks: [
+      { t: 'p', x: 'Názory na řízení se vyvíjely podle toho, jaký problém podniky právě trápil. Na začátku 20. století šlo hlavně o to, jak vyrábět víc, a proto se zkoumala organizace práce. Později se ukázalo, že výkon závisí i na vztazích a motivaci, a ještě později, že je třeba dívat se na podnik jako na celek ve spojení s okolím. Nový směr ten předchozí většinou nezrušil, jen doplnil to, co v něm chybělo.' },
       { t: 'warn', x: 'Tato sekce není v podkladech. Slajdy k přednášce 11 zařazují Fayola do etapy „1. Technokratický přístup – Klasické školy řízení – <b>C.</b> Správní řízení“, ostatní etapy a školy ale neuvádějí. Přehled níže je jen pro orientaci; u zkoušky se drž Fayola a koncepcí funkcí výše.' },
       { t: 'timeline', items: [
         { when: 'kolem 1900', h: 'Klasické školy – vědecké řízení (F. W. Taylor)', x: 'zvyšování produktivity práce dělbou práce, normováním a stimuly' },

@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Vedení lidí', blocks: [
+      { t: 'p', x: 'Plánovat a organizovat se dá od stolu, vést lidi ne. Vedení je přímé působení na konkrétní osoby, aby chtěly a dokázaly splnit, co mají. Formální pravomoc k tomu dává jen rámec: podřízený může příkaz splnit přesně podle slov, a přitom jen napůl. Proto výsledek závisí na osobnosti vedoucího, na skupině i na situaci a neexistuje jediný návod, který by fungoval pokaždé.' },
       { t: 'def', term: 'Vedení lidí', x: 'Využívání a způsob uplatňování pravomocí ŘP ve vztahu k podřízeným.', items: ['<b>není samostatnou fází procesu řízení</b>, prostupuje všemi fázemi, nejvíc se uplatní v operativním řízení', 'špatně řídit a vést lidi umí skoro každý, dobře málokdo – je to jedna z nejdůležitějších dovedností ŘP'] },
       { t: 'ul', items: [
         'Závisí na <b>osobnosti ŘP</b> (způsob myšlení, schopnosti, dovednosti, charakter, temperament), na <b>kolektivu</b> (tvůrčí × manuální pracovníci) a jeho <b>vztazích</b>, na udělených <b>pravomocích</b>, na <b>úkolech</b> (složité × jednoduché), na <b>stupni řízení</b> a na <b>ekonomické situaci</b> podniku.',
@@ -36,6 +37,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Úrovně a stupně řízení', blocks: [
+      { t: 'p', x: 'Vedoucí na různých stupních dělají ve skutečnosti různou práci. Mistr řeší dnešní směnu a zná každého podřízeného jménem, ředitel rozhoduje o věcech, které se projeví za několik let, a opírá se o souhrnné údaje. S výškou stupně tedy klesá význam odborných znalostí konkrétní práce a roste význam koncepčního myšlení. Proto nejlepší odborník nemusí být po povýšení dobrým vedoucím.' },
       { t: 'versus', title: 'Zájmy majitele × zaměstnance', cols: [
         { h: 'Majitel podniku', items: ['vysoký zisk, vysoké výnosy (tržby)', 'nízké náklady, nízké mzdy', 'hodně práce'] },
         { h: 'Zaměstnanec (výkonný)', items: ['vysoká mzda a odměny', 'nenáročná práce, málo práce, hodně volna', 'pěkné pracovní prostředí'] }
@@ -54,6 +56,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Styl řízení', blocks: [
+      { t: 'p', x: 'Styl řízení je způsob, jakým vedoucí obvykle používá svou pravomoc: kolik rozhoduje sám a kolik s ostatními, zda sleduje hlavně úkol, nebo i lidi. Část stylu je dána povahou, část si lze osvojit. Vhodnost závisí na situaci. Při požáru je na místě krátký příkaz, při vývoji nového výrobku by stejný přístup umlčel nápady. Schopný vedoucí proto dokáže styl měnit, aniž by působil nevěrohodně.' },
       { t: 'def', term: 'Styl řízení', x: 'Obvyklé chování a jednání ŘP při vedení lidí, rozhodování a komunikaci s podřízenými a při řešení řídících problémů.', items: ['ovlivňuje pracovní atmosféru, motivaci, efektivitu týmu i výkon organizace', 'je výsledkem osobnostních vlastností (charakter, charisma, schopnosti, dovednosti, zkušenosti, zaměření, temperament)', 'dále vlivu okolí a cílů a úkolů (stupeň řízení, ekonomická situace, vedený kolektiv, vlivy okolí)'] },
       { t: 'versus', title: 'Vnitřní a vnější stránka stylu, přirozený × vynucený', cols: [
         { h: 'Přirozený (vnitřní stránka)', items: ['dán osobností ŘP, jeho přirozenou převahou zaměření na úkol nebo lidi', 'autorita a sebevědomí vyplývající z dovedností a zkušeností'] },

@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Přehled vlastností subsystémů 1. řádu', blocks: [
+      { t: 'p', x: 'Vlastnosti subsystémů vysvětlují, proč nejde podnik zlepšovat po kouscích. Žádný subsystém nenahradí jiný a všechny na sobě závisejí, takže nejslabší z nich omezuje celek – nová výrobní linka nepomůže, když výrobky nemá kdo prodat. Proto se má podnik rozvíjet vyváženě. Při čtení tabulky si ke každé vlastnosti zkus vymyslet, co by se v konkrétní firmě stalo, kdyby neplatila.' },
       { t: 'table', head: ['Vlastnost', 'Podstata'], rows: [
         ['Nezastupitelnost', 'všechny subsystémy jsou k plnění cílů stejně důležité; žádný nemůže nahradit jiný – každý má jiné prvky nebo vazby'],
         ['Vzájemná podmíněnost', 'výsledné chování OS závisí na všech subsystémech; jsou nezaměnitelné, ale podmíněné (dynamikou oblastí a hlavní diagonály)'],
@@ -63,6 +64,7 @@ registerTopic({
       { t: 'p', x: 'Rozhodnutí se někdy realizují přímo, jindy přes organizační, ekonomický nebo produkční subsystém, ale <b>vždy jde o rozhodnutí ŘSS</b> (řídících pracovníků).' }
     ] },
     { title: 'Kompetence subsystémů – výpočet', blocks: [
+      { t: 'p', x: 'Kompetence vyjadřuje, jak velkou část celkové způsobilosti podniku subsystém nese. Výpočet vychází ze dvou úvah. Čím dál je subsystém od řídícího subsystému, tím menší má pravomoc, a čím víc subsystémů je na stejné úrovni, tím menší díl působnosti na každý připadne. Obě čísla se proto násobí. Součet všech kompetencí slouží jako kontrola: má vyjít 1, jinak je některá oblast nepokrytá, nebo se naopak působnosti překrývají.' },
       { t: 'def', term: 'Kompetence subsystému', x: 'Schopnost nebo předpoklad zvládnout určitou funkci, úkol, očekávané chování.', items: ['měří se číslem <b>0–1</b>', 'kompetence subsystémů zajišťují kompetenci celého systému', '<b>součet = 1</b>, je-li OS správně nastaven'] },
       { t: 'law', ref: '$K_{i,j} = \\text{PR}_{i} \\cdot \\text{SP}_{j}$', x: '$\\text{PR}_{i}$ = 1 / (počet hierarchických úrovní) – pravomoc pro i-tý stupeň; $\\text{SP}_{j}$ = 1 / (počet subsystémů na dané úrovni) – sféra působnosti. Hierarchické postavení klesá se vzdáleností od ŘSS.' },
       { t: 'svg', title: 'Kompetence subsystémů 1. řádu (5 hierarchických úrovní)', x: TROS.kompetenceGrid(), cap: 'U každého ze subsystémů je jeho kompetence K podle úrovně v hierarchii (ŘSS a OSS po 0,200, MOS, EIS, EES a TS1 po 0,100, PS2, PS1 a TS2 po 0,067); barva rozlišuje lidské, smíšené a hmotné prvky.' },
@@ -82,6 +84,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Disjunkce a konjunkce', blocks: [
+      { t: 'p', x: 'Rozdíl je v tom, jestli se dva subsystémy potkávají. Nemají-li nic společného, pracují nezávisle a jejich příspěvky se prostě sečtou. Mají-li společné prvky nebo vazby, ovlivňují se navzájem a výsledky se násobí, takže slabý výkon jednoho srazí i výkon druhého. Platí to ale i v dobrém směru: zlepšení na společném místě se projeví v obou.' },
       { t: 'versus', cols: [
         { h: 'Disjunktivní vztah', items: ['subsystémy nemají společné prvky ani vazby', 'např. produkční a řídící subsystém', '<b>logický součet</b>: procesy probíhají po sobě, důsledky se sčítají'] },
         { h: 'Konjunktivní vztah', items: ['mají společné prvky nebo vazby', 'např. marketingově-obchodní a řídící subsystém', '<b>logický součin</b>: procesy probíhají současně, důsledky se násobí'] }
@@ -98,6 +101,7 @@ registerTopic({
       { t: 'ex', x: 'Vstup <b>$a = 100$</b> peněžních jednotek, úkol dosáhnout minimálně 120 (20 % zisk) → <b>$C = 1{,}2$</b>. Bez dobrého řízení by výsledek byl 120. S řízením $f = 0{,}1$: $e = 1{,}2 \\cdot (100 + 0{,}1 \\cdot e)$ → $e = \\frac{120}{1 - 0{,}12} \\approx \\boldsymbol{136{,}4}$ (skripta uvádějí 136). Správné řízení zvýšilo výsledek $o \\approx 16$ jednotek bez zásahu do struktury.' }
     ] },
     { title: 'Výkonnost organizačního systému', blocks: [
+      { t: 'p', x: 'Je podnik výkonný? Záleží na tom, koho se zeptáš. Akcionáře zajímá výnos, zaměstnance mzda, zákazníka kvalita a termín dodání. Tyto pohledy si mohou odporovat, protože vyšší mzdy krátkodobě snižují zisk. Úkolem řízení proto není vyhovět jedinému z nich naplno, ale najít rovnováhu, při které se nikomu nevyplatí z podniku odejít.' },
       { t: 'table', head: ['Hodnotitel', 'Co pro něj výkonnost znamená'], rows: [
         ['Akcionáři', 'zhodnocení vloženého kapitálu'],
         ['Řídící pracovníci', 'míra dosahování výsledků jednotlivci a skupinami (JOP) v procesech'],

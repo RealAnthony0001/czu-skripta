@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Definice organizačního systému', blocks: [
+      { t: 'p', x: 'Organizační systém je podnik viděný očima teorie systémů. Od technického systému ho odlišuje to, že mezi jeho prvky patří lidé, takže jeho chování nejde přesně spočítat předem. Prvky samy podnik netvoří – budova, stroje a zaměstnanci začnou fungovat teprve díky vazbám, kterými proudí materiál, energie a informace. Zápis množinou prvků a množinou vazeb nutí obojí pojmenovat, aby se na nic nezapomnělo.' },
       { t: 'def', term: 'Organizační systém', x: 'Definovaná množina <b>hmotných prvků a lidí</b> (prvky OS) propojených <b>hmotně-energetickými, informačními a smíšenými vazbami</b> za účelem zkoumání výsledného chování.', items: ['podnik je jeho systémovým pojetím', 'zápis: <b>OS = [HP, SP, L], [HE, SV, I]</b>'] },
       { t: 'table', head: ['Prvky', 'Vazby'], rows: [
         ['<b>L</b> – lidé (rozhodující činitel)', '<b>HE</b> – hmotně-energetické (materiál, energie pro výrobu)'],
@@ -33,6 +34,7 @@ registerTopic({
       { t: 'ex', x: 'Příklad pro firmu na zpracování krmiv: <b>L</b> – dělníci, technologové; <b>HP</b> – stroje, budovy, počítače; <b>HE vstupy</b> – obilí, energie; <b>I vstupy</b> – objednávky, informace o trhu; <b>HE výstupy</b> – krmivo; <b>I výstupy</b> – faktury, reklama. (Příklad doplněn jako ilustrace.)' }
     ] },
     { title: 'Subsystémy 1. řádu (2. rozlišovací úroveň)', blocks: [
+      { t: 'p', x: 'Podnik jako celek je na analýzu příliš velký, proto se rozloží na devět subsystémů. Nevznikly náhodně: kombinují tři druhy prvků a tři druhy vazeb, takže každý subsystém má v tabulce své místo a žádné dva nejsou stejné. Neznamená to, že v podniku existuje devět oddělení. Subsystém je pohled na určitou funkci a jeden člověk může svou prací patřit do několika z nich.' },
       { t: 'svg', title: 'Devět subsystémů 1. řádu', x: TROS.subsystemy(), cap: 'Zápis na 2. rozlišovací úrovni: OS = { [PS1, TS1, TS2, EES, OSS, EIS, PS2, MOS, ŘSS], [HE, SV, I] }. Červeně hlavní diagonála, oranžově podpůrné nad ní (převaha L), modře pod ní (převaha HP).' },
       { t: 'table', head: ['Subsystém', 'Hlavní náplň', 'Z čeho se skládá (vyšší rozlišovací úroveň)'], rows: [
         ['<b>PS1</b> Produkční', 'realizace produkce (hmotné i nehmotné)', 'subsystémy produktů $P_{\\text{1–n}}$; jejich hmotné prvky (stroje, budovy, materiál, energie)'],
@@ -52,6 +54,7 @@ registerTopic({
       { t: 'p', x: '<b>Plánování</b> (informační záležitost) stanoví cílové chování a dává podklady pro varianty plánu. <b>Organizování</b> vytváří faktické podmínky pro splnění cílů: ŘSS jako koordinátor schvaluje organizační jednotky, vedoucí, zdroje, termíny a technologie. <b>Operativní řízení</b> (vedení lidí) porovnává skutečnost s požadavkem a odstraňuje odchylky – dříve = snadněji.' }
     ] },
     { title: 'Hlavní a podpůrné subsystémy', blocks: [
+      { t: 'p', x: 'Ne všechny subsystémy ovlivňují řízení stejně silně. Na hlavní diagonále leží ty, bez kterých by se vstupy vůbec neměnily na výstupy: někdo musí vyrábět, někdo práci organizovat a někdo řídit. Ostatní jim vytvářejí podmínky. Označení „podpůrné“ ale neznamená „zbytečné“ – bez financí nebo informací se zastaví i dobře řízená výroba, jen se to projeví o něco později.' },
       { t: 'versus', cols: [
         { h: 'Hlavní diagonála', items: ['<b>PS1, OSS, ŘSS</b>', 'rozhodující vliv na řízení OS', 'působí jako transformátor vstupů na výstupy', 'vztah <b>přímý</b>, vzájemně se silně ovlivňují'] },
         { h: 'Podpůrné subsystémy', items: ['<b>Nad diagonálou (převaha L):</b> EES, MOS přímo; PS2 nepřímo', '<b>Pod diagonálou (převaha HP):</b> TS1, EIS přímo; TS2 nepřímo', 'nejsilněji ovlivňují diagonálu a sousedé'] }
@@ -59,6 +62,7 @@ registerTopic({
       { t: 'warn', x: 'Poloha „nad / pod diagonálou“ platí pro matici, v níž jsou dole hmotné prvky (PS1 vlevo dole) a nahoře lidské prvky (ŘSS vpravo nahoře) – jak je kreslena na přednášce. V jiném pořadí řádků by se „nad“ a „pod“ prohodilo. Důležité je zapamatovat si skupiny: <b>L: EES, MOS, PS2</b> a <b>HP: TS1, EIS, TS2</b>.' }
     ] },
     { title: 'Oblasti a procesy OS', blocks: [
+      { t: 'p', x: 'Tabulku devíti subsystémů lze číst dvěma směry. Po řádcích dostaneš oblasti, tedy subsystémy se stejným druhem prvků; po sloupcích procesy, tedy subsystémy se stejným druhem vazeb. Není to jen formální hra. Oblast odpovídá na otázku „kdo a s čím pracuje“, proces na otázku „co se tu děje“, a problém v podniku se často ukáže až při tom druhém pohledu.' },
       { t: 'svg', title: 'Oblasti (řádky) a procesy (sloupce)', x: TROS.oblasti(), cap: 'Devět subsystémů 1. řádu v mřížce: řádky tvoří oblasti (obchodně-řídící, organizačně-ekonomická, produkčně-technická), sloupce procesy (realizační, organizační, informační a rozhodovací).' },
       { t: 'table', head: ['Oblast (stejné prvky)', 'Subsystémy', 'Proces řízení v oblasti'], rows: [
         ['<b>Produkčně-technická (PTO)</b> – hmotné prvky', 'PS1, TS1, TS2', '<b>proces produkčního řízení</b> – řízení produkce a technologických procesů; vysoce stabilní, téměř deterministický (automatizované systémy řízení)'],
@@ -78,6 +82,7 @@ registerTopic({
       { t: 'tip', x: 'Organizační stupně: <b>OS1 podnik → OS2 divize → OS3 závod → OS4 provoz</b>; pod provozem leží JOP. Podrobně v tématu Struktury.' }
     ] },
     { title: 'Centralizace × decentralizace (doplněk ze skript)', blocks: [
+      { t: 'p', x: 'Otázka zní, na jaké úrovni se má rozhodovat. Centrála vidí celý podnik a má peníze na velké investice, ale k místu problému má daleko. Pracovník na místě problém zná, nevidí však, jak jeho řešení ovlivní ostatní. Většina podniků proto hledá střední cestu: strategii, finance a vystupování navenek drží pohromadě a běžná provozní rozhodnutí nechává tam, kde situace vzniká.' },
       { t: 'versus', cols: [
         { h: 'Centralizované řízení', items: ['sdružení financí → velké investice', 'sdílení zkušeností, velké obchodní případy', 'jednání s bankami, vize a strategie, zastupování navenek', 'ale: bere motivaci a aktivitu nižším ŘP'] },
         { h: 'Decentralizované řízení', items: ['problémy se řeší tam, kde vznikají', 'vyšší aktivita a motivace ŘP', 'ale: horší koordinace a předávání zkušeností'] }

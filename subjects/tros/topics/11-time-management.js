@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Proč řídit čas', blocks: [
+      { t: 'p', x: 'Čas se nedá ušetřit na později ani přikoupit, dá se jen lépe využít. Řízení času proto ve skutečnosti znamená řídit sám sebe: rozhodnout, čemu se věnovat a čemu ne. Kdo to nedělá, nezahálí, ale nechává o svém dni rozhodovat druhé – příchozí zprávy, telefonáty a náhlé požadavky. Cílem není naplnit každou minutu, ale mít čas na to, co je opravdu důležité.' },
       { t: 'ul', items: [
         'Kdo neřídí, je řízen; kdo řídí, určuje čas sobě i jiným.',
         'Všichni máme <b>24 hodin</b> – jedna z mála spravedlností. Čas jsou peníze, hospodařit s ním je nutné jako s penězi; ztrátu peněz lze nahradit, <b>ztrátu času ne</b>.',
@@ -35,6 +36,7 @@ registerTopic({
       { t: 'def', term: 'Paretovo pravidlo 80/20', x: 'Zhruba 20 % činností přináší 80 % výsledků.', items: ['naopak velká část času se ztrácí řešením nepodstatných problémů (chyba už ve škole: učit se nepodstatné)', 'proto je nutné stanovit si priority a řídit se jimi'] }
     ] },
     { title: 'Deset hlavních zásad', blocks: [
+      { t: 'p', x: 'Společným základem zásad je rozdíl mezi důležitým a naléhavým. Naléhavé věci se připomínají samy, důležité často ne, takže se odkládají, dokud se z nich nestane krize. Proto jsou na prvním místě priority a hned za nimi delegování. Ostatní zásady chrání čas, který se tím získá: před vyrušováním, před přílišným počtem slibů i před plánem bez rezervy, který zboří první nečekaná událost.' },
       { t: 'table', head: ['Zásada', 'Co to znamená'], rows: [
         ['1. Priority důležitosti', 'napsat je, řídit se jimi, včas informovat účastníky, nedopustit, aby urgentní záležitost vytěsnila důležitou'],
         ['2. Delegování', 'přesunout, co jde; podle priorit vybrat, co řeším sám; dle pravidel delegování vymezit pravomoci a požadovat spoluúčast na odpovědnosti; důvěřovat; nestát se nepostradatelným'],
