@@ -13,8 +13,8 @@ registerTopic({
   ],
   key: [
     'Orientovaný graf (bez násobných hran) = <b>libovolná relace</b> na $V$; stupeň vrcholu se píše jako dvojice ($\\deg^{+}$, $\\deg^{-}$).',
-    '<b>Uzavřený</b> Eulerovský tah ⇔ slabě souvislý a všude $\\deg^{+}$ = $\\deg^{-}$.',
-    '<b>Otevřený</b> Eulerovský tah ⇔ právě jeden vrchol s $\\deg^{+}$ = $\\deg^{-}$ + 1 (start), právě jeden s $\\deg^{+}$ = $\\deg^{-}$ − 1 (cíl), jinde rovnost.',
+    '<b>Uzavřený</b> Eulerovský tah ⇔ slabě souvislý a všude $\\deg^{+} = \\deg^{-}$.',
+    '<b>Otevřený</b> Eulerovský tah ⇔ právě jeden vrchol s $\\deg^{+} = \\deg^{-} + 1$ (start), právě jeden s $\\deg^{+} = \\deg^{-} - 1$ (cíl), jinde rovnost.',
     'Kořenový strom: z kořene vede do každého vrcholu <b>právě jedna</b> cesta; do každého vrcholu kromě kořene vede právě jedna hrana.',
     'Prefix i postfix jsou jednoznačné <b>bez závorek</b>, infix závorky potřebuje.'
   ],
@@ -32,7 +32,7 @@ registerTopic({
       ], x: 'Silná souvislost je přísnější: každý silně souvislý graf je i slabě souvislý, opačně to neplatí. Graf $a \\to b$ ← $c$ je slabě souvislý (jako obyčejný graf je to cesta), ale silně ne – z $b$ se nedostaneš nikam. V dopravě odpovídá silná souvislost městu, kde se po jednosměrkách dostaneš odkudkoli kamkoli; slabá jen tomu, že silnice tvoří jeden celek.' }
     ] },
     { title: 'Eulerovský tah v orientovaném grafu', blocks: [
-      { t: 'law', ref: 'Věty (problém popeláře s jednosměrkami)', x: 'Slabě souvislý orientovaný graf má <b>uzavřený</b> Eulerovský tah, právě když pro každý vrchol platí $\\deg^{-}(a)$ = $\\deg^{+}(a)$. Má <b>otevřený</b> Eulerovský tah, právě když existuje právě jeden vrchol z s $\\deg^{+}(z)$ = $\\deg^{-}$$(z) + 1$, právě jeden vrchol k s $\\deg^{+}(k)$ = $\\deg^{-}$$(k) - 1$ a pro ostatní platí rovnost. Tah pak začíná v z a končí v k.' },
+      { t: 'law', ref: 'Věty (problém popeláře s jednosměrkami)', x: 'Slabě souvislý orientovaný graf má <b>uzavřený</b> Eulerovský tah, právě když pro každý vrchol platí $\\deg^{-}(a) = \\deg^{+}(a)$. Má <b>otevřený</b> Eulerovský tah, právě když existuje právě jeden vrchol z s $\\deg^{+}(z) = \\deg^{-}(z) + 1$, právě jeden vrchol k s $\\deg^{+}(k) = \\deg^{-}(k) - 1$ a pro ostatní platí rovnost. Tah pak začíná v z a končí v k.' },
       { t: 'tip', x: 'Do každého vrcholu, kterým tah „projde“, musí vést stejně hran dovnitř jako ven. Jen start má o jednu výstupní hranu víc a cíl o jednu vstupní.' },
       { t: 'p', x: 'Eulerovský orientovaný graf bez vrcholů stupně (0, 0) musí být slabě souvislý (Cvičení 5, úloha 2: grafy a) a $c$) jedním tahem nakreslit jdou, $b$) ne).' }
     ] },

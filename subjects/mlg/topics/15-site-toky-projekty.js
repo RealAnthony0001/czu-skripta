@@ -19,7 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Síť a tok', blocks: [
-      { t: 'def', term: 'Síť', x: 'Orientovaný nezáporně ohodnocený souvislý graf bez smyček a násobných hran s určenými vrcholy $s \\ne t$, pro které $\\deg^{-}(s)$ = $\\deg^{+}$$(t) = 0$.', items: ['s je <b>zdroj</b>, $t$ <b>stok</b> (spotřebič)', 'ohodnocení $c(e)$ je <b>kapacita</b>', '$H^{+}(v)$ značí hrany začínající ve v, $H^{-}(v)$ hrany ve v končící'] },
+      { t: 'def', term: 'Síť', x: 'Orientovaný nezáporně ohodnocený souvislý graf bez smyček a násobných hran s určenými vrcholy $s \\ne t$, pro které $\\deg^{-}(s) = \\deg^{+}(t) = 0$.', items: ['s je <b>zdroj</b>, $t$ <b>stok</b> (spotřebič)', 'ohodnocení $c(e)$ je <b>kapacita</b>', '$H^{+}(v)$ značí hrany začínající ve v, $H^{-}(v)$ hrany ve v končící'] },
       { t: 'def', term: 'Tok', x: 'Ohodnocení hran $f$ takové, že:', items: ['$0 \\le f(e) \\le c(e)$ pro každou hranu', '$\\sum_{e \\in H^{-}(v)} f(e) = \\sum_{e \\in H^{+}(v)} f(e)$ pro každý vrchol $v \\ne s$, $t$ (<b>Kirchhoffův zákon</b>)', 'velikost toku $|f| = \\sum_{e \\in H^{+}(s)} f(e) = \\sum_{e \\in H^{-}(t)} f(e)$'] },
       { t: 'p', x: 'Představ si potrubí: kapacita je průměr trubky, tok množství vody. Ve spojích se voda neztrácí ani nevzniká, jen ze zdroje vytéká a do stoku přitéká.' }
     ] },
