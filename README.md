@@ -94,7 +94,7 @@ assets/
   dg.js                    SVG helpers for diagrams (DG)
   map.js                   mind-map engine
   style.css                dark/light theme via CSS variables
-predmety/<subject>/
+subjects/<subject>/
   index.html               subject page: window.SUBJECT + topic <script>s
   topics/NN-*.js           one topic = one file, calls registerTopic({...})
   diagrams.js              SVG diagrams for the subject

@@ -5,18 +5,18 @@
 <body>
 <header class="top"><h1>ČZU Skripta</h1><button id="theme" title="Přepnout motiv">◐ Motiv</button></header>
 <main class="home"><nav class="sortbar" aria-label="Řazení předmětů">Řadit: <button class="lnk" data-sort="name">název</button> · <button class="lnk" data-sort="code">kód</button> · <button class="lnk" data-sort="count">počet témat</button></nav><div class="grid tlist subjects">
-<!-- karty předmětů: <a class="tcard" href="predmety/<id>/index.html"> kód, název, popis, počet témat; barva a kresba v assets/style.css -->
-<a class="tcard" href="predmety/zpn/index.html"><div class="lecs"><span class="lec code">EJE17E</span></div><b>Základy právních nauk</b>
+<!-- karty předmětů: <a class="tcard" href="subjects/<id>/index.html"> kód, název, popis, počet témat; barva a kresba v assets/style.css -->
+<a class="tcard" href="subjects/zpn/index.html"><div class="lecs"><span class="lec code">EJE17E</span></div><b>Základy právních nauk</b>
 <span class="s">Přednášky a semináře (cvičení 1–6); trestní právo (P11) zatím bez podkladů</span><div class="f">20 z 21 témat</div></a>
-<a class="tcard" href="predmety/upp/index.html"><div class="lecs"><span class="lec code">B-UPP</span></div><b>Úvod do principu počítačů</b>
+<a class="tcard" href="subjects/upp/index.html"><div class="lecs"><span class="lec code">B-UPP</span></div><b>Úvod do principu počítačů</b>
 <span class="s">Přednášky P1–P11; P12 (paralelní výpočetní systémy) zatím bez podkladů</span><div class="f">19 témat</div></a>
-<a class="tcard" href="predmety/tros/index.html"><div class="lecs"><span class="lec code">TŘOS</span></div><b>Teorie řízení organizačních systémů</b>
+<a class="tcard" href="subjects/tros/index.html"><div class="lecs"><span class="lec code">TŘOS</span></div><b>Teorie řízení organizačních systémů</b>
 <span class="s">Základy řízení · přednášky</span><div class="f">13 témat</div></a>
-<a class="tcard" href="predmety/mlg/index.html"><div class="lecs"><span class="lec code">MLG</span></div><b>Matematická logika a grafy</b>
+<a class="tcard" href="subjects/mlg/index.html"><div class="lecs"><span class="lec code">MLG</span></div><b>Matematická logika a grafy</b>
 <span class="s">Přednášky P1–P12</span><div class="f">18 témat</div></a>
-<a class="tcard" href="predmety/alg/index.html"><div class="lecs"><span class="lec code">ALG</span></div><b>Algoritmizace</b>
+<a class="tcard" href="subjects/alg/index.html"><div class="lecs"><span class="lec code">ALG</span></div><b>Algoritmizace</b>
 <span class="s">Přednášky P1–P3, P5 + cvičení; P4, rekurze a logické hádanky zatím bez podkladů</span><div class="f">10 témat</div></a>
-<a class="tcard" href="predmety/ang/index.html"><div class="lecs"><span class="lec code">ANG</span></div><b>Angličtina</b>
+<a class="tcard" href="subjects/ang/index.html"><div class="lecs"><span class="lec code">ANG</span></div><b>Angličtina</b>
 <span class="s">Lifestyle Intermediate · lekce 1–12, Grammar reference, Review</span><div class="f">42 témat</div></a>
 </div></main>
 <script>$=s=>document.querySelector(s);$('#theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.setItem('theme',JSON.stringify(t))}</script>

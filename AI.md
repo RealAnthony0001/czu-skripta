@@ -12,21 +12,21 @@ assets/style.css        styly (tmavý/světlý motiv přes CSS proměnné); vzhl
 assets/fonts/           self-hostované IBM Plex Sans / Serif / Mono (woff2 + fonts.css, OFL)
 assets/dg.js            SVG helpery pro diagramy (DG)
 assets/dg-net.js        realistické ilustrace (NET, z cvut-skripta): počítače, deska, čipy, RAM, disk, AP, okna, soubory, osoby, telefon …; styly .nv-* v style.css
-predmety/<předmět>/index.html    stránka předmětu: window.SUBJECT + seznam <script> s tématy
-predmety/<předmět>/topics/NN-*.js   jedno téma = jeden soubor, volá registerTopic({...})
-predmety/<předmět>/diagrams.js   SVG diagramy předmětu (const UPP / ZPN …)
+subjects/<předmět>/index.html    stránka předmětu: window.SUBJECT + seznam <script> s tématy
+subjects/<předmět>/topics/NN-*.js   jedno téma = jeden soubor, volá registerTopic({...})
+subjects/<předmět>/diagrams.js   SVG diagramy předmětu (const UPP / ZPN …)
 assets/wg.js            kostra interaktivních widgetů: WG.app (krokování, ovládací prvky, události) a drobné pomocníky
 assets/tt-widget.js     widget 'tt' (pravdivostní tabulka, ekvivalence, důsledek, ÚDNT/ÚKNT) sdílený UPP a MLG
 assets/repo.js          tlačítko v horní liště s odkazem na GitHub repozitář
 assets/map.js           společný engine myšlenkové mapy (#/mapa, widget 'mapa'): MINDMAP(kostra)
-predmety/<předmět>/wg*.js         widgety předmětu (window.WIDGETS[name]), načtené před topics/*.js
-predmety/<předmět>/map.js         kostra mapy: MINDMAP({ h, c, x, kids: [{ h, c, x, kids: ['id-tématu', …] }] }); sekce a pojmy se berou z témat; vzor predmety/upp/map.js
+subjects/<předmět>/wg*.js         widgety předmětu (window.WIDGETS[name]), načtené před topics/*.js
+subjects/<předmět>/map.js         kostra mapy: MINDMAP({ h, c, x, kids: [{ h, c, x, kids: ['id-tématu', …] }] }); sekce a pojmy se berou z témat; vzor subjects/upp/map.js
 tools/dgshot.sh         vyrenderuje vybrané diagramy předmětu v obou motivech (`tools/dgshot.sh upp UPP /tmp/out hddDiagram …`, SHOT = cesta ke zkompilovanému shot.swift)
 tools/shot.swift        render HTML → PNG (WebKit) pro kontrolu diagramů a stránek (`SHOT_W`/`SHOT_H` = okno, `SHOT_DELAY` v s, `stránka.html#/id` = téma)
 tools/ppt2txt.py        textová extrakce starých .ppt (bez závislostí)
 ```
 
-Předměty (složky v `predmety/`): `upp` (B-UPP, Úvod do principu počítačů), `zpn` (Základy právních nauk), `tros` (Teorie řízení organizačních systémů / Základy řízení), `mlg` (Matematická logika a grafy – logika, množiny a relace, grafy, konečné automaty; přednášky P1–P12; číslování je správně, neoznačovat ho jako nejisté), `ang` (Angličtina podle učebnice Lifestyle Intermediate: gramatika z lekcí 1–12 a Grammar reference (témata 1–25), ke každé lekci téma s Word Focus, Communication strategies a Interaction (26–37) a Review 1–3, 4–6, 7–9, 10–12 (38–41); učebnice je jen sken, text se získal OCR – ověř při pochybnostech ve zdrojovém PDF), `alg` (Algoritmizace – vlastnosti a zápis algoritmů, strukturogramy, logika v podmínkách, funkce, Snap!; přednášky P1–P3 a P5 + cvičení; poznámky z tabule P3/P5 jsou ručně psané `.xoj`/`.xopp` (Xournal, gzip XML s tahy pera) – přepsané ručně do `extracted/`; widget `strukt` krokuje strukturogramy z `ALG.P`).
+Předměty (složky v `subjects/`): `upp` (B-UPP, Úvod do principu počítačů), `zpn` (Základy právních nauk), `tros` (Teorie řízení organizačních systémů / Základy řízení), `mlg` (Matematická logika a grafy – logika, množiny a relace, grafy, konečné automaty; přednášky P1–P12; číslování je správně, neoznačovat ho jako nejisté), `ang` (Angličtina podle učebnice Lifestyle Intermediate: gramatika z lekcí 1–12 a Grammar reference (témata 1–25), ke každé lekci téma s Word Focus, Communication strategies a Interaction (26–37) a Review 1–3, 4–6, 7–9, 10–12 (38–41); učebnice je jen sken, text se získal OCR – ověř při pochybnostech ve zdrojovém PDF), `alg` (Algoritmizace – vlastnosti a zápis algoritmů, strukturogramy, logika v podmínkách, funkce, Snap!; přednášky P1–P3 a P5 + cvičení; poznámky z tabule P3/P5 jsou ručně psané `.xoj`/`.xopp` (Xournal, gzip XML s tahy pera) – přepsané ručně do `extracted/`; widget `strukt` krokuje strukturogramy z `ALG.P`).
 
 ## Podklady (`src_materials/`)
 
@@ -38,30 +38,30 @@ src_materials/<předmět>/extracted/   textová extrakce, 1 soubor .txt na origi
 `extracted/`: PDF po stránkách (`=== PAGE n ===`), pptx po slajdech (`=== SLIDE n ===`); tabulky a obrázky v nich chybí. Učebnice `ang` je OCR (Apple Vision, může mít chyby). Staré `.ppt` (OLE) extrahuje `python3 -I tools/ppt2txt.py soubor.ppt > extracted/soubor.txt` (jen text, bez tabulek a obrázků; před `=== SLIDE 1 ===` odstraň text předlohy). `.pptx`/`.docx` jsou po slajdech `=== SLIDE n ===`; slajdy, které jsou jen obrázek, mají v extrakci prázdné místo.
 
 **Před prací na předmětu (nové téma, oprava, doplnění):**
-1. Zkontroluj aktuální skripta předmětu (`predmety/<předmět>/topics/*.js`, `diagrams.js`) – co už je pokryto.
+1. Zkontroluj aktuální skripta předmětu (`subjects/<předmět>/topics/*.js`, `diagrams.js`) – co už je pokryto.
 2. Chybí-li fakt, hledej ho v `src_materials/<předmět>/extracted/` (`grep -ri`), případně na jiných předmětech, pokud se tématem překrývají.
 3. Není-li to ani tam, **zeptej se uživatele na další podklady**; až je dodá, ulož originály do `original/`, extrahuj do `extracted/`, commitni `extracted/` a teprve potom je zpracuj do témat.
 4. Co v podkladech není, nevymýšlej; doplněný obsah označ podle pravidel níže („(doplněno)“).
 
 ## Nový předmět
 
-**Každý nový předmět musí mít od začátku i diagramy (`predmety/<id>/diagrams.js`)** – nejsou volitelné. Postup: témata → diagramy do témat → myšlenková mapa. Videa se nedělají. Předmět je hotový, až když projdou body „Hotovo“ na konci této sekce.
+**Každý nový předmět musí mít od začátku i diagramy (`subjects/<id>/diagrams.js`)** – nejsou volitelné. Postup: témata → diagramy do témat → myšlenková mapa. Videa se nedělají. Předmět je hotový, až když projdou body „Hotovo“ na konci této sekce.
 
-1. Složka `predmety/<id>/` (krátké id, např. `mat`) s `topics/`.
-2. `predmety/<id>/index.html` – zkopíruj `predmety/upp/index.html` a uprav:
+1. Složka `subjects/<id>/` (krátké id, např. `mat`) s `topics/`.
+2. `subjects/<id>/index.html` – zkopíruj `subjects/upp/index.html` a uprav:
    - `<title>`, nadpis v `<header>` a kód v `<span class="code">`,
    - `window.SUBJECT = { id, code, name, desc, lockDraft: true }` (`id` = název složky; je i klíčem v localStorage),
    - pořadí skriptů: `../../assets/app.js`, `../../assets/dg.js`, `../../assets/dg-net.js` (realistické ilustrace), `diagrams.js` (má-li diagramy), `../../assets/map.js` + `map.js` (myšlenková mapa), pak `topics/*.js`.
-3. Kartu do kořenového `index.html` – stejný kompaktní seznam (`.grid.tlist`) jako témata v předmětu: `<a class="tcard" href="predmety/<id>/index.html"><div class="lecs"><span class="lec code">KÓD</span></div><b>název</b><span class="s">podklady (přednášky, co chybí)</span><div class="f">N témat</div></a>` (do `assets/style.css` přidej kartě odstín v bloku „barvy předmětů“ a kresbu v bloku „kresby předmětů“ – tahové SVG 200×80 jako data URI v `--art`, reálný motiv předmětu; bez ikony, bez štítku stavu a bez školy/fakulty). Hledání napříč předměty (`loadOthers` v `app.js`) bere odkazy `a.tcard` z této stránky.
-4. `predmety/<id>/diagrams.js` (viz „Diagramy“) – aspoň jeden diagram na téma tam, kde je co zobrazit (postupy, vztahy množin, schémata, tabulky převodů); do `index.html` ho dej před `topics/*.js`.
-5. `predmety/<id>/map.js` – myšlenková mapa: větve podle logiky předmětu, v nich id témat (téma mimo kostru spadne do větve „Ostatní“). Pojmy v uzlech se generují z témat.
+3. Kartu do kořenového `index.html` – stejný kompaktní seznam (`.grid.tlist`) jako témata v předmětu: `<a class="tcard" href="subjects/<id>/index.html"><div class="lecs"><span class="lec code">KÓD</span></div><b>název</b><span class="s">podklady (přednášky, co chybí)</span><div class="f">N témat</div></a>` (do `assets/style.css` přidej kartě odstín v bloku „barvy předmětů“ a kresbu v bloku „kresby předmětů“ – tahové SVG 200×80 jako data URI v `--art`, reálný motiv předmětu; bez ikony, bez štítku stavu a bez školy/fakulty). Hledání napříč předměty (`loadOthers` v `app.js`) bere odkazy `a.tcard` z této stránky.
+4. `subjects/<id>/diagrams.js` (viz „Diagramy“) – aspoň jeden diagram na téma tam, kde je co zobrazit (postupy, vztahy množin, schémata, tabulky převodů); do `index.html` ho dej před `topics/*.js`.
+5. `subjects/<id>/map.js` – myšlenková mapa: větve podle logiky předmětu, v nich id témat (téma mimo kostru spadne do větve „Ostatní“). Pojmy v uzlech se generují z témat.
 6. Přidej předmět do seznamu „Předměty“ výše.
 
 **Hotovo:** (a) témata se načtou ve `vm` bez chyb; (b) diagramy jsou vyrenderované a prohlédnuté (nepřetékají texty); (c) téma s `src: 'doplneno'` diagram nepotřebuje (je zamčené).
 
 ## Nové téma
 
-Soubor `predmety/<předmět>/topics/NN-nazev.js` (NN = pořadí) a jeho `<script>` v `predmety/<předmět>/index.html`.
+Soubor `subjects/<předmět>/topics/NN-nazev.js` (NN = pořadí) a jeho `<script>` v `subjects/<předmět>/index.html`.
 
 ```js
 registerTopic({
@@ -102,7 +102,7 @@ Texty jsou HTML (`<b>`, `<sub>`, `<sup>`, `<i>`). Bloky v `blocks` (`t` = typ):
 | `icons` | `title`, `items: [{i, h, x}]` | dlaždice s emoji |
 | `versus` | `title`, `cols: [{h, items}]`, `x` | srovnání sloupců (2 → zrcadlo kolem středového pruhu: stejný počet bodů se páruje po řádcích, proto piš body ve stejném pořadí; začnou-li oba body v řádku stejným `Hledisko: …`, hledisko se ukáže uprostřed; × jen s „×“ v `title`); `x` = souvislé vysvětlení pod sloupci („Srozumitelně“) – u ZPN ho má každé porovnání |
 | `svg` | `title`, `x`, `cap` | vlastní diagram, `x: UPP.nazev()` |
-| `widget` | `name`, `title`, `fig`, `figcap`, `how`, `sol`, `cap` + libovolné parametry (`alg`, `k`, `m`, `items`, `pairs` …) | interaktivní prvek; kód ve `predmety/<předmět>/*.js` (před `topics/*.js`, po `../../assets/wg.js`) se registruje `WG.reg(name, (element, blok) => WG.app(element, {…}))`; styly s předponou `qw-` v `style.css`; vzory: `mlg/qm-widget.js` (Quine–McCluskey, vlastní UI), `mlg/wg-graf.js` (krokování nad grafy), `upp/wg-data.js` (převodníky), `ang/wg.js` (kvíz s daty přímo v bloku) |
+| `widget` | `name`, `title`, `fig`, `figcap`, `how`, `sol`, `cap` + libovolné parametry (`alg`, `k`, `m`, `items`, `pairs` …) | interaktivní prvek; kód ve `subjects/<předmět>/*.js` (před `topics/*.js`, po `../../assets/wg.js`) se registruje `WG.reg(name, (element, blok) => WG.app(element, {…}))`; styly s předponou `qw-` v `style.css`; vzory: `mlg/qm-widget.js` (Quine–McCluskey, vlastní UI), `mlg/wg-graf.js` (krokování nad grafy), `upp/wg-data.js` (převodníky), `ang/wg.js` (kvíz s daty přímo v bloku) |
 
 Pravidla obsahu:
 - Fakta jen z podkladů. Je-li ve slajdech chyba, napiš správnou verzi a přidej `warn` s vysvětlením („Slajd uvádí…, správně…“).
@@ -125,7 +125,7 @@ Tabulku, která popisuje strukturu nebo postup, nahraď diagramem (`svg`) a krá
 
 ## Diagramy (SVG)
 
-V `predmety/<předmět>/diagrams.js` uvnitř `const XXX = (() => { const { svg, text, rect, line, path, box, cells } = DG; … return { … }; })();`.
+V `subjects/<předmět>/diagrams.js` uvnitř `const XXX = (() => { const { svg, text, rect, line, path, box, cells } = DG; … return { … }; })();`.
 
 - `svg(w, h, body)` – viewBox; text 13 px, takže šířka ~720–760.
 - `box(x, y, w, h, cls, popisek, podpopisek)`, `rect`, `text(x, y, s, cls)`, `line(x1, y1, x2, y2, cls, '' | 'end' | 'both')`, `path(d, cls, šipka)`, `cells(x, y, '0101', clsPole)` (bity).
