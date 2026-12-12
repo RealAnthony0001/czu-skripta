@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Informace versus data', blocks: [
+      { t: 'p', x: 'Data jsou záznam, informace je to, co se z něj dozvíme. Řetězec „38,5“ je údaj; informací se stane, až když víme, že jde o tělesnou teplotu a že je zvýšená. Stejná data proto mohou jednomu příjemci říct hodně a druhému nic – záleží na tom, zda zná kód a souvislosti. Počítač pracuje pouze s daty: ukládá je, přenáší a přeměňuje podle pravidel, význam jim dává až člověk.' },
       { t: 'versus', cols: [
         { h: 'Data (údaj)', items: ['číselné hodnoty, znaky, texty, fakta', 'uspořádaná posloupnost znaků abecedy – v počítači binární řetězce', 'lze přenášet, uchovávat, zpracovávat'] },
         { h: 'Informace', items: ['sdělení s významem pro příjemce', 'usnadňuje volbu mezi alternativami při rozhodování', 'vzniká <b>interpretací</b> dat'] }
@@ -35,6 +36,7 @@ registerTopic({
       { t: 'p', x: 'Stavy 1 / 0 se technicky snadno realizují: úrovně napětí, směr magnetických oblastí, odraz a pohlcení světla.' }
     ] },
     { title: 'Jednotky: bit, byte, půlbyte', blocks: [
+      { t: 'p', x: 'Bit je nejmenší možné množství dat, odpověď na jednu otázku typu ano/ne. Sám o sobě toho mnoho nevyjádří, ale s každým dalším bitem se počet možností zdvojnásobí: dva bity rozliší čtyři stavy, osm bitů $2^8 = 256$. Právě osmice se ustálila jako základní jednotka, protože stačí na jeden znak běžného textu. Paměť proto neadresuje jednotlivé bity, ale celé bajty.' },
       { t: 'svg', title: 'Bit, půlbyte a byte', x: UPP.byteDiagram(), cap: '1 byte = 8 bitů = 256 stavů; dělí se na dva půlbyty po čtyřech bitech a každý půlbyte odpovídá jedné hexadecimální cifře $(0100\\ 0001 = 41_{16})$.' },
       { t: 'table', head: ['Jednotka', 'Značka', 'Velikost', 'Poznámka'], rows: [
         ['bit (binary digit)', 'b', '1 bit', 'ANO/NE, 1/0; dále nedělitelný; používá se hlavně u přenosu dat (rychlost sítě v $b/s$)'],
@@ -44,6 +46,7 @@ registerTopic({
       { t: 'tip', x: 'Bit = malé <b>b</b>, byte = velké <b>B</b>. Rychlost sítě se uvádí v $\\boldsymbol{b}/s$, velikost souboru v <b>B</b>.' }
     ] },
     { title: 'Vyšší jednotky', blocks: [
+      { t: 'p', x: 'Předpony kilo, mega a giga znamenají ve fyzice mocniny tisíce. Počítače ale pracují s mocninami dvou a nejbližší z nich k tisícovce je $2^{10} = 1\\,024$, proto se v informatice používá tato hodnota. U kilobajtu je rozdíl jen 2,4 %, s každou vyšší předponou ale roste. Je to běžný důvod, proč operační systém ukáže u nového disku menší kapacitu, než jaká je na krabici: výrobce počítá s mocninami tisíce.' },
       { t: 'grid', head: ['Předpona', 'Značka', 'Fyzikální jednotky', 'Informatické jednotky'], rows: [
         ['kilo-', 'k', '$10^{3} = 1\\ 000$', '$2^{10} = 1\\ 024$'],
         ['mega-', 'M', '$10^{6} = 1\\ 000\\ 000$', '$2^{20} = 1\\ 048\\ 576$'],

@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Komponenty osobního počítače', blocks: [
+      { t: 'p', x: 'Skříň počítače obsahuje samostatné díly, z nichž každý má v základním schématu svou roli: procesor počítá, operační paměť drží právě spuštěné programy, disk uchovává data i po vypnutí a ostatní zařízení zajišťují spojení s okolím. Základní deska je propojuje. Při čtení seznamu si u každé součásti zkus říct, co by se stalo, kdyby chyběla – nejlépe tak poznáš, k čemu je.' },
       { t: 'icons', title: 'Základní komponenty (podle obrázku ze slajdu)', items: [
         { i: '🖥️', h: 'Monitor, klávesnice, myš', x: 'vstupní a výstupní zařízení' },
         { i: '🧷', h: 'Základní deska', x: 'propojuje všechny komponenty; nese procesor, paměťové sloty a rozšiřující sloty' },
@@ -54,6 +55,7 @@ registerTopic({
       { t: 'ex', x: '<b>Procesor 2 GHz, průměrně 4 cykly na instrukci:</b> MIPS = $\\frac{2 \\cdot 10^{9}}{4 \\cdot 10^{6}}$ = <b>500 MIPS</b>. <b>Procesor 3 GHz, $n = 3$:</b> $\\frac{3 \\cdot 10^{9}}{3 \\cdot 10^{6}}$ = <b>1000 MIPS</b>. Perioda při 2 GHz: $T = \\frac{1}{2 \\cdot 10^{9}} = 0{,}5$ ns.' }
     ] },
     { title: 'Centrální výkonná jednotka (CPU), CISC a RISC', blocks: [
+      { t: 'p', x: 'Při návrhu procesoru se dá jít dvěma cestami. Buď dostane mnoho složitých instrukcí, takže je program krátký, ale jednotlivé instrukce trvají různě dlouho. Nebo dostane malou sadu jednoduchých instrukcí: program je delší, zato každou instrukci zvládne rychle a dobře se zpracovávají překrytě. První přístup se označuje CISC, druhý RISC. Rozdíl se dnes stírá, protože procesory navenek složité instrukce přijmou a uvnitř je rozloží na jednoduché.' },
       { t: 'def', term: 'CPU (Central Processing Unit)', x: 'Základní součást počítače, která <b>vykonává strojové instrukce</b> zapsané v programu.', items: ['zahrnuje procesor (jedno nebo více jader)', 'interní vyrovnávací paměti (L1 cache)', 'systémovou sběrnici (propojení procesoru s hlavní pamětí)', 'někdy i hlavní paměť'] },
       { t: 'versus', cols: [
         { h: 'CISC (Complex Instruction Set Computer)', items: ['<b>mikroprogramový řadič</b> – úplná sada instrukcí včetně složitých operací', 'potřebuje <b>více času</b> na zpracování instrukce; interpretace rozsáhlého kódu mikroprogramem snížila výkonnost', 'současné procesory nedostatky obcházejí tím, že <b>vnitřně používají architekturu RISC</b>'] },
@@ -61,6 +63,7 @@ registerTopic({
       ], x: 'CISC je jako kuchař s knihou, ve které je jeden recept „připrav svíčkovou“ – jedna instrukce udělá hodně práce, ale kuchař musí recept složitě číst. RISC je kuchař, který zná jen jednoduché kroky (nakrájej, osol, zamíchej) a dělá je bleskově; svíčková zabere víc řádků (kratší instrukce, ale delší program), zato je kuchyně jednodušší, levnější na provoz a méně se přehřívá. Dnešní procesory si složité instrukce uvnitř rozloží na jednoduché, takže spojují obě výhody.' }
     ] },
     { title: 'Fázové a proudové zpracování instrukcí', blocks: [
+      { t: 'p', x: 'Zpracování instrukce má několik kroků a v každém pracuje jiná část procesoru. Kdyby další instrukce čekala, až celá předchozí skončí, většina obvodů by stála. Proudové zpracování funguje jako výrobní linka: zatímco se jedna instrukce provádí, druhá se dekóduje a třetí se načítá. Jednotlivá instrukce tím rychlejší není, ale hotové instrukce přibývají mnohem častěji. Linku naruší hlavně skoky, protože se předem neví, odkud číst dál.' },
       { t: 'flow', title: 'Pět fází zpracování strojové instrukce', steps: [
         { h: 'Výběr (fetch)', x: 'instrukce se načte z vyrovnávací nebo vnější paměti do vstupního bufru' },
         { h: 'Dekódování 1', x: 'dekóduje se operační kód a způsob adresace' },
@@ -103,6 +106,7 @@ registerTopic({
       { t: 'tip', x: '<b>Hlavní (operační) paměť</b> je tvořena čipy <b>DRAM</b>. <b>Mezipaměť (cache)</b> je velmi rychlý paměťový zásobník typu <b>SRAM</b> pro dočasné ukládání dat, která procesor potřebuje nebo bude potřebovat (L1, L2, L3 cache).' }
     ] },
     { title: 'Vnější paměti: pevný disk', blocks: [
+      { t: 'p', x: 'Pevný disk ukládá bity magneticky na povrch rotujících ploten. Data se proto nečtou okamžitě: rameno nejdřív přesune hlavy nad správnou stopu a pak se čeká, až se pod ně dotočí hledaný sektor. Teprve samotné čtení je rychlé. Z toho plyne, proč je čtení jednoho velkého souboru v celku mnohem rychlejší než čtení mnoha malých souborů roztroušených po disku, a také proč mají disky SSD bez pohyblivých částí takový náskok.' },
       { t: 'def', term: 'Pevný disk (HDD)', x: 'Obsahuje otáčející se pevné <b>plotny</b> (většinou 2–5), každá má <b>dvě strany</b> pro data.', items: ['nad plotnami se pohybují <b>hlavy</b>, které čtou a zapisují do <b>soustředných prstenců (stop)</b> rozdělených na <b>sektory</b> (velikost 512 B)', 'shodně umístěné stopy na obou stranách všech ploten tvoří <b>cylindr</b>', 'kapacita se pohybuje v desítkách až stovkách GB', 'zápis i čtení probíhá záznamovou / čtecí hlavou nad elementárními magnety: při zápisu se mění orientace magnetického pole, při čtení se podle pole mění směr proudu'] },
       { t: 'svg', title: 'Plotna, stopa, sektor a cylindr', x: UPP.hddDiagram(), cap: 'Cylindr tvoří shodně umístěné stopy na všech površích všech ploten; hlavy se k němu přesouvají společně na jednom rameni.' },
       { t: 'ul', items: [

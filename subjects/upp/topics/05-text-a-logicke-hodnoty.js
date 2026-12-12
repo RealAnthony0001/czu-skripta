@@ -33,6 +33,7 @@ registerTopic({
       { t: 'ex', x: '<b>Text „AHOJ“:</b> $A\' = 65$, $H\' = 72$, $O\' = 79$, $J\' = 74$ → <b>01000001 01001000 01001111 01001010</b> (4 bajty).' }
     ] },
     { title: 'ASCII (7 a 8 bitů)', blocks: [
+      { t: 'p', x: 'Počítač umí ukládat jen čísla, a tak se musíme domluvit, které číslo znamená který znak. ASCII je taková domluva pro anglickou abecedu. Kódy v ní nejsou přidělené náhodně: číslice i písmena jdou za sebou, takže se dají porovnávat a řadit podle kódu, a malé písmeno se od velkého liší právě o 32, tedy jediným bitem. Sedm bitů ale stačí jen na 128 znaků, na češtinu už místo nezbylo.' },
       { t: 'versus', cols: [
         { h: '7bitový ASCII (1973)', items: ['American Standard Code for Information Interchange', '128 znaků (kód 0–127)', 'písmena bez diakritiky, číslice, interpunkce, speciální znaky (@, &, #), mezera = 32', 'řídicí znaky 0–31 a 127'] },
         { h: '8bitový ASCII (kódové stránky)', items: ['256 znaků (kód 0–255)', 'dolních 128 = ASCII, dalších 128 podle jazykové oblasti', 'rozšíření nestačí pro všechny jazyky → více kódových stránek'] }
@@ -44,6 +45,7 @@ registerTopic({
       { t: 'tip', x: 'Velké a malé písmeno se liší o 32 (bit 5): $A = 65$, $a = 97$. Číslice „0“ je 48, nikoli 0.' }
     ] },
     { title: 'Kódové stránky', blocks: [
+      { t: 'p', x: 'Osmý bit přidal dalších 128 míst, jenže všechny evropské abecedy se do nich najednou nevešly. Vznikla proto řada tabulek, které mají společnou dolní polovinu (ASCII) a liší se v horní. Samotný soubor přitom neříká, podle které tabulky vznikl. Otevřeš-li ho s jinou, písmena bez diakritiky zůstanou v pořádku a háčky s čárkami se změní v nesmysly. Tenhle problém odstranil až Unicode, který dává každému znaku vlastní kód.' },
       { t: 'table', head: ['Skupina', 'Označení', 'Použití'], rows: [
         ['ISO 8859', 'ISO 8859-1 až -16 (LATIN1 – LATIN16)', 'např. Linux; ISO 8859-1 západoevropské jazyky, ISO 8859-2 (LATIN2) střední Evropa'],
         ['Windows', 'Windows-1250 až -1258', 'operační systém Windows; často souhrnně „ANSI“ podle jazykové verze']

@@ -25,6 +25,7 @@ registerTopic({
       { t: 'p', x: 'Mezi komponenty proudí <b>datový tok</b>, <b>řídicí signály</b> (z řadiče) a <b>stavová hlášení</b> (zpět do řadiče).' }
     ] },
     { title: 'Princip činnosti', blocks: [
+      { t: 'p', x: 'Klíčová myšlenka von Neumannova počítače je, že program leží ve stejné paměti jako data. Aby stroj dělal něco jiného, nemusí se přestavovat, stačí do paměti nahrát jiný program. Řadič pak čte instrukce jednu po druhé a říká ostatním částem, co mají udělat. Z toho plyne i slabina tohoto uspořádání: instrukce i data putují po stejné cestě, a ta proto omezuje rychlost celého počítače.' },
       { t: 'ol', items: [
         'Do operační paměti se pomocí vstupních zařízení umístí <b>program</b>.',
         'Stejným způsobem se do paměti umístí <b>data</b>, která program zpracovává.',
@@ -33,6 +34,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Procesor a jeho registry', blocks: [
+      { t: 'p', x: 'Operační paměť je proti procesoru pomalá, a proto má procesor několik vlastních, velmi rychlých míst na právě zpracovávané hodnoty – registry. Některé jsou obecné, jiné mají pevnou úlohu. Čítač instrukcí si pamatuje, kde v programu jsme; skok v programu není nic jiného než zápis nové adresy do čítače. Příznaky uchovávají vlastnosti posledního výsledku, například že vyšla nula, a podle nich se rozhodují podmíněné skoky.' },
       { t: 'svg', title: 'Registry procesoru', x: UPP.cpuRegisters(), cap: 'Šipky ukazují jen hlavní vazby: čítač instrukcí volí adresu v paměti, instrukce se načte do registru instrukcí, výsledek jde do střadače a příznaky do stavového slova.' },
       { t: 'ul', items: ['<b>Čítač instrukcí</b> (IP, Instruction Pointer): adresa prováděné instrukce v paměti.', '<b>Registr instrukcí</b> (RI): instrukce načtená z paměti.', '<b>Stavové slovo procesoru</b> (Flag Register): příznaky nastavené podle výsledku operace, každý příznak je jeden bit.', '<b>Střadač</b> (S): výsledek provedené instrukce.', '<b>Indexregistr</b> (IND): modifikace adresy – přičítá se k adrese.'] },
       { t: 'tip', x: 'Zapamatuj si: <b>IP ukazuje kam, RI drží co, S drží výsledek, Flag říká jak dopadl, IND posouvá adresu</b>.' }

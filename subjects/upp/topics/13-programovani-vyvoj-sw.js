@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Program a programovací jazyk', blocks: [
+      { t: 'p', x: 'Algoritmus je myšlenka, program je její zápis, kterému rozumí počítač. Přirozený jazyk k tomu nestačí, protože je víceznačný. Programovací jazyk proto přesně stanoví dvě věci: syntaxi, tedy co je správně zapsaný text, a sémantiku, tedy co takový text udělá. Chybu v syntaxi odhalí už překladač. Program se špatnou sémantikou se klidně přeloží i spustí, jen počítá něco jiného, než jsi chtěl – a takové chyby se hledají nejhůř.' },
       { t: 'def', term: 'Program', x: 'Formální zápis algoritmu ve zvoleném programovacím jazyce.', items: ['posloupnost příkazů programovacího jazyka', 'nebo instrukcí strojového kódu', 'nebo označení již hotových úseků programu či podprogramů'] },
       { t: 'def', term: 'Programovací jazyk', x: 'Speciální jazyk, ve kterém programátor formuluje postup řešení problému (algoritmus).', items: ['zápis je zároveň <b>interpretovatelný počítačem</b> (obvykle po překladu do strojového kódu)'] },
       { t: 'versus', cols: [
@@ -28,6 +29,7 @@ registerTopic({
       ], x: 'Syntaxe je gramatika: věta „Kočka pes honí zelená“ je gramaticky špatně, počítač ji nepřeloží. Sémantika je smysl: věta „Bezbarvé zelené myšlenky zuřivě spí“ je gramaticky v pořádku, ale nic neznamená. Program může mít bezchybnou syntaxi (přeloží se) a přesto špatnou sémantiku – dělá něco jiného, než jsme chtěli. Kompilátor hlídá syntaxi, sémantiku si musí pohlídat programátor testováním.' }
     ] },
     { title: 'Druhy programovacích jazyků', blocks: [
+      { t: 'p', x: 'Jazyky se liší tím, kolik práce nechají na člověku. V nižších popisuješ jednotlivé kroky konkrétního procesoru, takže je program rychlý, ale jinde nepoužitelný. Ve vyšších píšeš blíž lidskému myšlení a překlad obstará překladač. Deklarativní jazyky jdou ještě dál: neříkáš, jak výsledek získat, ale jaký má být. Typickým příkladem je databázový dotaz – popíšeš, které řádky chceš, a způsob hledání si databáze zvolí sama.' },
       { t: 'tree', title: 'Dělení podle míry abstrakce a stylu', root: { h: 'Programovací jazyky', kids: [
         { h: 'Nižší (strojově orientované)', x: 'přímo strojové instrukce nebo jejich symbolické označení – assembler' },
         { h: 'Vyšší', x: 'abstraktní příkazy bližší lidskému myšlení; nutný překlad do strojového kódu', kids: [
@@ -68,6 +70,7 @@ registerTopic({
       { t: 'warn', x: 'V ukázce kódu MOD ve slajdu je u C++ nadbytečná uzavírací složená závorka za cyklem while (závorky se nepárují) – v programu by to byla syntaktická chyba.' }
     ] },
     { title: 'Překlad zdrojového programu: kompilátor, interpret, virtuální stroj', blocks: [
+      { t: 'p', x: 'Procesor vyššímu jazyku nerozumí, někdo mu ho musí přeložit. Kompilátor se chová jako překladatel knihy: přeloží vše předem a výsledek se pak čte rychle. Interpret je tlumočník, který překládá větu po větě za běhu – program se dá hned zkoušet, ale běží pomaleji. Virtuální stroj oba přístupy kombinuje. Program se přeloží do mezikódu pro myšlený počítač a ten se na každém skutečném počítači napodobí, takže jeden přeložený program běží všude.' },
       { t: 'versus', cols: [
         { h: 'Kompilátor', items: ['překlad <b>celého zdrojového textu najednou</b>, většinou ve více fázích (průchodech)', 'výsledkem je program ve spustitelném kódu počítače', 'překlad se provádí <b>jen jednou</b>, znovu pouze po změně programu'] },
         { h: 'Interpret', items: ['překlad <b>po částech</b> (příkazech, skupinách)', 'přeložená část se <b>ihned provede</b>', 'snazší kontrola sémantiky, ale <b>mnohem vyšší nároky na čas</b>'] }

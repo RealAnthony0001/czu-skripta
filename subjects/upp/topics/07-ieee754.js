@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Formát čísla IEEE 754 (single)', blocks: [
+      { t: 'p', x: 'Reálná čísla se v praxi velmi liší velikostí, od hmotnosti atomu po vzdálenost hvězd. Pevný počet desetinných míst by proto nestačil a používá se stejná myšlenka jako u vědeckého zápisu $6{,}02 \\cdot 10^{23}$: zvlášť se uloží platné číslice a zvlášť řád. Ve dvojkové soustavě je po normalizaci před čárkou vždy jednička, takže se nemusí ukládat a získá se jeden bit přesnosti navíc. Exponent se ukládá posunutý o 127, aby nebylo potřeba zvláštní znaménko. Cenou za velký rozsah je, že jsou čísla uložená jen přibližně.' },
       { t: 'def', term: 'Kódování', x: '32bitové kódové slovo $x\'$ reprezentuje reálné číslo ve tvaru <b>$x = \\pm 1{,}m \\cdot 2^{e}$</b>.', items: ['mantisa $m = \\sum_{i=1}^{23} a_{23 - i} \\cdot 2^{-i}$'] },
       { t: 'grid', head: ['Bit', '31', '30 … 23', '22 … 0'], rows: [
         ['Význam', 'znaménko (±)', 'exponent $e\'$ (8 bitů)', 'mantisa $m\'$ (23 bitů)'],
@@ -40,6 +41,7 @@ registerTopic({
       { t: 'p', x: 'Denormalizovaná čísla zaplňují mezeru mezi nulou a nejmenším normalizovaným číslem.' }
     ] },
     { title: 'Varianty přesnosti', blocks: [
+      { t: 'p', x: 'Počet bitů se musí rozdělit mezi exponent a mantisu a každá část ovlivňuje něco jiného. Exponent určuje, jak velká a jak malá čísla jde zapsat, mantisa kolik platných číslic se zachová. U 32bitového formátu to je zhruba 7 desetinných číslic, u 64bitového 15 až 16. Větší formát je přesnější, ale zabere víc paměti a výpočet bývá pomalejší, a tak se volí podle úlohy.' },
       { t: 'grid', head: ['Formát (IEEE 754-2008)', 'binary16', 'binary32 (single)', 'binary64 (double)', 'binary128'], rows: [
         ['Šířka slova (bit)', '16', '32', '64', '128'],
         ['Znaménko (bit)', '1', '1', '1', '1'],
@@ -50,6 +52,7 @@ registerTopic({
       { t: 'tip', x: 'Součet bitů vždy vychází na šířku slova: $1 + 8 + 23 = 32$; $1 + 11 + 52 = 64$. Čím víc bitů mantisy, tím větší přesnost; čím víc bitů exponentu, tím větší rozsah.' }
     ] },
     { title: 'Příklady ze cvičení: desetinná část a dekódování', blocks: [
+      { t: 'p', x: 'Celá a desetinná část se převádějí každá jinak. U desetinné se číslo násobí dvěma, protože násobení posune dvojkovou čárku o jedno místo doprava – a co přeteče před ni, je další cifra. Proces často neskončí: třeba 0,1 má ve dvojkové soustavě nekonečný periodický rozvoj, stejně jako má 1/3 nekonečný rozvoj v desítkové. Takové číslo se musí zaokrouhlit, a odtud pocházejí drobné odchylky ve výsledcích programů.' },
       { t: 'def', term: 'Převod desetinné části do dvojkové soustavy', x: 'Desetinnou část N <b>násobíme základem 2</b> a cifry zapisujeme zleva doprava:', items: ['výsledek <b>≥ 1</b> → zapíšeme na další pozici cifru <b>1</b> a <b>1 odečteme</b> (zbytek M)', 'výsledek &lt; 1 → zapíšeme <b>0</b> a nic neodečítáme', 'zbytek opět násobíme 2 a pokračujeme', 'končíme, když je zbytek nulový nebo když máme požadovaný počet míst'] },
       { t: 'ex', x: '<b>Uložte $x = -13{,}625$ ve formátu IEEE 754 (32 bitů).</b><br>Celá část: $13 = 1101_{2}$. Desetinná část 0,625: $0{,}625 \\cdot 2 = 1{,}25$ → <b>1</b> (zbytek 0,25) · $0{,}25 \\cdot 2 = 0{,}5$ → $\\boldsymbol{0} \\cdot 0{,}5 \\cdot 2 = 1{,}0$ → <b>1</b> (zbytek 0) → $0{,}101_{2}$. Tedy $13{,}625 = 1101{,}101_{2} = \\boldsymbol{1{,}101101 \\cdot 2^{3}} = 1{,}703125 \\cdot 2^{3}$.<br>Znaménko 1 (záporné); $e = 3$ → $e\' = 3 + 127 = 130 = \\boldsymbol{10000010}$; mantisa $m = 0{,}703125$ → 101101 + nuly = <b>10110100000000000000000</b>.<br>Výsledek: <b>1 | 10000010 | 10110100000000000000000</b> = 1100 0001 0101 1010 0000 … = $\\boldsymbol{\\mathrm{C15A0000}}_{16}$.' },
       { t: 'ex', x: '<b>Uložte $x = 2{,}5$.</b> $2{,}5 = 10{,}1_{2} = 1{,}01 \\cdot 2^{1} = 1{,}25 \\cdot 2^{1}$. Znaménko 0; $e\' = 1 + 127 = 128 = 10000000$; $m = 0{,}25 = 01$ + nuly → <b>0 | 10000000 | 01000000000000000000000</b> = 0100 0000 0010 0000 $\\dots = \\boldsymbol{40200000}_{16}$.' },

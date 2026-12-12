@@ -93,6 +93,7 @@ registerTopic({
       { t: 'svg', title: 'Záznam a objekt', x: UPP.recordDiagram(), cap: 'Záznam (struct) sdružuje položky různých typů a přistupuje se k nim tečkou (<code>Zbozi.KodZbozi</code>); objekt (třída) k nim přidá metody, např. <code>DPH()</code> počítá z ceny a sazby.' }
     ] },
     { title: 'Matice (dvourozměrné pole)', blocks: [
+      { t: 'p', x: 'Matice se hodí všude, kde má hodnota dvě souřadnice: šachovnice, obrázek, tabulka vzdáleností mezi městy. K prvku se dostaneš pomocí dvou indexů, nejdřív řádku a potom sloupce, a k projití celé matice proto potřebuješ dva vnořené cykly. Paměť počítače je ale jen jedna dlouhá řada, takže se řádky ukládají za sebe a adresa prvku se z obou indexů spočítá. Většina úloh s maticemi je o tom, najít správný vztah mezi řádkem a sloupcem.' },
       { t: 'def', term: 'Matice typu m × n', x: 'Obdélníkové pole $m \\cdot n$ prvků uspořádaných do <b>m řádků a n sloupců</b>.', items: ['značí se velkými písmeny, prvky malými se <b>dvěma indexy</b> – první je číslo řádku, druhý číslo sloupce; stručně $A = (a_{ij})$', 'v C++ jako dvourozměrné pole <code>TypPrvku Matice[řádků][sloupců];</code>, přístup <code>Matice[řádek][sloupec] = …</code>'] },
       { t: 'ex', x: '<code>int M[21][21];</code> – číslování pole je od nuly, proto je rozsah 21, aby šlo číslovat řádky i sloupce <b>1 až 20</b>.' },
       { t: 'svg', title: 'Diagonály čtvercové matice (N = 5)', x: UPP.matrixDiagram(), cap: 'Červeně hlavní diagonála $(I = J)$, modře vedlejší $(I = N - J + 1)$, oranžově jejich průsečík (jen u lichého N).' },

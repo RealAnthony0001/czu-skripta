@@ -114,6 +114,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Proces a jeho stavy', blocks: [
+      { t: 'p', x: 'Program je soubor na disku, proces je jeho běh. Spustíš-li stejný program dvakrát, vzniknou dva procesy a každý má vlastní paměť a vlastní hodnoty proměnných. Procesů bývá mnohem víc než jader procesoru, takže se o ně střídají: chvíli běží jeden, pak další. Stavy procesu popisují, proč právě neběží – buď by mohl a čeká jen na procesor, nebo nemůže pokračovat, dokud nedostane data či jiný prostředek.' },
       { t: 'def', term: 'Proces', x: 'Operačním systémem spuštěný a zpracovávaný program.', items: ['OS mu přidělí paměť pro instrukce a pro data', 'dále vlastní registry a zásobník'] },
       { t: 'versus', title: 'Druhy procesů', cols: [
         { h: 'Nezávislé', items: ['nesmí se vzájemně ovlivňovat', 'je nutné je <b>oddělit</b> (data odděluje OS)'] },
@@ -151,6 +152,7 @@ registerTopic({
       { t: 'tip', x: 'Problém uváznutí je v obecném případě <b>efektivně neřešitelný</b> – vždy jde o kompromis mezi cenou řešení a pravděpodobností uváznutí.' }
     ] },
     { title: 'Řízení přístupu: semafory a číslování zdrojů', blocks: [
+      { t: 'p', x: 'Když dva procesy mění stejná data, může výsledek záviset na tom, kdo byl zrovna rychlejší. Dva pokladníci, kteří si najednou přečtou stejný zůstatek a oba k němu přičtou vklad, jeden z vkladů ztratí. Semafor proto do kritického místa pustí vždy jen jeden proces. Zamykání ale přináší nové riziko: proces drží jeden zdroj, čeká na druhý a ten drží někdo, kdo čeká na první. Číslování zdrojů takovému kruhu zabrání, protože všichni žádají ve stejném pořadí.' },
       { t: 'versus', title: 'Semafory', cols: [
         { h: 'Zámek (binární semafor)', items: ['sdílená proměnná S se dvěma polohami: <b>1 = otevřen, 0 = uzavřen</b>', 'před vstupem proces testuje S; je-li otevřen, pokračuje a hned ho uzavře – nutná jediná instrukce <b>TST (test and set)</b>, mezi testem a uzavřením nesmí dojít k přerušení', 'je-li S = 0, proces přejde do stavu „čeká“; po opuštění oblasti S = 1'] },
         { h: 'Počítaný semafor', items: ['sdílená proměnná typu celé číslo, hodnoty 0 … N (S &gt; 0 otevřen, 0 zavřen)', '<b>wait(S)</b>: je-li S &gt; 0, sníží S o 1, jinak proces čeká', '<b>signal(S)</b>: zvýší S o 1, případně probudí čekající proces(y)'] }

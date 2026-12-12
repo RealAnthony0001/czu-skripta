@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Doplňkový kód', blocks: [
+      { t: 'p', x: 'Záporné číslo by šlo uložit jako znaménko a velikost, jenže pak by existovaly dvě nuly a odčítání by potřebovalo zvláštní obvod. Doplňkový kód to řeší jinak: představ si počítadlo, které má jen $n$ bitů a po nejvyšší hodnotě přeskočí zpátky na nulu. Krok dozadu z nuly pak skončí na samých jedničkách, a ty proto znamenají $-1$. Kladná a záporná čísla tak leží na jednom kruhu a sčítačka s nimi pracuje stejně, aniž by o znaménku cokoli věděla.' },
       { t: 'def', term: 'Doplňkový kód', x: 'Pro celé číslo $X$ a délku kódového slova $n$ platí:', items: ['je-li $X \\ge 0$, pak <b>$X\' = X$</b>', 'je-li $X \\lt 0$, pak <b>$X\' = X + 2^{n}$</b>', 'kódové slovo $X\'$ (desítkové číslo) se převede do dvojkové soustavy'] },
       { t: 'versus', cols: [
         { h: 'Vlastnosti', items: ['nezáporné číslo: první bit zleva <b>0</b>', 'záporné číslo: první bit zleva <b>1</b>', 'vhodný pro aritmetické operace (sčítá se stejně)'] },
@@ -28,6 +29,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Doplněk čísla (změna znaménka)', blocks: [
+      { t: 'p', x: 'Změnit znaménko v doplňkovém kódu znamená najít číslo, které s původním dá v součtu nulu. Sečteš-li číslo s jeho negací bit po bitu, vyjdou samé jedničky, tedy $-1$. K nule chybí právě jedna, a proto se k negaci jednička přičítá. Díky tomu se odčítání mění na sčítání: $a - b$ se spočítá jako $a + d(b)$. Pozor na krajní hodnotu – nejmenší záporné číslo v daném počtu bitů kladný protějšek nemá.' },
       { t: 'def', term: 'Doplněk d(x)', x: '$x + d(x) = 0$, tedy $d(x) = -x$.', items: ['v binárním zápisu $x$ <b>zaměníme všechny 0 za 1 a 1 za 0</b>', 'pak <b>binárně přičteme 1</b>'] },
       { t: 'ex', x: '<b>$d(53)$:</b> $53 = 0011\\ 0101$ → negace $1100\\ 1010 \\to +1 = \\boldsymbol{1100\\ 1011} = -53$.<br><b>$d(-53)$:</b> 1100 1011 → negace $0011\\ 0100 \\to +1 = \\boldsymbol{0011\\ 0101} = 53$. Dvojí doplněk dává původní číslo.' },
       { t: 'tip', x: 'Rychlé čtení záporného čísla: zneguj bity, přičti 1 a výsledek označ minus. $1111\\ 1100 \\to 0000\\ 0011 + 1 = 0000\\ 0100 = 4$ → hodnota <b>−4</b>.' }

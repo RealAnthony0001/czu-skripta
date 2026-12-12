@@ -44,6 +44,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Z desítkové do soustavy Z (celá čísla)', blocks: [
+      { t: 'p', x: 'Převést číslo z desítkové soustavy znamená zjistit, kolikrát se do něj vejdou jednotlivé mocniny nového základu. Je to stejné jako vyplácet částku v mincích: začneš největší, použiješ ji tolikrát, kolikrát to jde, a se zbytkem pokračuješ k menším. Ve dvojkové soustavě je to nejjednodušší, protože se každá mocnina buď vejde (cifra 1), nebo nevejde (cifra 0). Důležité je zapsat i nuly za nepoužité mocniny – bez nich by se ostatní cifry posunuly na špatné místo.' },
       { t: 'flow', title: 'Postup odečítáním mocnin', steps: [
         { h: 'Najdi nejvyšší mocninu', x: 'největší $Z^{i}$, která se do čísla vejde' },
         { h: 'Zapiš $k_{i}$', x: 'kolikrát se vejde (1 … $Z - 1$)' },
@@ -56,6 +57,7 @@ registerTopic({
       { t: 'tip', x: 'Alternativa: <b>dělení základem se zbytkem</b> – zbytky čtené odzdola nahoru dávají cifry zprava doleva (213 : 2 …). Výsledek je stejný.' }
     ] },
     { title: 'Převody 2 ↔ 16 a 2 ↔ 8', blocks: [
+      { t: 'p', x: 'Mezi dvojkovou a šestnáctkovou soustavou se dá převádět bez počítání, protože $16 = 2^4$: čtyři dvojkové cifry mají přesně tolik kombinací jako jedna šestnáctková. Osmičková soustava funguje stejně s trojicemi, protože $8 = 2^3$. Proto se obsah paměti vypisuje šestnáctkově – zápis je čtyřikrát kratší než dvojkový, a přitom v něm každý bit dokážeš najít. Skupiny se vždy odpočítávají od řádové čárky, u celých čísel tedy zprava.' },
       { t: 'grid', head: ['Hex', 'Bin', 'Hex', 'Bin'], rows: [
         ['0', '0000', '8', '1000'], ['1', '0001', '9', '1001'], ['2', '0010', 'A', '1010'], ['3', '0011', 'B', '1011'],
         ['4', '0100', 'C', '1100'], ['5', '0101', 'D', '1101'], ['6', '0110', 'E', '1110'], ['7', '0111', 'F', '1111']

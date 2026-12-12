@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Tautologická ekvivalence', blocks: [
+      { t: 'p', x: 'Dvě formule mohou vypadat úplně jinak, a přesto říkat totéž. „Jestliže prší, vezmu si deštník“ se pravdivostně neliší od „neprší, nebo si beru deštník“. Ekvivalentní jsou formule, které mají pro každé ohodnocení stejnou hodnotu. Prakticky to znamená, že jednu můžeš ve výrazu kdykoli nahradit druhou – proto se daří zjednodušovat podmínky v programech i logické obvody. Tabulka ekvivalenci ověří vždy, zákony ji často ukážou rychleji.' },
       { t: 'def', term: 'Tautologická ekvivalence', x: 'Formule A a B jsou tautologicky ekvivalentní $(A \\equiv B)$, jestliže generují <b>stejnou pravdivostní funkci</b>.', items: ['mají stejný výsledný sloupec v pravdivostní tabulce', 'totéž: formule $A \\leftrightarrow B$ je tautologie'] },
       { t: 'ex', x: '<b>$x \\to y \\equiv \\neg x \\lor y$:</b> pro $(x, y) = 00$, 01, 10, 11 dává obě formule 1, 1, 0, 1 → shodná funkce, tedy ekvivalence.' },
       { t: 'grid', head: ['Zákon', 'Zápis'], rows: [
@@ -37,6 +38,7 @@ registerTopic({
       { t: 'tip', x: 'Při převodech si nejčastěji vystačíš s trojicí: <b>$a \\to b \\equiv \\neg a \\lor b$</b>, <b>De Morgan</b> a <b>dvojí negace</b>.' }
     ] },
     { title: 'Řešené příklady – ekvivalence (cvičení 2, př. 3)', blocks: [
+      { t: 'p', x: 'Ekvivalenci dokážeš jen tak, že ověříš všechna ohodnocení, nebo převedeš jednu formuli na druhou pomocí zákonů. K vyvrácení naopak stačí jediný řádek tabulky, ve kterém se hodnoty liší. Vyplatí se proto nejdřív tipnout, která odpověď je pravděpodobnější, a při podezření na „ne“ hledat rozdílný řádek cíleně. U asociativity se ptáme, zda záleží na umístění závorek; u implikace a Piercovy šipky na něm záleží.' },
       { t: 'grid', head: ['Dvojice formulí', 'Ekvivalentní?'], rows: [
         ['a) $p \\land (q \\land r)$ a $(p \\land q) \\land r$', '<b>ANO</b> – asociativita ∧'],
         ['b) $p \\oplus (q \\oplus r)$ a $(p \\oplus q) \\oplus r$', '<b>ANO</b> – asociativita ⊕'],
@@ -48,6 +50,7 @@ registerTopic({
       { t: 'ex', x: '<b>c) kontrolní řádek $(p, q, r) = 001$:</b> $p \\downarrow (q \\downarrow r) = 0 \\downarrow (0 \\downarrow 1) = 0 \\downarrow 0 = 1$, ale $(p \\downarrow q) \\downarrow r = (0 \\downarrow 0) \\downarrow 1 = 1 \\downarrow 1 = 0$ → různé.' }
     ] },
     { title: 'Logický důsledek', blocks: [
+      { t: 'p', x: 'Logický důsledek vystihuje, co znamená „z toho plyne“: kdykoli platí všechny předpoklady, musí platit i závěr. Na řádcích, kde některý předpoklad neplatí, nezáleží. Správnost úsudku tedy nezávisí na tom, zda jsou předpoklady skutečně pravdivé, ale jen na tom, zda mohou platit bez závěru. Najdeš-li jediné ohodnocení, kde předpoklady platí a závěr ne, máš protipříklad a úsudek je chybný.' },
       { t: 'def', term: 'Logický důsledek', x: 'Z výroků $P = \\{v_{1}, \\dots, v_{n}\\}$ logicky vyplývá výrok $d$ $(P \\models d)$, právě když <b>pro všechna ohodnocení, při nichž jsou všechny $v_{i}$ pravdivé, je pravdivý i $d$</b>.', items: ['ekvivalentně: formule $(v_{1} \\land \\dots \\land v_{n}) \\to d$ je <b>tautologie</b>', 'nebo: formule $(v_{1} \\land \\dots \\land v_{n} \\land \\neg d)$ je <b>kontradikce</b>'] },
       { t: 'svg', title: 'Logický důsledek jako inkluze', x: UPP.consequenceDiagram(), cap: 'Množina ohodnocení, kde platí všechny premisy, leží celá uvnitř množiny ohodnocení, kde platí závěr $d$ – to je $P \\models d$. Bod mimo by byl protipříklad (premisy platí, $d$ ne).' },
       { t: 'flow', title: 'Postup ověření úsudku', steps: [
@@ -60,6 +63,7 @@ registerTopic({
       { t: 'warn', x: 'Úsudek může mít pravdivé premisy i závěr a přesto být <b>neplatný</b>. Logika zkoumá jen <b>vztah</b> premis a závěru, ne jejich pravdivost ve skutečnosti.' }
     ] },
     { title: 'Úsudky ze cvičení 2 – řešení', blocks: [
+      { t: 'p', x: 'Slovní úsudek řeš ve třech krocích: pojmenuj jednoduché výroky, přepiš předpoklady i závěr do formulí a hledej protipříklad. Hlídej hlavně směr implikace a druh spojky „nebo“ – tam vzniká nejvíc chyb. Obsah vět při řešení ignoruj; závěr, který zní rozumně, ještě nemusí z předpokladů plynout.' },
       { t: 'grid', head: ['Úsudek', 'Formalizace', 'Plyne?'], rows: [
         ['a) Buď je examinátor shovívavý, nebo je kurz neužitečný. Examinátor není shovívavý. ⇒ kurz není užitečný?', 'p: shovívavý, q: kurz neužitečný · $p \\oplus q$, $\\neg p$ ⊢ q', '<b>ANO</b>'],
         ['b) Jestliže neprší nebo si vezmu deštník, nezmoknu. Prší. ⇒ nezmoknu?', '$(\\neg p \\lor q) \\to \\neg r$, $p$ ⊢ $\\neg r$', '<b>NE</b> $(p = 1, q = 0, r = 1)$'],

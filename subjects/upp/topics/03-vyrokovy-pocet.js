@@ -44,6 +44,7 @@ registerTopic({
       { t: 'warn', x: 'Implikace <b>není symetrická</b>: $a \\to b \\ne b \\to a$. Z nepravdy $(a = 0)$ plyne cokoli, implikace je pak pravdivá.' }
     ] },
     { title: 'Tautologie, kontradikce, splnitelnost', blocks: [
+      { t: 'p', x: 'Pravdivost formule obvykle závisí na tom, jaké hodnoty dosadíme za proměnné. Existují ale dva krajní případy: formule, která platí vždy už díky svému tvaru, a formule, která neplatí nikdy. Tautologie „prší, nebo neprší“ je jistě pravdivá, jenže o počasí nic neříká. Její význam je jinde – tautologie jsou zákony, podle kterých lze bezpečně usuzovat. Kontradikce naopak prozradí, že si požadavky odporují a nejde je splnit současně.' },
       { t: 'versus', cols: [
         { h: 'Tautologie (T, 1)', items: ['pravdivá pro <b>všechna</b> ohodnocení', 'např. $p \\lor \\neg p$ (zákon vyloučeného třetího)'] },
         { h: 'Kontradikce (F, 0)', items: ['nepravdivá pro <b>všechna</b> ohodnocení', 'např. $p \\land \\neg p$'] },

@@ -108,6 +108,7 @@ registerTopic({
       { t: 'p', x: 'Příklad strukturovaného návrhu: <b>selekce vnořená do iterace</b> – v těle cyklu je rozhodovací blok se dvěma větvemi. Nestrukturovaný algoritmus (např. s libovolnými skoky) lze upravit na strukturovaný; <b>tolerovanou výjimkou</b> je předčasný výskok z cyklu.' }
     ] },
     { title: 'Strukturogramy: stromečkové a plošné', blocks: [
+      { t: 'p', x: 'Oba zápisy zachycují stejný algoritmus, jen zdůrazňují něco jiného. Stromečkový vychází z rozkladu: nahoře je celá úloha, pod ní její části a pod nimi ještě menší části, takže se hodí při vymýšlení postupu shora dolů. Plošný ukazuje pořadí provádění a jeho tvar už připomíná hotový program. Výhodné je začít stromečkem a k plošnému zápisu přejít, až když je rozklad jasný.' },
       { t: 'versus', cols: [
         { h: 'Stromečkový strukturogram', items: ['výhody: nelze sestavit nestrukturovaný algoritmus, lze postupně zjemňovat návrh, pojmenovávat celky, soustředit se vždy na jednu úroveň, algoritmus lze odvodit ze struktury dat', 'nevýhody: způsob kreslení není normalizován; spojnice nevyjadřují časovou následnost, ale <b>rozklad úlohy</b> (nezvyklé a nenázorné)'] },
         { h: 'Plošný strukturogram', items: ['výhody: názorný publikační nástroj, časová následnost je potlačena méně (stačí sledovat směr shora dolů a „zanořování“), umožňuje jen strukturované konstrukce', 'částečné nevýhody: není kam zapsat názvy celků (menší srozumitelnost); při konstrukci shora dolů bývá obtížné odhadnout velikost ploch'] }

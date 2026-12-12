@@ -59,6 +59,7 @@ registerTopic({
       { t: 'widget', name: 'hamming', how: ['Vyber počet datových bitů m (4 nebo 8), zadej data a případně pozici chyby.', 'Kroky: rozmístění paritních bitů na pozice 1, 2, 4, 8 → výpočet parit → kódové slovo → přenos s chybou → syndrom → oprava.', 'Syndrom $s_{k}$…$s_{1}$ je binárně číslo chybné pozice.'], title: 'Hammingův kód SEC krok za krokem (zkus vlastní data a chybu)', cap: 'Vyber $m = 4$ nebo 8, zadej datové bity a pozici chyby; widget spočte parity, syndrom a opraví chybný bit.' },
     ] },
     { title: 'Princip zabezpečení pamětí – SEC a SEC DED', blocks: [
+      { t: 'p', x: 'Bit uložený v paměti se může sám od sebe změnit, například vlivem rušení nebo záření. Paměť proto k datům uloží i několik kontrolních bitů a při čtení je spočítá znovu. Shodují-li se s uloženými, data jsou v pořádku. Neshodují-li se, vzorec neshod – syndrom – ukáže přímo na místo chyby, takže se bit převrátí zpět a program o ničem neví. Používá se to hlavně u serverů, kde by nepozorovaná chyba mohla poškodit data.' },
       { t: 'flow', title: 'Cesta dat přes zabezpečenou paměť', steps: [
         { h: 'Generátor parity', x: 'z $d_{1}$…$d_{m}$ spočte $p_{1}$…$p_{k}$' },
         { h: 'Hlavní paměť', x: 'uloží datové i paritní bity' },

@@ -50,6 +50,7 @@ registerTopic({
       { t: 'tip', x: 'Pamatuj si podle „počtu čtení z paměti“: bezprostřední 0, přímá 1, nepřímá 2.' }
     ] },
     { title: 'Typy strojových instrukcí', blocks: [
+      { t: 'p', x: 'Procesor umí jen velmi jednoduché kroky: něco spočítat, něco přesunout, nebo pokračovat na jiném místě programu. Každý příkaz vyššího jazyka se při překladu rozloží na takové kroky. Podmínka <b>if</b> je porovnání a podmíněný skok, cyklus je skok zpátky a volání funkce je skok, který si nejdřív uloží, kam se má vrátit. Tři skupiny instrukcí níže proto stačí na jakýkoli program.' },
       { t: 'icons', items: [
         { i: '🧮', h: 'Aritmetické a logické', x: 'sčítání, odčítání, násobení, dělení; AND, OR, NON, XOR; posuvy a rotace' },
         { i: '↔️', h: 'Přenos dat', x: 'čtení z paměti, zápis do paměti, přesun mezi registry, vstup / výstup (I/O)' },
@@ -62,6 +63,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Logické instrukce', blocks: [
+      { t: 'p', x: 'Logické instrukce zacházejí s operandy jako s řadou samostatných bitů, mezi sousedními bity se nic nepřenáší. Nejčastěji slouží k práci s vybranými bity pomocí masky: AND s nulou bit vynuluje, OR s jedničkou ho nastaví a XOR s jedničkou ho převrátí, kdežto ostatní bity zůstanou beze změny. Masku proto čti jako seznam míst, kterých se má operace dotknout.' },
       { t: 'grid', head: ['Instrukce', 'Operace', 'Značky'], rows: [
         ['AND', 'logický součin (konjunkce)', '∧, ·, &'],
         ['OR', 'logický součet (disjunkce)', '∨, +, |'],
