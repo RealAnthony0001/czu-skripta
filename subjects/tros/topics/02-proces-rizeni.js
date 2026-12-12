@@ -61,8 +61,8 @@ registerTopic({
     ] },
     { title: 'Faktor času v procesu řízení', blocks: [
       { t: 'timeline', title: 'Časová posloupnost přípravy nového projektu', items: [
-        { when: 't₀', h: 'Informace', x: 'permanentní analýza trhu – nejen informace, ale i čas (náskok před konkurencí)' },
-        { when: 't₂', h: 'Rozhodování ve fázi plánování', x: 'doba závisí na schvalování (zasedá-li představenstvo měsíčně, prodlužuje se)' },
+        { when: '$t_{0}$', h: 'Informace', x: 'permanentní analýza trhu – nejen informace, ale i čas (náskok před konkurencí)' },
+        { when: '$t_{2}$', h: 'Rozhodování ve fázi plánování', x: 'doba závisí na schvalování (zasedá-li představenstvo měsíčně, prodlužuje se)' },
         { when: 't₃', h: 'Kontrola varianty plánu', x: 'informaci o rozhodnutí lze předběžně využít při posuzování zdrojů' },
         { when: 't₄–t₆', h: 'Organizování', x: 'plán organizačního uspořádání, rozhodnutí o zdrojích a případně o změně struktur, kontrola a schválení' },
         { when: 't₇–t₉', h: 'Operativní řízení', x: 'harmonogram, schválení postupu, kontrola reálnosti; operativní řízení trvá po celou dobu projektu' }
@@ -83,7 +83,7 @@ registerTopic({
     { q: 'Co zahrnuje řízení jako činnost?', a: 'Stanovení cílů, vedení lidí, vytváření organizačního systému, získávání informací, udržování kondice a respektování faktoru času.' },
     { q: 'Definujte proces řízení.', a: 'Informační působení realizované v čase; nikdy nekončící proces, který zajišťuje dynamickou rovnováhu OS (končí s koncem OS). Má časové hledisko (fáze) a věcné hledisko (stádia cyklu).' },
     { q: 'Vyjmenujte fáze procesu řízení a stádia cyklu řízení.', a: 'Fáze: plánování, organizování, operativní řízení (vedení lidí). Stádia: informace, rozhodování, realizace, kontrola.' },
-    { q: 'Jak se prolínají fáze a stádia?', a: 'V každé fázi probíhá celý cyklus I–RO–RE–K, takže vzniká matice 3 × 3 (pole 11–33). Fáze ani stádia nelze oddělit. Např. 12 = rozhodování ve fázi plánování (výběr varianty plánu), 23 = kontrola ve fázi organizování před zahájením, 33 = kontrola výroby a služeb při operativním řízení.' },
+    { q: 'Jak se prolínají fáze a stádia?', a: 'V každé fázi probíhá celý cyklus I–RO–RE–K, takže vzniká matice $3 \\times 3$ (pole 11–33). Fáze ani stádia nelze oddělit. Např. 12 = rozhodování ve fázi plánování (výběr varianty plánu), 23 = kontrola ve fázi organizování před zahájením, 33 = kontrola výroby a služeb při operativním řízení.' },
     { q: 'Proč jsou potřeba dva cykly řízení pro zajištění cílového chování?', a: 'Kontrola prvního cyklu zjistí odchylku od cílového chování; nové rozhodnutí (korekce) se oznámí a zrealizuje ve druhém cyklu. Cyklů může být víc, než se cílového chování dosáhne.' },
     { q: 'Co musí ŘP zabezpečit pro chod podniku?', a: 'Transformaci vstupů na výstupy, hospodářský výsledek a rozvoj, produkty splňující očekávání zákazníků, jejich dostupnost, nabízení a známost a následnou péči (servis, školení). K tomu cíle a strategii, produkci, prodej a servis a kvalitní zaměstnance.' },
     { q: 'Proč je důležitý faktor času v procesu řízení?', a: 'Informace se získávají s předstihem (permanentní analýza trhu dává čas i náskok před konkurencí), délka rozhodování závisí na schvalování a ŘP musí souběžně operativně řídit víc projektů; špatné hospodaření s časem vede k přetížení.' }

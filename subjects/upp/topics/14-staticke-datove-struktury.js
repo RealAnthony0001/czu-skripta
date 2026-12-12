@@ -16,7 +16,7 @@ registerTopic({
     '<b>Jednoduché typy:</b> bool (0 = nepravda), char (ASCII / Unicode), int (doplňkový kód), float (IEEE 754). Ordinální: <b>ano</b> – bool, int, char; <b>ne</b> – reálné číslo.',
     '<b>Homogenní:</b> pole (přímý přístup přes index), množina (1 bit na prvek), soubor (sekvenční přístup, EOF). <b>Nehomogenní:</b> záznam, objekt.',
     '<b>Přiřazení × test:</b> Pascal <code>:=</code> / <code>=</code>, C <code>=</code> / <code>==</code>.',
-    '<b>Matice</b> m × n, prvek a<sub>ij</sub> (i = řádek, j = sloupec); hlavní diagonála <b>I = J</b>, vedlejší <b>I = N − J + 1</b>.'
+    '<b>Matice</b> $m \\times n$, prvek $a_{ij}$ (i = řádek, j = sloupec); hlavní diagonála <b>$I = J$</b>, vedlejší <b>$I = N - J + 1$</b>.'
   ],
   sections: [
     { title: 'Data v paměti a statické struktury', blocks: [
@@ -27,7 +27,7 @@ registerTopic({
         ['obsah', 'jakou mají hodnotu'],
         ['datový typ', 'jaký druh dat je uložen – způsob kódování']
       ] },
-      { t: 'ex', x: '<b>Proměnná X</b> s obsahem 0101 1100 a typem int (celé číslo) má hodnotu 92 (0101 1100<sub>2</sub> = 64 + 16 + 8 + 4).' },
+      { t: 'ex', x: '<b>Proměnná X</b> s obsahem 0101 1100 a typem int (celé číslo) má hodnotu 92 $(0101\\ 1100_{2} = 64 + 16 + 8 + 4)$.' },
       { t: 'def', term: 'Statická datová struktura', x: 'Během provádění programu <b>nemění svou strukturu a rozsah</b>.', items: ['paměťový prostor je přidělen <b>před spuštěním programu</b> a během zpracování se nemění', 'OS přiřadí symbolickému označení (proměnné) konkrétní místo v paměti (adresu) a toto přidělení se nemění'] },
       { t: 'versus', title: 'Datová proměnná', cols: [
         { h: 'Staticky přidělená', items: ['paměťové místo přiděleno <b>před spuštěním programu</b>', 'po celou dobu existence proměnné stále stejné'] },
@@ -59,8 +59,8 @@ registerTopic({
         ['<b>double</b>', 'desetinné číslo', 'obvykle 64 bitů (8 bytů)'],
         ['<b>long double</b>', 'desetinné číslo', 'obvykle 80, 96 nebo 128 bitů']
       ] },
-      { t: 'p', x: 'U celých čísel lze použít upřesnění <b>signed</b> (se znaménkem, kladná i záporná) a <b>unsigned</b> (bez znaménka, jen kladná). V Pascalu (cvičení): <code>boolean</code>, <code>char</code>, <code>integer</code> rozsah ⟨−2<sup>15</sup>, 2<sup>15</sup> − 1⟩, dále <code>long</code> ⟨−2<sup>31</sup>, 2<sup>31</sup> − 1⟩ a <code>byte</code> ⟨0, 255⟩, <code>real</code>.' },
-      { t: 'ex', x: '<b>Pascal:</b> <code>var A: boolean; B: char; G, H, I: real;</code> → <code>A := false; B := \'X\'; G := 59.697; H := 3.18E06; I := G;</code> (H = 3,18 · 10<sup>6</sup>).' }
+      { t: 'p', x: 'U celých čísel lze použít upřesnění <b>signed</b> (se znaménkem, kladná i záporná) a <b>unsigned</b> (bez znaménka, jen kladná). V Pascalu (cvičení): <code>boolean</code>, <code>char</code>, <code>integer</code> rozsah $\\langle -2^{15}, 2^{15} - 1\\rangle$, dále <code>long</code> $\\langle -2^{31}, 2^{31} - 1\\rangle$ a <code>byte</code> $\\langle 0, 255\\rangle$, <code>real</code>.' },
+      { t: 'ex', x: '<b>Pascal:</b> <code>var A: boolean; B: char; G, H, I: real;</code> → <code>A := false; B := \'X\'; G := 59.697; H := 3.18E06; I := G;</code> $(H = 3{,}18 \\cdot 10^{6})$.' }
     ] },
     { title: 'Složené datové struktury – přehled', blocks: [
       { t: 'p', x: 'Složené struktury vznikají z jednoduchých typů, ale i ze složených <b>hierarchickým skládáním</b>.' },
@@ -75,13 +75,13 @@ registerTopic({
       ] } }
     ] },
     { title: 'Pole, soubor a množina', blocks: [
-      { t: 'def', term: 'Pole (array)', x: 'Položky jsou stejného typu a identifikují se <b>indexem</b>: A<sub>0</sub>, A<sub>1</sub>, …, A<sub>N</sub> nebo A[0], A[1], …, A[N].', items: ['k položkám lze přistupovat <b>přímo</b> přes index', 'rozsah N je nutné znát předem (nebo nechat rezervu a sledovat, kam až je pole platně naplněno)'] },
-      { t: 'svg', title: 'Pole v paměti', x: UPP.arrayDiagram(), cap: 'Pole <code>int A[6]</code> zabírá souvislé místo v paměti: každý prvek má adresu (100, 102, …) a index od nuly. Adresa A[i] = 100 + i · 2 (int = 2 B), proto A[2] leží na 104.' },
+      { t: 'def', term: 'Pole (array)', x: 'Položky jsou stejného typu a identifikují se <b>indexem</b>: $A_{0}$, $A_{1}$, …, $A_{N}$ nebo $A[0]$, $A[1]$, …, $A[N]$.', items: ['k položkám lze přistupovat <b>přímo</b> přes index', 'rozsah N je nutné znát předem (nebo nechat rezervu a sledovat, kam až je pole platně naplněno)'] },
+      { t: 'svg', title: 'Pole v paměti', x: UPP.arrayDiagram(), cap: 'Pole <code>int A[6]</code> zabírá souvislé místo v paměti: každý prvek má adresu (100, 102, …) a index od nuly. Adresa $A[i] = 100 + i \\cdot 2$ (int = 2 B), proto $A[2]$ leží na 104.' },
       { t: 'p', x: '<b>Deklarace pole</b> určuje datový typ položek, jméno pole a počet prvků. V C++: <code>JménoTypu JménoPole[velikost];</code> – prvky se číslují <b>od 0</b> (v Pascalu <b>od 1</b>). Textový řetězec je pole znaků: <code>char retezec[] = "Nějaký text";</code> (v C++ i třída <code>string</code>).' },
-      { t: 'ex', x: '<b>Pascal (cvičení):</b> <code>var A: array[1..500] of integer; B: array[1..100] of integer;</code> A[35] := −69; B[28] := 355; A[12] := B[87];' },
+      { t: 'ex', x: '<b>Pascal (cvičení):</b> <code>var A: array[1..500] of integer; B: array[1..100] of integer;</code> $A[35]$ := −69; $B[28]$ := 355; $A[12]$ := $B[87]$;' },
       { t: 'def', term: 'Soubor (file) a seznam', x: 'Položky jsou stejného typu, <b>počet položek nemusí být předem znám</b> a může se měnit.', items: ['k položkám se nepřistupuje přímo, ale <b>postupným procházením</b> ostatních (čte se z aktuální pozice „čtecí hlavy“)', 'soubor je ukončen <b>koncovou značkou EOF (End of File)</b> – dnes hodnota funkce, která zjistí, zda pozice není za poslední položkou', 'uložení na vnějším médiu (disk) = typ <b>soubor</b>; vztah předchůdce / následovník je dán pořadím uložení'] },
-      { t: 'def', term: 'Množina (set)', x: 'Množina prvků některého <b>ordinálního typu</b> (bázový typ).', items: ['má-li bázový typ N prvků, existuje <b>2<sup>N</sup> podmnožin</b>', 'každá podmnožina je jednoznačně popsána <b>N-ticí nul a jedniček</b> (1 = prvek přítomen, 0 = není); pro každý prvek je třeba <b>1 bit</b>', 'definovány jsou sjednocení, průnik, rozdíl, podmnožina, prvek množiny', 'v C++: <code>set&lt;datový_typ&gt; JménoMnožiny;</code>'] },
-      { t: 'ex', x: '<b>Bázový typ 1…8</b> (8 bitů, 2<sup>8</sup> = 256 podmnožin): A = {2, 3, 5} = 01101000, B = {3, 5, 8} = 00101001.<br><b>Sjednocení</b> (OR): 01101001 = {2, 3, 5, 8}. <b>Průnik</b> (AND): 00101000 = {3, 5}. <b>Rozdíl A \\ B</b> (A AND NOT B): 01000000 = {2}. Množinové operace jsou tedy přesně logické instrukce po bitech.' },
+      { t: 'def', term: 'Množina (set)', x: 'Množina prvků některého <b>ordinálního typu</b> (bázový typ).', items: ['má-li bázový typ N prvků, existuje <b>$2^{N}$ podmnožin</b>', 'každá podmnožina je jednoznačně popsána <b>N-ticí nul a jedniček</b> (1 = prvek přítomen, 0 = není); pro každý prvek je třeba <b>1 bit</b>', 'definovány jsou sjednocení, průnik, rozdíl, podmnožina, prvek množiny', 'v C++: <code>set&lt;datový_typ&gt; JménoMnožiny;</code>'] },
+      { t: 'ex', x: '<b>Bázový typ 1…8</b> (8 bitů, $2^{8} = 256$ podmnožin): $A = \\{2, 3, 5\\} = 01101000$, $B = \\{3, 5, 8\\} = 00101001$.<br><b>Sjednocení</b> (OR): $01101001 = \\{2, 3, 5, 8\\}$. <b>Průnik</b> (AND): $00101000 = \\{3, 5\\}$. <b>Rozdíl $A \\setminus B$</b> (A AND NOT B): $01000000 = \\{2\\}$. Množinové operace jsou tedy přesně logické instrukce po bitech.' },
       { t: 'svg', title: 'Množina 1…8 jako řetězec osmi bitů', x: UPP.setDiagram(), cap: 'Sjednocení = OR, průnik = AND, rozdíl = AND NOT – tytéž logické instrukce, které se už znají ze strojového kódu.' }
     ] },
     { title: 'Záznam a objekt', blocks: [
@@ -93,14 +93,14 @@ registerTopic({
       { t: 'svg', title: 'Záznam a objekt', x: UPP.recordDiagram(), cap: 'Záznam (struct) sdružuje položky různých typů a přistupuje se k nim tečkou (<code>Zbozi.KodZbozi</code>); objekt (třída) k nim přidá metody, např. <code>DPH()</code> počítá z ceny a sazby.' }
     ] },
     { title: 'Matice (dvourozměrné pole)', blocks: [
-      { t: 'def', term: 'Matice typu m × n', x: 'Obdélníkové pole m · n prvků uspořádaných do <b>m řádků a n sloupců</b>.', items: ['značí se velkými písmeny, prvky malými se <b>dvěma indexy</b> – první je číslo řádku, druhý číslo sloupce; stručně A = (a<sub>ij</sub>)', 'v C++ jako dvourozměrné pole <code>TypPrvku Matice[řádků][sloupců];</code>, přístup <code>Matice[řádek][sloupec] = …</code>'] },
+      { t: 'def', term: 'Matice typu m × n', x: 'Obdélníkové pole $m \\cdot n$ prvků uspořádaných do <b>m řádků a n sloupců</b>.', items: ['značí se velkými písmeny, prvky malými se <b>dvěma indexy</b> – první je číslo řádku, druhý číslo sloupce; stručně $A = (a_{ij})$', 'v C++ jako dvourozměrné pole <code>TypPrvku Matice[řádků][sloupců];</code>, přístup <code>Matice[řádek][sloupec] = …</code>'] },
       { t: 'ex', x: '<code>int M[21][21];</code> – číslování pole je od nuly, proto je rozsah 21, aby šlo číslovat řádky i sloupce <b>1 až 20</b>.' },
-      { t: 'svg', title: 'Diagonály čtvercové matice (N = 5)', x: UPP.matrixDiagram(), cap: 'Červeně hlavní diagonála (I = J), modře vedlejší (I = N − J + 1), oranžově jejich průsečík (jen u lichého N).' },
+      { t: 'svg', title: 'Diagonály čtvercové matice (N = 5)', x: UPP.matrixDiagram(), cap: 'Červeně hlavní diagonála $(I = J)$, modře vedlejší $(I = N - J + 1)$, oranžově jejich průsečík (jen u lichého N).' },
       { t: 'grid', head: ['Diagonála', 'Na diagonále', 'Nad diagonálou', 'Pod diagonálou'], rows: [
-        ['<b>hlavní</b>', 'I = J', 'I &lt; J', 'I &gt; J'],
-        ['<b>vedlejší</b>', 'I = N − J + 1', 'I &lt; N − J + 1', 'I &gt; N − J + 1']
+        ['<b>hlavní</b>', '$I = J$', '$I \\lt J$', '$I \\gt J$'],
+        ['<b>vedlejší</b>', '$I = N - J + 1$', '$I \\lt N - J + 1$', '$I \\gt N - J + 1$']
       ] },
-      { t: 'tip', x: 'I = řádek, J = sloupec, N = počet řádků (sloupců). Vedlejší diagonála začíná vpravo nahoře: v prvním řádku (I = 1) je J = N, protože N − N + 1 = 1.' }
+      { t: 'tip', x: 'I = řádek, J = sloupec, N = počet řádků (sloupců). Vedlejší diagonála začíná vpravo nahoře: v prvním řádku $(I = 1)$ je $J = N$, protože $N - N + 1 = 1$.' }
     ] },
     { title: 'Hierarchie složených datových struktur', blocks: [
       { t: 'p', x: 'Složené struktury je účelné vytvářet na více (i mnoha) hierarchických úrovních a rozklad znázornit <b>stromem</b>. Pro <b>homogenní rozklad</b> (opakování téhož typu) se používá symbol <b>*</b> s uvedeným rozsahem, pro <b>nehomogenní rozklad</b> struktura <b>sekvence</b>; pro <b>výběr z několika možností</b> se užívá symbol <b>O</b>.' },
@@ -118,7 +118,7 @@ registerTopic({
     'Zapomenout, že v C++ se pole indexují <b>od 0</b> (v Pascalu od 1) – <code>int M[21][21]</code> proto stačí pro čísla 1 až 20.',
     'Počítat reálný typ mezi ordinální – nemá jednoznačného následníka.',
     'U pole použít sekvenční procházení a u souboru přímý přístup – přímý přístup má <b>pole</b>, <b>soubor</b> jen postupný.',
-    'Zaměnit hlavní diagonálu (I = J) s vedlejší (I = N − J + 1).'
+    'Zaměnit hlavní diagonálu $(I = J)$ s vedlejší $(I = N - J + 1)$.'
   ],
   qa: [
     { q: 'Co je statická datová struktura a čím se liší od dynamické?', a: 'Statická nemění během programu strukturu ani rozsah; paměť se přidělí před spuštěním a přidělení se nemění. U dynamické se paměť přiděluje až za běhu a může se měnit.' },
@@ -128,9 +128,9 @@ registerTopic({
     { q: 'Rozdělte složené datové struktury.', a: 'Homogenní: s přímým přístupem pole a množina, s postupným přístupem soubor. Nehomogenní: záznam a objekt.' },
     { q: 'Popište datovou strukturu pole a deklaraci v C++.', a: 'Položky stejného typu přístupné přímo přes index; JménoTypu JménoPole[velikost]; indexy od 0 (v Pascalu od 1). Textový řetězec je pole znaků.' },
     { q: 'Čím se liší pole a soubor?', a: 'Pole: přímý přístup přes index, počet prvků známý předem. Soubor: postupné procházení, počet položek proměnný, ukončen značkou EOF.' },
-    { q: 'Jak je reprezentována množina? Jaké má množina 1…8 podmnožiny a jak se spočte průnik?', a: 'Bit na prvek bázového typu (1 = přítomen); pro N prvků je 2<sup>N</sup> podmnožin (pro 8 prvků 256). Průnik = AND bitových řetězců, sjednocení = OR; {2,3,5} ∩ {3,5,8} = 01101000 AND 00101001 = 00101000 = {3,5}.' },
+    { q: 'Jak je reprezentována množina? Jaké má množina 1…8 podmnožiny a jak se spočte průnik?', a: 'Bit na prvek bázového typu (1 = přítomen); pro N prvků je $2^{N}$ podmnožin (pro 8 prvků 256). Průnik = AND bitových řetězců, sjednocení = OR; $\\{2, 3, 5\\} \\cap \\{3, 5, 8\\} = 01101000$ AND $00101001 = 00101000 = \\{3, 5\\}$.' },
     { q: 'Čím se liší záznam a objekt?', a: 'Záznam má položky různých typů (tečková notace). Objekt (třída) k tomu přidává metody – podprogramy, které umí provádět; konkrétní naplnění je instance třídy.' },
-    { q: 'Jak se v matici N × N označí hlavní a vedlejší diagonála a prvky nad a pod nimi?', a: 'Hlavní: I = J, nad I &lt; J, pod I &gt; J. Vedlejší: I = N − J + 1, nad I &lt; N − J + 1, pod I &gt; N − J + 1.' },
+    { q: 'Jak se v matici $N \\times N$ označí hlavní a vedlejší diagonála a prvky nad a pod nimi?', a: 'Hlavní: $I = J$, nad $I \\lt J$, pod $I \\gt J$. Vedlejší: $I = N - J + 1$, nad $I \\lt N - J + 1$, pod $I \\gt N - J + 1$.' },
     { q: 'Jak zapíšeme přístup do hierarchické struktury Studijni_kruh a nastavíme zkoušku studentovi č. 13 na 3?', a: 'Studijni_kruh[13].Hodnoceni.Zkouska := 3; (pole studentů, záznam Hodnoceni, položka Zkouska).' },
     { q: 'Jaký program předurčuje pole a jaký soubor?', a: 'Pole → cyklus s pevným počtem opakování, přístup přes index. Soubor → cyklus do nalezení EOF, porovnání aktuální položky s hledanou.' }
   ]

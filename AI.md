@@ -18,6 +18,7 @@ subjects/<předmět>/diagrams.js   SVG diagramy předmětu (const UPP / ZPN …)
 assets/wg.js            kostra interaktivních widgetů: WG.app (krokování, ovládací prvky, události) a drobné pomocníky
 assets/tt-widget.js     widget 'tt' (pravdivostní tabulka, ekvivalence, důsledek, ÚDNT/ÚKNT) sdílený UPP a MLG
 assets/repo.js          tlačítko v horní liště s odkazem na GitHub repozitář
+assets/math.js          matematická sazba bez závislostí (podmnožina TeXu → HTML, převzato z cvut-skripta), zapíná SUBJECT.math (MLG, UPP, ALG, TROS)
 assets/map.js           společný engine myšlenkové mapy (#/mapa, widget 'mapa'): MINDMAP(kostra)
 subjects/<předmět>/wg*.js         widgety předmětu (window.WIDGETS[name]), načtené před topics/*.js
 subjects/<předmět>/map.js         kostra mapy: MINDMAP({ h, c, x, kids: [{ h, c, x, kids: ['id-tématu', …] }] }); sekce a pojmy se berou z témat; vzor subjects/upp/map.js
@@ -53,7 +54,7 @@ src_materials/<předmět>/extracted/   textová extrakce, 1 soubor .txt na origi
 2. `subjects/<id>/index.html` – zkopíruj `subjects/upp/index.html` a uprav:
    - `<title>`, nadpis v `<header>` a kód v `<span class="code">`,
    - `window.SUBJECT = { id, code, name, desc, lockDraft: true }` (`id` = název složky; je i klíčem v localStorage),
-   - pořadí skriptů: `../../assets/app.js`, `../../assets/dg.js`, `../../assets/dg-net.js` (realistické ilustrace), `diagrams.js` (má-li diagramy), `../../assets/map.js` + `map.js` (myšlenková mapa), pak `topics/*.js`.
+   - pořadí skriptů: `../../assets/app.js`, `../../assets/math.js` (předmět se vzorci, spolu s `math: true` v `SUBJECT`), `../../assets/dg.js`, `../../assets/dg-net.js` (realistické ilustrace), `diagrams.js` (má-li diagramy), `../../assets/map.js` + `map.js` (myšlenková mapa), pak `topics/*.js`.
 3. Kartu do kořenového `index.html` – stejný kompaktní seznam (`.grid.tlist`) jako témata v předmětu: `<a class="tcard" href="subjects/<id>/index.html"><div class="lecs"><span class="lec code">KÓD</span></div><b>název</b><span class="s">podklady (přednášky, co chybí)</span><div class="f">N témat</div></a>` (do `assets/style.css` přidej kartě odstín v bloku „barvy předmětů“ a kresbu v bloku „kresby předmětů“ – tahové SVG 200×80 jako data URI v `--art`, reálný motiv předmětu; bez ikony, bez štítku stavu a bez školy/fakulty). Hledání napříč předměty (`loadOthers` v `app.js`) bere odkazy `a.tcard` z této stránky.
 4. `subjects/<id>/diagrams.js` (viz „Diagramy“) – aspoň jeden diagram na téma tam, kde je co zobrazit (postupy, vztahy množin, schémata, tabulky převodů); do `index.html` ho dej před `topics/*.js`.
 5. `subjects/<id>/map.js` – myšlenková mapa: větve podle logiky předmětu, v nich id témat (téma mimo kostru spadne do větve „Ostatní“). Pojmy v uzlech se generují z témat.
@@ -122,6 +123,8 @@ Pravidla obsahu:
 - **Widget je zlepšení vysvětlení, ne vysvětlení samo.** Před widgetem musí být statické vysvětlení: `how` (2–4 odrážky „co uvidíš a jak to číst / ovládat“), `sol` (správné řešení vzorového příkladu, spočítané a ověřené) a statický diagram téhož příkladu v poli `fig` (`fig: MLG.tokSit(), figcap: '…'`; nikdy ho neodstraňuj). Diagram, řešení ani popisek se nesmějí opakovat: když sousední blok (`ex`, tabulka) už řešení uvádí, `sol` vynech; `cap` widgetu jen tehdy, když přidává něco, co není v `how`. Widget pak slouží k vlastním pokusům.
 - Každý `svg` blok má `cap` – popis, co obrázek ukazuje a jak ho číst.
 - Ověření: `node --check`, témata ve `vm`, a hlavně otevřít stránku (WebKit `/tmp/shot` s hash `#/id-tématu`) – chyba v `WG.sel` apod. se jinak projeví jen prázdným boxem.
+
+Matematické zápisy (předmět s `SUBJECT.math: true` a `<script src="../../assets/math.js">` za `app.js`): vzorce se píšou v TeXu – `$…$` v řádku, `$$…$$` samostatně na střed (např. v bloku `p`), ne Unicode znaky a `<sub>`. V JS řetězci se `\` zdvojuje (`'$\\lim_{n\\to\\infty} a_n = a$'`), místo `<`/`>` uvnitř vzorce `\lt`/`\gt`, desetinná čárka `0{,}5`. Umí indexy, `\frac`, `\sqrt[n]{}`, `\sum` s mezemi, `\left( … \right)`, `cases`, matice, `\mathbb`, `\mathrm`, `\text`, `\boldsymbol`, řecká písmena, logické a množinové značky; do Anki se vzorce exportují jako `\(…\)`. Vzorec musí být v jednom textovém uzlu (žádné HTML tagy uvnitř `$…$`); TeX nepiš do `title`, `summary`, `term`, `vocab.w` (menu, mapa), do parametrů widgetů a do SVG. Kód a názvy proměnných programu zůstávají obyčejným textem.
 
 Tabulku, která popisuje strukturu nebo postup, nahraď diagramem (`svg`) a krátkým textem (`p` / `ul`) s tím, co se do obrázku nevešlo; tabulky s hodnotami, výsledky příkladů nebo porovnáním více vlastností po řádcích nech tabulkou.
 

@@ -91,12 +91,12 @@ registerTopic({
         { h: 'Kompetence', items: ['skutečná schopnost funkci zvládat', 'lze určit až po jejím výkonu', 'výslednice vzdělání, praxe, schopností, motivace a pravomoci', 'předpoklady: kvalifikační, osobnostní, řídící (pravomoc a sféra působnosti) + chtít'] }
       ], x: 'Dva absolventi stejné školy a se stejnou praxí mohou dopadnout rozdílně: jeden je výborným ředitelem podniku, druhý jen průměrným ředitelem závodu (a skvělým vedoucím provozu). Kvalifikace to nevysvětlí – rozhodují osobní vlastnosti a motivace. „Kompetentní“ znamená jak že umí, tak že smí rozhodnout – a chce.' },
       { t: 'table', head: ['Řídící stupeň', 'Kvalifikační požadavek', 'Body'], rows: [
-        ['Generální ředitel (předseda představenstva)', 'VŠ + 10 let praxe', '9 + 7 = 16'],
+        ['Generální ředitel (předseda představenstva)', 'VŠ + 10 let praxe', '$9 + 7 = 16$'],
         ['Ředitel divize', 'VŠ + 10 let praxe', '16'],
-        ['Ředitel závodu', 'VŠ + 5 let praxe', '9 + 5 = 14'],
-        ['Vedoucí provozu', 'ÚSO + 5 let praxe', '4 + 5 = 9']
+        ['Ředitel závodu', 'VŠ + 5 let praxe', '$9 + 5 = 14$'],
+        ['Vedoucí provozu', 'ÚSO + 5 let praxe', '$4 + 5 = 9$']
       ] },
-      { t: 'p', x: 'Kvalifikační koeficient <b>K = D<sub>S</sub> / D<sub>N</sub></b> (skutečná / požadovaná doba přípravy a přepočtená praxe): K = 1 odpovídá, K &gt; 1 kvalifikace převažuje (nadhodnocený), K &lt; 1 neodpovídá (podhodnocený).' },
+      { t: 'p', x: 'Kvalifikační koeficient <b>$K = \\frac{D_{S}}{D_{N}}$</b> (skutečná / požadovaná doba přípravy a přepočtená praxe): $K = 1$ odpovídá, $K \\gt 1$ kvalifikace převažuje (nadhodnocený), $K \\lt 1$ neodpovídá (podhodnocený).' },
       { t: 'table', head: ['Stupeň', 'Dílčí kompetence: vize a strategie', 'obchod a ekonomika', 'motivace', 'produkce', 'Hodnotí'], rows: [
         ['1. GŘ / PP', '0,5', '0,4', '0,1', '0', 'představenstvo, valná hromada (ročně)'],
         ['2. ředitel divize', '0,4', '0,3', '0,2', '0,1', 'GŘ (půlročně; dílčí čtvrtletně)'],
@@ -120,7 +120,7 @@ registerTopic({
     { q: 'Vyjmenujte a charakterizujte styly řízení.', a: 'Autokratický (úkol, příkazy), benevolentně autokratický (mírnější, někdy předstíraný zájem o lidi), demokratický/kompromisní (zájem o úkol i lidi, rozhoduje po poradě), týmový (tým nade vše), liberální/rozvojový (volnost, tvořivé profese), sousedský (lidé před úkolem), byrokratický (předává příkazy), lhostejný (nezájem).' },
     { q: 'Kdy je vhodný autokratický a kdy týmový styl?', a: 'Autokratický: krize, rozjezd firmy nebo nové produkce, podřízení bez zájmu a jen vykonavatelé. Týmový: náročný úkol pro více skupin, projekty, vývoj, marketing, obchod.' },
     { q: 'Jak se vyhodnocuje dotazník manažerských stylů?', a: 'Sečtou se body sudých tvrzení (skóre X, orientace na úkol) a lichých (skóre Y, orientace na lidi); hodnoty se vynesou do grafu: A spolek zahrádkářů, B nezájem, C armáda, D kooperující, střed kompromisní styl.' },
-    { q: 'Jaký je rozdíl mezi kvalifikací a kompetencí řídícího pracovníka?', a: 'Kvalifikace = teoretický předpoklad (vzdělání a praxe, body, kvalifikační koeficient K = D_S/D_N). Kompetence = skutečná schopnost vykonávat funkci (kvalifikace, osobnost, pravomoc, motivace), zjistí se až po výkonu funkce.' },
+    { q: 'Jaký je rozdíl mezi kvalifikací a kompetencí řídícího pracovníka?', a: 'Kvalifikace = teoretický předpoklad (vzdělání a praxe, body, kvalifikační koeficient $K = D$_$S/D$_N). Kompetence = skutečná schopnost vykonávat funkci (kvalifikace, osobnost, pravomoc, motivace), zjistí se až po výkonu funkce.' },
     { q: 'Jak se liší dílčí kompetence jednotlivých řídících stupňů?', a: 'GŘ: vize a strategie 0,5, obchod a ekonomika 0,4, motivace 0,1, produkce 0. Ředitel divize 0,4/0,3/0,2/0,1. Ředitel závodu 0,1/0,2/0,3/0,4. Vedoucí provozu 0/0,1/0,4/0,5.' }
   ]
 });

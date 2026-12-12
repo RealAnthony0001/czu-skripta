@@ -15,7 +15,7 @@ registerTopic({
     'Řídící struktura má <b>stejný počet stupňů</b> jako organizační struktura.',
     'Typy org. struktur: podle <b>činnosti, výrobků, území</b>, kombinovaná, <b>pružné (maticová, procesní)</b>; Améba.',
     'Řídící struktury: <b>liniová × štábní, funkcionální, divizionální, projektová, procesní</b>; americký × německý model.',
-    '<b>Řídící kapacita: q = ⁿ√(a₀ / (ρ·a<sub>v</sub>))</b>; sq = tq ideál, sq &gt; tq přetížení, sq &lt; tq nadbytek ŘP.'
+    '<b>Řídící kapacita: $q = \\sqrt[n]{\\frac{a_{0}}{\\rho \\cdot a_{v}}}$</b>; sq = tq ideál, sq &gt; tq přetížení, sq &lt; tq nadbytek ŘP.'
   ],
   sections: [
     { title: 'Organizační struktura', blocks: [
@@ -39,7 +39,7 @@ registerTopic({
         ['4 stupně (podnik → divize → závod → provoz)', 'velké podniky', '0,66']
       ] },
       { t: 'widget', name: 'stupne', how: ['Posuvníkem měníš spolehlivost jednoho organizačního stupně.', 'Tabulka a pruh ukazují celkovou spolehlivost při 1 až 5 stupních (součin).'], sol: 'Při spolehlivosti jednoho stupně 0,90 je celková spolehlivost: 1 stupeň <b>0,90</b>, 2 stupně <b>0,81</b>, 3 stupně <b>0,73</b>, 4 stupně <b>0,66</b>.', title: 'Spolehlivost podle počtu organizačních stupňů' },
-      { t: 'p', x: 'Každý další stupeň <b>snižuje spolehlivost</b> (sériové spojení – násobí se) a <b>vlastní aktivitu</b> pracovníků: čím dál od vzniku nápadu a pokynů, tím víc je člověku lhostejno (ve skriptech klesá aktivita při k = 0,10 z 1,00 přes 0,90 a 0,70 na 0,40 na 4. stupni = nepřijatelné). Optimum středních a velkých podniků je proto <b>třístupňová struktura</b>.' },
+      { t: 'p', x: 'Každý další stupeň <b>snižuje spolehlivost</b> (sériové spojení – násobí se) a <b>vlastní aktivitu</b> pracovníků: čím dál od vzniku nápadu a pokynů, tím víc je člověku lhostejno (ve skriptech klesá aktivita při $k = 0{,}10$ z 1,00 přes 0,90 a 0,70 na 0,40 na 4. stupni = nepřijatelné). Optimum středních a velkých podniků je proto <b>třístupňová struktura</b>.' },
       { t: 'tip', x: 'U velkých podniků se sériové spojení stupňů částečně přerušuje <b>samofinancováním</b>: divize nebo závod jsou ekonomicky samostatné (SOJ/SBU), cíle se zadávají v ekonomických ukazatelích, takže se neztrácí informace a aktivita. Nemají právní samostatnost; provoz je na to zpravidla příliš malý.' }
     ] },
     { title: 'Typy organizačních struktur', blocks: [
@@ -88,14 +88,14 @@ registerTopic({
         ['sq &gt; tq', 'řídících pracovníků je nedostatek – přetížení ŘP (častá situace)'],
         ['sq &lt; tq', 'ŘP je nadbytek – vysoké režijní náklady']
       ] },
-      { t: 'law', ref: 'Průměrná (orientační teoretická) řídící kapacita', x: '<b>q = ⁿ√( a₀ / (ρ · a<sub>v</sub>) )</b>, kde <b>n</b> = počet stupňů řízení, <b>a₀</b> = počet výkonných (manuálních) pracovníků bez rozhodovací pravomoci, <b>a<sub>v</sub></b> = počet vedoucích na nejvyšším stupni liniového řízení, <b>ρ</b> = koeficient rozšířené řídící kapacity na nejnižším stupni. Předpokládá stejnou kapacitu q na všech vyšších a středních stupních a <b>rozšířenou</b> (ρ·q) na nejnižším stupni.' },
+      { t: 'law', ref: 'Průměrná (orientační teoretická) řídící kapacita', x: '<b>$q = \\sqrt[n]{\\frac{a_{0}}{\\rho \\cdot a_{v}}}$</b>, kde <b>n</b> = počet stupňů řízení, <b>$a_{0}$</b> = počet výkonných (manuálních) pracovníků bez rozhodovací pravomoci, <b>$a_{v}$</b> = počet vedoucích na nejvyšším stupni liniového řízení, <b>ρ</b> = koeficient rozšířené řídící kapacity na nejnižším stupni. Předpokládá stejnou kapacitu q na všech vyšších a středních stupních a <b>rozšířenou</b> $(\\rho \\cdot q)$ na nejnižším stupni.' },
       { t: 'ul', items: [
-        'Počet stupňů: <b>n = (log a₀ − log a<sub>v</sub> − log ρ) / log q</b>.',
-        'Celkový počet řídících pracovníků: <b>a<sub>r</sub> = (1 − qⁿ) / (1 − q)</b> (součet geometrické řady 1 + q + … + qⁿ⁻¹; při více vrcholových pracovnících násobeno a<sub>v</sub>). Např. q = 6, n = 3: 1 + 6 + 36 = 43.',
-        'Vztah: a₀ = a<sub>v</sub> · ρ · qⁿ.'
+        'Počet stupňů: <b>$n = \\frac{\\log a_{0} - \\log a_{v} - \\log \\rho}{\\log q}$</b>.',
+        'Celkový počet řídících pracovníků: <b>$a_{r} = \\frac{1 - q^{n}}{1 - q}$</b> (součet geometrické řady $1 + q + \\dots + q^{n-1}$; při více vrcholových pracovnících násobeno $a_{v}$). Např. $q = 6$, $n = 3$: $1 + 6 + 36 = 43$.',
+        'Vztah: $a_{0} = a_{v} \\cdot \\rho \\cdot q^{n}$.'
       ] },
-      { t: 'ex', x: '<b>Zadání ze slajdu:</b> 468 manuálních pracovníků, 3 stupně řízení, průměrná JOP 12,8, ředitel řídí přímo 5 podřízených. Dosadíme a₀ = 468, n = 3, a<sub>v</sub> = 5. Koeficient ρ zadán není; z podmínky <b>velikost JOP = ρ·q</b> (tabulka skript: q = 6 → JOP 12 → ρ = 2) vyplývá ρ = 12,8 / q. Pak q³ = 468 / (5 · 12,8 / q) → q² = 468 / 64 = 7,3125 → <b>q ≈ 2,70</b>, ρ ≈ 4,73. Kontrola: 5 · 4,73 · 2,70³ ≈ 468. Počet řídících pracovníků na nejnižším stupni = 468 / 12,8 ≈ 36,6.' },
-      { t: 'warn', x: 'Slajd neuvádí řešení ani hodnotu ρ. Výše je odvozeno z definice ρ ve skriptech; pokud cvičící počítá s pevným ρ = 2 (q = ³√(468/10) ≈ 3,60), ověř si, jak to zadání chce. Skripta navíc zdůrazňují, že průměrná/orientační q je jen hrubá informace – přesnější je sledovat q po jednotlivých stupních.' },
+      { t: 'ex', x: '<b>Zadání ze slajdu:</b> 468 manuálních pracovníků, 3 stupně řízení, průměrná JOP 12,8, ředitel řídí přímo 5 podřízených. Dosadíme $a_{0} = 468$, $n = 3$, $a_{v} = 5$. Koeficient ρ zadán není; z podmínky <b>velikost JOP = $\\rho \\cdot q$</b> (tabulka skript: $q = 6$ → JOP $12 \\to \\rho = 2$) vyplývá $\\rho = \\frac{12{,}8}{q}$. Pak $q^{3} = \\frac{468}{5 \\cdot 12{,}8/q}$ → $q^{2} = \\frac{468}{64} = 7{,}3125$ → <b>$q \\approx 2{,}70$</b>, $\\rho \\approx 4{,}73$. Kontrola: $5 \\cdot 4{,}73 \\cdot 2{,}70^{3} \\approx 468$. Počet řídících pracovníků na nejnižším stupni = $\\frac{468}{12{,}8} \\approx 36{,}6$.' },
+      { t: 'warn', x: 'Slajd neuvádí řešení ani hodnotu ρ. Výše je odvozeno z definice ρ ve skriptech; pokud cvičící počítá s pevným $\\rho = 2$ (q = ³$\\sqrt{468/10} \\approx 3{,}60$), ověř si, jak to zadání chce. Skripta navíc zdůrazňují, že průměrná/orientační q je jen hrubá informace – přesnější je sledovat q po jednotlivých stupních.' },
       { t: 'table', head: ['Kritérium obtížnosti (stupně a–e)', 'Body', 'Ředitel závodu', 'Generální ředitel'], rows: [
         ['1. Podobnost funkcí podřízených jednotek (shodné → zásadně odlišné)', '1–5', '4', '6'],
         ['2. Rozmístění podřízených (pohromadě → velký územní rozptyl)', '1–5', '3', '4'],
@@ -106,7 +106,7 @@ registerTopic({
         ['7. Kompetence/motivace podřízených', '2–10', '4', '4'],
         ['<b>Součet</b>', '', '<b>37 → tq = 6</b>', '<b>42 → tq = 6</b>']
       ] },
-      { t: 'warn', x: 'Skripta u 1. kritéria uvádějí stupnici 1–5, ale generální ředitel je ohodnocen 6 – pravděpodobně překlep; součty 37 a 42 sedí právě s hodnotou 6. Převod bodů na tq: 55–60 → 3; 49–54 → 4; 43–48 → 5; <b>37–42 → 6</b>; 31–36 → 7; 25–30 → 8; 19–24 → 9; 12–18 → 10 (na nejnižším stupni 2× víc: 6, 8, 10, 12, 14, 16, 18, 20).' }
+      { t: 'warn', x: 'Skripta u 1. kritéria uvádějí stupnici 1–5, ale generální ředitel je ohodnocen 6 – pravděpodobně překlep; součty 37 a 42 sedí právě s hodnotou 6. Převod bodů na tq: $55\\text{–}60 \\to 3$; $49\\text{–}54 \\to 4$; $43\\text{–}48 \\to 5$; <b>$37\\text{–}42 \\to 6$</b>; $31\\text{–}36 \\to 7$; $25\\text{–}30 \\to 8$; $19\\text{–}24 \\to 9$; $12\\text{–}18 \\to 10$ (na nejnižším stupni 2× víc: 6, 8, 10, 12, 14, 16, 18, 20).' }
     ] }
   ],
   mistakes: [
@@ -119,11 +119,11 @@ registerTopic({
     { q: 'Co je organizační stupeň, organizační jednotka a JOP?', a: 'Stupeň = OJ stejného typu, velikosti a významu na stejné rozlišovací úrovni (podnik, divize, závod, provoz). OJ = skupina pracovníků s výrobními prostředky pod jedním přímým vedoucím. JOP = dále nedělitelná OJ, netvoří samostatný stupeň.' },
     { q: 'Jaké faktory ovlivňují tvorbu organizační struktury?', a: 'Velikost a struktura firmy, technika a technologie, vliv prostředí, právní forma, úroveň komunikačních a informačních prostředků, strategie a cíle, firemní kultura.' },
     { q: 'Vyjmenujte typy organizačních struktur.', a: 'Podle počtu stupňů, podle činnosti (funkcí), podle výrobků, podle území, odvětvová, kombinovaná, pružné (maticová, procesní), améba, pobočková a franšízová síť.' },
-    { q: 'Proč je optimum třístupňová organizační struktura?', a: 'S každým stupněm klesá spolehlivost (0,90 → 0,81 → 0,73 → 0,66) a vlastní aktivita pracovníků (4. stupeň je nepřijatelný); velké podniky ztrátu mírní samofinancováním divizí/závodů.' },
+    { q: 'Proč je optimum třístupňová organizační struktura?', a: 'S každým stupněm klesá spolehlivost $(0{,}90 \\to 0{,}81 \\to 0{,}73 \\to 0{,}66)$ a vlastní aktivita pracovníků (4. stupeň je nepřijatelný); velké podniky ztrátu mírní samofinancováním divizí/závodů.' },
     { q: 'Jaký je rozdíl mezi organizační a řídící strukturou?', a: 'Organizační struktura tvoří organizační jednotky (smíšené prvky), řídící struktura řídící pracovníky s informačními vazbami pravomoci a podřízenosti. Mají stejný počet stupňů. Podnik → GŘ, divize → ředitel divize, závod → ředitel závodu, provoz → vedoucí provozu.' },
     { q: 'Porovnejte americký a německý model řídící struktury.', a: 'Americký: valná hromada volí představenstvo a dozorčí radu, představenstvo jmenuje GŘ. Německý: valná hromada volí dozorčí radu, ta jmenuje představenstvo (výkonný orgán), předseda představenstva je většinou GŘ.' },
     { q: 'Vyjmenujte typy řídících struktur.', a: 'Liniové a štábní, funkcionální, divizionální, projektová, procesní (sponzor, koordinátor, vlastníci procesů); dále strmá a plochá podle řídící kapacity.' },
-    { q: 'Co je řídící kapacita a jak se počítá?', a: 'Počet přímo podřízených. Průměrná/orientační q = ⁿ√(a₀ / (ρ·a<sub>v</sub>)); skutečná sq vs. teoretická tq (bodová metoda: sečtou se body 7 kritérií a podle tabulky se určí tq). sq = tq ideál; sq &gt; tq přetížení; sq &lt; tq nadbytek ŘP.' },
+    { q: 'Co je řídící kapacita a jak se počítá?', a: 'Počet přímo podřízených. Průměrná/orientační $q = \\sqrt[n]{\\frac{a_{0}}{\\rho \\cdot a_{v}}}$; skutečná sq vs. teoretická tq (bodová metoda: sečtou se body 7 kritérií a podle tabulky se určí tq). sq = tq ideál; sq &gt; tq přetížení; sq &lt; tq nadbytek ŘP.' },
     { q: 'Jaké jsou výhody a nevýhody strmé a ploché struktury?', a: 'Strmá: těsné vedení a kontrola, rychlá komunikace × zásahy do práce podřízených, ztráta informací. Plochá: samostatnost a delegování, jasná strategie × přetížení, ztráta přehledu, vysoké nároky na ŘP.' }
   ]
 });

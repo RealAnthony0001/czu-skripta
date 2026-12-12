@@ -26,7 +26,7 @@ registerTopic({
     { title: 'Úloha: nejmenší ze tří čísel', blocks: [
       { t: 'p', x: 'Zadání: máš čísla a, b, c a máš rozhodnout, jaká je hodnota nejmenšího z nich.' },
       { t: 'svg', title: 'Řešení vývojovým diagramem (doplněno)', x: ALG.minTri(), cap: 'Do proměnné min se nejdřív uloží a. Pak se postupně porovná b a c: je-li číslo menší než dosavadní min, přepíše ho („+“ vpravo). Nakonec se vypíše min. Stačí dvě porovnání.' },
-      { t: 'ex', x: 'a = 7, b = 3, c = 5: min = 7 → 3 &lt; 7, min = 3 → 5 &lt; 3 neplatí → vypíše se <b>3</b>.' }
+      { t: 'ex', x: '$a = 7$, $b = 3$, $c = 5$: min = $7 \\to 3 \\lt 7$, min = $3 \\to 5 \\lt 3$ neplatí → vypíše se <b>3</b>.' }
     ] },
     { title: 'Úloha: průměr v zadané posloupnosti', blocks: [
       { t: 'p', x: 'Zadání: algoritmus se postupně ptá na čísla; zadá-li uživatel 0, zadávání končí a vypíše se průměr zadaných čísel.' },
@@ -40,10 +40,10 @@ registerTopic({
         { h: 'načti a, b', x: 'obě kladná celá čísla' },
         { h: 'vysledek = 0', x: 'počáteční hodnota součtu' },
         { h: 'opakuj b-krát', x: 'vysledek = vysledek + a' },
-        { h: 'piš vysledek', x: 'a · b vznikne jako a + a + … + a (b sčítanců)' }
+        { h: 'piš vysledek', x: '$a \\cdot b$ vznikne jako $a + a + \\dots + a$ (b sčítanců)' }
       ] },
-      { t: 'ex', x: 'a = 4, b = 3: 0 → 4 → 8 → <b>12</b>.' },
-      { t: 'tip', x: 'Rozšíření na všechna celá čísla (doplněno): sčítej |a| tolikrát, kolik je |b|, a na konci uprav znaménko – výsledek je záporný, právě když má právě jedno z čísel záporné znaménko. Pro b = 0 se cyklus neprovede a výsledek je 0.' }
+      { t: 'ex', x: '$a = 4$, $b = 3$: $0 \\to 4 \\to 8 \\to \\boldsymbol{12}$.' },
+      { t: 'tip', x: 'Rozšíření na všechna celá čísla (doplněno): sčítej $|a|$ tolikrát, kolik je $|b|$, a na konci uprav znaménko – výsledek je záporný, právě když má právě jedno z čísel záporné znaménko. Pro $b = 0$ se cyklus neprovede a výsledek je 0.' }
     ] }
   ],
   mistakes: [
@@ -59,7 +59,7 @@ registerTopic({
     { q: 'Co znamená ovál a co kroužek?', a: 'Ovál = začátek / konec, kroužek = spojka (čísluje se).' },
     { q: 'Jak se kreslí podprogram?', a: 'Obdélníkem se svislými pruhy po stranách.' },
     { q: 'Jak spočítat průměr řady ukončené nulou?', a: 'Sčítat čísla a počítat je, dokud nepřijde 0; pak vypsat soucet / pocet – a ošetřit pocet = 0.' },
-    { q: 'Jak vynásobit a · b jen sčítáním?', a: 'Začít s 0 a b-krát přičíst a.' },
+    { q: 'Jak vynásobit $a \\cdot b$ jen sčítáním?', a: 'Začít s 0 a b-krát přičíst a.' },
     { q: 'Kolik porovnání stačí na minimum ze tří čísel?', a: 'Dvě (min = a, porovnat s b, pak s c).' }
   ]
 });

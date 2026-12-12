@@ -13,7 +13,7 @@ registerTopic({
   key: [
     '<b>Algoritmus</b> je <b>mechanický, deterministický, hromadný (univerzální), konečný a správný</b>.',
     'Nesprávnost vyvrátí <b>jediný protipříklad</b>; průběh se zapisuje do <b>testovací tabulky</b> (obsahy proměnných po jednotlivých krocích).',
-    '<b>Složitost:</b> 1 &lt; log n &lt; n &lt; n·log n &lt; n² &lt; n³ &lt; 2<sup>n</sup> &lt; n! &lt; n<sup>n</sup>.',
+    '<b>Složitost:</b> $1 \\lt \\log n \\lt n \\lt n \\cdot \\log n \\lt n^{2} \\lt n^{3} \\lt 2^{n} \\lt n! \\lt n^{n}$.',
     '<b>Strukturovaný návrh</b> = rozklad shora dolů, na každé úrovni jen <b>sekvence, selekce, iterace</b>; jiné způsoby rozkladu nejsou přípustné.',
     'Uzly vývojového diagramu: počátek (0 vstupů, 1 výstup), konec (1, 0), výkonný (1, 1), rozhodovací (1, 2), slučovací (2, 1).'
   ],
@@ -35,22 +35,22 @@ registerTopic({
         'Testovací data volit tak, aby se <b>prošly všechny cesty</b> algoritmem aspoň jednou verzí vstupních dat,',
         'brát hodnoty <b>blízké mezi přípustnosti</b> a ověřit reakci na <b>nepřípustná data</b>.'
       ] },
-      { t: 'p', x: 'Průběh se zapisuje do <b>testovací tabulky</b>: sloupce jsou proměnné P<sub>1</sub> … P<sub>n</sub> a vyhodnocení podmínek rozhodovacích kroků 1 … m, řádky jsou jednotlivé kroky algoritmu.' },
-      { t: 'ex', x: '<b>Určete hodnoty x, y, z po provedení algoritmu</b> (cvičení 5): x := 9; y := 7; z := x + y; jestliže x &lt; y pak x := x + 2 jinak y := y · 3.<br>z = 16; podmínka 9 &lt; 7 neplatí → větev „jinak“: y = 7 · 3 = 21. Výsledek: <b>x = 9, y = 21, z = 16</b>.' },
-      { t: 'ex', x: '<b>Cyklus s testovací tabulkou:</b> x := 8; y := x div 2; z := y · 5; pro i od 1 do 4 opakuj { x := x − 1; y := y + 2; z := z div 2 }. Počáteční hodnoty: x = 8, y = 4, z = 20.',  },
+      { t: 'p', x: 'Průběh se zapisuje do <b>testovací tabulky</b>: sloupce jsou proměnné $P_{1}$ … $P_{n}$ a vyhodnocení podmínek rozhodovacích kroků 1 … m, řádky jsou jednotlivé kroky algoritmu.' },
+      { t: 'ex', x: '<b>Určete hodnoty x, y, z po provedení algoritmu</b> (cvičení 5): x := 9; y := 7; z := $x + y$; jestliže $x \\lt y$ pak x := $x + 2$ jinak y := $y \\cdot 3$.<br>$z = 16$; podmínka $9 \\lt 7$ neplatí → větev „jinak“: $y = 7 \\cdot 3 = 21$. Výsledek: <b>$x = 9$, $y = 21$, $z = 16$</b>.' },
+      { t: 'ex', x: '<b>Cyklus s testovací tabulkou:</b> x := 8; y := x div 2; z := $y \\cdot 5$; pro i od 1 do 4 opakuj { x := $x - 1$; y := $y + 2$; z := z div 2 }. Počáteční hodnoty: $x = 8$, $y = 4$, $z = 20$.',  },
       { t: 'grid', head: ['i', '1', '2', '3', '4'], rows: [
         ['x', '7', '6', '5', '4'],
         ['y', '6', '8', '10', '12'],
         ['z', '10', '5', '2', '1']
       ] },
-      { t: 'p', x: 'Výsledek: <b>x = 4, y = 12, z = 1</b> (z: 20 → 10 → 5 → 2 → 1, celočíselné dělení zahazuje zbytek).' },
-      { t: 'ex', x: '<b>Cyklus dokud se čtením vstupu</b> (typ testové úlohy): ze vstupu se do proměnné číslo postupně čtou 6, 4, 2, 0.<br>čti(číslo); a := číslo; <b>dokud číslo &lt;&gt; 0 opakuj</b> { b := číslo; čti(číslo); c := a · b }.<br>a se nastaví jen jednou (a = 6). V těle se <b>nejdřív uloží b, pak se čte další číslo</b> a teprve pak počítá c – podmínka se testuje až s nově přečteným číslem.' },
-      { t: 'grid', head: ['průchod', 'b := číslo', 'čti(číslo)', 'c := a · b', 'číslo &lt;&gt; 0?'], rows: [
-        ['1.', '6', '4', '6 · 6 = 36', 'ano'],
-        ['2.', '4', '2', '6 · 4 = 24', 'ano'],
-        ['3.', '2', '0', '6 · 2 = 12', 'ne → konec']
+      { t: 'p', x: 'Výsledek: <b>$x = 4$, $y = 12$, $z = 1$</b> (z: $20 \\to 10 \\to 5 \\to 2 \\to 1$, celočíselné dělení zahazuje zbytek).' },
+      { t: 'ex', x: '<b>Cyklus dokud se čtením vstupu</b> (typ testové úlohy): ze vstupu se do proměnné číslo postupně čtou 6, 4, 2, 0.<br>čti(číslo); a := číslo; <b>dokud číslo &lt;&gt; 0 opakuj</b> { b := číslo; čti(číslo); c := $a \\cdot b$ }.<br>a se nastaví jen jednou $(a = 6)$. V těle se <b>nejdřív uloží b, pak se čte další číslo</b> a teprve pak počítá c – podmínka se testuje až s nově přečteným číslem.' },
+      { t: 'grid', head: ['průchod', 'b := číslo', 'čti(číslo)', 'c := $a \\cdot b$', 'číslo &lt;&gt; 0?'], rows: [
+        ['1.', '6', '4', '$6 \\cdot 6 = 36$', 'ano'],
+        ['2.', '4', '2', '$6 \\cdot 4 = 24$', 'ano'],
+        ['3.', '2', '0', '$6 \\cdot 2 = 12$', 'ne → konec']
       ] },
-      { t: 'p', x: 'Výsledek: <b>a = 6, b = 2, c = 12</b>. Poslední přečtená 0 cyklus ukončí, ale do b se už neuloží (b := číslo je před čtením).' },
+      { t: 'p', x: 'Výsledek: <b>$a = 6$, $b = 2$, $c = 12$</b>. Poslední přečtená 0 cyklus ukončí, ale do b se už neuloží (b := číslo je před čtením).' },
       { t: 'warn', x: 'Častá chyba: dosadit do b poslední vstup (0). Přiřazení b := číslo proběhne jen v těle cyklu, a to <b>před</b> čtením dalšího čísla; po přečtení 0 se tělo už znovu nespustí.' },
       { t: 'widget', name: 'trasovani', title: 'Testovací tabulka krok za krokem (vlastní pseudokód)', how: ['Vyber příklad nebo do pole napiš vlastní pseudokód (začátek … konec, :=, čti(), piš(), dokud … opakuj, opakuj … dokud, pro i od … do … opakuj, jestliže … pak … jinak; operátory + − * / div mod, = &lt;&gt; &lt; &gt; &lt;= &gt;=).', 'Do pole „Vstup“ napiš čísla, která postupně vrací čti().', 'Vlevo je zvýrazněný právě prováděný řádek, vpravo testovací tabulka: každý řádek = jeden krok, tučně proměnná, která se změnila.', 'Poslední krok ukáže konečné hodnoty proměnných – to, na co se ptá test.'] }
     ] },
@@ -60,32 +60,32 @@ registerTopic({
         { h: 'Operační (časová) složitost', items: ['počet nutných operací v <b>nejhorším případě</b> (pesimistický odhad – důležité např. u časově kritických procesů)', 'jindy důležitější <b>průměrná složitost</b> u náročných, často opakovaných výpočtů'] },
         { h: 'Prostorová (paměťová) složitost', items: ['dána paměťovými nároky na reprezentaci zpracovávaných dat – <b>ne délkou programu</b>', 'obvykle asymptotický odhad; každé vyhledávání / řazení potřebuje prostor aspoň pro n prvků, některé metody navíc pomocné prostory'] }
       ] },
-      { t: 'table', head: ['Řád f(n)', 'Název složitosti'], rows: [
+      { t: 'table', head: ['Řád $f(n)$', 'Název složitosti'], rows: [
         ['1 (konstanta k)', 'konstantní (nezávislá na n)'],
-        ['log n', 'logaritmická'],
-        ['n · log n', 'linearitmická'],
+        ['$\\log n$', 'logaritmická'],
+        ['$n \\cdot \\log n$', 'linearitmická'],
         ['n', 'lineární'],
-        ['n²', 'kvadratická'],
-        ['n³', 'kubická'],
-        ['n<sup>k</sup>', 'obecně polynomická'],
-        ['2<sup>n</sup>', 'exponenciální'],
-        ['n!, n<sup>n</sup>', 'faktoriální']
+        ['$n^{2}$', 'kvadratická'],
+        ['$n^{3}$', 'kubická'],
+        ['$n^{k}$', 'obecně polynomická'],
+        ['$2^{n}$', 'exponenciální'],
+        ['$n!$, $n^{n}$', 'faktoriální']
       ] },
-      { t: 'grid', head: ['n', 'log<sub>2</sub> n', 'n · log<sub>2</sub> n', 'n²', 'n³', '2<sup>n</sup>', 'n!'], rows: [
+      { t: 'grid', head: ['n', '$\\log_2 n$', '$n \\cdot \\log_2 n$', '$n^{2}$', '$n^{3}$', '$2^{n}$', '$n!$'], rows: [
         ['10', '3,3', '33', '100', '1 000', '1 024', '3 628 800'],
-        ['20', '4,3', '86', '400', '8 000', '1 048 576', '≈ 2,4 · 10<sup>18</sup>'],
-        ['50', '5,6', '282', '2 500', '125 000', '≈ 1,1 · 10<sup>15</sup>', '≈ 3,0 · 10<sup>64</sup>']
+        ['20', '4,3', '86', '400', '8 000', '1 048 576', '$\\approx 2{,}4 \\cdot 10^{18}$'],
+        ['50', '5,6', '282', '2 500', '125 000', '$\\approx 1{,}1 \\cdot 10^{15}$', '$\\approx 3{,}0 \\cdot 10^{64}$']
       ] },
-      { t: 'p', x: '<b>Jak se změní řešitelný rozsah, když máme 60× víc času</b> (1 minuta → 1 hodina; n<sub>1</sub> je rozsah za minutu):' },
-      { t: 'grid', head: ['f(n)', 'rozsah za 1 min', 'rozsah za 1 hod'], rows: [
-        ['n', 'n<sub>1</sub>', 'n<sub>2</sub> = 60 · n<sub>1</sub>'],
-        ['n · log n', 'n<sub>1</sub>', 'n<sub>2</sub> ≈ 60 · n<sub>1</sub>'],
-        ['n²', 'n<sub>1</sub>', 'n<sub>2</sub> ≈ 8 · n<sub>1</sub> (√60 ≈ 7,7)'],
-        ['2<sup>n</sup>', 'n<sub>1</sub>', 'n<sub>2</sub> ≈ n<sub>1</sub> + 6 (log<sub>2</sub> 60 ≈ 5,9)'],
-        ['n!', 'n<sub>1</sub>', 'n<sub>2</sub> ≈ n<sub>1</sub> + ln 60 / ln (n<sub>1</sub> − 1) – téměř beze změny']
+      { t: 'p', x: '<b>Jak se změní řešitelný rozsah, když máme 60× víc času</b> (1 minuta → 1 hodina; $n_{1}$ je rozsah za minutu):' },
+      { t: 'grid', head: ['$f(n)$', 'rozsah za 1 min', 'rozsah za 1 hod'], rows: [
+        ['n', '$n_{1}$', '$n_{2} = 60 \\cdot n_{1}$'],
+        ['$n \\cdot \\log n$', '$n_{1}$', '$n_{2} \\approx 60 \\cdot n_{1}$'],
+        ['$n^{2}$', '$n_{1}$', '$n_{2} \\approx 8 \\cdot n_{1}$ $(\\sqrt{60} \\approx 7{,}7)$'],
+        ['$2^{n}$', '$n_{1}$', '$n_{2} \\approx n_{1} + 6$ ($\\log_2 60 \\approx 5{,}9$)'],
+        ['$n!$', '$n_{1}$', '$n_{2} \\approx n_{1} + \\frac{\\ln 60}{\\ln(n_{1} - 1)}$ – téměř beze změny']
       ] },
       { t: 'tip', x: 'Exponenciální a faktoriální algoritmy se ani šedesátkrát rychlejším počítačem prakticky nezlepší – řešitelný rozsah naroste jen o pár prvků.' },
-      { t: 'widget', fig: UPP.complexityDiagram(), figcap: 'Pro n = 10 je 2<sup>n</sup> už přes tisíc, n! přes tři miliony; křivky n · log n a n zůstávají dole.', name: 'slozitost', how: ['Posuvníkem měníš n; tabulka ukazuje hodnotu každé funkce a sloupec vpravo její řád (logaritmická délka).', 'Sleduj, jak se log n a n liší od 2<sup>n</sup> a n!.'], sol: 'Pro <b>n = 10</b>: log₂ n ≈ 3,3; n = 10; n · log₂ n ≈ 33; n² = 100; n³ = 1 000; 2<sup>n</sup> = 1 024; <b>n! = 3 628 800</b>.', title: 'Jak rychle rostou funkce složitosti (posuvník n)', cap: 'Zvyšuj n a sleduj, jak se 2<sup>n</sup> a n! vymknou kontrole.' },
+      { t: 'widget', fig: UPP.complexityDiagram(), figcap: 'Pro $n = 10$ je $2^{n}$ už přes tisíc, $n!$ přes tři miliony; křivky $n \\cdot \\log n$ a n zůstávají dole.', name: 'slozitost', how: ['Posuvníkem měníš n; tabulka ukazuje hodnotu každé funkce a sloupec vpravo její řád (logaritmická délka).', 'Sleduj, jak se $\\log n$ a n liší od $2^{n}$ a $n!$.'], sol: 'Pro <b>$n = 10$</b>: $\\log_2$ $n \\approx 3{,}3$; $n = 10$; n · $\\log_2$ $n \\approx 33$; $n^{2} = 100$; $n^{3} = 1\\ 000$; $2^{n} = 1\\ 024$; <b>$n! = 3\\ 628\\ 800$</b>.', title: 'Jak rychle rostou funkce složitosti (posuvník n)', cap: 'Zvyšuj n a sleduj, jak se $2^{n}$ a $n!$ vymknou kontrole.' },
     ] },
     { title: 'Zápis a znázornění algoritmu', blocks: [
       { t: 'ul', items: [
@@ -119,17 +119,17 @@ registerTopic({
       { t: 'grid', head: ['Pseudokód', 'C++'], rows: [
         ['začátek<br>&nbsp;&nbsp;čti(A); čti(B);<br>&nbsp;&nbsp;MOD := A;<br>&nbsp;&nbsp;dokud MOD ≥ B opakuj<br>&nbsp;&nbsp;&nbsp;&nbsp;MOD := MOD − B;<br>&nbsp;&nbsp;piš(MOD);<br>konec.', 'cin &gt;&gt; A; cin &gt;&gt; B;<br>MOD = A;<br>while (MOD &gt;= B)<br>&nbsp;&nbsp;{ MOD = MOD − B; }<br>cout &lt;&lt; MOD;']
       ] },
-      { t: 'p', x: 'Testovací tabulka pro A = 17, B = 5: MOD = 17 → 12 → 7 → 2, protože 2 &lt; 5, cyklus končí; výsledek <b>2</b> (17 mod 5 = 2 ✔).' },
-      { t: 'ex', x: '<b>Obecná mocnina X<sup>Y</sup></b> bez funkce mocniny (X, Y celá kladná): MOC := 1; I := 1; <b>dokud I ≤ Y</b> opakuj { MOC := MOC · X; I := I + 1 }; piš MOC. Test pro X = 3, Y = 4: MOC = 1 → 3 → 9 → 27 → <b>81</b>.' },
-      { t: 'ex', x: '<b>N-tý člen geometrické posloupnosti</b> A<sub>N</sub> = A<sub>1</sub> · Q<sup>N−1</sup>: čti A1, Q, N; AN := A1; I := 1; <b>dokud I ≤ N − 1</b> opakuj { AN := AN · Q; I := I + 1 }; piš AN. Test A<sub>1</sub> = 2, Q = 3, N = 5: 2 · 3<sup>4</sup> = <b>162</b>.' },
-      { t: 'warn', x: 'Ve stromečkovém strukturogramu u posloupnosti je u cyklu ponechána podmínka „I ≤ Y“ z předchozího příkladu – správně je <b>I ≤ N − 1</b> (jak je i v plošném strukturogramu a vývojovém diagramu na téže stránce).' }
+      { t: 'p', x: 'Testovací tabulka pro $A = 17$, $B = 5$: MOD = $17 \\to 12 \\to 7 \\to 2$, protože $2 \\lt 5$, cyklus končí; výsledek <b>2</b> ($17 \\bmod 5 = 2$ ✔).' },
+      { t: 'ex', x: '<b>Obecná mocnina $X^{Y}$</b> bez funkce mocniny (X, Y celá kladná): MOC := 1; I := 1; <b>dokud $I \\le Y$</b> opakuj { MOC := MOC · X; I := $I + 1$ }; piš MOC. Test pro $X = 3$, $Y = 4$: MOC = $1 \\to 3 \\to 9 \\to 27 \\to \\boldsymbol{81}$.' },
+      { t: 'ex', x: '<b>N-tý člen geometrické posloupnosti</b> $A_{N} = A_{1} \\cdot Q^{N - 1}$: čti A1, Q, N; AN := A1; I := 1; <b>dokud $I \\le N - 1$</b> opakuj { AN := AN · Q; I := $I + 1$ }; piš AN. Test $A_{1} = 2$, $Q = 3$, $N = 5$: $2 \\cdot 3^{4} = \\boldsymbol{162}$.' },
+      { t: 'warn', x: 'Ve stromečkovém strukturogramu u posloupnosti je u cyklu ponechána podmínka „$I \\le Y$“ z předchozího příkladu – správně je <b>$I \\le N - 1$</b> (jak je i v plošném strukturogramu a vývojovém diagramu na téže stránce).' }
     ] },
     { title: 'Příklady ze cvičení: MIN a MAX', blocks: [
       { t: 'p', x: 'Úloha: vybrat <b>maximální a minimální prvek</b> z celých čísel. Algoritmus je u všech tří zdrojů dat stejný (první prvek = počáteční MAX i MIN, v cyklu dvě selekce), liší se jen <b>čtení dat</b> a <b>podmínka cyklu</b>:' },
       { t: 'table', head: ['Zdroj čísel', 'Příprava', 'Podmínka cyklu', 'Posun na další prvek'], rows: [
-        ['<b>pole P</b> (100 prvků, C++ int P[101])', 'I := 1; MAX := P[1]; MIN := P[1]', 'I ≤ 100', 'I := I + 1; prvek P[I]'],
-        ['<b>sekvenční soubor F</b> (neznámý počet prvků)', 'otevři F; čti X z F; MAX := X; MIN := X', 'ne EOF(F)', 'čti X z F'],
-        ['<b>klávesnice</b> (konec = 0)', 'čti X; MAX := X; MIN := X', 'X ≠ 0', 'čti X']
+        ['<b>pole P</b> (100 prvků, C++ int $P[101]$)', 'I := 1; MAX := $P[1]$; MIN := $P[1]$', '$I \\le 100$', 'I := $I + 1$; prvek $P[I]$'],
+        ['<b>sekvenční soubor F</b> (neznámý počet prvků)', 'otevři F; čti X z F; MAX := X; MIN := X', 'ne $\\mathrm{EOF}(F)$', 'čti X z F'],
+        ['<b>klávesnice</b> (konec = 0)', 'čti X; MAX := X; MIN := X', '$X \\ne 0$', 'čti X']
       ] },
       { t: 'flow', title: 'Tělo cyklu (pro všechny varianty)', steps: [
         { h: 'Selekce 1', x: 'je-li prvek &gt; MAX, pak MAX := prvek' },
@@ -141,9 +141,9 @@ registerTopic({
       { t: 'tip', x: 'Počáteční MAX a MIN musí být <b>skutečný prvek</b> dat (první), ne pevná konstanta – jinak by nefungovaly pro libovolná čísla (např. všechna záporná). Datová struktura určuje strukturu programu: pole → cyklus s pevným počtem opakování, soubor → cyklus do EOF.' }
     ] },
     { title: 'Příklady ze cvičení: matice a diagonály', blocks: [
-      { t: 'p', x: 'Matice M velikosti N × N (N = 20), C++ <code>int M[21][21]</code> (číslování od 1, proto rozsah 21); I = řádek, J = sloupec. <b>Hlavní diagonála:</b> I = J, nad ní I &lt; J, pod ní I &gt; J. <b>Vedlejší diagonála:</b> I = N − J + 1, nad ní I &lt; N − J + 1, pod ní I &gt; N − J + 1.' },
-      { t: 'ex', x: '<b>Zjisti počet lichých a součet sudých čísel</b> v matici celých kladných čísel (a) na vedlejší diagonále, (b) pod hlavní diagonálou. Dva vnořené cykly (I od 1 do 20, J od 1 do 20); POL := 0; SOS := 0; uvnitř selekce: <b>(a) je-li I = 20 − J + 1</b>, resp. <b>(b) je-li I &gt; J</b> → další selekce <b>je-li M[I][J] mod 2 = 0</b>, pak SOS := SOS + M[I][J], jinak POL := POL + 1. Na konci piš POL, SOS.' },
-      { t: 'tip', x: 'Počet prvků: vedlejší diagonála má N = 20 prvků, pod hlavní diagonálou je N(N − 1)/2 = 190 prvků.' }
+      { t: 'p', x: 'Matice M velikosti $N \\times N$ $(N = 20)$, C++ <code>int M[21][21]</code> (číslování od 1, proto rozsah 21); I = řádek, J = sloupec. <b>Hlavní diagonála:</b> $I = J$, nad ní $I \\lt J$, pod ní $I \\gt J$. <b>Vedlejší diagonála:</b> $I = N - J + 1$, nad ní $I \\lt N - J + 1$, pod ní $I \\gt N - J + 1$.' },
+      { t: 'ex', x: '<b>Zjisti počet lichých a součet sudých čísel</b> v matici celých kladných čísel (a) na vedlejší diagonále, (b) pod hlavní diagonálou. Dva vnořené cykly (I od 1 do 20, J od 1 do 20); POL := 0; SOS := 0; uvnitř selekce: <b>(a) je-li $I = 20 - J + 1$</b>, resp. <b>(b) je-li $I \\gt J$</b> → další selekce <b>je-li M[I][J] mod 2 = 0</b>, pak SOS := SOS + M[I][J], jinak POL := POL + 1. Na konci piš POL, SOS.' },
+      { t: 'tip', x: 'Počet prvků: vedlejší diagonála má $N = 20$ prvků, pod hlavní diagonálou je $N(N - 1)/2 = 190$ prvků.' }
     ] }
   ],
   mistakes: [
@@ -157,14 +157,14 @@ registerTopic({
     { q: 'Co je algoritmus a jaké má vlastnosti?', a: 'Konečná posloupnost elementárních kroků, kde je po každém kroku jednoznačně dáno, co dál. Vlastnosti: mechanický, deterministický, hromadný a univerzální, konečný (rezultativní), správný (korektní).' },
     { q: 'Jak se ověřuje správnost algoritmu?', a: 'Obecně jen u velmi jednoduchých; u složitějších se testuje parciální korektnost. Nesprávnost stačí vyvrátit jediným protipříkladem; průběh se zapisuje do testovací tabulky, testovací data pokrývají všechny cesty, hraniční a nepřípustné hodnoty.' },
     { q: 'Čím se liší časová a prostorová složitost?', a: 'Časová (operační) je počet operací v nejhorším nebo průměrném případě; prostorová je dána paměťovými nároky na reprezentaci dat, ne délkou programu. Obě se vyjadřují asymptoticky (řádem růstu).' },
-    { q: 'Seřaďte složitosti od nejmenší po největší.', a: '1 &lt; log n &lt; n &lt; n · log n &lt; n² &lt; n³ &lt; 2<sup>n</sup> &lt; n! &lt; n<sup>n</sup> (konstantní, logaritmická, lineární, linearitmická, kvadratická, kubická, exponenciální, faktoriální).' },
+    { q: 'Seřaďte složitosti od nejmenší po největší.', a: '$1 \\lt \\log n \\lt n \\lt n \\cdot \\log n \\lt n^{2} \\lt n^{3} \\lt 2^{n} \\lt n! \\lt n^{n}$ (konstantní, logaritmická, lineární, linearitmická, kvadratická, kubická, exponenciální, faktoriální).' },
     { q: 'Jak se zapisuje algoritmus?', a: 'Volným textem, graficky (vývojový diagram, stromečkový a plošný strukturogram) a formálně (pseudokód, program).' },
     { q: 'Popište typy uzlů vývojového diagramu.', a: 'Počátek (0 vstupů, 1 výstup), konec (1 vstup, 0 výstupů), výkonný (1, 1), rozhodovací (1 vstup, 2 výstupy), slučovací (2 vstupy, 1 výstup).' },
     { q: 'Jaké jsou základní konstrukce strukturovaného návrhu?', a: 'Sekvence (výkonné bloky za sebou), selekce (rozhodovací blok se dvěma větvemi a slučovací bod) a iterace (cyklus). Rozklad se provádí shora dolů a jiné způsoby rozkladu nejsou přípustné.' },
     { q: 'Jaké jsou výhody a nevýhody stromečkových a plošných strukturogramů?', a: 'Stromečkové: nelze sestavit nestrukturovaný algoritmus, zjemňování a pojmenování celků; nevýhoda – nenormalizované, vyjadřují rozklad, ne časovou následnost. Plošné: názorný publikační nástroj, časová následnost zachována; nevýhoda – není kam psát názvy celků a obtížný odhad velikosti ploch.' },
-    { q: 'Určete x, y, z: x := 9; y := 7; z := x + y; jestliže x &lt; y pak x := x + 2 jinak y := y · 3.', a: 'z = 16, podmínka 9 &lt; 7 neplatí → y = 21. Výsledek x = 9, y = 21, z = 16.' },
-    { q: 'Navrhněte algoritmus pro zbytek po dělení A mod B bez operace mod.', a: 'MOD := A; dokud MOD ≥ B opakuj MOD := MOD − B; výsledek je MOD. Např. 17 mod 5: 17 → 12 → 7 → 2.' },
-    { q: 'Jak najít maximum a minimum ze čísel zadávaných z klávesnice, konec je 0?', a: 'Načti X; MAX := MIN := X; dokud X ≠ 0 opakuj: je-li X &gt; MAX, MAX := X; je-li X &lt; MIN, MIN := X; načti X. Nakonec piš MAX, MIN (ukončující 0 se nezapočítá).' },
-    { q: 'Jaké podmínky vybírají prvky na vedlejší diagonále a pod hlavní diagonálou matice N × N?', a: 'Vedlejší diagonála: I = N − J + 1 (pro N = 20 je I = 20 − J + 1). Pod hlavní diagonálou: I &gt; J.' }
+    { q: 'Určete x, y, z: x := 9; y := 7; z := $x + y$; jestliže $x \\lt y$ pak x := $x + 2$ jinak y := $y \\cdot 3$.', a: '$z = 16$, podmínka $9 \\lt 7$ neplatí → $y = 21$. Výsledek $x = 9$, $y = 21$, $z = 16$.' },
+    { q: 'Navrhněte algoritmus pro zbytek po dělení A mod B bez operace mod.', a: 'MOD := A; dokud MOD ≥ B opakuj MOD := MOD − B; výsledek je MOD. Např. 17 mod 5: $17 \\to 12 \\to 7 \\to 2$.' },
+    { q: 'Jak najít maximum a minimum ze čísel zadávaných z klávesnice, konec je 0?', a: 'Načti X; MAX := MIN := X; dokud $X \\ne 0$ opakuj: je-li X &gt; MAX, MAX := X; je-li X &lt; MIN, MIN := X; načti X. Nakonec piš MAX, MIN (ukončující 0 se nezapočítá).' },
+    { q: 'Jaké podmínky vybírají prvky na vedlejší diagonále a pod hlavní diagonálou matice $N \\times N$?', a: 'Vedlejší diagonála: $I = N - J + 1$ (pro $N = 20$ je $I = 20 - J + 1$). Pod hlavní diagonálou: $I \\gt J$.' }
   ]
 });

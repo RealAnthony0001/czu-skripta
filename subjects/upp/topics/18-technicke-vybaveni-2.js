@@ -5,7 +5,7 @@ registerTopic({
   vocab: [
     { w: 'RGB', x: 'Aditivní míchání světla (červená, zelená, modrá) – monitory, projektory.' },
     { w: 'CMYK', x: 'Subtraktivní míchání pigmentů (azurová, purpurová, žlutá, černá) – tiskárny.' },
-    { w: 'Barevná hloubka', x: 'Počet bitů popisujících barvu pixelu; n bitů → nejvýše 2<sup>n</sup> barev.' },
+    { w: 'Barevná hloubka', x: 'Počet bitů popisujících barvu pixelu; n bitů → nejvýše $2^{n}$ barev.' },
     { w: 'DPI', x: 'Dots Per Inch – rozlišení: počet bodů na palec (≈ 2,54 cm).' },
     { w: 'MAC adresa', x: 'Jedinečná 48bitová (6bajtová) fyzická adresa síťové karty z výroby.' },
     { w: 'Topologie sítě', x: 'Způsob propojení uzlů: sběrnicová, hvězdicová, stromová.' },
@@ -14,7 +14,7 @@ registerTopic({
   key: [
     '<b>CRT</b> (elektronová trubice, katoda, fosfor) × <b>LCD / LED</b> (ploché, světlo přes polarizační filtry s tekutými krystaly).',
     '<b>RGB</b> = aditivní, nejnižší intenzita → černá, nejvyšší → bílá, stejná → šedá. Hex <b>FFFF00</b> = žlutá.',
-    '<b>CMYK</b> = subtraktivní, nejnižší intenzita → bílá, nejvyšší → černá; černá (K, key) je přidána, protože C + M + Y dává jen tmavě šedou a černý pigment je levnější.',
+    '<b>CMYK</b> = subtraktivní, nejnižší intenzita → bílá, nejvyšší → černá; černá (K, key) je přidána, protože $C + M + Y$ dává jen tmavě šedou a černý pigment je levnější.',
     '<b>Tiskárny:</b> jehličkové (mechanické), inkoustové (trysky), termografické, elektrografické (laserové: válec, toner, vyhřívací válečky).',
     '<b>Síť:</b> médium + síťová karta + protokol + OS; <b>MAC 48 bitů</b>; bus (koax, 10 Mbit/s, 185 m) × hvězda (UTP, 100 m, hub / switch); <b>Wi-Fi 802.11</b> (2,4 / 5 GHz, SSID).'
   ],
@@ -34,7 +34,7 @@ registerTopic({
     ] },
     { title: 'Barevný model RGB a barevná hloubka', blocks: [
       { t: 'def', term: 'RGB (Red Green Blue)', x: '<b>Aditivní</b> míchání vyzařovaného světla, používané ve všech monitorech a projektorech.', items: ['nepotřebuje vnější světlo (monitor zobrazuje i v naprosté tmě)', 'smíchá se červené, zelené a modré světlo různými cestami k reprodukci obsáhlého pole barev'] },
-      { t: 'svg', title: 'Aditivní míchání RGB a subtraktivní CMY', x: UPP.colorDiagram(), cap: 'RGB: R + G = žlutá, G + B = azurová, R + B = purpurová, vše dohromady = bílá. CMY: C + M = modrá, M + Y = červená, C + Y = zelená, vše dohromady = (tmavě) černá.' },
+      { t: 'svg', title: 'Aditivní míchání RGB a subtraktivní CMY', x: UPP.colorDiagram(), cap: 'RGB: $R + G$ = žlutá, $G + B$ = azurová, $R + B$ = purpurová, vše dohromady = bílá. CMY: $C + M$ = modrá, $M + Y$ = červená, $C + Y$ = zelená, vše dohromady = (tmavě) černá.' },
       { t: 'ul', items: [
         'Všechny tři základní barvy na <b>nejnižší intenzitě = černá</b>, na <b>nejvyšší = bílá</b>, na <b>stejné intenzitě = šedá</b>.',
         'Mohutnost každé složky se udává <b>v procentech</b> (např. 80 %, 80 %, 20 %), podle barevné hloubky jako <b>počet bitů na složku</b> (8 bitů: 0–255, 16 bitů: 0–65 535), nebo <b>šestnáctkovým řetězcem</b>: dvojice hex cifer pro každou barvu.'
@@ -48,9 +48,9 @@ registerTopic({
         ['<code>808080</code>', '128', '128', '128', 'šedá (stejná intenzita všech složek)'],
         ['80 %, 80 %, 20 %', '≈ 204 (CC)', '≈ 204 (CC)', '≈ 51 (33)', 'tmavší žlutá (<code>CCCC33</code>)']
       ] },
-      { t: 'widget', name: 'rgb', how: ['Tři posuvníky nastavují složky R, G, B (0–255), vedle je hexadecimální hodnota.', 'Vpravo je výsledná barva; tlačítka nahoře jsou předvolby z tabulky výše.'], title: 'Míchání barev RGB', cap: 'Tři posuvníky R, G, B (0–255) dávají 256³ barev; stejné hodnoty složek dávají odstíny šedé.' },
-      { t: 'def', term: 'Barevná hloubka (BH)', x: 'Každý bod (pixel) obrazu je popsán <b>n-bitovým číslem</b> udávajícím barvu – lze zobrazit nejvýše <b>2<sup>n</sup> různých barev</b>.', items: ['BH je ukazatelem do <b>barevné mapy (palety)</b>, která obsahuje pro každou barvu hodnoty odstínů základních barev RGB', 'je-li každá barva popsána <b>m-bitovou</b> hodnotou, připadá 1/3 m bitů na R, 1/3 m na G a 1/3 m na B', 'takto lze popsat nejvýše <b>2<sup>m</sup> odstínů</b>, tj. <b>2<sup>m/3</sup> odstínů každé základní barvy</b>'] },
-      { t: 'ex', x: '<b>Barevná hloubka 8 bitů</b> = 2<sup>8</sup> = 256 barev (z palety). <b>Paleta s m = 24 bity</b>: 8 bitů na složku → 2<sup>8</sup> = 256 odstínů každé základní barvy a 2<sup>24</sup> = <b>16 777 216</b> barev celkem.<br>(Vlastní příklad: obraz Full HD 1 920 × 1 080 pixelů při 24 bitech na pixel potřebuje 1 920 · 1 080 · 3 B = 6 220 800 B ≈ 5,9 MiB paměti grafické karty – proto velikost paměti omezuje rozlišení a počet barev.)' },
+      { t: 'widget', name: 'rgb', how: ['Tři posuvníky nastavují složky R, G, B (0–255), vedle je hexadecimální hodnota.', 'Vpravo je výsledná barva; tlačítka nahoře jsou předvolby z tabulky výše.'], title: 'Míchání barev RGB', cap: 'Tři posuvníky R, G, B (0–255) dávají $256^{3}$ barev; stejné hodnoty složek dávají odstíny šedé.' },
+      { t: 'def', term: 'Barevná hloubka (BH)', x: 'Každý bod (pixel) obrazu je popsán <b>n-bitovým číslem</b> udávajícím barvu – lze zobrazit nejvýše <b>$2^{n}$ různých barev</b>.', items: ['BH je ukazatelem do <b>barevné mapy (palety)</b>, která obsahuje pro každou barvu hodnoty odstínů základních barev RGB', 'je-li každá barva popsána <b>m-bitovou</b> hodnotou, připadá 1/3 m bitů na R, 1/3 m na G a 1/3 m na B', 'takto lze popsat nejvýše <b>$2^{m}$ odstínů</b>, tj. <b>$2^{m/3}$ odstínů každé základní barvy</b>'] },
+      { t: 'ex', x: '<b>Barevná hloubka 8 bitů</b> = $2^{8} = 256$ barev (z palety). <b>Paleta s $m = 24$ bity</b>: 8 bitů na složku → $2^{8} = 256$ odstínů každé základní barvy a $2^{24} = \\boldsymbol{16\\ 777\\ 216}$ barev celkem.<br>(Vlastní příklad: obraz Full HD $1\\ 920 \\times 1\\ 080$ pixelů při 24 bitech na pixel potřebuje $1\\ 920 \\cdot 1\\ 080 \\cdot 3$ $B = 6\\ 220\\ 800$ $B \\approx 5{,}9$ MiB paměti grafické karty – proto velikost paměti omezuje rozlišení a počet barev.)' },
       { t: 'p', x: '<b>Barva</b> je směs záření různých vlnových délek – část spektra viditelného záření odraženého předmětem. Závisí na spektrálním složení a směru dopadajícího světla, směru pohledu pozorovatele, vlastnostech povrchu a vlastnostech pozorovatele (kvalita zraku, přizpůsobení okolnímu světlu).' }
     ] },
     { title: 'Barevný model CMYK a tiskárny', blocks: [
@@ -58,7 +58,7 @@ registerTopic({
         { h: 'RGB – aditivní', items: ['míchá se vyzařované světlo', 'monitory, projektory, LCD', 'nejnižší intenzita = <b>černá</b>, nejvyšší = <b>bílá</b>'] },
         { h: 'CMYK – subtraktivní', items: ['mícháním barvy od sebe <b>odčítáme</b> – omezujeme spektrum odražené od povrchu', 'tiskárny (inkoustové, laserové), pigmenty', 'nejnižší intenzita = <b>bílá</b> (papír), nejvyšší = <b>černá</b>'] }
       ], x: 'Monitor je zdroj světla: tmavou obrazovku „rozsvěcíme“ přidáváním barevných světel, až z červeného, zeleného a modrého vznikne bílá. Papír je naopak bílý a světlo jen odráží: každá nanesená barva část světla pohltí (odečte), takže čím víc barev, tím tmavší výsledek. Proto se RGB používá pro obrazovky a CMYK pro tisk – a proto barvy na monitoru a na výtisku nejsou úplně stejné.' },
-      { t: 'p', x: 'CMYK má čtyři základní barvy: <b>azurovou (Cyan)</b>, <b>purpurovou (Magenta)</b>, <b>žlutou (Yellow)</b> a <b>černou (blacK, Key)</b>. V ideálním případě by složením C + M + Y vznikla černá, ve skutečnosti vznikne <b>tmavě šedivá</b>; navíc je černá výrazně <b>levnější</b>, proto většina tiskových technik používá čtvrtou černou barvu.' },
+      { t: 'p', x: 'CMYK má čtyři základní barvy: <b>azurovou (Cyan)</b>, <b>purpurovou (Magenta)</b>, <b>žlutou (Yellow)</b> a <b>černou (blacK, Key)</b>. V ideálním případě by složením $C + M + Y$ vznikla černá, ve skutečnosti vznikne <b>tmavě šedivá</b>; navíc je černá výrazně <b>levnější</b>, proto většina tiskových technik používá čtvrtou černou barvu.' },
       { t: 'p', x: 'Výsledný obraz tiskárny je složen z <b>bodů (dots)</b>; jejich hustotu určuje rozlišení v <b>DPI</b> (Dots Per Inch, počet bodů na palec ≈ 2,54 cm). Podle toho, co umí tisknout, jsou tiskárny <b>znakové</b> (omezená množina znaků, staré typy) a <b>grafické</b> (libovolné geometrické objekty a tedy i znaky).' },
       { t: 'svg', title: 'Princip mechanických, tryskových a termografických tiskáren', x: UPP.printerTypes(), cap: 'Laserová (elektrografická) tiskárna je vysvětlena níže.' },
       { t: 'table', head: ['Druh tiskárny', 'Princip', 'Výhody / nevýhody'], rows: [
@@ -130,16 +130,16 @@ registerTopic({
     'Říct, že CMY dává dokonalou černou – vzniká tmavě šedá, proto se přidává K.',
     'Zaměnit hub (posílá všem) a switch (podle tabulky MAC adres jen příjemci).',
     'Zaměnit MAC adresu (48 bitů, výrobní, fyzická) a IP adresu (logická).',
-    'U kapacity barevné hloubky zapomenout, že n bitů dává 2<sup>n</sup> barev, ne n barev.'
+    'U kapacity barevné hloubky zapomenout, že n bitů dává $2^{n}$ barev, ne n barev.'
   ],
   qa: [
     { q: 'Jak vzniká obraz u CRT a LCD (LED) monitoru?', a: 'CRT: zahřátá katoda emituje elektrony, paprsek se vychyluje cívkami a rozsvěcí fosfor; barvy ze tří katod RGB. LCD: světlo (LED) prochází dvěma polarizačními filtry s tekutými krystaly – první řídí směr, druhý množství světla; bod tvoří tři buňky R, G, B.' },
-    { q: 'Z čeho se skládá grafická karta?', a: 'Video BIOS, grafický procesor, paměť adaptéru (určuje rozlišení a počet barev), D/A převodník, konektor pro sběrnici (PCI, AGP, PCI Express), ovladač.' },
+    { q: 'Z čeho se skládá grafická karta?', a: 'Video BIOS, grafický procesor, paměť adaptéru (určuje rozlišení a počet barev), $D/A$ převodník, konektor pro sběrnici (PCI, AGP, PCI Express), ovladač.' },
     { q: 'Co je model RGB a kde se používá?', a: 'Aditivní míchání červeného, zeleného a modrého světla; monitory, projektory. Nejnižší intenzita = černá, nejvyšší = bílá, stejná = šedá.' },
     { q: 'Jakou barvu má hex řetězec FFFF00?', a: 'Červená FF (255), zelená FF (255), modrá 00 (0) → žlutá.' },
-    { q: 'Co je barevná hloubka a barevná mapa?', a: 'Počet bitů n popisujících barvu pixelu – nejvýše 2<sup>n</sup> barev; BH je ukazatel do barevné mapy, která pro každou barvu obsahuje odstíny R, G, B (m bitů → 2<sup>m</sup> odstínů, 2<sup>m/3</sup> každé základní barvy).' },
-    { q: 'Kolik barev je při 24bitové hloubce, 8 bitů na složku?', a: '2<sup>24</sup> = 16 777 216 barev (256 odstínů každé ze tří barev).' },
-    { q: 'Čím se liší CMYK od RGB?', a: 'CMYK je subtraktivní (pigmenty, odečítání spektra), základní barvy cyan, magenta, yellow a černá K; nejnižší intenzita = bílá, nejvyšší = černá. K se přidává, protože C+M+Y dá jen tmavě šedou a černá je levnější.' },
+    { q: 'Co je barevná hloubka a barevná mapa?', a: 'Počet bitů n popisujících barvu pixelu – nejvýše $2^{n}$ barev; BH je ukazatel do barevné mapy, která pro každou barvu obsahuje odstíny R, G, B (m bitů → $2^{m}$ odstínů, $2^{m/3}$ každé základní barvy).' },
+    { q: 'Kolik barev je při 24bitové hloubce, 8 bitů na složku?', a: '$2^{24} = 16\\ 777\\ 216$ barev (256 odstínů každé ze tří barev).' },
+    { q: 'Čím se liší CMYK od RGB?', a: 'CMYK je subtraktivní (pigmenty, odečítání spektra), základní barvy cyan, magenta, yellow a černá K; nejnižší intenzita = bílá, nejvyšší = černá. K se přidává, protože $C + M + Y$ dá jen tmavě šedou a černá je levnější.' },
     { q: 'Rozdělte tiskárny podle principu tisku.', a: 'Mechanické (jehličkové), tryskové (inkoustové, kapičky inkoustu), termografické (ohřátý vosk z pásky), elektrografické (laserové – válec, toner, vyhřívací válečky).' },
     { q: 'Popište princip laserové tiskárny.', a: 'Modulovaný laserový paprsek vybíjí náboj na elektricky nabitém válci, toner ulpí na vybitých místech, elektrostaticky se přenese na papír a fixuje vyhřívacími válečky. Výhody: kvalita, rychlost, přijatelné provozní náklady; nevýhoda: vyšší cena.' },
     { q: 'Jaké parametry má skener a jak funguje?', a: 'Rozlišení (DPI), interpolace, barevná hloubka. Světelný zdroj osvítí předlohu, odražené světlo jde zrcadly na detektory (po třech RGB), které ho převedou na elektrický proud.' },

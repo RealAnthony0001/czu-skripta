@@ -13,8 +13,8 @@ registerTopic({
   ],
   key: [
     '<b>Základní deska</b>: patice CPU, čipset (severní + jižní můstek), ROM s <b>BIOS</b>, paměťové sloty, sběrnice, regulátor napětí, baterie, konektory.',
-    '<b>Výkon:</b> MIPS = f / (n · 10<sup>6</sup>) = 1 / (n · T · 10<sup>6</sup>) (f frekvence, T perioda, n průměrný počet cyklů na instrukci).',
-    '<b>Fáze instrukce:</b> výběr → dekódování 1 → dekódování 2 → provedení → uložení výsledku. Pipelining: <b>n instrukcí za n + 4 cyklů</b> místo 5n.',
+    '<b>Výkon:</b> MIPS = $\\frac{f}{n \\cdot 10^{6}} = \\frac{1}{n \\cdot T \\cdot 10^{6}}$ (f frekvence, T perioda, n průměrný počet cyklů na instrukci).',
+    '<b>Fáze instrukce:</b> výběr → dekódování 1 → dekódování 2 → provedení → uložení výsledku. Pipelining: <b>n instrukcí za $n + 4$ cyklů</b> místo $5n$.',
     '<b>CISC:</b> mikroprogramový řadič, složité instrukce · <b>RISC:</b> hardwarový řadič, jednoduché rychlé instrukce, nižší spotřeba.',
     '<b>Paměti:</b> registry → cache (SRAM) → operační paměť (DRAM) → vnější (HDD, optická, flash, SSD). Hlavní paměť = DRAM, mezipaměť = SRAM.'
   ],
@@ -50,8 +50,8 @@ registerTopic({
     { title: 'Výkon počítače a procesoru', blocks: [
       { t: 'p', x: 'Veškerá činnost počítače není spontánní, ale je <b>synchronizována taktovacími (hodinovými) pulsy</b> (CP – Clock Pulse) z generátoru taktovacích pulsů. Rychlost hodin se udává jako <b>frekvence</b> – počet cyklů (taktů) za sekundu v Hz (1 Hz = 1 cyklus za sekundu).' },
       { t: 'p', x: '<b>Nejmenší časovou jednotkou</b> z hlediska procesoru je <b>jeden cyklus</b>: každá akce vyžaduje aspoň jeden cyklus, většina běžných operací více cyklů. Výhodnějším vyjádřením výkonu je <b>počet instrukcí za sekundu</b>:' },
-      { t: 'def', term: 'Výkon v MIPS', x: '<b>MIPS = 1 / (n · T · 10<sup>6</sup>) = f / (n · 10<sup>6</sup>)</b>, kde:', items: ['<b>f</b> je frekvence v Hz', '<b>T</b> perioda v sekundách (T = 1 / f)', '<b>n</b> průměrný počet cyklů nutný k vykonání jedné instrukce'] },
-      { t: 'ex', x: '<b>Procesor 2 GHz, průměrně 4 cykly na instrukci:</b> MIPS = 2 · 10<sup>9</sup> / (4 · 10<sup>6</sup>) = <b>500 MIPS</b>. <b>Procesor 3 GHz, n = 3:</b> 3 · 10<sup>9</sup> / (3 · 10<sup>6</sup>) = <b>1000 MIPS</b>. Perioda při 2 GHz: T = 1 / (2 · 10<sup>9</sup>) = 0,5 ns.' }
+      { t: 'def', term: 'Výkon v MIPS', x: '<b>MIPS = $\\frac{1}{n \\cdot T \\cdot 10^{6}} = \\frac{f}{n \\cdot 10^{6}}$</b>, kde:', items: ['<b>f</b> je frekvence v Hz', '<b>T</b> perioda v sekundách $(T = \\frac{1}{f})$', '<b>n</b> průměrný počet cyklů nutný k vykonání jedné instrukce'] },
+      { t: 'ex', x: '<b>Procesor 2 GHz, průměrně 4 cykly na instrukci:</b> MIPS = $\\frac{2 \\cdot 10^{9}}{4 \\cdot 10^{6}}$ = <b>500 MIPS</b>. <b>Procesor 3 GHz, $n = 3$:</b> $\\frac{3 \\cdot 10^{9}}{3 \\cdot 10^{6}}$ = <b>1000 MIPS</b>. Perioda při 2 GHz: $T = \\frac{1}{2 \\cdot 10^{9}} = 0{,}5$ ns.' }
     ] },
     { title: 'Centrální výkonná jednotka (CPU), CISC a RISC', blocks: [
       { t: 'def', term: 'CPU (Central Processing Unit)', x: 'Základní součást počítače, která <b>vykonává strojové instrukce</b> zapsané v programu.', items: ['zahrnuje procesor (jedno nebo více jader)', 'interní vyrovnávací paměti (L1 cache)', 'systémovou sběrnici (propojení procesoru s hlavní pamětí)', 'někdy i hlavní paměť'] },
@@ -68,10 +68,10 @@ registerTopic({
         { h: 'Provedení (execute)', x: 'ALU provede operaci; operandy z cache nebo registrů, je-li operand v hlavní paměti, vkládají se prázdné cykly' },
         { h: 'Uložení výsledku (write back)', x: 'zápis výsledku do registru nebo paměti' }
       ] },
-      { t: 'widget', fig: UPP.pipelineDiagram(), figcap: 'Každá instrukce má pět fází; v proudovém zpracování se fáze různých instrukcí překrývají.', name: 'pipeline', how: ['Vyber způsob zpracování a posuvníkem projdi cykly; svislá červená čára je aktuální cyklus.', 'Barvy odpovídají pěti fázím instrukce (výběr, dekódování 1 a 2, provedení, uložení).', 'Porovnej, kolik cyklů zabere 6 instrukcí.'], sol: '6 instrukcí po 5 fázích: <b>klasicky</b> 6 · 5 = 30 cyklů; <b>proudově</b> 6 + 4 = 10 cyklů; <b>superskalárně</b> (dvě najednou) 3 + 4 = 7 cyklů.', title: 'Klasické, proudové a superskalární zpracování 6 instrukcí' },
+      { t: 'widget', fig: UPP.pipelineDiagram(), figcap: 'Každá instrukce má pět fází; v proudovém zpracování se fáze různých instrukcí překrývají.', name: 'pipeline', how: ['Vyber způsob zpracování a posuvníkem projdi cykly; svislá červená čára je aktuální cyklus.', 'Barvy odpovídají pěti fázím instrukce (výběr, dekódování 1 a 2, provedení, uložení).', 'Porovnej, kolik cyklů zabere 6 instrukcí.'], sol: '6 instrukcí po 5 fázích: <b>klasicky</b> $6 \\cdot 5 = 30$ cyklů; <b>proudově</b> $6 + 4 = 10$ cyklů; <b>superskalárně</b> (dvě najednou) $3 + 4 = 7$ cyklů.', title: 'Klasické, proudové a superskalární zpracování 6 instrukcí' },
       { t: 'versus', cols: [
-        { h: 'Klasické (naivní)', items: ['každá fáze trvá 1 cyklus', 'další instrukce začne až po skončení předchozí', '<b>n instrukcí = 5n cyklů</b>'] },
-        { h: 'Proudové (pipelining)', items: ['<b>skalární architektura</b> – procesor z více samostatně pracujících funkčních bloků', 'zpracovává se více instrukcí najednou (pipeline = datovod)', 'jedna instrukce dokončena <b>každý cyklus</b> (po naplnění): n instrukcí = n + 4 cyklů'] }
+        { h: 'Klasické (naivní)', items: ['každá fáze trvá 1 cyklus', 'další instrukce začne až po skončení předchozí', '<b>n instrukcí = $5n$ cyklů</b>'] },
+        { h: 'Proudové (pipelining)', items: ['<b>skalární architektura</b> – procesor z více samostatně pracujících funkčních bloků', 'zpracovává se více instrukcí najednou (pipeline = datovod)', 'jedna instrukce dokončena <b>každý cyklus</b> (po naplnění): n instrukcí = $n + 4$ cyklů'] }
       ] },
       { t: 'ul', items: [
         '<b>Predikce skoků:</b> skoky (podmíněné i nepodmíněné) přerušují proud instrukcí a snižují výkon; jednotka predikce <b>odhadne, zda se skok provede</b>, a podle toho začne do proudu vkládat instrukce za skokem, nebo v jeho cíli.',
@@ -94,8 +94,8 @@ registerTopic({
         { h: 'Vnitřní (interní) paměti', x: 'polovodičové, většinou uvnitř základní jednotky; zavádějí se do nich právě spouštěné programy a jejich data – cache (SRAM) a operační paměť (DRAM)' },
         { h: 'Vnější (externí) paměti', x: 'výměnná média – disky, magnetické pásky; magnetický nebo optický záznam; dlouhodobé uchování a zálohování' }
       ] },
-      { t: 'def', term: 'Organizace vnitřní paměti', x: 'Paměť se skládá z jednobitových míst – <b>binárních buněk</b>.', items: ['určitý počet binárních buněk tvoří <b>paměťovou buňku</b>, nejmenší samostatně adresovatelnou jednotku', 'paměťové buňky jsou lineárně uspořádány, jejich pořadové číslo je <b>adresa</b>', 'je-li buňka m bitů a paměť má n adres, tvoří binární buňky matici <b>n × m</b>'] },
-      { t: 'ex', x: '<b>(Vlastní příklad.)</b> Adresní sběrnice s 10 vodiči rozliší 2<sup>10</sup> = 1 024 adres; při buňce o m = 8 bitech je paměť matice 1 024 × 8 = 8 192 bitů = 1 KiB. S 16 vodiči je to 2<sup>16</sup> = 65 536 adres.' },
+      { t: 'def', term: 'Organizace vnitřní paměti', x: 'Paměť se skládá z jednobitových míst – <b>binárních buněk</b>.', items: ['určitý počet binárních buněk tvoří <b>paměťovou buňku</b>, nejmenší samostatně adresovatelnou jednotku', 'paměťové buňky jsou lineárně uspořádány, jejich pořadové číslo je <b>adresa</b>', 'je-li buňka m bitů a paměť má n adres, tvoří binární buňky matici <b>$n \\times m$</b>'] },
+      { t: 'ex', x: '<b>(Vlastní příklad.)</b> Adresní sběrnice s 10 vodiči rozliší $2^{10} = 1\\ 024$ adres; při buňce o $m = 8$ bitech je paměť matice $1\\ 024 \\times 8 = 8\\ 192$ bitů = 1 KiB. S 16 vodiči je to $2^{16} = 65\\ 536$ adres.' },
       { t: 'versus', title: 'RAM (přesněji RWM): čtení i zápis', cols: [
         { h: 'SRAM – statická', items: ['binární buňka tvořena <b>klopným obvodem</b> (S-R nebo D)', 'nízká přístupová doba → <b>rychlá</b>', 'vyšší složitost → menší kapacita, vyšší cena'] },
         { h: 'DRAM – dynamická', items: ['binární buňka tvořena <b>kondenzátorem</b> (ne)udržujícím náboj; nutná periodická obnova obsahu (<b>refresh</b>)', 'delší přístupová doba → pomalejší', 'jednoduchá buňka → větší kapacita, nižší cena; současné verze <b>DDRx</b> mají přístupovou dobu srovnatelnou s SRAM'] }
@@ -111,8 +111,8 @@ registerTopic({
         '<b>Průměrná doba přístupu</b> = průměrná doba vyhledávání + latence.',
         '<b>Max. přenosová rychlost</b> (MB/s) = počet sektorů ve stopě · velikost sektoru · otáčky za minutu / 60 s / 1 048 576 B.'
       ] },
-      { t: 'ex', x: '<b>Příklad ze cvičení</b> (řešení části C je ze cvičení, A a B jsou dopočítané): HDD má 2 plotny a 20 480 cylindrů, na každé stopě 128 sektorů po 2 048 B, otáčky 5 400 ot/min, vystavení mezi sousedními stopami 1 ms, průměrné vystavení 10 ms.<br><b>A) Kapacita</b> (2 plotny = 4 strany): 4 · 20 480 · 128 · 2 048 B = 21 474 836 480 B = <b>20 GiB</b>.<br><b>B) Průměrná doba přenosu 2 048 B</b> (jeden sektor): vystavení 10 ms + latence (půlotáčka 1/180 s ≈ 5,56 ms) + čtení sektoru (1/(128 · 90) s ≈ 0,087 ms) ≈ <b>15,6 ms</b>. (Jedna otáčka trvá 1/90 s; max. přenosová rychlost 128 · 2 048 · 5 400 / 60 / 1 048 576 = <b>22,5 MB/s</b>.)<br><b>C) Přečtení celého disku:</b> 10<sup>−2</sup> + 20 480 · (1/180 + 1/90) + 20 479 · 10<sup>−3</sup> ≈ <b>361,8 s ≈ 6,03 min</b> (první přesun 10 ms; pro každý cylindr půlotáčka na nalezení sektoru + celá otáčka čtení stopy; 20 479 přesunů mezi sousedními cylindry po 1 ms).' },
-      { t: 'warn', x: 'Řešení ze cvičení ve skutečnosti čte jen <b>jednu stopu na cylindr</b>; při čtení všech čtyř stop každého cylindru (2 plotny × 2 strany) by samotné čtení trvalo zhruba čtyřikrát déle. Ve slajdu je také uvedeno „doba čtení 1 stopy = 1/120 s“, ale správně je 128 · 1/(128 · 90) = <b>1/90 s</b> (jedna otáčka) – s tou hodnotou je počítán konečný výsledek.' }
+      { t: 'ex', x: '<b>Příklad ze cvičení</b> (řešení části C je ze cvičení, A a B jsou dopočítané): HDD má 2 plotny a 20 480 cylindrů, na každé stopě 128 sektorů po 2 048 B, otáčky 5 400 ot/min, vystavení mezi sousedními stopami 1 ms, průměrné vystavení 10 ms.<br><b>A) Kapacita</b> (2 plotny = 4 strany): $4 \\cdot 20\\ 480 \\cdot 128 \\cdot 2\\ 048$ $B = 21\\ 474\\ 836\\ 480$ B = <b>20 GiB</b>.<br><b>B) Průměrná doba přenosu 2 048 B</b> (jeden sektor): vystavení 10 ms + latence (půlotáčka 1/180 $s \\approx 5{,}56$ ms) + čtení sektoru ($1/(128 \\cdot 90)$ $s \\approx 0{,}087$ ms) ≈ <b>15,6 ms</b>. (Jedna otáčka trvá 1/90 s; max. přenosová rychlost $\\frac{128 \\cdot 2\\ 048 \\cdot 5\\ 400}{60}/1\\ 048\\ 576$ = <b>22,5 MB/s</b>.)<br><b>C) Přečtení celého disku:</b> $10^{-2} + 20\\ 480 \\cdot (1/180 + 1/90) + 20\\ 479 \\cdot 10^{-3}$ ≈ <b>361,8 $s \\approx 6{,}03$ min</b> (první přesun 10 ms; pro každý cylindr půlotáčka na nalezení sektoru + celá otáčka čtení stopy; 20 479 přesunů mezi sousedními cylindry po 1 ms).' },
+      { t: 'warn', x: 'Řešení ze cvičení ve skutečnosti čte jen <b>jednu stopu na cylindr</b>; při čtení všech čtyř stop každého cylindru (2 plotny × 2 strany) by samotné čtení trvalo zhruba čtyřikrát déle. Ve slajdu je také uvedeno „doba čtení 1 stopy = 1/120 s“, ale správně je $128 \\cdot 1/(128 \\cdot 90)$ = <b>1/90 s</b> (jedna otáčka) – s tou hodnotou je počítán konečný výsledek.' }
     ] },
     { title: 'Vnější paměti: optická média, flash a SSD', blocks: [
       { t: 'p', x: 'Zkratkou <b>CD-ROM</b> se označují nejen optická média, ale i mechaniky. Existují <b>CD-R</b> (zapisovatelné) a <b>CD-RW</b> (přepisovatelné), <b>DVD</b> (zhuštěný záznam) a <b>BD (Blu-ray)</b> – ještě hustší záznam, modré světlo laseru. CD mechaniky se podobají přehrávačům zvukových CD; hlavním rozdílem jsou obvody pro dodatečnou kontrolu a opravu chyb.' },
@@ -132,8 +132,8 @@ registerTopic({
   ],
   mistakes: [
     'Zaměnit severní můstek (procesor, paměť, grafika) a jižní můstek (PCI, disky, USB a další pomalejší periferie).',
-    'Zapomenout vynásobit 10<sup>6</sup> a n u výpočtu MIPS, nebo dosadit T místo f.',
-    'U pipeline počítat 5n cyklů – správně n + 4 (po naplnění se dokončuje jedna instrukce za cyklus).',
+    'Zapomenout vynásobit $10^{6}$ a n u výpočtu MIPS, nebo dosadit T místo f.',
+    'U pipeline počítat $5n$ cyklů – správně $n + 4$ (po naplnění se dokončuje jedna instrukce za cyklus).',
     'Zaměnit SRAM (rychlá, drahá, cache) a DRAM (pomalejší, levná, hlavní paměť, potřebuje refresh).',
     'U kapacity disku zapomenout, že každá plotna má dvě strany (stopy na obou stranách tvoří cylindr).'
   ],
@@ -142,16 +142,16 @@ registerTopic({
     { q: 'Jaké jsou funkce severního a jižního můstku?', a: 'Severní: procesor, paměťový řadič, grafická karta (AGP). Jižní: PCI, disky a optické mechaniky, USB, FireWire, sériové a paralelní porty, PS/2, zvukové a síťové karty, modem.' },
     { q: 'Co je BIOS?', a: 'Základní software (firmware) v ROM: kód pro zavedení operačního systému, nastavení vestavěných periferií, power-management a rutiny pro obsluhu základních periferií.' },
     { q: 'Vyjmenujte základní sběrnice PC.', a: 'Procesorová, paměťová, grafická AGP, PCI, PCI Express a ISA.' },
-    { q: 'Jak se počítá výkon procesoru v MIPS?', a: 'MIPS = f / (n · 10<sup>6</sup>) = 1 / (n · T · 10<sup>6</sup>); f frekvence (Hz), T perioda (s), n průměrný počet cyklů na instrukci. Např. 2 GHz a n = 4 → 500 MIPS.' },
+    { q: 'Jak se počítá výkon procesoru v MIPS?', a: 'MIPS = $\\frac{f}{n \\cdot 10^{6}} = \\frac{1}{n \\cdot T \\cdot 10^{6}}$; f frekvence (Hz), T perioda (s), n průměrný počet cyklů na instrukci. Např. 2 GHz a $n = 4$ → 500 MIPS.' },
     { q: 'Porovnejte CISC a RISC.', a: 'CISC: mikroprogramový řadič, úplná sada včetně složitých instrukcí, více času na instrukci. RISC: hardwarový řadič, jednoduché rychlé instrukce, více paměti pro program, nižší spotřeba (mobily, superpočítače).' },
     { q: 'Popište fáze zpracování strojové instrukce.', a: 'Výběr (fetch), dekódování 1 (operační kód a adresace), dekódování 2 (řídicí signály ALU, výpočet adresy), provedení (ALU), uložení výsledku (write back).' },
-    { q: 'Kolik cyklů zabere 8 instrukcí klasicky a v pipeline? A superskalárně se 2 instrukcemi najednou?', a: 'Klasicky 8 · 5 = 40 cyklů; pipeline 8 + 4 = 12; superskalárně 4 + 4 = 8.' },
+    { q: 'Kolik cyklů zabere 8 instrukcí klasicky a v pipeline? A superskalárně se 2 instrukcemi najednou?', a: 'Klasicky $8 \\cdot 5 = 40$ cyklů; pipeline $8 + 4 = 12$; superskalárně $4 + 4 = 8$.' },
     { q: 'Co je predikce skoků a proč se používá?', a: 'Skoky přerušují proud instrukcí v pipeline a snižují výkon; jednotka predikce odhadne, zda se skok provede, a podle toho vkládá do proudu instrukce za skokem, nebo v jeho cíli.' },
     { q: 'Co je superskalární a hyperskalární architektura, HyperThreading a Core?', a: 'Superskalární: více ALU v jednom jádře, více instrukcí dokončeno v jednom taktu. Hyperskalární: až 20 rozpracovaných instrukcí, Out-of-Order, Rapid Execution Engine. HyperThreading: jeden fyzický procesor = dva logické (zdvojené registry). Core: více jader v pouzdře, integrovaný paměťový řadič, někdy GPU.' },
     { q: 'Čím se liší SRAM a DRAM a kde se používají?', a: 'SRAM: klopný obvod, rychlá, složitá, dražší, menší kapacita – cache. DRAM: kondenzátor, nutný refresh, pomalejší, levnější, větší kapacita – hlavní paměť (DDRx).' },
     { q: 'Popište fyzickou strukturu pevného disku.', a: 'Plotny (2–5, dvě strany) s hlavami čtoucími a zapisujícími do stop rozdělených na sektory (512 B); shodné stopy na všech stranách ploten tvoří cylindr.' },
     { q: 'Jaká je průměrná doba přístupu k disku?', a: 'Součet průměrné doby vyhledávání (přesun hlav na cylindr) a latence (dosažení sektoru ve stopě).' },
-    { q: 'Jak se zapisují a čtou data na CD?', a: 'Laserový paprsek se odráží od odrazové vrstvy; senzor zaznamená změnu odraženého světla při přechodu mezi jamkou a pevninou jako 1, bez změny 0. Jediná spirálová stopa (5,77 km), sektor 2 352 B (12 + 4 + 2 048 + 288), kapacita CD 700 MB.' },
+    { q: 'Jak se zapisují a čtou data na CD?', a: 'Laserový paprsek se odráží od odrazové vrstvy; senzor zaznamená změnu odraženého světla při přechodu mezi jamkou a pevninou jako 1, bez změny 0. Jediná spirálová stopa (5,77 km), sektor 2 352 B $(12 + 4 + 2\\ 048 + 288)$, kapacita CD 700 MB.' },
     { q: 'Čím se liší SSD od klasického disku?', a: 'SSD nemá pohyblivé mechanické části (tichý, nižší spotřeba, vyšší rychlost), data ukládá do Flash buněk s omezenou životností (max. 100 000 zápisů).' }
   ]
 });

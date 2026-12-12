@@ -114,7 +114,7 @@ registerTopic({
         ['A', 'Finanční motivace'], ['B', 'Uznání a pochvala'], ['C', 'Zodpovědnost'], ['D', 'Vztahy se svým vedoucím'],
         ['E', 'Pracovní postup (povýšení)'], ['F', 'Úspěch v práci'], ['H', 'Pracovní náplň (zajímavá práce)'], ['I', 'Spolupráce s jinými (kolegy)']
       ] },
-      { t: 'tip', x: 'Výsledek lze znázornit i jako kruhový graf, kde 100 % = 140 bodů. Čím vyšší hodnota, tím silněji vás daná oblast motivuje. Písmeno G se v testu nepoužívá – kategorií je osm.' }
+      { t: 'tip', x: 'Výsledek lze znázornit i jako kruhový graf, kde $100\\ \\% = 140$ bodů. Čím vyšší hodnota, tím silněji vás daná oblast motivuje. Písmeno G se v testu nepoužívá – kategorií je osm.' }
     ] }
   ],
   mistakes: [

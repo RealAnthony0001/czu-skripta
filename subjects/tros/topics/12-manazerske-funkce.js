@@ -14,7 +14,7 @@ registerTopic({
   key: [
     '<b>Manažerské funkce</b> = typické činnosti manažera. Zakladatel: <b>H. Fayol, 1916</b> – plánování, organizování, přikazování, koordinace, kontrola + <b>14 principů</b>.',
     'Vývoj: <b>Urwick</b> +2 (zkoumání, komunikace) → <b>Gulick</b> POSDCORB (7) → <b>Drucker</b> (plánování, organizování, integrování, měření) → <b>Koontz a Weihrich</b> (nejužívanější, 5).',
-    'Dnes: <b>sekvenční</b> (PL → ORG → výběr lidí → vedení → kontrola) × <b>paralelní</b> (analýza, rozhodování, realizace) – dohromady matice 5 × 3.',
+    'Dnes: <b>sekvenční</b> (PL → ORG → výběr lidí → vedení → kontrola) × <b>paralelní</b> (analýza, rozhodování, realizace) – dohromady matice $5 \\times 3$.',
     '<b>Mintzberg</b> funkce kritizuje: <b>10 rolí</b> ve 3 skupinách – interpersonální (3), informační (3), rozhodovací (4).',
     '<b>7 S</b> (McKinsey): strategie, struktura, systémy, styl, schopnosti, spolupráce + uprostřed <b>sdílené hodnoty</b> (podniková kultura).'
   ],
@@ -79,7 +79,7 @@ registerTopic({
     ] },
     { title: 'Dnešní pohled: sekvenční a paralelní funkce', blocks: [
       { t: 'p', x: 'Současné pojetí (sekvenční funkce odpovídají klasifikaci Koontze a Weihricha) dělí funkce na dvě skupiny podle toho, <b>kdy</b> probíhají. Jedny jdou <b>za sebou</b> jako kroky postupu, druhé běží <b>souběžně</b> s každým krokem.' },
-      { t: 'svg', title: 'Sekvenční a paralelní manažerské funkce', x: TROS.sekvParal(), cap: 'Každou sekvenční funkci provází všechny tři paralelní – vzniká matice 5 × 3 (např. „rozhodování při plánování“, „analýza při kontrole“).' },
+      { t: 'svg', title: 'Sekvenční a paralelní manažerské funkce', x: TROS.sekvParal(), cap: 'Každou sekvenční funkci provází všechny tři paralelní – vzniká matice $5 \\times 3$ (např. „rozhodování při plánování“, „analýza při kontrole“).' },
       { t: 'versus', cols: [
         { h: 'Sekvenční (realizují se postupně)', items: ['1. plánování', '2. organizování', '3. výběr a rozmístění pracovníků', '4. vedení lidí', '5. kontrola'] },
         { h: 'Paralelní (průběžné)', items: ['analýza problémů (analysis)', 'rozhodování (decision making)', 'realizace – implementace včetně koordinace (implementation, coordination)'] }
@@ -91,11 +91,11 @@ registerTopic({
         ['Vedení lidí', 'jak lidé pracují?', 'jak je motivovat?', 'úkolovat a koordinovat'],
         ['Kontrola', 'kde jsou odchylky?', 'je kontrolní systém vhodný?', 'provést nápravu']
       ] },
-      { t: 'warn', x: 'Slajd „Manažerské funkce – matice“ ukazuje jen prázdnou tabulku 5 × 3. Otázky v buňkách jsou doplněné jako ilustrace, jak matici vyplnit – nejsou ze slajdu.' }
+      { t: 'warn', x: 'Slajd „Manažerské funkce – matice“ ukazuje jen prázdnou tabulku $5 \\times 3$. Otázky v buňkách jsou doplněné jako ilustrace, jak matici vyplnit – nejsou ze slajdu.' }
     ] },
     { title: 'Kritika funkcí: Mintzbergových 10 rolí', blocks: [
       { t: 'p', x: 'Ne všichni s koncepcí funkcí souhlasí. Kanaďan <b>Henry Mintzberg</b> (*1939) ji kritizuje v práci <i>The Nature of Management Work</i>: místo „co by manažer měl dělat“ popisuje, <b>jaké role skutečně hraje</b>. Činnosti vedoucích pracovníků shrnuje do <b>10 rolí ve 3 skupinách</b>.' },
-      { t: 'svg', title: 'Mintzbergových 10 rolí ve 3 skupinách', x: TROS.mintzberg(), cap: '3 + 3 + 4 = 10. Interpersonální role vycházejí z formální pravomoci, informační z práce s informacemi, rozhodovací z cílevědomé činnosti.' },
+      { t: 'svg', title: 'Mintzbergových 10 rolí ve 3 skupinách', x: TROS.mintzberg(), cap: '$3 + 3 + 4 = 10$. Interpersonální role vycházejí z formální pravomoci, informační z práce s informacemi, rozhodovací z cílevědomé činnosti.' },
       { t: 'p', x: '<b>1. Interpersonální role</b> („mezilidské vztahy“) vyplývají přímo z formální pravomoci a odpovědnosti vedoucího. Jde o udržování a rozvíjení kontaktů s partnery mimo organizaci (zákazníci, dodavatelé, banky, státní správa) i uvnitř ní (nadřízení, podřízení, odbory).' },
       { t: 'table', head: ['Role', 'Charakteristika'], rows: [
         ['Představitel organizace', '<i>figurehead</i> – právní a sociální oblast; na slajdu též „manažer s autoritou“'],
@@ -119,7 +119,7 @@ registerTopic({
         { h: 'Manažerské funkce (Fayol a následovníci)', items: ['popisují, <b>co</b> má manažer udělat', 'kroky postupu: plánuj, organizuj, veď, kontroluj', 'logický, „ideální“ model'] },
         { h: 'Manažerské role (Mintzberg)', items: ['popisují, <b>jak se manažer chová</b> a co od něj okolí čeká', '10 rolí ve 3 skupinách: lidé, informace, rozhodnutí', 'vychází z pozorování skutečné práce'] }
       ], x: 'Funkce jsou jako recept: nejdřív naplánuj, pak zorganizuj, nakonec zkontroluj. Mintzberg si všiml, že skutečný den manažera takhle uspořádaný není – manažer v jednu chvíli zastupuje firmu na veletrhu (představitel), za hodinu předává týmu novinky z porady (šiřitel) a odpoledne řeší porouchanou linku (řešitel problémů). Role proto popisují chování manažera v různých situacích, ne kroky postupu. Obě koncepce se nevylučují: funkce říkají, čeho má manažer dosáhnout, role ukazují, jak u toho jedná.' },
-      { t: 'tip', x: 'Zapamatuj <b>3 + 3 + 4 = 10</b>. <b>Lidé</b>: představitel, vůdce, spojka. <b>Informace</b>: monitor (sbírá), šiřitel (dovnitř), mluvčí (ven). <b>Rozhodnutí</b>: podnikatel, řešitel problémů, alokátor zdrojů, vyjednavač.' }
+      { t: 'tip', x: 'Zapamatuj <b>$3 + 3 + 4 = 10$</b>. <b>Lidé</b>: představitel, vůdce, spojka. <b>Informace</b>: monitor (sbírá), šiřitel (dovnitř), mluvčí (ven). <b>Rozhodnutí</b>: podnikatel, řešitel problémů, alokátor zdrojů, vyjednavač.' }
     ] },
     { title: 'Co rozhoduje o úspěchu: koncepce 7 S', blocks: [
       { t: 'p', x: 'Poslední otázka zní: <b>na čem závisí, jestli je manažerská práce úspěšná?</b> Odpovídají koncepce <b>kritických faktorů úspěchu (CSF – Critical Success Factors)</b>. Nejrozšířenější jsou koncepce <b>„7 S“</b> konzultační firmy <b>McKinsey</b> a koncepce kritických faktorů úspěchu <b>K. H. Chunga</b>.' },
@@ -150,7 +150,7 @@ registerTopic({
     'Zaměnit Fayolových 5 funkcí (plánování, organizování, přikazování, koordinace, kontrola) s Gulickovými 7 (POSDCORB) nebo s Urwickovým rozšířením o zkoumání a komunikaci.',
     'Brát paralelní funkce (analýza, rozhodování, realizace) jako další kroky za kontrolou – probíhají souběžně s každou sekvenční funkcí.',
     'Brát Fayolův princip „jednota přikazování“ jako „jednotu vedení“ – první znamená jednoho nadřízeného, druhé jeden plán.',
-    'U Mintzberga zapomenout, že rolí je 10 (3 + 3 + 4), nebo že jde o kritiku koncepce funkcí, ne o další seznam funkcí.',
+    'U Mintzberga zapomenout, že rolí je 10 $(3 + 3 + 4)$, nebo že jde o kritiku koncepce funkcí, ne o další seznam funkcí.',
     'U 7 S vynechat sdílené hodnoty – jsou středem koncepce (podniková kultura).'
   ],
   qa: [

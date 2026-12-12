@@ -9,7 +9,7 @@ registerTopic({
     { w: 'tabulka pokrytí', x: 'řádky = prvočleny, sloupce = původní konjunkce z ÚDNT; značí, které prvočleny pokrývají které konjunkce' }
   ],
   key: [
-    'Dvě konjunkce lze sloučit, když se liší <b>právě v jedné proměnné</b>: (A∧B∧C) ∨ (A∧B∧¬C) ≡ A∧B.',
+    'Dvě konjunkce lze sloučit, když se liší <b>právě v jedné proměnné</b>: $(A \\land B \\land C) \\lor (A \\land B \\land \\neg C) \\equiv A \\land B$.',
     'Zakódování: <b>1</b> = proměnná, <b>0</b> = její negace, <b>−</b> = proměnná vypadla. (V přednášce se negace píše jako −1 a vypuštěná proměnná jako ∗.)',
     'Slučuj dokola, dokud to jde; co se už nesloučí, jsou <b>prvočleny</b>.',
     'Z tabulky pokrytí vyber <b>nejmenší</b> počet prvočlenů, které pokryjí všechny původní konjunkce. Řešení může být <b>více</b> stejně dobrých.',
@@ -33,7 +33,7 @@ registerTopic({
     { q: 'Kdy lze dvě konjunkce v algoritmu sloučit?', a: 'Když se liší <b>právě v jedné proměnné</b> (jedna je negovaná, druhá ne); na té proměnné pak nezáleží a v kódu dostane pomlčku.' },
     { q: 'Co je prvočlen?', a: 'Kód (konjunkce), který už nejde s žádným dalším sloučit.' },
     { q: 'Jak vybereš výsledek z tabulky pokrytí?', a: 'Nejmenší množinu prvočlenů, která pokryje všechny původní konjunkce; začni nezbytnými (jediný křížek ve sloupci). Výsledek = jejich disjunkce.' },
-    { q: 'Má formule vždy jediný minimální DNT?', a: 'Ne – může jich být více stejně dlouhých (např. Příklad 2 v průvodci: (B′C′)∨(A′B)∨(AC) nebo (A′C′)∨(AB′)∨(BC)).' },
-    { q: 'Kolik literálů má minimální tvar z Příkladu 1 v průvodci a jaký to je?', a: '3 literály: (A′ ∧ B) ∨ C.' }
+    { q: 'Má formule vždy jediný minimální DNT?', a: 'Ne – může jich být více stejně dlouhých (např. Příklad 2 v průvodci: $(B\' C\') \\lor (A\' B) \\lor (A C)$ nebo $(A\' C\') \\lor (A B\') \\lor (B C)$).' },
+    { q: 'Kolik literálů má minimální tvar z Příkladu 1 v průvodci a jaký to je?', a: '3 literály: $(A\' \\land B) \\lor C$.' }
   ]
 });

@@ -8,14 +8,14 @@ registerTopic({
     { w: 'Kompetence', x: 'Schopnost/předpoklad zvládnout funkci, úkol, očekávané chování; měří se číslem 0–1.' },
     { w: 'Pravomoc (PR), sféra působnosti (SP)', x: 'PR = 1 / počet úrovní; SP = 1 / počet subsystémů na úrovni; K = PR × SP.' },
     { w: 'Výkonnost', x: 'Hospodárnost + efektivnost + účelnost (tři „E“).' },
-    { w: 'Spolehlivost p', x: 'Pravděpodobnost, že systém reaguje na podnět očekávanou reakcí; nespolehlivost h = 1 − p.' }
+    { w: 'Spolehlivost p', x: 'Pravděpodobnost, že systém reaguje na podnět očekávanou reakcí; nespolehlivost $h = 1 - p$.' }
   ],
   key: [
     '<b>Šest vlastností:</b> nezastupitelnost, podmíněnost, proporcionalita, stabilita (a hierarchie), kompetentnost, disjunkce × konjunkce.',
     '<b>Nejméně stabilní je ŘSS</b> (nejvýš v hierarchii, nízké investice, rychlá reakce); nejstabilnější PS1, TS1, TS2, EES, PS2.',
-    '<b>K = PR × SP</b>; součet kompetencí subsystémů je 1 (K<sub>cs</sub> &lt; 1 = hluchá místa, &gt; 1 = překryv).',
+    '<b>K = PR × SP</b>; součet kompetencí subsystémů je 1 ($K_{\\text{cs}} \\lt 1$ = hluchá místa, &gt; 1 = překryv).',
     'Výkonnost: <b>hospodárnost</b> (dělat věci levně), <b>efektivnost</b> (správnou cestou), <b>účelnost</b> (správné věci).',
-    'Spolehlivost: <b>série p = p₁·p₂·…</b>, <b>paralela p = 1 − ∏(1 − pᵢ)</b>; zálohy ji zvyšují.'
+    'Spolehlivost: <b>série $p = p_{1} \\cdot p_{2} \\cdot \\dots$</b>, <b>paralela $p = 1$ − ∏$(1 - p_{i})$</b>; zálohy ji zvyšují.'
   ],
   sections: [
     { title: 'Přehled vlastností subsystémů 1. řádu', blocks: [
@@ -64,17 +64,17 @@ registerTopic({
     ] },
     { title: 'Kompetence subsystémů – výpočet', blocks: [
       { t: 'def', term: 'Kompetence subsystému', x: 'Schopnost nebo předpoklad zvládnout určitou funkci, úkol, očekávané chování.', items: ['měří se číslem <b>0–1</b>', 'kompetence subsystémů zajišťují kompetenci celého systému', '<b>součet = 1</b>, je-li OS správně nastaven'] },
-      { t: 'law', ref: 'K<sub>i,j</sub> = PR<sub>i</sub> × SP<sub>j</sub>', x: 'PR<sub>i</sub> = 1 / (počet hierarchických úrovní) – pravomoc pro i-tý stupeň; SP<sub>j</sub> = 1 / (počet subsystémů na dané úrovni) – sféra působnosti. Hierarchické postavení klesá se vzdáleností od ŘSS.' },
+      { t: 'law', ref: '$K_{i,j}$ = $\\text{PR}_{i}$ × $\\text{SP}_{j}$', x: '$\\text{PR}_{i}$ = 1 / (počet hierarchických úrovní) – pravomoc pro i-tý stupeň; $\\text{SP}_{j}$ = 1 / (počet subsystémů na dané úrovni) – sféra působnosti. Hierarchické postavení klesá se vzdáleností od ŘSS.' },
       { t: 'svg', title: 'Kompetence subsystémů 1. řádu (5 hierarchických úrovní)', x: TROS.kompetenceGrid(), cap: 'U každého ze subsystémů je jeho kompetence K podle úrovně v hierarchii (ŘSS a OSS po 0,200, MOS, EIS, EES a TS1 po 0,100, PS2, PS1 a TS2 po 0,067); barva rozlišuje lidské, smíšené a hmotné prvky.' },
       { t: 'table', head: ['Úroveň', 'Subsystémy', 'PR', 'SP', 'K'], rows: [
-        ['1 (hlavní)', 'ŘSS', '0,2', '1/1 = 1,000', '0,200'],
-        ['2 (mezi)', 'MOS, EIS', '0,2', '1/2 = 0,500', '0,100 každý'],
-        ['3 (hlavní)', 'OSS', '0,2', '1/1 = 1,000', '0,200'],
-        ['4 (mezi)', 'EES, TS1', '0,2', '1/2 = 0,500', '0,100 každý'],
-        ['5 (vzdálené)', 'PS2, PS1, TS2', '0,2', '1/3 = 0,333', '0,067 každý']
+        ['1 (hlavní)', 'ŘSS', '0,2', '$1/1 = 1{,}000$', '0,200'],
+        ['2 (mezi)', 'MOS, EIS', '0,2', '$1/2 = 0{,}500$', '0,100 každý'],
+        ['3 (hlavní)', 'OSS', '0,2', '$1/1 = 1{,}000$', '0,200'],
+        ['4 (mezi)', 'EES, TS1', '0,2', '$1/2 = 0{,}500$', '0,100 každý'],
+        ['5 (vzdálené)', 'PS2, PS1, TS2', '0,2', '$1/3 = 0{,}333$', '0,067 každý']
       ] },
-      { t: 'ex', x: 'Kontrola součtu: 0,200 + 2·0,100 + 0,200 + 2·0,100 + 3·0,0667 = <b>1,000</b> = K<sub>cs</sub>. Platí tedy K<sub>cs</sub> = 1; kdyby vyšlo K<sub>cs</sub> &lt; 1, existují „hluchá místa“ bez kompetencí, při K<sub>cs</sub> &gt; 1 se kompetence překrývají.' },
-      { t: 'widget', name: 'kompetence', how: ['Pět výběrů nastavuje, kolik subsystémů leží na jednotlivých úrovních.', 'Tabulka počítá PR = 1 / počet úrovní, SP = 1 / počet subsystémů na úrovni a K = PR × SP.', 'Kontrola: součet kompetencí K<sub>cs</sub> musí být 1.'], sol: 'Úrovně 1 až 5 mají 1, 2, 1, 2, 3 subsystémů, PR = 1/5 = 0,2: ŘSS K = 0,200; MOS a EIS po 0,100; OSS 0,200; EES a TS1 po 0,100; PS2, PS1 a TS2 po 0,067. Součet <b>K<sub>cs</sub> = 1,000</b>.', title: 'Kompetence K = PR × SP: změň rozložení subsystémů po úrovních', cap: 'Pravomoc PR i sféra působnosti SP vycházejí z počtu úrovní a subsystémů na úrovni.' },
+      { t: 'ex', x: 'Kontrola součtu: $0{,}200 + 2 \\cdot 0{,}100 + 0{,}200 + 2 \\cdot 0{,}100 + 3 \\cdot 0{,}0667 = \\boldsymbol{1{,}000} = K_{\\text{cs}}$. Platí tedy $K_{\\text{cs}} = 1$; kdyby vyšlo $K_{\\text{cs}} \\lt 1$, existují „hluchá místa“ bez kompetencí, při $K_{\\text{cs}} \\gt 1$ se kompetence překrývají.' },
+      { t: 'widget', name: 'kompetence', how: ['Pět výběrů nastavuje, kolik subsystémů leží na jednotlivých úrovních.', 'Tabulka počítá PR = 1 / počet úrovní, SP = 1 / počet subsystémů na úrovni a K = PR × SP.', 'Kontrola: součet kompetencí $K_{\\text{cs}}$ musí být 1.'], sol: 'Úrovně 1 až 5 mají 1, 2, 1, 2, 3 subsystémů, PR = $1/5 = 0{,}2$: ŘSS $K = 0{,}200$; MOS a EIS po 0,100; OSS 0,200; EES a TS1 po 0,100; PS2, PS1 a TS2 po 0,067. Součet <b>$K_{\\text{cs}} = 1{,}000$</b>.', title: 'Kompetence K = PR × SP: změň rozložení subsystémů po úrovních', cap: 'Pravomoc PR i sféra působnosti SP vycházejí z počtu úrovní a subsystémů na úrovni.' },
       { t: 'ul', items: [
         'Nejvyšší kompetenci mají <b>ŘSS a OSS</b> (0,2). OSS je na úrovni ŘSS, protože řídící pracovníci jsou v OSS zastoupeni jako smíšené prvky (mají stejnou rozhodovací pravomoc) a OSS leží v <b>centru systému</b> na hlavní diagonále.',
         'Nejnižší kompetenci mají vzdálené subsystémy bez řídícího lidského prvku (PS2, PS1, TS2) – jejich pravomoci jsou jen zprostředkované.',
@@ -88,14 +88,14 @@ registerTopic({
       ], x: 'Součet: pokud chyba v jednom subsystému nastane a pak v druhém, jejich důsledky se jen přičtou. Součin: když dva spolu těsně propojené subsystémy pracují současně, špatný výsledek jednoho znehodnotí všechno – jako když je nula součinitelem. Proto je konjunktivní vazba citlivější (a spolehlivost se v ní násobí). Přednáška uvádí jako příklad produkční × řídící a obchodní × řídící; skripta HE × řídící a sociální × řídící.' }
     ] },
     { title: 'Chování organizačního systému', blocks: [
-      { t: 'p', x: 'OS je <b>složitý, rozlehlý, stochastický</b> systém. Deterministicky se chovají jen technologický a technický subsystém, a to jen v krátkém čase; ostatní jsou stochastické i v krátkém časovém intervalu. Chování popisuje transformace <b>y = T(x)</b>.' },
+      { t: 'p', x: 'OS je <b>složitý, rozlehlý, stochastický</b> systém. Deterministicky se chovají jen technologický a technický subsystém, a to jen v krátkém čase; ostatní jsou stochastické i v krátkém časovém intervalu. Chování popisuje transformace <b>$y = T(x)$</b>.' },
       { t: 'table', head: ['Faktor chování', 'Význam'], rows: [
         ['<b>a</b> – vstupy', 'hmotně-energetické, informační (smíšený např. nakoupená technologie)'],
-        ['<b>C</b> – strukturální proměnná', 'působí jako <b>zesilovač</b> (C &gt; 1) nebo <b>tlumič</b> (C &lt; 1) transformačního efektu; lidé zde jako výkonní pracovníci'],
-        ['<b>D</b> (f) – proměnná lidského řídícího subjektu', 'kompetence (strategie, produktová struktura, obchodní politika, plánování, organizování, operativní řízení) a motivace (vlastní, přímé, nepřímé); při správné úrovni f = 1, nad úroveň zesiluje, pod ní tlumí'],
-        ['<b>e</b> – výsledné chování', 'e = C·(a + f·e) – řízení zesiluje efekt i bez změny struktury']
+        ['<b>C</b> – strukturální proměnná', 'působí jako <b>zesilovač</b> $(C \\gt 1)$ nebo <b>tlumič</b> $(C \\lt 1)$ transformačního efektu; lidé zde jako výkonní pracovníci'],
+        ['<b>D</b> (f) – proměnná lidského řídícího subjektu', 'kompetence (strategie, produktová struktura, obchodní politika, plánování, organizování, operativní řízení) a motivace (vlastní, přímé, nepřímé); při správné úrovni $f = 1$, nad úroveň zesiluje, pod ní tlumí'],
+        ['<b>e</b> – výsledné chování', '$e = C \\cdot (a + f \\cdot e)$ – řízení zesiluje efekt i bez změny struktury']
       ] },
-      { t: 'ex', x: 'Vstup <b>a = 100</b> peněžních jednotek, úkol dosáhnout minimálně 120 (20 % zisk) → <b>C = 1,2</b>. Bez dobrého řízení by výsledek byl 120. S řízením f = 0,1: e = 1,2·(100 + 0,1·e) → e = 120 / (1 − 0,12) ≈ <b>136,4</b> (skripta uvádějí 136). Správné řízení zvýšilo výsledek o ≈ 16 jednotek bez zásahu do struktury.' }
+      { t: 'ex', x: 'Vstup <b>$a = 100$</b> peněžních jednotek, úkol dosáhnout minimálně 120 (20 % zisk) → <b>$C = 1{,}2$</b>. Bez dobrého řízení by výsledek byl 120. S řízením $f = 0{,}1$: $e = 1{,}2 \\cdot (100 + 0{,}1 \\cdot e)$ → $e = \\frac{120}{1 - 0{,}12} \\approx \\boldsymbol{136{,}4}$ (skripta uvádějí 136). Správné řízení zvýšilo výsledek $o \\approx 16$ jednotek bez zásahu do struktury.' }
     ] },
     { title: 'Výkonnost organizačního systému', blocks: [
       { t: 'table', head: ['Hodnotitel', 'Co pro něj výkonnost znamená'], rows: [
@@ -117,35 +117,35 @@ registerTopic({
       ] }
     ] },
     { title: 'Spolehlivost organizačního systému', blocks: [
-      { t: 'def', term: 'Spolehlivost', x: 'Pravděpodobnost <b>p</b>, že systém reaguje na známý podnět očekávanou reakcí (např. bezporuchovost linky p = 0,98).', items: ['<b>nespolehlivost h = 1 − p</b> (zde 0,02)', 'OS je stochastický, nikdy nemá p = 100 %'] },
+      { t: 'def', term: 'Spolehlivost', x: 'Pravděpodobnost <b>p</b>, že systém reaguje na známý podnět očekávanou reakcí (např. bezporuchovost linky $p = 0{,}98$).', items: ['<b>nespolehlivost $h = 1 - p$</b> (zde 0,02)', 'OS je stochastický, nikdy nemá $p = 100\\ \\%$'] },
       { t: 'grid', head: ['Veličina', 'Značka', 'Jednotka', 'Příklad'], rows: [
-        ['Spolehlivost', 'p', 'bezrozměrná (pravděpodobnost 0–1), zapisuje se i v %', '0,98 = 98 %'],
-        ['Nespolehlivost', 'h = 1 − p', 'bezrozměrná (0–1), také v %', '0,02 = 2 %'],
+        ['Spolehlivost', 'p', 'bezrozměrná (pravděpodobnost 0–1), zapisuje se i v %', '$0{,}98 = 98\\ \\%$'],
+        ['Nespolehlivost', '$h = 1 - p$', 'bezrozměrná (0–1), také v %', '$0{,}02 = 2\\ \\%$'],
         ['Počet stupňů řízení', 'n', 'stupně (celé číslo)', '3 stupně'],
         ['Počet prvků (OJ) ve stupni', 'm, o', 'ks (prvků, organizačních jednotek)', '4 prvky C1–C4'],
-        ['Vadné vstupy', '–', 'ks ze 100 (= 100 % − p)', 'p = 95 % → 5 ze 100 vadných']
+        ['Vadné vstupy', '–', 'ks ze 100 (= $100\\ \\% - p$)', '$p = 95\\ \\%$ → 5 ze 100 vadných']
       ] },
       { t: 'ul', items: [
-        '<b>Převod:</b> p v % = p · 100 (0,9392 → 93,92 % ≈ 94 %); p = % / 100 (87 % → 0,87).',
-        '<b>Počítej vždy v čísle 0–1</b>, ne v procentech: 0,95 · 0,90 = 0,855 (tj. 85,5 %), nikoli 95 · 90. Výsledek na konci převeď na %.',
+        '<b>Převod:</b> p v % = $p \\cdot 100$ $(0{,}9392 \\to 93{,}92\\ \\% \\approx 94\\ \\%)$; p = % / 100 $(87\\ \\% \\to 0{,}87)$.',
+        '<b>Počítej vždy v čísle 0–1</b>, ne v procentech: $0{,}95 \\cdot 0{,}90 = 0{,}855$ (tj. 85,5 %), nikoli $95 \\cdot 90$. Výsledek na konci převeď na %.',
         'Součin i paralela dávají opět číslo z intervalu 0–1; spolehlivost nemá jednotku času ani kusů – udává <b>podíl případů</b>, kdy očekávaná reakce nastane.'
       ] },
       { t: 'versus', cols: [
-        { h: 'Sériové spojení', items: ['vstup → transformace → chování', 'výsledek = <b>součin</b> spolehlivostí: p = p₁ · p₂ · … · pₙ', 'každý další prvek spolehlivost snižuje'] },
-        { h: 'Paralelní spojení', items: ['prvky se zálohují', 'nespolehlivosti se násobí: h = ∏(1 − pᵢ)', 'p = 1 − ∏(1 − pᵢ)', 'každý další prvek spolehlivost zvyšuje'] }
+        { h: 'Sériové spojení', items: ['vstup → transformace → chování', 'výsledek = <b>součin</b> spolehlivostí: $p = p_{1} \\cdot p_{2} \\cdot \\dots \\cdot p_{n}$', 'každý další prvek spolehlivost snižuje'] },
+        { h: 'Paralelní spojení', items: ['prvky se zálohují', 'nespolehlivosti se násobí: h = ∏$(1 - p_{i})$', '$p = 1$ − ∏$(1 - p_{i})$', 'každý další prvek spolehlivost zvyšuje'] }
       ], x: 'Při sériovém řetězci stačí, aby selhal jediný článek, a selže celek, proto se pravděpodobnosti násobí a celek je horší než nejslabší článek. Při paralelním zapojení selže celek jen tehdy, když selžou všechny záložní prvky najednou – a to je málo pravděpodobné. Proto firmy mají druhého dodavatele, zástupce vedoucího nebo záložní agregát.' },
-      { t: 'svg', title: 'Příklad ze skript: A – (B1 ‖ B2) – (C1 ‖ C2 ‖ C3 ‖ C4)', x: TROS.spolehlivost(), cap: 'Sériově za sebou A, dvojice paralelních B1, B2 a čtveřice paralelních C1 až C4; vpravo je výpočet: p₂ = 0,9896, p₃ = 0,9992, celek ≈ 0,939.' },
-      { t: 'ex', x: '<b>Cvičení (úkol 15):</b> tři technologie za sebou, p = 0,95; 0,90; 0,85 → p = 0,95 · 0,90 · 0,85 = <b>0,72675 ≈ 0,727</b>. Celek je nespolehlivější než kterákoli z technologií. <b>Organizační stupně:</b> při spolehlivosti jednoho stupně 0,90 klesá celková na 0,90 (1 stupeň), 0,81 (2), 0,73 (3) a 0,66 (4) – proto má mít podnik co nejméně stupňů.' },
-      { t: 'warn', x: 'Ve skriptech je u třetího stupně (C₁–C₄) uvedeno p<sub>C</sub> = 0,989, správně je 1 − 0,14·0,15·0,20·0,19 = <b>0,9992</b>; ve výpočtu celku se již používá 0,999, výsledek ≈ 0,939 (94 %) tedy sedí.' },
-      { t: 'widget', name: 'spolehlivost', how: ['Každý stupeň (A, B, C) obsahuje paralelní prvky; stupně jsou řazeny za sebou (sériově).', 'Odškrtnutím prvku ho vypneš (odebereš zálohu); číselné pole mění jeho spolehlivost.', 'Tabulka ukazuje výpočet spolehlivosti každého stupně a pod ní součin.'], sol: 'Stupeň B: p = 1 − (1 − 0,92)(1 − 0,87) = 0,9896; stupeň C: p = 1 − 0,14 · 0,15 · 0,20 · 0,19 = 0,9992; celek <b>p = 0,95 · 0,9896 · 0,9992 ≈ 0,939</b>.', title: 'Spolehlivost série a paralely: zapni a vypni záložní prvky', cap: 'Hodnoty jsou z příkladu A – (B1 ‖ B2) – (C1 ‖ C2 ‖ C3 ‖ C4); měň je a sleduj celkovou spolehlivost.' },
+      { t: 'svg', title: 'Příklad ze skript: A – (B1 ‖ B2) – (C1 ‖ C2 ‖ C3 ‖ C4)', x: TROS.spolehlivost(), cap: 'Sériově za sebou A, dvojice paralelních B1, B2 a čtveřice paralelních C1 až C4; vpravo je výpočet: $p_{2} = 0{,}9896$, $p_{3} = 0{,}9992$, celek ≈ 0,939.' },
+      { t: 'ex', x: '<b>Cvičení (úkol 15):</b> tři technologie za sebou, $p = 0{,}95$; 0,90; $0{,}85 \\to p = 0{,}95 \\cdot 0{,}90 \\cdot 0{,}85 = \\boldsymbol{0{,}72675 \\approx 0{,}727}$. Celek je nespolehlivější než kterákoli z technologií. <b>Organizační stupně:</b> při spolehlivosti jednoho stupně 0,90 klesá celková na 0,90 (1 stupeň), 0,81 (2), 0,73 (3) a 0,66 (4) – proto má mít podnik co nejméně stupňů.' },
+      { t: 'warn', x: 'Ve skriptech je u třetího stupně ($C_{1}$–$C_{4}$) uvedeno $p_{C} = 0{,}989$, správně je $1 - 0{,}14 \\cdot 0{,}15 \\cdot 0{,}20 \\cdot 0{,}19 = \\boldsymbol{0{,}9992}$; ve výpočtu celku se již používá 0,999, výsledek ≈ 0,939 (94 %) tedy sedí.' },
+      { t: 'widget', name: 'spolehlivost', how: ['Každý stupeň (A, B, C) obsahuje paralelní prvky; stupně jsou řazeny za sebou (sériově).', 'Odškrtnutím prvku ho vypneš (odebereš zálohu); číselné pole mění jeho spolehlivost.', 'Tabulka ukazuje výpočet spolehlivosti každého stupně a pod ní součin.'], sol: 'Stupeň B: $p = 1 - (1 - 0{,}92)(1 - 0{,}87) = 0{,}9896$; stupeň C: $p = 1 - 0{,}14 \\cdot 0{,}15 \\cdot 0{,}20 \\cdot 0{,}19 = 0{,}9992$; celek <b>$p = 0{,}95 \\cdot 0{,}9896 \\cdot 0{,}9992 \\approx 0{,}939$</b>.', title: 'Spolehlivost série a paralely: zapni a vypni záložní prvky', cap: 'Hodnoty jsou z příkladu A – (B1 ‖ B2) – (C1 ‖ C2 ‖ C3 ‖ C4); měň je a sleduj celkovou spolehlivost.' },
       { t: 'table', head: ['Typ zálohy', 'Co to je', 'Příklad'], rows: [
         ['Nezatížená záloha', 'prvek určený jen pro zálohu', 'vlastní elektrický agregát, záložní baterie, střídání hráčů v hokeji, zásoby, náhradní díly'],
         ['Zatížená záloha', 'plní jinou činnost, ale může plně nahradit jiný prvek', 'zástupce ŘP; stěžejní vývojář zálohovaný kolegou (nikdo nesmí být nenahraditelný)'],
         ['Částečně zatížená záloha', 'nahradí jen některé činnosti důležitějšího prvku', 'vývojář, který ovládá jen jedno ze dvou prostředí; zástupce vedoucího (místopředseda, náměstek, zástupce vedoucího směny)']
       ] },
       { t: 'def', term: 'Spolehlivost vstupu', x: 'Podíl vstupů (materiálu, informací), které jsou v pořádku.', items: ['vstup 95 % = <b>5 ze 100 vstupů je vadných</b>', 'vstupní kontrola vadné vyřadí → do výroby jde 100 % spolehlivý materiál', 'u informací pro rozhodování je nespolehlivost větší a hůř se odhaluje; 100 % spolehlivý informační vstup neexistuje'] },
-      { t: 'p', x: '<b>Obecný vztah pro celý OS</b> (průměrná spolehlivost jedné organizační jednotky p<sub>ij</sub>, počet stupňů řízení n, průměrný počet jednotek v jednom stupni o): <b>p = [1 − (1 − p<sub>ij</sub>)<sup>o</sup>]<sup>n</sup></b> – uvnitř stupně paralela, mezi stupni série. (Vzorec je v podkladech jen jako obrázek; tvar je odvozen z uvedených vzorců pro sérii a paralelu.) Z něj lze vypočítat potřebný počet stupňů n, nebo nejmenší počet záložních jednotek o pro požadovanou spolehlivost p.' },
-      { t: 'ex', x: '<b>Kolik záloh pomůže:</b> p<sub>ij</sub> = 0,90, n = 3 stupně. Bez záloh (o = 1): 0,90³ = <b>0,729 ≈ 73 %</b>. Ve stupni dvě jednotky paralelně (o = 2): (1 − 0,10²)³ = 0,99³ = <b>0,970 ≈ 97 %</b>. Tři jednotky (o = 3): (1 − 0,10³)³ = 0,999³ ≈ <b>0,997 ≈ 99,7 %</b>.' },
+      { t: 'p', x: '<b>Obecný vztah pro celý OS</b> (průměrná spolehlivost jedné organizační jednotky $p_{ij}$, počet stupňů řízení n, průměrný počet jednotek v jednom stupni o): <b>$p = [1 - (1 - p_{ij})^{o}]^{n}$</b> – uvnitř stupně paralela, mezi stupni série. (Vzorec je v podkladech jen jako obrázek; tvar je odvozen z uvedených vzorců pro sérii a paralelu.) Z něj lze vypočítat potřebný počet stupňů n, nebo nejmenší počet záložních jednotek o pro požadovanou spolehlivost p.' },
+      { t: 'ex', x: '<b>Kolik záloh pomůže:</b> $p_{ij} = 0{,}90$, $n = 3$ stupně. Bez záloh $(o = 1)$: $0{,}90^{3} = \\boldsymbol{0{,}729 \\approx 73\\ \\%}$. Ve stupni dvě jednotky paralelně $(o = 2)$: $(1 - 0{,}10^{2})^{3} = 0{,}99^{3} = \\boldsymbol{0{,}970 \\approx 97\\ \\%}$. Tři jednotky $(o = 3)$: $(1 - 0{,}10^{3})^{3} = 0{,}999^{3} \\approx \\boldsymbol{0{,}997 \\approx 99{,}7\\ \\%}$.' },
       { t: 'ul', items: [
         'Spolehlivost lze zvyšovat <b>na vstupu</b> (vstupní kontrola kvality materiálu a informací) a <b>optimalizací uspořádání prvků</b> – zvyšováním spolehlivosti prvků (kvalita, vedení a motivace lidí) a vazeb (záložní větve).',
         '<b>Dvě strategie:</b> zvyšovat spolehlivost chování prvků (kvalita vstupů a subdodávek, konstrukční vylepšení technického prvku, lepší vedení a motivace u člověka) a zvyšovat spolehlivost vazeb mezi prvky (zálohové prvky = paralelní vazby).',
@@ -164,12 +164,12 @@ registerTopic({
     { q: 'Vyjmenujte vlastnosti subsystémů 1. řádu.', a: 'Nezastupitelnost, vzájemná podmíněnost, proporcionalita (proporcionální rozvoj), různá stabilita, různá kompetentnost, vztah disjunkce a konjunkce.' },
     { q: 'Co je proporcionalita a limitní subsystém?', a: 'OS funguje správně jen při vyváženém rozvoji subsystémů; chování celku odpovídá nejslabšímu (limitnímu) subsystému. Posílení jiného než nejslabšího nevede ke zlepšení; ŘSS má limit odhalit a odstranit.' },
     { q: 'Seřaďte subsystémy podle stability a hierarchie.', a: 'Nízká stabilita, nejvyšší hierarchie: ŘSS (minimum investic, rychlá reakce). Střední: MOS, OSS, EIS. Vysoká stabilita, nízká hierarchie: PS2, EES, PS1, TS1, TS2 (vysoké investice, pomalá reakce).' },
-    { q: 'Spočítejte kompetence subsystémů 1. řádu (5 úrovní).', a: 'PR = 1/5 = 0,2. SP: ŘSS 1; MOS, EIS 1/2; OSS 1; EES, TS1 1/2; PS2, PS1, TS2 1/3. K = PR·SP: ŘSS 0,200; MOS, EIS 0,100; OSS 0,200; EES, TS1 0,100; PS2, PS1, TS2 0,067. Součet = 1.' },
-    { q: 'Co znamená K<sub>cs</sub> &lt; 1 a &gt; 1?', a: 'K<sub>cs</sub> &lt; 1: v systému existují hluchá místa bez kompetencí. K<sub>cs</sub> &gt; 1: kompetence jednotlivých subsystémů se překrývají. Správné nastavení K<sub>cs</sub> = 1.' },
+    { q: 'Spočítejte kompetence subsystémů 1. řádu (5 úrovní).', a: 'PR = $1/5 = 0{,}2$. SP: ŘSS 1; MOS, EIS 1/2; OSS 1; EES, TS1 1/2; PS2, PS1, TS2 1/3. K = PR·SP: ŘSS 0,200; MOS, EIS 0,100; OSS 0,200; EES, TS1 0,100; PS2, PS1, TS2 0,067. Součet = 1.' },
+    { q: 'Co znamená $K_{\\text{cs}} \\lt 1$ $a \\gt 1$?', a: '$K_{\\text{cs}} \\lt 1$: v systému existují hluchá místa bez kompetencí. $K_{\\text{cs}} \\gt 1$: kompetence jednotlivých subsystémů se překrývají. Správné nastavení $K_{\\text{cs}} = 1$.' },
     { q: 'Vysvětlete disjunkci a konjunkci subsystémů.', a: 'Disjunkce: subsystémy nemají společné prvky ani vazby (produkční × řídící), vztah = logický součet, procesy probíhají po sobě a důsledky se sčítají. Konjunkce: společné prvky/vazby (MOS × ŘSS), logický součin, procesy současně a důsledky se násobí.' },
     { q: 'Co je výkonnost OS a z čeho se skládá?', a: 'Míra dosahování výsledků; skládá se z hospodárnosti (economy – levně), efektivnosti (efficiency – správnou cestou) a účelnosti (expedience – správné věci). Různé zájmové skupiny (akcionáři, ŘP, zaměstnanci, zákazníci, dodavatelé) ji vnímají odlišně.' },
-    { q: 'Jak se počítá spolehlivost série a paralely? Spočítejte 0,95; 0,90; 0,85 v sérii.', a: 'Série: p = ∏ pᵢ → 0,95·0,90·0,85 = 0,72675. Paralela: p = 1 − ∏(1 − pᵢ). Nespolehlivost h = 1 − p.' },
+    { q: 'Jak se počítá spolehlivost série a paralely? Spočítejte 0,95; 0,90; 0,85 v sérii.', a: 'Série: p = ∏ $p_{i} \\to 0{,}95 \\cdot 0{,}90 \\cdot 0{,}85 = 0{,}72675$. Paralela: $p = 1$ − ∏$(1 - p_{i})$. Nespolehlivost $h = 1 - p$.' },
     { q: 'Uveďte druhy záložních prvků.', a: 'Nezatížená záloha (agregát, náhradní díly), zatížená záloha (zástupce ŘP plnící jinou činnost) a částečně zatížená záloha (zastoupí jen některé činnosti).' },
-    { q: 'Jak řízení ovlivňuje výsledné chování OS?', a: 'Strukturální proměnná C funguje jako zesilovač (C > 1) nebo tlumič; lidský řídící prvek (f) působí zpětnovazebně: e = C(a + f·e). Např. a = 100, C = 1,2, f = 0,1 → e ≈ 136 místo 120.' }
+    { q: 'Jak řízení ovlivňuje výsledné chování OS?', a: 'Strukturální proměnná C funguje jako zesilovač $(C \\gt 1)$ nebo tlumič; lidský řídící prvek (f) působí zpětnovazebně: $e = C(a + f \\cdot e)$. Např. $a = 100$, $C = 1{,}2$, $f = 0{,}1$ → $e \\approx 136$ místo 120.' }
   ]
 });

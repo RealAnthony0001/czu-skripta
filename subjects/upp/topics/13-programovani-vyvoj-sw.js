@@ -63,7 +63,7 @@ registerTopic({
         ['<b>iterace s podmínkou na konci</b>', 'opakuj Akce<br>dokud Podmínka;', 'do { Akce; }<br>while (Podmínka);'],
         ['<b>iterace s pevným počtem</b> (for-cyklus)', 'pro i od dolníMez<br>do horníMez opakuj Akce;', 'for (i = dolníMez; i &lt;= horníMez; i++)<br>{ Akce; };']
       ] },
-      { t: 'p', x: 'For-cyklus provede akci právě <b>(horníMez − dolníMez + 1)</b> krát. Např. pro i od 1 do 10 se tělo provede 10 − 1 + 1 = 10×.' },
+      { t: 'p', x: 'For-cyklus provede akci právě <b>(horníMez − dolníMez + 1)</b> krát. Např. pro i od 1 do 10 se tělo provede $10 - 1 + 1 = 10$×.' },
       { t: 'ex', x: '<b>MOD A, B v C++:</b> cin &gt;&gt; A; cin &gt;&gt; B; MOD = A; while (MOD &gt;= B) { MOD = MOD − B; } cout &lt;&lt; MOD; – stejný algoritmus jako v pseudokódu (čti, piš → cin, cout).' },
       { t: 'warn', x: 'V ukázce kódu MOD ve slajdu je u C++ nadbytečná uzavírací složená závorka za cyklem while (závorky se nepárují) – v programu by to byla syntaktická chyba.' }
     ] },
@@ -128,7 +128,7 @@ registerTopic({
     { q: 'Jak se dělí programovací jazyky?', a: 'Nižší (assembler) a vyšší. Vyšší: neprocedurální (funkcionální – Lisp, logické – Prolog, dotazovací – SQL) a procedurální (strukturované – C, Pascal; objektové – Java, C++).' },
     { q: 'Čím se liší neprocedurální a procedurální jazyky?', a: 'Neprocedurální (deklarativní) specifikují cíl – co se má udělat; algoritmus je na interpretu. Procedurální (imperativní) formulují přesný postup – jak problém řešit.' },
     { q: 'Zapište selekci a cyklus s podmínkou na začátku v C++.', a: 'if (Podmínka) { Akce1; } else { Akce2; }  a  while (Podmínka) { Akce; }.' },
-    { q: 'Kolikrát se provede tělo cyklu for (i = 3; i &lt;= 9; i++)?', a: '(horní mez − dolní mez + 1) = 9 − 3 + 1 = 7krát.' },
+    { q: 'Kolikrát se provede tělo cyklu for ($i = 3$; i &lt;= 9; i++)?', a: '(horní mez − dolní mez + 1) = 9 − 3 + 1 = 7krát.' },
     { q: 'Porovnejte kompilátor a interpret.', a: 'Kompilátor přeloží celý zdrojový text najednou (v několika průchodech) do spustitelného kódu, překlad se provede jen jednou. Interpret překládá po částech a ihned provádí, má snazší kontrolu sémantiky, ale mnohem vyšší nároky na čas.' },
     { q: 'Co je virtuální stroj a emulátor?', a: 'Virtuální stroj vytváří virtualizované prostředí mezi platformou a OS; aplikace psaná pro něj (Java VM, .NET) běží na kterékoli platformě. Emulátor umožňuje běh aplikací nebo OS na hardwaru, pro který nebyly napsány.' },
     { q: 'Jaké tři komponenty má aplikace?', a: 'Prezentační logiku (uživatelské rozhraní), aplikační logiku (business logika) a logiku přístupu k datům (datové služby). Komunikují přes jednotné rozhraní.' },

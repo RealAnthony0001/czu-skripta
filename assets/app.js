@@ -146,7 +146,7 @@ const fold = x => [...x].map(c => c.length > 1 ? c : c.normalize('NFD')[0].toLow
 // nálezy v tématech tohoto předmětu (volá se i z iframe ostatních předmětů, viz loadOthers)
 function findHits(q) {
   const flat = v => typeof v === 'string' || typeof v === 'number' ? v : v && typeof v === 'object' ? Object.entries(v).filter(([k]) => k !== 't').map(([, y]) => flat(y)).join(' ') : ''; // klíč t = typ bloku (def, svg …), ne text; // rekurzivně: bloky mají vnořené objekty (cols, steps, kids …)
-  const strip = x => String(x).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), ws = fold(q).split(/\s+/).filter(Boolean);
+  const strip = x => String(x).replace(/<[^>]+>/g, ' ').replace(/\$\$?([^$]+)\$\$?/g, (m, t) => SUBJECT.math && typeof MATH !== 'undefined' ? MATH.plain(t) : m).replace(/\s+/g, ' ').trim(), ws = fold(q).split(/\s+/).filter(Boolean);
   const ok = x => { const f = fold(x); return ws.every(w => f.includes(w)); };
   return topics.filter(t => !locked(t)).map(t => ({ t, parts: [
     ...t.sections.flatMap((s, k) => s.blocks.map(b => [s.title, strip(flat(b)), sid(t, k)])),
@@ -292,7 +292,7 @@ document.addEventListener('click', e => {
 });
 // Anki: textový import (Soubor → Importovat), 1 řádek = otázka, odpověď, balíček podle tématu, štítek; zamčená témata vynechá
 const ankiTxt = () => {
-  const f = s => '"' + String(s).replace(/[\t\r\n]+/g, ' ').replace(/"/g, '""') + '"';
+  const f = s => '"' + String(s).replace(/\$\$([^$]+)\$\$|\$([^$]+)\$/g, (m, d, t) => SUBJECT.math ? (d ? '\\[' + d + '\\]' : '\\(' + t + '\\)') : m).replace(/[\t\r\n]+/g, ' ').replace(/"/g, '""') + '"';
   const deck = `Skripta ČZU::${SUBJECT.name}`;
   return ['#separator:tab', '#html:true', '#notetype:Basic', '#deck column:3', '#tags column:4',
     ...topics.filter(t => !locked(t)).flatMap(t => (t.qa || []).map(x => [x.q, x.a, `${deck}::${num(t.order)} ${t.title}`, `${SUBJECT.id}::${t.id}`].map(f).join('\t')))].join('\n');

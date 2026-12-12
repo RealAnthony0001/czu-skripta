@@ -65,9 +65,9 @@ registerTopic({
     { title: 'Literatura a zdroje', blocks: [
       { t: 'ul', items: [
         'Přednášky a cvičení, Moodle (<i>moodle.czu.cz</i>).',
-        'Skripta <i>Diskrétní matematika pro informatiky</i> (sekretariát Katedry matematiky a fyziky nebo e-shop ČZU).',
+        'Skripta <i>Diskrétní matematika pro informatiky</i> (sekretariát Katedry matematiky a fyziky nebo $e$-shop ČZU).',
         'Internet (Wikipedie). Kontakt: horaj@tf.czu.cz.',
-        'Tyto stránky vycházejí z přednášek J. Hory a J. Čermáka a z cvičení 1–6 s doplňky (logika, množiny, neorientované a orientované grafy, konečné automaty).'
+        'Tyto stránky vycházejí z přednášek $J$. Hory a $J$. Čermáka a z cvičení 1–6 s doplňky (logika, množiny, neorientované a orientované grafy, konečné automaty).'
       ] },
       { t: 'grid', head: ['Přednáška', 'Látka', 'Cvičení'], rows: [
         ['P1', 'Výroková logika – výroky, spojky, tabulky, ekvivalence a důsledek', '1'],

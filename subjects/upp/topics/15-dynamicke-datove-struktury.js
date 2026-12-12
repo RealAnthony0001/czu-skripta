@@ -28,7 +28,7 @@ registerTopic({
     ] },
     { title: 'Datový typ ukazatel', blocks: [
       { t: 'def', term: 'Ukazatel (pointer)', x: 'Vždy ukazuje na jiný datový typ (<b>bázový typ</b>) a <b>obsahuje adresu</b>, na které je uložena hodnota bázového typu.', items: ['může obsahovat i speciální hodnotu <b>NULL</b> = nikam neukazuje', 'používá se u <b>dynamicky alokovaných proměnných</b>', 'je třeba vytvořit prostor v paměti pro hodnotu (<b>new</b>) a také ho uvolnit (<b>delete</b>)'] },
-      { t: 'svg', title: 'Ukazatel U na hodnotu typu int', x: UPP.pointerDiagram(), cap: 'U → 102 → −33, tedy U je adresa (102) a *U je hodnota na této adrese (−33).' },
+      { t: 'svg', title: 'Ukazatel U na hodnotu typu int', x: UPP.pointerDiagram(), cap: '$U \\to 102 \\to -33$, tedy U je adresa (102) a *U je hodnota na této adrese (−33).' },
       { t: 'grid', head: ['C++', 'Význam'], rows: [
         ['<code>int * ukazatel</code>', 'deklarace: ukazatel na hodnotu typu celé číslo'],
         ['<code>ukazatel = new int</code>', 'alokace paměti pro hodnotu typu celé číslo'],
@@ -39,7 +39,7 @@ registerTopic({
     ] },
     { title: 'Operace s ukazateli – příklad ze cvičení', blocks: [
       { t: 'p', x: 'Proměnné U a V jsou ukazatele na integer, <code>*U = −33</code>, <code>*V = 57</code>. Co znamenají následující operace?' },
-      { t: 'table', head: ['Operace', 'Význam', 'Výsledek (U → −33, V → 57)'], rows: [
+      { t: 'table', head: ['Operace', 'Význam', 'Výsledek $(U \\to -33, V \\to 57)$'], rows: [
         ['<code>U^ := V^</code> (C++ <code>*u = *v</code>)', 'obsah místa, kam ukazuje U (−33), se nahradí <b>obsahem</b> místa, kam ukazuje V (57)', 'ukazatele ukazují dál na <b>různá místa</b>, ale obě mají obsah 57'],
         ['<code>U := V</code> (C++ <code>u = v</code>)', 'adresa v U se nahradí <b>adresou</b> z V', 'oba ukazatele ukazují na <b>totéž místo</b> v paměti s obsahem 57'],
         ['<code>U^ := V</code> (C++ <code>*u = v</code>)', 'na místo typu integer se přiřazuje ukazatel', '<b>nelze</b> – dva odlišné datové typy (U^ je integer, V je ukazatel)']
@@ -68,17 +68,17 @@ registerTopic({
         '<b>Nejprve prověřit koncovou situaci</b>, rekurzivní krok až po testu – při opačném pořadí by se vždy uplatnil rekurzivní krok a konec by se nevyhodnotil → <b>nekonečný cyklus</b>.'
       ] },
       { t: 'versus', cols: [
-        { h: 'Výhody', items: ['programování „shora dolů“, postupné zjednodušování problému', 'obyčejně jednodušší a přehlednější zápis', 'často nižší operační složitost oproti iterativnímu řešení: lineární (n) → logaritmická (log n), kvadratická (n²) → linearitmická (n · log n)'] },
+        { h: 'Výhody', items: ['programování „shora dolů“, postupné zjednodušování problému', 'obyčejně jednodušší a přehlednější zápis', 'často nižší operační složitost oproti iterativnímu řešení: lineární (n) → logaritmická $(\\log n)$, kvadratická $(n^{2})$ → linearitmická $(n \\cdot \\log n)$'] },
         { h: 'Nevýhody', items: ['vícenásobné zbytečné vyhodnocování argumentů funkcí – lehce zvyšuje operační složitost', 'pro každou hladinu rekurze se zakládají nové exempláře všech datových objektů – zvyšuje prostorovou složitost'] }
       ] }
     ] },
     { title: 'Příklad: faktoriál a rekurzivní programy ze cvičení', blocks: [
-      { t: 'p', x: 'Faktoriál: 0! = 1; n! = n · (n − 1) · … · 2 · 1 pro n &gt; 0, rekurzivně <b>n! = n · (n − 1)!</b>.' },
+      { t: 'p', x: 'Faktoriál: $0! = 1$; $n! = n \\cdot (n - 1) \\cdot \\dots \\cdot 2 \\cdot 1$ pro $n \\gt 0$, rekurzivně <b>$n! = n \\cdot (n - 1)!$</b>.' },
       { t: 'grid', head: ['Iterativní', 'Rekurzivní'], rows: [
         ['<code>long I_Faktorial(int N) {<br>&nbsp;&nbsp;long Fakt = 1;<br>&nbsp;&nbsp;for (int I = 1; I &lt;= N; I++)<br>&nbsp;&nbsp;&nbsp;&nbsp;{ Fakt = Fakt * I; }<br>&nbsp;&nbsp;return Fakt;<br>}</code>', '<code>long R_Faktorial(int N) {<br>&nbsp;&nbsp;long Fakt;<br>&nbsp;&nbsp;if (N == 0) Fakt = 1;<br>&nbsp;&nbsp;else Fakt = N * R_Faktorial(N − 1);<br>&nbsp;&nbsp;return Fakt;<br>}</code>']
       ] },
-      { t: 'ex', x: '<b>R_Faktorial(4):</b> 4 · R(3) = 4 · 3 · R(2) = 4 · 3 · 2 · R(1) = 4 · 3 · 2 · 1 · R(0), R(0) = 1 (konec) → návrat zpět: 1, 1, 2, 6, <b>24</b>. Hodnoty 0! … 5!: 1, 1, 2, 6, 24, 120.' },
-      { t: 'widget', fig: UPP.recursionDiagram(), figcap: 'Dolů se volá, dokud se nedojde ke konci (N = 0); násobení se vyhodnocuje až při návratu zpět.', name: 'rekurze', how: ['Vyber N; kroky nejdřív ukazují volání dolů (zásobník volání roste), pak návraty nahoru.', 'Oranžový rámeček je volání, které se právě provádí; modrý je volání, které už vrací hodnotu.', 'Násobí se až při návratu, ne při volání.'], sol: '<b>4! = 4 · 3 · 2 · 1 · 1 = 24</b>: dolů se volá R(4) → R(3) → R(2) → R(1) → R(0); R(0) vrací 1; při návratu se vrací 1, 1, 2, 6 a nakonec <b>24</b>.', title: 'Rekurzivní volání R_Faktorial(N) – zásobník volání krok za krokem' },
+      { t: 'ex', x: '<b>R_Faktorial(4):</b> $4 \\cdot R(3) = 4 \\cdot 3$ · $R(2) = 4 \\cdot 3 \\cdot 2$ · $R(1) = 4 \\cdot 3 \\cdot 2 \\cdot 1 \\cdot R(0)$, $R(0) = 1$ (konec) → návrat zpět: 1, 1, 2, 6, <b>24</b>. Hodnoty $0!$ … $5!$: 1, 1, 2, 6, 24, 120.' },
+      { t: 'widget', fig: UPP.recursionDiagram(), figcap: 'Dolů se volá, dokud se nedojde ke konci $(N = 0)$; násobení se vyhodnocuje až při návratu zpět.', name: 'rekurze', how: ['Vyber N; kroky nejdřív ukazují volání dolů (zásobník volání roste), pak návraty nahoru.', 'Oranžový rámeček je volání, které se právě provádí; modrý je volání, které už vrací hodnotu.', 'Násobí se až při návratu, ne při volání.'], sol: '<b>$4! = 4 \\cdot 3 \\cdot 2 \\cdot 1 \\cdot 1 = 24$</b>: dolů se volá $R(4) \\to R(3) \\to R(2) \\to R(1) \\to R(0)$; $R(0)$ vrací 1; při návratu se vrací 1, 1, 2, 6 a nakonec <b>24</b>.', title: 'Rekurzivní volání R_Faktorial(N) – zásobník volání krok za krokem' },
       { t: 'p', x: '<b>Co vypíšou programy?</b> Funkce <code>Znak()</code> načte znak Z; pokud není „*“, provede popsané akce. Uživatel zadá postupně A, B, C, *:' },
       { t: 'grid', head: ['Pořadí v těle', 'Kód', 'Výpis'], rows: [
         ['<b>výpis před rekurzí</b>', 'if (Z != \'*\') { cout &lt;&lt; Z &lt;&lt; endl; Znak(); }', 'A, B, C – znaky ve <b>stejném pořadí</b> jako zadané (každý na novém řádku); „*“ se nevypíše'],
@@ -109,7 +109,7 @@ registerTopic({
       { t: 'widget', name: 'seznam', how: ['Tlačítky vkládáš a vyřazuješ prvky; oranžový ukazatel Seznam míří na první prvek, červený Aktual na aktuální.', 'Pod obrázkem je vysvětlení a odpovídající kód (jednotlivé kroky jsou číslované).', 'Aktual → další posune aktuální prvek.'], sol: 'Vložení za aktuální: nejdřív <code>Novy-&gt;Dalsi = Aktual-&gt;Dalsi;</code> (nový prvek převezme následníka), teprve potom <code>Aktual-&gt;Dalsi = Novy;</code>. V opačném pořadí by se zbytek seznamu ztratil.', title: 'Zkus si operace se seznamem', cap: 'Vkládej a vyřazuj prvky a sleduj přepojování ukazatelů; pod obrázkem je odpovídající kód z tabulky.' },
     ] },
     { title: 'Strom a binární strom', blocks: [
-      { t: 'def', term: 'Strom', x: 'Strom T je konečná množina jednoho nebo více prvků (uzlů).', items: ['<b>jeden uzel je označen jako kořen r (root)</b>', 'zbývající uzly jsou rozděleny do k ≥ 0 disjunktních podmnožin T<sub>1</sub>, …, T<sub>k</sub>, které jsou také stromy a jejichž kořeny jsou následníky kořene r', 'uzly bez synů jsou <b>listy</b>; cesta od kořene k uzlu je <b>větev</b>', 'strom je graf, ve kterém existuje <b>jediná cesta z kořene do kteréhokoli uzlu</b> (neobsahuje cykly)'] },
+      { t: 'def', term: 'Strom', x: 'Strom T je konečná množina jednoho nebo více prvků (uzlů).', items: ['<b>jeden uzel je označen jako kořen r (root)</b>', 'zbývající uzly jsou rozděleny do $k \\ge 0$ disjunktních podmnožin $T_{1}$, …, $T_{k}$, které jsou také stromy a jejichž kořeny jsou následníky kořene r', 'uzly bez synů jsou <b>listy</b>; cesta od kořene k uzlu je <b>větev</b>', 'strom je graf, ve kterém existuje <b>jediná cesta z kořene do kteréhokoli uzlu</b> (neobsahuje cykly)'] },
       { t: 'def', term: 'Binární strom (dynamická struktura)', x: 'Skládá se z <b>uzlů a hran</b> (hrany jsou ukazatele).', items: ['každý uzel nese kromě <code>Info</code> dva ukazatele na své syny – <code>Levy</code> a <code>Pravy</code>', 'uzel, kterým se do stromu vstupuje, je <b>Kořen</b> – nemá předchůdce'] },
       { t: 'ex', x: '<code>struct Uzel { TypInfo Info; Uzel * Levy; Uzel * Pravy; };</code> <code>Uzel * Strom;</code> – chybějící syn = <code>NULL</code> (listy mají oba ukazatele NULL).' },
       { t: 'svg', title: 'Binární strom', x: UPP.treeDiagram(), cap: 'Kořen je uzel 8; z něj vede do každého uzlu jediná cesta.' }
@@ -123,7 +123,7 @@ registerTopic({
         ['souvislý graf', 'pro každé dva uzly existuje konečná množina hran, které je spojují'],
         ['smyčka (cyklus)', 'spojnice (jedna nebo více hran), která spojuje tentýž uzel grafu']
       ] },
-      { t: 'p', x: '<b>Graf jako dynamická struktura:</b> uzly a hrany jsou reprezentovány ukazateli. Každý uzel nese <code>Info</code> a ukazatele na jeden nebo více jiných uzlů (hrany). Graf je reprezentován <b>ukazatelem na začátek seznamu uzlů</b>; u orientovaného grafu se do seznamu hran uzlu U<sub>i</sub> zařazují jen hrany, pro které je U<sub>i</sub> počátečním uzlem; u ohodnoceného grafu nese každá hrana i ohodnocení.' },
+      { t: 'p', x: '<b>Graf jako dynamická struktura:</b> uzly a hrany jsou reprezentovány ukazateli. Každý uzel nese <code>Info</code> a ukazatele na jeden nebo více jiných uzlů (hrany). Graf je reprezentován <b>ukazatelem na začátek seznamu uzlů</b>; u orientovaného grafu se do seznamu hran uzlu $U_{i}$ zařazují jen hrany, pro které je $U_{i}$ počátečním uzlem; u ohodnoceného grafu nese každá hrana i ohodnocení.' },
       { t: 'ex', x: '<code>struct TUzel { InfoTyp Info; THrana * Hrana; TUzel * DalsiU; };</code><br><code>struct THrana { HodTyp Hod; TUzel * Uzel; THrana * DalsiH; };</code> <code>TUzel * Graf;</code> – uzly tvoří seznam (<code>DalsiU</code>), každý uzel má seznam svých hran (<code>Hrana</code>, <code>DalsiH</code>), hrana ukazuje na koncový uzel (<code>Uzel</code>) a nese ohodnocení (<code>Hod</code>).' },
       { t: 'svg', title: 'Graf a jeho reprezentace ukazateli', x: UPP.graphDiagram(), cap: 'Vlevo orientovaný ohodnocený graf se čtyřmi uzly, vpravo jeho reprezentace v paměti: seznam uzlů a z každého seznam hran s cílem a váhou, zakončený NULL.' }
     ] }
@@ -133,18 +133,18 @@ registerTopic({
     'Vložit prvek za aktuální v opačném pořadí kroků (<code>Aktual-&gt;Dalsi = Novy</code> jako první) – zbytek seznamu se ztratí.',
     'Rekurzi bez koncové podmínky nebo s testem koncové situace až po rekurzivním kroku → nekonečné volání.',
     'Zapomenout po vyřazení prvku uvolnit paměť (<code>delete</code>) nebo použít ukazatel po uvolnění.',
-    'Zaměnit lineární a stromovou rekurzi – rozhoduje počet rekurzivních volání v jednom průchodu (1 × n).'
+    'Zaměnit lineární a stromovou rekurzi – rozhoduje počet rekurzivních volání v jednom průchodu $(1 \\times n)$.'
   ],
   qa: [
     { q: 'Jaké jsou výhody a nevýhody dynamických datových struktur?', a: 'Výhody: pružnost (vznikají za běhu, mění velikost), snadná změna uspořádání, vystihnou i složité struktury. Nevýhody: přístup jen jediným ukazatelem, nutnost programovat přístupové operace, paměťová režie na ukazatele.' },
-    { q: 'Co je ukazatel a jak se s ním pracuje v C++?', a: 'Proměnná s adresou hodnoty bázového typu (NULL = nikam neukazuje). int *u; u = new int; *u = 5; delete u; – new vytvoří prostor, * přistupuje k hodnotě, delete paměť uvolní.' },
-    { q: 'U → 102 → −33. Co je U a co *U?', a: 'U je ukazatel, jehož obsah (adresa) je 102; *U je hodnota na této adrese, tedy −33.' },
-    { q: 'Jaký je rozdíl mezi *V = *U a V = U?', a: '*V = *U zkopíruje hodnotu (ukazatele ukazují na různá místa se stejným obsahem). V = U zkopíruje adresu – oba ukazatele ukazují na totéž místo.' },
-    { q: 'Proč nelze zapsat *V = U (U, V ukazatele na int)?', a: 'Pracuje se se dvěma odlišnými datovými typy: *V je typu int a U je ukazatel.' },
+    { q: 'Co je ukazatel a jak se s ním pracuje v C++?', a: 'Proměnná s adresou hodnoty bázového typu (NULL = nikam neukazuje). int *u; u = new int; *$u = 5$; delete u; – new vytvoří prostor, * přistupuje k hodnotě, delete paměť uvolní.' },
+    { q: '$U \\to 102 \\to -33$. Co je U a co *U?', a: 'U je ukazatel, jehož obsah (adresa) je 102; *U je hodnota na této adrese, tedy −33.' },
+    { q: 'Jaký je rozdíl mezi *V = *U a $V = U$?', a: '*V = *U zkopíruje hodnotu (ukazatele ukazují na různá místa se stejným obsahem). $V = U$ zkopíruje adresu – oba ukazatele ukazují na totéž místo.' },
+    { q: 'Proč nelze zapsat *$V = U$ (U, V ukazatele na int)?', a: 'Pracuje se se dvěma odlišnými datovými typy: *V je typu int a U je ukazatel.' },
     { q: 'Jak se přistupuje k položce záznamu přes ukazatel?', a: '(*US).Info je totéž co US->Info.' },
     { q: 'Co je rekurze a jaká pravidla musí splňovat?', a: 'Definice pomocí sebe sama / vnořené volání téhož podprogramu. Musí mít definovaný konec, v každém kroku zjednodušit problém a nejprve testovat koncovou situaci.' },
     { q: 'Jaké jsou typy rekurze?', a: 'Přímá (A volá A) a nepřímá (A volá B, B volá A); lineární (jedno rekurzivní volání) a stromová (víc volání – n-ární strom volání).' },
-    { q: 'Napište rekurzivní výpočet faktoriálu a spočtěte 4!.', a: 'N == 0 → 1, jinak N · R_Faktorial(N − 1). 4! = 4 · 3 · 2 · 1 · 1 = 24.' },
+    { q: 'Napište rekurzivní výpočet faktoriálu a spočtěte $4!$.', a: 'N == $0 \\to 1$, jinak $N \\cdot R$_Faktorial(N − 1). $4! = 4 \\cdot 3 \\cdot 2 \\cdot 1 \\cdot 1 = 24$.' },
     { q: 'Co vypíše funkce, která při Z ≠ „*“ nejdřív zavolá sama sebe a pak vypíše Z (vstup A, B, C, *)?', a: 'C B A – znaky v opačném pořadí; při vypsání před rekurzivním voláním by byl výpis A, B, C.' },
     { q: 'Popište jednosměrný lineární seznam a deklaraci.', a: 'Položky propojené ukazateli; struct Polozka { InfoTyp Info; Polozka * Dalsi; }; hlavní ukazatel Seznam na první, poslední má Dalsi = NULL, ukazatel Aktual na aktuální prvek.' },
     { q: 'Jak vložíte nový prvek Novy do seznamu na začátek a za aktuální prvek?', a: 'Na začátek: Novy->Dalsi = Seznam; Seznam = Novy. Za aktuální: Novy->Dalsi = Aktual->Dalsi; Aktual->Dalsi = Novy (v tomto pořadí).' },

@@ -35,13 +35,13 @@ registerTopic({
     { title: 'Subsystémy 1. řádu (2. rozlišovací úroveň)', blocks: [
       { t: 'svg', title: 'Devět subsystémů 1. řádu', x: TROS.subsystemy(), cap: 'Zápis na 2. rozlišovací úrovni: OS = { [PS1, TS1, TS2, EES, OSS, EIS, PS2, MOS, ŘSS], [HE, SV, I] }. Červeně hlavní diagonála, oranžově podpůrné nad ní (převaha L), modře pod ní (převaha HP).' },
       { t: 'table', head: ['Subsystém', 'Hlavní náplň', 'Z čeho se skládá (vyšší rozlišovací úroveň)'], rows: [
-        ['<b>PS1</b> Produkční', 'realizace produkce (hmotné i nehmotné)', 'subsystémy produktů P<sub>1–n</sub>; jejich hmotné prvky (stroje, budovy, materiál, energie)'],
-        ['<b>TS1</b> Technologický', 'technologie a technologické postupy', 'subsystémy technologií T<sub>1–n</sub>; hmotné prvky a smíšené vazby (technologický postup: množství, lhůty, teplota, návaznosti)'],
-        ['<b>TS2</b> Technický', 'technické prostředky podle požadavků technologie', 'požadavky technologií PT<sub>1–n</sub>; parametry hmotných prvků'],
+        ['<b>PS1</b> Produkční', 'realizace produkce (hmotné i nehmotné)', 'subsystémy produktů $P_{\\text{1–n}}$; jejich hmotné prvky (stroje, budovy, materiál, energie)'],
+        ['<b>TS1</b> Technologický', 'technologie a technologické postupy', 'subsystémy technologií $T_{\\text{1–n}}$; hmotné prvky a smíšené vazby (technologický postup: množství, lhůty, teplota, návaznosti)'],
+        ['<b>TS2</b> Technický', 'technické prostředky podle požadavků technologie', 'požadavky technologií $\\text{PT}_{1\\text{–}n}$; parametry hmotných prvků'],
         ['<b>EES</b> Ekologicko-ergonomický', 'ochrana prostředí a pracovních podmínek', 'ekologický EKS (opatření na pracovištích a pro životní prostředí), ergonomický ERS (opatření na pracovištích technologií)'],
-        ['<b>OSS</b> Organizační', 'přiřazení zdrojů, vznik OJ, jejich umístění v čase a prostoru', 'organizační stupně OS<sub>1–n</sub> → organizační jednotky OJ → JOP'],
+        ['<b>OSS</b> Organizační', 'přiřazení zdrojů, vznik OJ, jejich umístění v čase a prostoru', 'organizační stupně $\\text{OS}_{1\\text{–}n}$ → organizační jednotky OJ → JOP'],
         ['<b>EIS</b> Ekonomicko-informační', 'informace pro rozhodování, ekonomika a finance', 'informační ISS (skupiny řídících informací: trh, vědecko-technické), ekonomický ESS (ceny, ukazatele, výsledky), finanční FSS (vlastní a externí zdroje, investice, cash flow, cenné papíry)'],
-        ['<b>PS2</b> Pracovní', 'lidé při fyzické práci a jejich spolupráce', 'pracoviště technologií pT<sub>1–n</sub> → fyzická spolupráce FSpT'],
+        ['<b>PS2</b> Pracovní', 'lidé při fyzické práci a jejich spolupráce', 'pracoviště technologií $\\text{pT}_{1\\text{–}n}$ → fyzická spolupráce FSpT'],
         ['<b>MOS</b> Marketingově-obchodní', 'trh: marketing, obchod, servis, služby', 'marketingový MS (marketingové případy), obchodní OBS (obchodní případy), servisní SS1 (servisní případy), služeb SS2'],
         ['<b>ŘSS</b> Řídící', 'řízení celého OS', 'majetkový MJS (majitelé), řídících orgánů SŘO (valná hromada, představenstvo, dozorčí rada), přímého řízení SPŘ (řídící stupně, ŘP), sociální SSS3 (sociální skupiny, zaměstnanci)']
       ] },

@@ -6,11 +6,11 @@ registerTopic({
     { w: 'Elementární výrok', x: 'Dále nedělitelný, značí se malými písmeny p, q, r …' },
     { w: 'Složený výrok (formule)', x: 'Elementární výroky spojené spojkami a závorkami, značí se velkými písmeny A, B …' },
     { w: 'Pravdivostní hodnota', x: '1 (pravda, true) a 0 (nepravda, false).' },
-    { w: 'Ohodnocení', x: 'Přiřazení hodnoty 0/1 každé proměnné; formule o n proměnných má 2<sup>n</sup> ohodnocení.' }
+    { w: 'Ohodnocení', x: 'Přiřazení hodnoty 0/1 každé proměnné; formule o n proměnných má $2^{n}$ ohodnocení.' }
   ],
   key: [
     '<b>Výrok</b> je věta, o které lze říct pravda / nepravda. „Kéž by pršelo!“ ani „Kolik je hodin?“ výroky nejsou.',
-    '<b>Implikace a → b je nepravdivá jen tehdy, když a = 1 a b = 0</b>. <b>Nonekvivalence (⊕, XOR)</b> je 1, když se hodnoty liší.',
+    '<b>Implikace $a \\to b$ je nepravdivá jen tehdy, když $a = 1$ a $b = 0$</b>. <b>Nonekvivalence (⊕, XOR)</b> je 1, když se hodnoty liší.',
     '<b>Tautologie</b> = vždy 1, <b>kontradikce</b> = vždy 0, <b>splnitelná</b> = aspoň jednou 1.',
     'Tautologie je i splnitelná; kontradikce není splnitelná.',
     'Pořadí vyhodnocení: od vnitřních závorek ven; unární spojky (¬) mají přednost před binárními.'
@@ -31,62 +31,62 @@ registerTopic({
       { t: 'p', x: 'V Booleově algebře odpovídají: logický součet (+) = ∨ (OR), logický součin (·) = ∧ (AND), doplněk (¬) = negace (NON).' }
     ] },
     { title: 'Pravdivostní funkce', blocks: [
-      { t: 'def', term: 'Pravdivostní funkce', x: 'f(p<sub>1</sub>, …, p<sub>n</sub>) je zobrazení {0,1}<sup>n</sup> → {0,1}.', items: ['pro každou kombinaci n dvouhodnotových proměnných dává výstup 0 nebo 1', 'každá formule generuje pravdivostní funkci', 'zapisuje se <b>pravdivostní tabulkou</b>'] },
-      { t: 'grid', head: ['a', 'b', 'a ∧ b', 'a ∨ b', 'a → b', 'a ↔ b', 'a ⊕ b', 'a ↑ b', 'a ↓ b'], rows: [
+      { t: 'def', term: 'Pravdivostní funkce', x: '$f(p_{1}, \\dots, p_{n})$ je zobrazení $\\{0, 1\\}^{n} \\to \\{0, 1\\}$.', items: ['pro každou kombinaci n dvouhodnotových proměnných dává výstup 0 nebo 1', 'každá formule generuje pravdivostní funkci', 'zapisuje se <b>pravdivostní tabulkou</b>'] },
+      { t: 'grid', head: ['a', 'b', '$a \\land b$', '$a \\lor b$', '$a \\to b$', '$a \\leftrightarrow b$', '$a \\oplus b$', 'a ↑ b', 'a ↓ b'], rows: [
         ['0', '0', '0', '0', '1', '1', '0', '1', '1'],
         ['0', '1', '0', '1', '1', '0', '1', '1', '0'],
         ['1', '0', '0', '1', '0', '0', '1', '1', '0'],
         ['1', '1', '1', '1', '1', '1', '0', '0', '0']
       ] },
-      { t: 'widget', name: 'tt', how: ['Do pole ϕ napiš formuli (proměnné a–e, spojky ¬ ∧ ∨ → ↔ ⊕ ↑ ↓ – dají se vkládat tlačítky pod polem).', 'Tabulka má sloupec pro každou podformuli; <b>poslední (červeně) je výsledek celé formule</b>.', 'Pod tabulkou je určení formule (tautologie / kontradikce / splnitelná) a její ÚDNT a ÚKNT.', 'Do pole ψ napiš druhou formuli – widget rozhodne o ekvivalenci a logickém důsledku.'], sol: 'Formule <b>a → (b ∨ ¬a)</b> má ve sloupci výsledku (pro (a, b) = 00, 01, 10, 11) hodnoty 1, 1, 0, 1 → je <b>splnitelná, ale není tautologie</b>: nepravdivá je pro a = 1, b = 0.', sym: 'upp', f: 'a → (b ∨ ¬a)', title: 'Pravdivostní tabulka libovolné formule (a ekvivalence, důsledek)', cap: 'Spojky: ¬ ∧ ∨ → ↔ ⊕ ↑ ↓ (tlačítka nebo klávesnice: ! & | -> <->). Do ψ napiš druhou formuli a zjistíš, zda jsou ekvivalentní a zda plyne jedna z druhé.' },
-      { t: 'p', x: 'Negace: ¬0 = 1, ¬1 = 0.' },
+      { t: 'widget', name: 'tt', how: ['Do pole $\\varphi$ napiš formuli (proměnné a–e, spojky ¬ ∧ ∨ → ↔ ⊕ ↑ ↓ – dají se vkládat tlačítky pod polem).', 'Tabulka má sloupec pro každou podformuli; <b>poslední (červeně) je výsledek celé formule</b>.', 'Pod tabulkou je určení formule (tautologie / kontradikce / splnitelná) a její ÚDNT a ÚKNT.', 'Do pole $\\psi$ napiš druhou formuli – widget rozhodne o ekvivalenci a logickém důsledku.'], sol: 'Formule <b>$a \\to (b \\lor \\neg a)$</b> má ve sloupci výsledku (pro $(a, b) = 00$, 01, 10, 11) hodnoty 1, 1, 0, 1 → je <b>splnitelná, ale není tautologie</b>: nepravdivá je pro $a = 1$, $b = 0$.', sym: 'upp', f: 'a → (b ∨ ¬a)', title: 'Pravdivostní tabulka libovolné formule (a ekvivalence, důsledek)', cap: 'Spojky: ¬ ∧ ∨ → ↔ ⊕ ↑ ↓ (tlačítka nebo klávesnice: ! & | -> <->). Do $\\psi$ napiš druhou formuli a zjistíš, zda jsou ekvivalentní a zda plyne jedna z druhé.' },
+      { t: 'p', x: 'Negace: $\\neg 0 = 1$, $\\neg 1 = 0$.' },
       { t: 'tip', x: '<b>Jak si pamatovat:</b> ∧ je 1 jen při 1,1 · ∨ je 0 jen při 0,0 · → je 0 jen při 1,0 · ↔ je 1, když jsou hodnoty stejné · ⊕ je 1, když se liší · ↑ je opak ∧ · ↓ je opak ∨.' },
-      { t: 'warn', x: 'Implikace <b>není symetrická</b>: a → b ≠ b → a. Z nepravdy (a = 0) plyne cokoli, implikace je pak pravdivá.' }
+      { t: 'warn', x: 'Implikace <b>není symetrická</b>: $a \\to b \\ne b \\to a$. Z nepravdy $(a = 0)$ plyne cokoli, implikace je pak pravdivá.' }
     ] },
     { title: 'Tautologie, kontradikce, splnitelnost', blocks: [
       { t: 'versus', cols: [
-        { h: 'Tautologie (T, 1)', items: ['pravdivá pro <b>všechna</b> ohodnocení', 'např. p ∨ ¬p (zákon vyloučeného třetího)'] },
-        { h: 'Kontradikce (F, 0)', items: ['nepravdivá pro <b>všechna</b> ohodnocení', 'např. p ∧ ¬p'] },
+        { h: 'Tautologie (T, 1)', items: ['pravdivá pro <b>všechna</b> ohodnocení', 'např. $p \\lor \\neg p$ (zákon vyloučeného třetího)'] },
+        { h: 'Kontradikce (F, 0)', items: ['nepravdivá pro <b>všechna</b> ohodnocení', 'např. $p \\land \\neg p$'] },
         { h: 'Splnitelná', items: ['aspoň <b>jedno</b> ohodnocení dává 1', 'tautologie je splnitelná, kontradikce ne'] }
       ] },
-      { t: 'svg', title: 'Jak spolu souvisejí druhy formulí', x: UPP.setsDiagram(), cap: 'Formule se dělí na splnitelné (aspoň jedna 1) a kontradikce (samé 0); tautologie (samé 1) je zvláštní případ splnitelné formule. Příklady: p ∧ q je splnitelná, p ∨ ¬p tautologie, p ∧ ¬p kontradikce.' },
+      { t: 'svg', title: 'Jak spolu souvisejí druhy formulí', x: UPP.setsDiagram(), cap: 'Formule se dělí na splnitelné (aspoň jedna 1) a kontradikce (samé 0); tautologie (samé 1) je zvláštní případ splnitelné formule. Příklady: $p \\land q$ je splnitelná, $p \\lor \\neg p$ tautologie, $p \\land \\neg p$ kontradikce.' },
       { t: 'flow', title: 'Postup řešení', steps: [
-        { h: 'Vypiš ohodnocení', x: '2<sup>n</sup> řádků' },
+        { h: 'Vypiš ohodnocení', x: '$2^{n}$ řádků' },
         { h: 'Vyhodnocuj zevnitř', x: 'vnitřní závorky → vnější; ¬ před binárními' },
         { h: 'Zapiš výsledný sloupec', x: 'jen 1 → tautologie, jen 0 → kontradikce, jinak splnitelná' }
       ] },
-      { t: 'ex', x: '<b>Příklad:</b> (p → q) → p. Pro (p,q) = 00: (1) → 0 = 0; 01: (1) → 0 = 0; 10: (0) → 1 = 1; 11: (1) → 1 = 1. Výsledek <b>0011</b> → <b>splnitelná</b> (není tautologie ani kontradikce).' }
+      { t: 'ex', x: '<b>Příklad:</b> $(p \\to q) \\to p$. Pro $(p, q) = 00$: $(1) \\to 0 = 0$; 01: $(1) \\to 0 = 0$; 10: $(0) \\to 1 = 1$; 11: $(1) \\to 1 = 1$. Výsledek <b>0011</b> → <b>splnitelná</b> (není tautologie ani kontradikce).' }
     ] },
     { title: 'Řešené příklady ze cvičení 2', blocks: [
-      { t: 'p', x: 'Pořadí ohodnocení: dvojice (p,q) = 00, 01, 10, 11; trojice (p,q,r) = 000, 001, …, 111. Výsledný sloupec je uveden za šipkou.' },
+      { t: 'p', x: 'Pořadí ohodnocení: dvojice $(p, q) = 00$, 01, 10, 11; trojice $(p, q, r) = 000$, 001, …, 111. Výsledný sloupec je uveden za šipkou.' },
       { t: 'grid', head: ['Formule', 'Výsledný sloupec', 'Závěr'], rows: [
-        ['a) (p → q) → p', '0011', '<b>splnitelná</b>'],
-        ['b) ¬¬¬p → ¬p', '11', '<b>tautologie</b> (¬¬¬p ≡ ¬p)'],
-        ['c) (p ∨ q) → (p ↓ q)', '1000', '<b>splnitelná</b>'],
-        ['d) ((p ⊕ q) ∧ ¬r) ↑ (p ∧ (q ∨ r))', '11111111', '<b>tautologie</b>'],
-        ['e) (p → q) ⊕ (p ∨ q)', '1010', '<b>splnitelná</b>'],
-        ['f) ((p → q) ↔ (¬p ∧ q)) ∨ ¬q', '1110', '<b>splnitelná</b>'],
-        ['g) (p ⊕ (p ∨ q)) → q', '1111', '<b>tautologie</b>'],
-        ['h) ((p ↓ r) ∨ (q ↑ r)) → (p ⊕ q)', '00111101', '<b>splnitelná</b>']
+        ['a) $(p \\to q) \\to p$', '0011', '<b>splnitelná</b>'],
+        ['b) $\\neg \\neg \\neg p \\to \\neg p$', '11', '<b>tautologie</b> $(\\neg \\neg \\neg p \\equiv \\neg p)$'],
+        ['c) $(p \\lor q) \\to (p \\downarrow q)$', '1000', '<b>splnitelná</b>'],
+        ['d) $((p \\oplus q) \\land \\neg r) \\uparrow (p \\land (q \\lor r))$', '11111111', '<b>tautologie</b>'],
+        ['e) $(p \\to q) \\oplus (p \\lor q)$', '1010', '<b>splnitelná</b>'],
+        ['f) $((p \\to q) \\leftrightarrow (\\neg p \\land q)) \\lor \\neg q$', '1110', '<b>splnitelná</b>'],
+        ['g) $(p \\oplus (p \\lor q)) \\to q$', '1111', '<b>tautologie</b>'],
+        ['h) $((p \\downarrow r) \\lor (q \\uparrow r)) \\to (p \\oplus q)$', '00111101', '<b>splnitelná</b>']
       ] },
       { t: 'tip', x: 'Na zkoušce ukaž mezivýsledky v tabulce (sloupec pro každou podformuli) a očísluj pořadí vyhodnocování – hodnotí se postup.' }
     ] }
   ],
   mistakes: [
     'Zaměnit <b>inkluzivní</b> „nebo“ (∨) a <b>vylučovací</b> „buď – nebo“ (⊕).',
-    'Považovat implikaci za symetrickou nebo ji vyhodnotit jako 0 při a = 0.',
+    'Považovat implikaci za symetrickou nebo ji vyhodnotit jako 0 při $a = 0$.',
     'Vyhodnocovat zleva doprava bez ohledu na závorky; ¬ se váže nejtěsněji.',
     'Říct, že tautologie není splnitelná – tautologie splnitelná <b>je</b>.',
-    'Zapomenout na řádky: pro n proměnných musí být 2<sup>n</sup> řádků.'
+    'Zapomenout na řádky: pro n proměnných musí být $2^{n}$ řádků.'
   ],
   qa: [
     { q: 'Co je výrok? Uveďte příklad a protipříklad.', a: 'Oznamovací věta, o které lze rozhodnout, zda je pravdivá. Příklad: „Číslo 8 je liché.“ (nepravdivý výrok). Výrokem není „Kéž by pršelo!“ ani „Kolik je hodin?“.' },
-    { q: 'Kdy je implikace a → b nepravdivá?', a: 'Pouze pro a = 1 a b = 0.' },
-    { q: 'Jak se liší disjunkce (∨) a nonekvivalence (⊕)?', a: 'Disjunkce je pravdivá i když platí oba výroky (1 ∨ 1 = 1); nonekvivalence je pravdivá, jen když se hodnoty liší (1 ⊕ 1 = 0).' },
+    { q: 'Kdy je implikace $a \\to b$ nepravdivá?', a: 'Pouze pro $a = 1$ a $b = 0$.' },
+    { q: 'Jak se liší disjunkce (∨) a nonekvivalence (⊕)?', a: 'Disjunkce je pravdivá i když platí oba výroky $(1 \\lor 1 = 1)$; nonekvivalence je pravdivá, jen když se hodnoty liší $(1 \\oplus 1 = 0)$.' },
     { q: 'Definujte tautologii, kontradikci a splnitelnou formuli.', a: 'Tautologie: vždy 1. Kontradikce: vždy 0. Splnitelná: existuje ohodnocení, pro které je 1 (tautologie je tedy splnitelná).' },
     { q: 'Jak se vyhodnocuje logická formule?', a: 'Sestaví se pravdivostní tabulka; pořadí vyhodnocení určují závorky (od vnitřních k vnějším) a priorita spojek – unární (¬) má vyšší prioritu než binární.' },
-    { q: 'Je formule (p → q) → p tautologie, kontradikce, nebo splnitelná?', a: 'Pravdivostní funkce 0011 (pro 00, 01, 10, 11) → splnitelná, není tautologie ani kontradikce.' },
-    { q: 'Je ((p ⊕ q) ∧ ¬r) ↑ (p ∧ (q ∨ r)) tautologie?', a: 'Ano – výsledný sloupec je samé 1: konjunkce obou stran nikdy nenastane najednou, proto je NAND vždy pravdivý.' },
-    { q: 'Co je pravdivostní funkce?', a: 'Zobrazení {0,1}<sup>n</sup> → {0,1}, které každé kombinaci hodnot n proměnných přiřadí 0 nebo 1; zapisuje se pravdivostní tabulkou.' }
+    { q: 'Je formule $(p \\to q) \\to p$ tautologie, kontradikce, nebo splnitelná?', a: 'Pravdivostní funkce 0011 (pro 00, 01, 10, 11) → splnitelná, není tautologie ani kontradikce.' },
+    { q: 'Je $((p \\oplus q) \\land \\neg r) \\uparrow (p \\land (q \\lor r))$ tautologie?', a: 'Ano – výsledný sloupec je samé 1: konjunkce obou stran nikdy nenastane najednou, proto je NAND vždy pravdivý.' },
+    { q: 'Co je pravdivostní funkce?', a: 'Zobrazení $\\{0, 1\\}^{n} \\to \\{0, 1\\}$, které každé kombinaci hodnot n proměnných přiřadí 0 nebo 1; zapisuje se pravdivostní tabulkou.' }
   ]
 });
