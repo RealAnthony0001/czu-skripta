@@ -55,10 +55,11 @@ input,select{font-family:inherit}
 .top h1 a{text-decoration:none;color:var(--muted)}.top h1 a:hover{color:var(--text)}.top h1 a:last-of-type{color:var(--text);font-weight:600}
 .top .code{font:12px var(--mono);color:var(--muted);margin-left:10px}
 .top h1 .ver{display:block;font:10.5px/1.2 var(--mono);color:var(--muted);margin-top:1px;font-weight:400}
-.top #q{flex:0 1 300px;min-width:0;height:30px;padding:0 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--text);font-size:13px}
+.top button,.top #q,.top .week{height:30px}
+.top #q{flex:0 1 300px;min-width:0;padding:0 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--text);font-size:13px}
 .top #q::placeholder{color:var(--muted)}.top #q:focus{outline:none;border-color:var(--accent)}
 .top #sbtn{display:none}
-.top .week{flex:none;font:600 11.5px var(--mono);padding:2px 8px;background:var(--accent);color:var(--on);border-radius:var(--r);white-space:nowrap}
+.top .week{display:inline-flex;align-items:center;flex:none;font:600 11.5px var(--mono);padding:2px 8px;background:var(--accent);color:var(--on);border-radius:var(--r);white-space:nowrap}
 .burger{display:none}
 
 /* ── rozvržení: strom navigace | text s okrajem ──────────── */
