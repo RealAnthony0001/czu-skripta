@@ -51,7 +51,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - Široké prvky (srovnání, tabulky, postupy, widgety, obrázky s viewBox ≥ 900) jdou přes text i okraj a čistí plovoucí poznámky (`clear: right`)
 - Hlavička tématu: `Předmět § n`, název, podtitul (serif kurzíva), meta řádek: štítky cvičení, zdroj (`where`, např. „Přednáška 6 + Cvičení 3“), počty sekcí a otázek, „z podkladů“ / „doplněno mimo podklady“, přepínač „označit jako naučené“
 - Rejstřík předmětu: jeden sloupec, číslo | název + podtitul + štítky cvičení a přednášek | sekce | otázky | ✔; počty témat, otázek a naučených v meta řádku; zamčená témata (bez podkladů) zvlášť pod poznámkou
-- Rozcestník předmětů: dva sloupce karet bez nadpisu; kód + počet témat | název + popis | kresba předmětu. Každý předmět má vlastní odstín (kód, levý pruh, rámeček, tinta) a tahovou kresbu (SVG maska v barvě předmětu, `--art` v `style.css`); nad seznamem řazení textovými odkazy (název – výchozí, kód, počet témat; opakovaný klik obrátí pořadí, šipka ukazuje směr; volba se pamatuje v localStorage `subjectSort`)
+- Rozcestník předmětů: dva sloupce kompaktních karet bez nadpisu (mezery 7 × 12 px, svislé odsazení 6 px, kresba v pruhu 114 px); kód + počet témat | název + popis | kresba předmětu. Každý předmět má vlastní odstín (kód, levý pruh, rámeček, tinta) a tahovou kresbu (SVG maska v barvě předmětu, `--art` v `style.css`); nad seznamem řazení textovými odkazy (název – výchozí, kód, počet témat; opakovaný klik obrátí pořadí, šipka ukazuje směr; volba se pamatuje v localStorage `subjectSort`)
 
 ## Components
 
