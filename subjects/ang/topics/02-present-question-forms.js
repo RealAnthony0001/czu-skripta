@@ -29,6 +29,7 @@ registerTopic({
       { t: 'tip', x: 'Který čas zvolit v odpovědi? <b>Krátkodobé nebo dočasné</b> činnosti → present continuous (<i>What are you doing now?</i>). <b>Dlouhodobé situace</b> → present simple (<i>What do you usually do?</i>).' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Česká otázka se často liší od oznámení jen intonací, anglická potřebuje jiný slovosled: před podmět se musí dostat pomocné sloveso. Když ve větě nějaké je (is, are), stačí ho přesunout. Když tam není, jako v present simple, vypůjčí se do nebo does. Výjimkou jsou otázky na podmět, tedy kdo nebo co děj dělá. Tam se neptáme na nic za slovesem, takže slovosled zůstává jako v oznamovací větě.' },
       { t: 'svg', title: 'Stavba otázek', x: ANG.questionForms(), cap: 'Pořadí je „tázací slovo – pomocné sloveso – podmět – významové sloveso“; u otázek na podmět pomocné sloveso chybí.' },
       { t: 'grid', head: ['Typ', 'Pravidlo', 'Příklad'], rows: [
         ['Present simple', 'použij <b>do</b> nebo <b>does</b> a tázací slovo, je-li potřeba', 'Do you have many hobbies? · Does he work long hours? · Where do you live?'],

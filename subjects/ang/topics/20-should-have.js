@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Should have mluví o minulosti, kterou bychom chtěli mít jinou. Kladná věta znamená, že se něco nestalo, i když mělo; záporná, že se to stalo, ale nemělo. O sobě tím vyjadřujeme lítost, o druhých kritiku. Ta může znít ostře, a proto se zjemňuje slovy maybe nebo perhaps.' },
       { t: 'ol', items: [
         '<i>Should / shouldn’t have</i> používáme, když chceme vyjádřit <b>kritiku a lítost</b> nad situacemi v minulosti. Když si nejsme jisti, často použijeme slova jako <i>perhaps, maybe, I guess, I suppose</i>.',
         'Tvoříme je stejně jako <b>třetí kondicionál</b>: <i>should / shouldn’t</i> + past participle hlavního slovesa. (viz téma 19)'
@@ -27,6 +28,7 @@ registerTopic({
       ], x: 'Tvar je v obou případech stejný, mění se jen osoba. Když mluvím o sobě, vyjadřuji <b>lítost</b> („škoda, že jsem to neudělal / neměl jsem to dělat“). Když mluvím o někom jiném, je to <b>kritika</b> („měl to udělat jinak“). Slova jako <i>I guess</i> nebo <i>maybe</i> zjemňují tvrzení, když si nejsem jistý.' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Po should nemůže následovat minulý čas, protože modální slovesa se pojí jen se základním tvarem. Minulost proto vyjádří have a příčestí a celé spojení je stejné pro všechny osoby. V rychlé řeči zní should have skoro jako „should of“. Je to jen výslovnost, v psaném textu je of chyba.' },
       { t: 'grid', head: ['Tvar', 'Pravidlo', 'Příklad'], rows: [
         ['Kladná', '<b>should have</b> + past participle', 'He should have come to me if he needed money. · Maybe Dan should have borrowed a smaller amount.'],
         ['Záporná', '<b>shouldn’t have</b> + past participle', 'I shouldn’t have done a Sociology degree. · Dan shouldn’t have asked his friend for so much money.']

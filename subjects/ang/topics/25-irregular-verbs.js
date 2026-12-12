@@ -133,9 +133,11 @@ registerTopic({
       { t: 'tip', x: 'U skupiny A – A – A se tvar nemění, takže tam stačí vědět, že sloveso je nepravidelné. Nejvíc paměti si vyžaduje skupina A – B – C. Výslovnost <b>read</b> se mění: základní tvar /riːd/, past simple a past participle /red/.' }
     ] },
     { title: 'Seznam sloves A–K', blocks: [
+      { t: 'p', x: 'Nepravidelná slovesa patří k nejčastějším v jazyce, proto se jejich staré tvary udržely. Neuč se je jen podle abecedy; snáz si je zapamatuješ po skupinách, které se mění podobně: beze změny (cut – cut – cut), se stejným druhým a třetím tvarem (bring – brought – brought) a se třemi různými tvary (begin – began – begun).' },
       { t: 'grid', head: ['Verb', 'Past simple', 'Past participle'], rows: IRR.L.filter(r => r[0] < 'l').map(IRR.row) }
     ] },
     { title: 'Seznam sloves L–W', blocks: [
+      { t: 'p', x: 'Druhý tvar potřebuješ pro past simple, třetí pro předpřítomný čas, trpný rod a třetí kondicionál. Při opakování proto neříkej jen řadu tvarů, ale krátkou větu ke každému z nich: I wrote it. I have written it. Dej pozor na dvojice, které se snadno pletou, hlavně lie – lay – lain (ležet) a lay – laid – laid (položit).' },
       { t: 'grid', head: ['Verb', 'Past simple', 'Past participle'], rows: IRR.L.filter(r => r[0] >= 'l').map(IRR.row) },
       { t: 'warn', x: 'Příčestí <b>gone × been</b> u slovesa <i>go</i>: <i>gone</i> znamená, že tam člověk je nebo odešel, <i>been</i> že tam byl a vrátil se (<i>Have you ever been to Paris?</i>).' }
     ] }

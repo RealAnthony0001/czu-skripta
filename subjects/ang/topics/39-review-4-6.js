@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Co se opakuje', blocks: [
+      { t: 'p', x: 'Lekce 4–6 stojí na volbě mezi tvary, které si jsou blízké: can a be able to, present perfect a past simple nebo mustn’t a don’t have to. Nestačí proto umět tvar vytvořit, je třeba vědět, co jím řekneš navíc. U každé dvojice si zkus vymyslet situaci, ve které by záměna změnila význam, a zapiš si z ní jednu vlastní větu.' },
       { t: 'grid', head: ['Lekce', 'Téma', 'Klíčový obsah'], rows: [
         ['4 Learning curve', '<i>can, could, be able to</i> · Comparatives and superlatives · Building on ideas', 'schopnosti, srovnávání, „Yes…, and…“'],
         ['5 Getting on', 'Present perfect × past simple · <i>used to</i> · Socializing', 'časy, small talk, komplimenty'],

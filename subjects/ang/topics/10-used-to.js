@@ -16,6 +16,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Used to vystihuje české „dřív jsem míval, dělával“. Říká dvě věci najednou: v minulosti to tak bylo opakovaně nebo dlouhodobě a teď už to neplatí. Samotný past simple tuto druhou informaci neobsahuje. Pro jednorázovou událost se used to nehodí a pro současný zvyk také ne, tam stačí usually s present simple.' },
       { t: 'ol', items: [
         'Používáme <i>used to</i>, když mluvíme o věcech, které jsme dělali <b>v minulosti, ale už je nedělám</b>, a o <b>minulých stavech, které už neplatí</b>: <i>He used to spend weekends skiing in the Alps.</i> · <i>I didn’t use to enjoy my work but I do now.</i>',
         'Používáme <i>used to</i>, když chceme <b>srovnat minulost s přítomností</b>: <i>Marcus used to earn £500,000 a year but now he earns £60,000.</i>',
@@ -28,6 +29,7 @@ registerTopic({
       ], x: '<i>Used to</i> existuje <b>jen pro minulost</b>. Když mluvíš o tom, co děláš pravidelně dnes, použij present simple s příslovcem četnosti (<i>usually, normally, often</i>).' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Used to má jen minulý tvar a pro všechny osoby je stejný. V otázce a záporu převezme minulost pomocné did, a proto se píše use to bez -d, stejně jako u každého jiného slovesa (didn’t go, ne didn’t went). Nepleť si ho s be used to, které znamená „být na něco zvyklý“ a pojí se s podstatným jménem nebo tvarem -ing.' },
       { t: 'svg', title: 'Stavba used to', x: ANG.usedToForm(), cap: 'Kladná věta: podmět + used to + základní tvar; v záporu a otázce se místo used to používá <b>did + use to</b> (ne didn’t used to).' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [
         ['Kladná', '<b>used to</b> + základní tvar slovesa', 'I used to buy the newspaper every day. · He used to be a football player.'],

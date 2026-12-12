@@ -16,6 +16,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Third conditional se vrací do minulosti a představuje si, jak by dopadla, kdyby se něco stalo jinak. Změnit už se nic nedá, a proto často vyjadřuje lítost, výčitku nebo úlevu. Obě části popisují opak skutečnosti: „If I had studied, I would have passed“ znamená, že jsem se neučil a neudělal jsem to. Při čtení si vždy převeď větu na to, co se opravdu stalo.' },
       { t: 'ol', items: [
         'Third conditional používáme k tomu, abychom si <b>představili jinou minulost, než jaká byla ve skutečnosti</b>: <i>If he’d had more money, he’d have bought the house.</i> (Ve skutečnosti neměl dost peněz na koupi domu.)',
         'Místo <i>would have</i> můžeme použít i jiná modální slovesa. Chceme-li <b>kritizovat</b> naše minulé činy nebo činy jiných, použijeme <b>should / shouldn’t have</b>: <i>He should have come to me if he needed money.</i> (kritika) · <i>If I had thought about it, I shouldn’t have done a Sociology degree.</i> (lítost)'
@@ -23,6 +24,7 @@ registerTopic({
       { t: 'svg', title: 'Stavba třetího kondicionálu', x: ANG.third(), cap: 'If-clause může stát na začátku nebo na konci; stojí-li první, píšeme čárku.' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Tvar vypadá dlouze, ale skládá se ze známých dílů: v podmínce past perfect, ve výsledku would have a příčestí. Princip je stejný jako u druhého kondicionálu, jen je vše posunuté ještě o krok dál do minulosti. V řeči se zkracuje a tatáž zkratka ’d může znamenat had i would. Poznáš to podle toho, co následuje: po had je příčestí, po would základní tvar.' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [
         ['Kladná', '<b>If + past perfect + would have + past participle</b>; if-clause může být první nebo druhá', 'If you’d asked me, I would have helped you. · I would have helped you if you’d asked me.'],
         ['Záporná', 'jedna nebo obě části mohou být záporné', 'If she hadn’t fallen, she would have won the race. · She wouldn’t have lost the race if she hadn’t fallen.'],

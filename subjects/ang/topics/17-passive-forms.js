@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'V činné větě je v popředí ten, kdo něco dělá, v trpné to, s čím se něco děje. Trpný rod volíme, když původce neznáme, když je zřejmý, nebo když není důležitý: „Auto bylo ukradeno“ – kým, nevíme. Původce můžeme doplnit předložkou by, ale jen tehdy, když nese novou informaci. Čeština místo trpného rodu často použije zvratné „se“, na to je dobré myslet při překladu.' },
       { t: 'ol', items: [
         'Trpný rod používáme, když nás zajímá <b>děj, ne ten, kdo ho dělá</b>: <i>Mobile novels <b>are read</b> by many people on the metro.</i> (zajímají nás mobilní romány, ne lidé, kteří je čtou)',
         'Často ho používáme, když <b>nevíme, kdo děj udělal</b>: <i>Japan’s first Pocket Films Festival <b>has recently been launched</b> in Yokohama.</i> · <i>The novel <b>was written</b> by an Italian I think.</i>',
@@ -27,6 +28,7 @@ registerTopic({
       { t: 'svg', title: 'Z činného do trpného rodu', x: ANG.passiveTransform(), cap: 'Předmět činné věty se stane podmětem trpné věty; původce se přidá s <i>by</i> nebo úplně vynechá.' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Trpný rod se vždy skládá z be a příčestí minulého. Čas určuje pouze be, příčestí se nemění. Stačí proto vzít čas činné věty, dát do něj sloveso be a přidat příčestí: writes → is written, wrote → was written, has written → has been written. Předmět činné věty se přitom stane podmětem trpné.' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [
         ['Kladná', '<b>be</b> + past participle', 'A billion text messages <b>are sent</b> each day. · The book <b>was written</b> by Jhumpa Lahiri.'],
         ['Záporná', '<b>be + not</b> + past participle', 'It <b>isn’t made</b> of gold. · The goods <b>weren’t delivered</b> on time.'],

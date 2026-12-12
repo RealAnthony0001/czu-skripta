@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Vztažná věta doplňuje informaci o osobě nebo věci, aniž bychom museli začínat novou větu. Místo „Je tu kavárna. Potkali jsme se v ní“ řekneme „kavárna, kde jsme se potkali“. Zájmeno vybíráme podle toho, co zastupuje: osobu, věc, místo, čas, nebo vlastníka. Zastupuje-li předmět věty, dá se v angličtině vynechat: the man (who) I met.' },
       { t: 'svg', title: 'Přehled vztažných zájmen', x: ANG.relPron(), cap: 'who / that pro osoby, which / that pro věci, where pro místa, when pro čas a whose pro přivlastnění; dole rozdíl defining (bez čárek) × non-defining (s čárkami).' },
       { t: 'ol', items: [
         'Vztažná zájmena (<i>who/that, which/that, where, when, whose</i>) používáme k <b>vymezení</b> lidí, míst a věcí: <i>That’s the woman <b>who/that</b> took the photographs at my wedding.</i> · <i>This is the café <b>where</b> we first met.</i> · <i>It’s a kind of team-building activity <b>which/that</b> you do with ropes.</i> · <i>Trust is <b>when</b> you believe in the goodness of other people.</i>',
@@ -27,6 +28,7 @@ registerTopic({
       { t: 'warn', x: '<b>Whose × who’s:</b> <i>That’s the man <b>whose</b> wife is a multi-millionaire.</i> (přivlastnění) × <i><b>Who’s</b> been drinking coffee at my desk? It’s very messy.</i> (<i>who has</i>)' }
     ] },
     { title: 'Defining × non-defining', blocks: [
+      { t: 'p', x: 'Rozdíl je v tom, zda bez vedlejší věty poznáme, o kom je řeč. Pokud ne, je informace nutná a čárky se nepíšou. Pokud ano, jde jen o poznámku navíc, kterou čárky oddělují podobně jako závorky. Čeština píše čárku před „který“ vždy, v angličtině ale čárka mění význam: My brother who lives in London naznačuje, že mám bratrů víc, s čárkami mluvím o jediném.' },
       { t: 'versus', title: 'Čárky ve vztažných větách', cols: [
         { h: 'defining – bez čárek', items: ['That’s the house <b>where</b> I grew up.', 'lze <i>that</i> (<i>who</i> / <i>which</i> → <i>that</i>)', 'bez čárek, ani před <i>that</i>'] },
         { h: 'non-defining – s čárkami', items: ['Abseiling, <b>which</b> is a kind of adventure sport, is only for people who are fit.', '<b>nelze</b> <i>that</i>: ✗ Sandra, that is as old as me', 'čárky před a za vedlejší větou'] }

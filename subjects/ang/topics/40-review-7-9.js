@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Co se opakuje', blocks: [
+      { t: 'p', x: 'Společným tématem je vyprávění a přemýšlení o podmínkách: minulé časy řadí události, kondicionály popisují, co by se stalo, a trpný rod posouvá pozornost na děj. Při opakování si vezmi jeden krátký příběh a zkus ho převyprávět různými tvary. Rozdíly ve významu tak vyniknou lépe než u samostatných vět.' },
       { t: 'grid', head: ['Lekce', 'Téma', 'Klíčový obsah'], rows: [
         ['7 Tell us a story', 'Past continuous · Past tenses · Humour · Storytelling', 'vyprávění, spojky, vtipy'],
         ['8 Green chic', 'Zero and first conditionals · Second conditional · Problem solving', 'podmínky, ekologické pojmy, řešení problémů'],

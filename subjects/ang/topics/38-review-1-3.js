@@ -16,6 +16,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Co se opakuje', blocks: [
+      { t: 'p', x: 'Opakování má ukázat, co už umíš používat, ne jen poznat. U každého řádku si zkus nejdřív zpaměti říct pravidlo a vlastní příklad a teprve potom se vrať k tématu. Nejvíc pozornosti si zaslouží dvojice, které spolu soutěží: present simple a continuous nebo will, going to a present continuous pro budoucnost.' },
       { t: 'grid', head: ['Lekce', 'Téma', 'Klíčový obsah'], rows: [
         ['1 Quality time', 'Tense review · Present tense question forms · Making suggestions', 'present simple × continuous, otázky, návrhy a zdvořilé odmítnutí'],
         ['2 Globetrotters', '<i>will</i> and <i>going to</i> · Present continuous for future · Agreeing and disagreeing', 'budoucí formy, složená podstatná jména, souhlas a nesouhlas'],

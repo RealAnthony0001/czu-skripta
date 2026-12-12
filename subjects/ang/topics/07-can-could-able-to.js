@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Can říká, že něco umíme nebo můžeme, ale má jen dva tvary: can pro přítomnost a could pro minulost. Všude, kde tyto tvary nestačí – v budoucnosti, po jiném modálním slovese nebo v předpřítomném čase – ho zastoupí be able to. V minulosti je třeba rozlišovat obecnou schopnost (I could swim when I was five) od jednoho konkrétního úspěchu, u kterého se používá was able to nebo managed to.' },
       { t: 'svg', title: 'Schopnost v přítomnosti, minulosti a budoucnosti', x: ANG.abilityTime(), cap: 'Každé období má svůj tvar; <i>can</i> se pro budoucnost nahrazuje frází <i>will be able to</i>.' },
       { t: 'ol', items: [
         'O <b>schopnostech, které lidé mají teď</b>, obvykle použijeme <b>can</b>: <i>He can speak French very well.</i> · <i>I can’t remember a lot about my school days.</i>',
@@ -27,6 +28,7 @@ registerTopic({
       { t: 'warn', x: 'Když mluvíme o <b>jedné konkrétní situaci</b> v minulosti, která byla výzvou nebo obtížná, <i>could</i> nepoužíváme. Místo toho řekneme: <i>It was a hard test but she <b>managed to</b> pass it.</i> (zvládla to).' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Can a could se chovají jako všechna modální slovesa: nemají -s, otázku tvoří přehozením slovosledu a zápor přidáním not. Be able to naopak není modální sloveso, ale spojení se slovesem be. Mění se tedy právě be, a díky tomu se dá použít v kterémkoli čase i po dalším slovese. Po obou možnostech stojí základní tvar, jen u able je před ním to.' },
       { t: 'svg', title: 'Stavba can / could a be able to', x: ANG.canForm(), cap: 'Za can a could stojí vždy základní tvar; be able to nahradí chybějící tvary.' },
       { t: 'ex', x: '<b>Příklady z učebnice:</b><br><b><b>can, can’t, could, couldn’t</b></b>: They can sing very well. · I can’t speak French. · Could you do the homework?<br><b><b>be able to</b></b>: I’d like to be able to swim better. · Being able to type is a useful skill. · Will you be able to do this work yourself?' },
       { t: 'versus', title: 'can × be able to', cols: [

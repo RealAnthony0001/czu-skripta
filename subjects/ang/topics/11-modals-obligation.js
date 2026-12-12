@@ -33,6 +33,7 @@ registerTopic({
       { t: 'p', x: '<b>Have to</b> a <b>need to</b> jsou běžnější způsoby, jak vyjádřit nutnost: <i>I have to log on to the computer system.</i> · <i>You need to give me a password.</i> V mluvené angličtině lidé při instrukcích používají i <i>want to</i>: <i>Don’t tell anyone your password. You want to keep it secret.</i>' }
     ] },
     { title: 'mustn’t × don’t have to', blocks: [
+      { t: 'p', x: 'V kladné větě mají must a have to podobný význam, v záporu se ale úplně rozcházejí. Mustn’t je zákaz: nedělej to. Don’t have to ruší povinnost: můžeš, ale nemusíš. Čechy tu svádí podobnost slov, protože „nemusíš“ zní jako mustn’t. Když si nejsi jistý, zkus větu doplnit o „ale jestli chceš, tak můžeš“ – dává-li to smysl, patří tam don’t have to.' },
       { t: 'versus', title: 'Zákaz × není nutné', cols: [
         { h: 'mustn’t = zákaz', items: ['Employees <b>must not</b> accept valuable gifts from clients.', '(nesmí – je to zakázáno)'] },
         { h: 'don’t have to / don’t need to / needn’t = není nutné', items: ['It’s only a small gift. You <b>don’t need to</b> report it.', 'We have plenty of time. You <b>don’t have to</b> hurry.', 'It’s OK. You <b>needn’t</b> tell anyone.'] }
@@ -48,6 +49,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Slovesa vyjadřující povinnost se dělí do dvou skupin podle toho, jak se s nimi zachází ve větě. Skutečná modální slovesa (must, should, can) si otázku a zápor tvoří sama a po nich následuje základní tvar bez to. Have to a need to se chovají jako běžná slovesa: mají -s ve 3. osobě a v otázce a záporu potřebují do. Význam je blízký, gramatika odlišná.' },
       { t: 'svg', title: 'Stavba vět s modálními a polomodálními slovesy', x: ANG.modalsForm(), cap: 'Polomodální have to a need to se chovají jako běžná slovesa (do / does).' },
       { t: 'ex', x: '<b>Příklady z učebnice:</b><br><b>Kladná</b>: You can park here for as long as you want. · I must remember to switch off the lights. · She should agree to that. · He has to tell his customers about it right away. · She needs to ask her boss if it’s OK.<br><b>Záporná</b>: We cannot agree to that. · I mustn’t forget. · We shouldn’t worry about it. · You don’t have to report it. · He doesn’t need to report it.<br><b>Otázka</b>: Can I wear jeans? · Must I report this? · Should I wear a suit and tie? · Do I have to attend the meeting?' }
     ] }

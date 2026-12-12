@@ -26,6 +26,7 @@ registerTopic({
       { t: 'def', term: 'Čárka', x: 'If-clause může stát na začátku nebo na konci věty.', items: ['stojí-li <b>na začátku, píšeme mezi obě věty čárku</b>: <i>If you do some exercise, you’ll feel better.</i>', 'stojí-li na konci, čárka není: <i>You’ll feel better if you do some exercise.</i>'] }
     ] },
     { title: 'The zero conditional', blocks: [
+      { t: 'p', x: 'Zero conditional popisuje příčinu a následek, které platí pokaždé: zahřeješ-li led, roztaje. Není to předpověď jednoho případu, ale obecná zkušenost nebo pravidlo. Proto je v obou částech present simple a if lze bez změny významu nahradit slovem when. Podobně se tvoří i pokyny, kdy v hlavní větě stojí rozkazovací způsob.' },
       { t: 'def', term: 'Použití', x: 'Zero conditional používáme o <b>situacích a událostech, které obecně platí</b>.', items: ['if-clause říká příčinu, druhá část následek', 'místo <i>if</i> můžeme v hlavní větě použít <i>when</i> nebo <i>whenever</i>'] },
       { t: 'ex', x: 'Employees tend to be happier <b>if / when</b> they are able to contribute their ideas to plans.' },
       { t: 'svg', title: 'Stavba zero a first conditional', x: ANG.cond01(), cap: 'Obě věty používají present simple; v hlavní větě first conditional stojí <i>will</i>.' },
@@ -34,6 +35,7 @@ registerTopic({
       ] }
     ] },
     { title: 'The first conditional', blocks: [
+      { t: 'p', x: 'First conditional mluví o konkrétní budoucí situaci, která klidně může nastat: když budeš víc cvičit, budeš se cítit lépe. Čeština má budoucí čas v obou částech, a proto Čechy svádí dát will i za if. V angličtině ale podmínka stojí v přítomném čase a will jen ve výsledku. Unless znamená „pokud ne“, takže sloveso po něm už nebývá záporné.' },
       { t: 'ol', items: [
         'First conditional používáme o <b>možnosti v budoucnosti</b>. If-clause obsahuje podmínku, druhá část výsledek: <i>If you take more exercise, you’ll feel fitter.</i> · <i>You’ll save money if you use energy-efficient light bulbs.</i>',
         'V podmínkových větách můžeme místo <i>will</i> použít jiná modální slovesa: <b>may / might / can / could</b> – něco, co je jen možným výsledkem: <i>If you replace your old light bulbs for low energy ones, it <b>can</b> reduce your electricity bills.</i> · <b>should, need to, have to</b> – rada nebo silné doporučení: <i>We <b>need to</b> replace these old light bulbs if we want to reduce our electricity bills.</i> · <i>If you use a lot of electricity, you <b>should</b> consider using renewable sources of energy.</i>'

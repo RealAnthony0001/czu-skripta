@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'V nepřímé řeči předáváme cizí slova ze svého místa a ze svého času. Co bylo při rozhovoru přítomné, je při vyprávění už minulé, a proto se časy posouvají o krok zpět. Čeština to nedělá: řekneme „řekl, že přijde“, kdežto angličtina he said he would come. Platí-li výrok stále, posun není nutný.' },
       { t: 'ol', items: [
         'Nepřímou řeč používáme, abychom řekli, <b>co někdo řekl</b>. Sloveso se obvykle vrací o <b>jeden čas zpět</b>. Přímá řeč: <i>‘I’m arriving in LA on Thursday.’</i> → Nepřímá řeč: <i>She said she <b>was arriving</b> in LA on Thursday.</i>',
         '<b>Tense neměníme</b>, mluvíme-li o <b>faktech</b> nebo o něčem, co <b>stále platí</b>, nebo co se <b>stalo nedávno</b>: <i>‘Hollywood is the home of the stars.’</i> → <i>He says Hollywood <b>is</b> the home of the stars.</i> · <i>‘I phoned this morning.’</i> → <i>He says he <b>phoned</b> this morning.</i> (je to stále dnes ráno) · <i>‘I’ve never been to New York.’</i> → <i>Lauren said she <b>has never been</b> / <b>had never been</b> to New York.</i>',
@@ -28,6 +29,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Kromě času se mění všechno, co záviselo na původní situaci: zájmena (I → she), místo (here → there) a časové výrazy (tomorrow → the next day). Při převodu si proto představ, kdo, komu a kdy větu opakuje. Rozlišuj také uvozovací slovesa: po tell musí být osoba (told me), po say být nemusí.' },
       { t: 'svg', title: 'Posun časů', x: ANG.reportedTenses(), cap: 'Tabulka z učebnice: vlevo čas v přímé řeči, vpravo čas v nepřímé řeči (někdy jsou možné dvě varianty).' },
       { t: 'grid', head: ['Změna', 'Přímá řeč', 'Nepřímá řeč'], rows: [
         ['Modální slovesa', 'We’ll do it.', 'They said they <b>would</b> do it.'],

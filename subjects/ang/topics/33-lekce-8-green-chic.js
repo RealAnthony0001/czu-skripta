@@ -48,6 +48,7 @@ registerTopic({
       { t: 'tip', x: 'Scénáře k procvičení: <i>Office temperature</i> (spory o teplotu), <i>Old IT equipment</i> (stará technika s daty na discích) a <i>Recycling</i> (sběrné místo v suterénu šestipodlažní budovy, dvanáct kategorií odpadu). Máte vytvořit PowerPoint s problémem, možnostmi a rozhodnutím.' }
     ] },
     { title: 'Interaction: Planning a green office (s. 86–87)', blocks: [
+      { t: 'p', x: 'V této části se gramatika používá k řešení skutečného úkolu: navrhnout, jak zařídit ekologičtější kancelář, a domluvit se na tom s ostatními. Podmínkové věty se k tomu přirozeně hodí, protože každý návrh má následek. Prvním kondicionálem popíšeš, co se pravděpodobně stane, druhým vyzkoušíš odvážnější nápad, aniž by zněl jako hotová věc.' },
       { t: 'def', term: 'Reminder (Grammar reference s. 169 a 170)', x: 'Podmínkové věty popisují skutečné, pravděpodobné i nepravděpodobné důsledky:', items: ['reálná: <i>If we improve the ventilation, staff will feel better and be happier at work.</i>', 'nereálná: <i>If the roads were safer, I would cycle to work.</i>', 'při řešení problémů: <i>We’ve got a little problem… So what / how about if we do a little experiment?</i>'] },
       { t: 'grid', head: ['Slovo', 'Význam'], rows: [
         ['<b>refurbish / renovate</b>', 'opravit a vyzdobit, aby byl prostor zase v dobrém stavu'], ['<b>soundproof</b>', 'zvukotěsný – hluk neprochází dovnitř ani ven'],

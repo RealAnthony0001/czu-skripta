@@ -28,6 +28,7 @@ registerTopic({
       { t: 'tip', x: 'Před superlativem stojí <b>the</b> (<i>the cheapest, the most expensive</i>); za komparativem následuje <b>than</b> (<i>cheaper than</i>).' }
     ] },
     { title: 'Velký a malý rozdíl; stejnost', blocks: [
+      { t: 'p', x: 'Komparativ sám řekne jen to, že se dvě věci liší, ne jak moc. Míru rozdílu doplníme slovem před komparativem: much cheaper je o hodně levnější, slightly cheaper o trochu. Pozor, very se s komparativem nepojí, takže ne „very cheaper“. Když je něco stejné, použijeme as + přídavné jméno + as a v záporu tím vyjádříme, že první věc je „méně“: not as cheap as.' },
       { t: 'ol', items: [
         '<b>Velký rozdíl:</b> <i>a lot, much, far</i> – <i>Studying online is <b>much more flexible</b> than attending full-time classes.</i>',
         '<b>Malý rozdíl:</b> <i>slightly, a little, a bit</i> – <i>It’s also <b>a bit cheaper</b> than a traditional course.</i>',
@@ -42,6 +43,7 @@ registerTopic({
       ], x: 'Komparativ můžeš „zesílit“ nebo „zeslabit“. <i>Much</i>, <i>a lot</i> a <i>far</i> říkají, že je rozdíl velký; <i>a bit</i>, <i>a little</i> a <i>slightly</i> že je malý. Pokud jsou dvě věci stejné, použij <i>the same as</i> nebo <i>as … as</i>.' }
     ] },
     { title: 'Příslovce (comparative and superlative adverbs)', blocks: [
+      { t: 'p', x: 'Přídavné jméno popisuje věc nebo osobu, příslovce způsob, jakým se něco děje. Porovnáváme-li činnosti, potřebujeme proto stupňovat příslovce: She drives more carefully than I do. Většina jich končí na -ly a stupňuje se pomocí more a the most, krátká příslovce stejná jako přídavná jména dostanou -er a -est. Pokud si nejsi jistý, zeptej se, zda odpovídáš na otázku „jaký“, nebo „jak“.' },
       { t: 'ol', items: [
         'Komparativ příslovce používáme pro srovnání <b>dvou činností</b>: <i>I’m progressing more slowly than him.</i>',
         'Superlativ příslovce pro <b>tři a více</b> činností: <i>She tries (the) hardest.</i>'

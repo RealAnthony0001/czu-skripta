@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Past continuous v příběhu maluje pozadí: co právě probíhalo, když se něco stalo. Událost sama je v past simple. Představ si film – kamera ukazuje, že pršelo a lidé spěchali domů, a do toho zazvoní telefon. Dlouhý děj je průběhový, krátký ho přeruší. Když proti sobě stojí dva past simple, děje šly po sobě; dva past continuous říkají, že probíhaly zároveň.' },
       { t: 'ol', items: [
         '<b>Pozadí příběhu.</b> Past continuous často používáme společně s past simple: <i>It was raining so I offered him a lift.</i> · <i>She was working as a model when she got her first part in a film.</i>',
         '<b>Děj v průběhu v určitou dobu v minulosti:</b> <i>We were living in Paris at the time.</i> · <i>By the age of four, he was singing in a band with his brothers.</i>',
@@ -27,6 +28,7 @@ registerTopic({
       ], x: 'Představ si film: past continuous popisuje <b>scenérii</b> (pršelo, pracovala jako modelka), past simple <b>to, co se v ní stalo</b> (nabídl jsem odvoz, dostala roli). Past continuous je dlouhý děj, past simple krátký moment uprostřed něj.' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Tvar se skládá ze stejných dílů jako present continuous, jen sloveso be je v minulosti. Was patří k I, he, she a it, were ke všem ostatním. Protože je be pomocné sloveso, otázku tvoříme jeho přesunutím před podmět a zápor přidáním not. Sloveso s -ing se při tom nikdy nemění.' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [
         ['Kladná', '<b>was / were</b> + sloveso s koncovkou <b>-ing</b>', 'He was studying. · We were wearing security badges.'],
         ['Záporná', '<b>wasn’t</b> (was not) a <b>weren’t</b> (were not)', 'He wasn’t studying. · They weren’t wearing security badges.'],

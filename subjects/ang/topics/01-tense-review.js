@@ -31,6 +31,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Present simple', blocks: [
+      { t: 'p', x: 'Present simple popisuje to, co platí obecně, ne to, co se děje právě teď. Věta „I work in a bank“ říká, jaké je tvoje zaměstnání, i když zrovna ležíš na pláži. Používá se proto pro zvyky, trvalé situace a fakta a často ho doprovázejí slova jako usually nebo every day. Největší chybou Čechů bývá zapomenuté -s ve 3. osobě; v otázce a záporu ho přebírá pomocné sloveso does, takže u významového slovesa už není.' },
       { t: 'def', term: 'Použití', x: 'Present simple používáme o:', items: ['<b>pravidelných činnostech</b>', '<b>dlouhodobých situacích</b>', '<b>věcech, které platí vždy</b>'] },
       { t: 'ex', x: 'I often <b>listen</b> to my mp3 player on my way to work. <i>(Často poslouchám mp3 přehrávač cestou do práce.)</i><br>She <b>works</b> as a life coach. <i>(Pracuje jako životní koučka.)</i>' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [
@@ -41,6 +42,7 @@ registerTopic({
       { t: 'tip', x: 'Ve 3. osobě nese koncovku <b>-s</b> buď významové sloveso (kladná věta: <i>he works</i>), nebo pomocné <i>does</i> (záporná věta: <i>he doesn’t work</i>). Nikdy obojí najednou.' }
     ] },
     { title: 'Příslovce četnosti (Frequency adverbs)', blocks: [
+      { t: 'p', x: 'Příslovce četnosti říkají, jak často se něco děje, od always po never. V češtině je jejich místo ve větě dost volné, v angličtině pevné. Stačí si pamatovat jednu představu: příslovce stojí těsně před významovým slovesem, ale sloveso be je výjimka a příslovce se postaví až za něj. Ve větě s pomocným slovesem se proto vloží doprostřed: I have never been there.' },
       { t: 'ol', items: [
         'Příslovce četnosti obvykle stojí <b>před významovým slovesem</b>: I <b>often</b> work at weekends. · He <b>usually</b> remembers my name.',
         'Příslovce četnosti obvykle stojí <b>za slovesem <i>be</i></b>: She is <b>often</b> out of the office.'
@@ -51,6 +53,7 @@ registerTopic({
       ], x: 'Příslovce četnosti patří vždy do „středu“ věty. Pokud je ve větě významové sloveso (work, remember), příslovce se vloží před ně. Sloveso <i>be</i> se chová jinak – příslovce se řadí až za ně. Proto říkáme „I often work“, ale „She is often out“.' }
     ] },
     { title: 'Present continuous', blocks: [
+      { t: 'p', x: 'Present continuous ukazuje děj v jeho průběhu. Může probíhat přesně v této chvíli, nebo v současném období, které bereme jako dočasné – například kurz, který skončí za měsíc. Právě dočasnost ho odlišuje od present simple: „I live in Prague“ je trvalé bydliště, „I’m living in Prague“ naznačuje, že jen na čas. Čeština tento rozdíl tvarem slovesa nevyjadřuje, a proto se vždy ptej, zda jde o stav, nebo o děj na přechodnou dobu.' },
       { t: 'def', term: 'Použití', x: 'Present continuous používáme o <b>současných činnostech</b> nebo <b>krátkodobých činnostech</b>.' },
       { t: 'ex', x: 'She’s <b>talking</b> on the phone at the moment. <i>(Právě telefonuje.)</i><br>I’m <b>taking</b> an MBA course. <i>(Dělám kurz MBA – v tomto období.)</i>' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [

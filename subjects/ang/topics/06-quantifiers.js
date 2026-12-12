@@ -26,6 +26,7 @@ registerTopic({
       { t: 'svg', title: 'Které výrazy s čím', x: ANG.quantVenn(), cap: 'Uprostřed výrazy, které se pojí s oběma skupinami.' }
     ] },
     { title: 'Přehled quantifiers', blocks: [
+      { t: 'p', x: 'Quantifiers říkají, kolik něčeho je, aniž bychom uváděli přesné číslo. Než některý použiješ, polož si otázku, zda se podstatné jméno dá počítat. Vejce spočítat lze (many eggs), mléko ne (much milk). Pozor, angličtina to někdy vidí jinak než čeština – nepočitatelné jsou například advice, information nebo bread. Výrazy a lot of a some fungují s oběma druhy, takže jsou bezpečnou volbou.' },
       { t: 'grid', head: ['Výraz', 'Použití', 'Příklad'], rows: [
         ['<b>much</b>', 'nepočitatelná; hlavně <b>v záporu, otázkách a po <i>too</i></b>', 'I’ve got too much food. I can’t eat it all. · There isn’t much milk in this tea. · How much salt do you put in that?'],
         ['<b>many</b>', 'počitatelná (množné číslo); hlavně <b>v záporu, otázkách a po <i>too</i></b>', 'I’ve got too many bags. · There aren’t many eggs in the fridge. · How many grams of rice do we need?'],
@@ -40,6 +41,7 @@ registerTopic({
       { t: 'tip', x: 'Obě rodiny výrazů se rozlišují jednoduše: <b>počitatelné = many, a few, few, too many</b>; <b>nepočitatelné = much, a little, little, too much</b>. <b>A lot of, enough, any, no, none</b> jdou s oběma.' }
     ] },
     { title: 'Malé množství: a little / a few × (very) little / (very) few', blocks: [
+      { t: 'p', x: 'Jediné písmeno a tady mění náladu celé věty. „I have a little time“ znamená, že trochu času mám a můžeme se sejít; „I have little time“ znamená, že ho mám málo a nestíhám. Množství může být stejné, liší se postoj mluvčího. Česky to odpovídá rozdílu mezi „pár přátel“ a „málo přátel“. Little patří k nepočitatelným podstatným jménům, few k počitatelným.' },
       { t: 'versus', title: 'a few / a little × few / little', cols: [
         { h: 'a few / a little', items: ['There are <b>a few</b> eggs in the fridge.', 'I’ve put <b>a little</b> chicken in the salad.', '= malé množství, s neutrálním významem'] },
         { h: '(very) few / (very) little', items: ['There are <b>few</b> healthy dishes in a fast food restaurant.', 'I have <b>little</b> time to cook these days.', '= málo, méně, než bychom chtěli'] }

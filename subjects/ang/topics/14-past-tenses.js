@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Past simple', blocks: [
+      { t: 'p', x: 'Past simple vypráví o tom, co v minulosti skončilo. Posluchač ví nebo předpokládá, kdy se to stalo, a spojení s dneškem není důležité. Je to základní čas vyprávění, ve kterém jdou události za sebou tak, jak se staly. Jakmile se objeví údaj jako yesterday, in 1896 nebo last month, je past simple téměř jistá volba.' },
       { t: 'def', term: 'Použití', x: 'Past simple používáme o <b>ukončených dějích a situacích v minulosti</b>.', items: ['mohly se stát nedávno i dávno', 'častým použitím je <b>vyprávění příběhů</b>'] },
       { t: 'ex', x: 'I <b>saw</b> the film a few days ago.<br>The first modern Olympic Games <b>were</b> in April 1896.<br>I <b>went</b> to a conference last month and <b>met</b> an old colleague.<br>A funny thing <b>happened</b> to me on my commute to work yesterday.' },
       { t: 'svg', title: 'Stavba vět v past simple', x: ANG.pastSimpleForm(), cap: 'Sloveso be má vlastní tvary was / were bez pomocného did.' },

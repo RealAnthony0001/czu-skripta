@@ -18,6 +18,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Přehled pravidel', blocks: [
+      { t: 'p', x: 'Když po jednom slovese následuje druhé, čeština použije infinitiv skoro vždy, angličtina si vybírá mezi to + základním tvarem, samotným základním tvarem a -ing. Rozhoduje o tom první sloveso. Často pomůže představa: to míří dopředu, k tomu, co se teprve má stát (want, plan, hope), kdežto -ing mluví o činnosti jako o zkušenosti (enjoy, finish). Pravidlo ale neplatí vždy, a proto je nejlepší učit se sloveso rovnou s tvarem, který po něm následuje.' },
       { t: 'svg', title: 'Který tvar po kterém slovesu?', x: ANG.patternsToIng(), cap: 'Nahoře čtyři skupiny sloves, dole pět dalších pravidel.' },
       { t: 'grid', head: ['Situace', 'Pravidlo', 'Příklad'], rows: [
         ['It + adjektivum', '<b>to</b> + základní tvar', 'It’s polite <b>to compliment</b> the cooking and your host. · It’s important <b>to give</b> people gifts in my country.'],
@@ -50,6 +51,7 @@ registerTopic({
       ], x: 'U těchto tří sloves rozhoduje tvar o tom, <b>co se stalo nebo stane</b>. <i>Stop to have lunch</i> = přestanu dělat něco jiného a dám si oběd; <i>stop sending</i> = přestanu s tím, co jsem dělal. <i>Try to be</i> = vynaložím úsilí; <i>try eating</i> = zkusím jako pokus. <i>Remember to take</i> = nezapomenu to udělat; <i>remember visiting</i> = pamatuji si, že jsem to udělal.' }
     ] },
     { title: '-ing tvary (Use)', blocks: [
+      { t: 'p', x: 'Koncovka -ing má v angličtině několik úloh a stejný tvar může být jednou sloveso, jindy přídavné nebo podstatné jméno. Pozná se to podle místa ve větě: po be popisuje průběh děje, před podstatným jménem vlastnost a na začátku věty jako podmět pojmenovává činnost. V češtině takové podstatné jméno obvykle končí na -ní: swimming, plavání.' },
       { t: 'ol', items: [
         '<b>Tvoří část průběhových časů:</b> <i>Young Europeans are still reading books.</i> · <i>She was waiting for 20 minutes before her coffee arrived.</i>',
         '<b>Některá přídavná jména končí na -ing:</b> <i>It’s surprising, isn’t it?</i>',

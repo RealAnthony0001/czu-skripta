@@ -62,6 +62,7 @@ registerTopic({
       { t: 'svg', title: 'Jak z rozhovoru vytěžit spojení', x: ANG.l11Network(), cap: 'Seznámit se, vyměnit informace, nabídnout pomoc a propojit.' }
     ] },
     { title: 'Interaction: Team-building (s. 118–119)', blocks: [
+      { t: 'p', x: 'Cílem je vybrat a obhájit vhodnou společnou aktivitu pro tým. Budeš k tomu potřebovat popsat, o co jde, a přesně to umožňují vztažné věty: an activity which helps people…. Present perfect continuous se hodí k vysvětlení, proč tým akci potřebuje, protože popisuje, co se v poslední době dělo.' },
       { t: 'def', term: 'Reminder (Grammar reference s. 173 a 162)', x: 'Vztažná zájmena a present perfect continuous:', items: ['<b>which / that</b> pro věci (<i>A team-building event is one which / that encourages a group of people to work well together.</i>)', '<b>who / that</b> pro lidi (<i>Time penalty points are deducted for any teams who / that are late.</i>)', '<b>present perfect continuous</b> = nedokončená činnost od minulosti do teď (<i>We’ve been organizing this year’s event.</i>)', 'i nedávná činnost s důsledkem (<i>People have been complaining that the party’s cancelled.</i>)'] },
       { t: 'grid', head: ['Akce', 'Co nabízí'], rows: [
         ['<b>A Pureoutdoors</b>', 'přizpůsobené akce: fyzické (lanové aktivity, lukostřelba, kajak, mountain bike, ledovce) i nefyzické (kvízy, hádanky, puzzle); posiluje důvěru a sebevědomí'],

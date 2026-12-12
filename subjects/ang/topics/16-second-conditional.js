@@ -16,6 +16,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Second conditional otevírá představu: co by bylo, kdyby věci byly jinak, než jsou. „If I had a car“ říká především to, že auto nemám. Minulý čas tu tedy neznamená minulost, ale vzdálenost od skutečnosti, podobně jako české „kdybych měl“. Volba mezi prvním a druhým kondicionálem ukazuje, jak pravděpodobná situace mluvčímu připadá.' },
       { t: 'ol', items: [
         'Second conditional používáme o <b>imaginárních nebo nereálných situacích</b>: <i>If I <b>had</b> the time, I’<b>d have</b> a long holiday.</i> (nemám čas) · <i>If I <b>were</b> the mayor, I <b>would ban</b> cars in the city centre.</i> (nejsem starosta)',
         'Můžeme použít i jiná modální slovesa, např. <b>could</b> a <b>might</b>, když mluvíme o možnostech: <i>If you wanted to be eco-friendly, you <b>could</b> stop using plastic bags.</i> · <i>If you cycled to work, you <b>might</b> get fit.</i>',
@@ -28,6 +29,7 @@ registerTopic({
       { t: 'ex', x: 'If I <b>were</b> in your situation, I’d resign.' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Podmínka je v past simple, výsledek má would a základní tvar. Would do části s if nepatří, i když české „by“ je v obou částech (kdybych měl, koupil bych). U slovesa be se pro všechny osoby používá were, hlavně ve formální řeči a v ustáleném „If I were you“, kterým se dává rada. Pořadí částí se dá prohodit, čárka se píše jen tehdy, když věta začíná podmínkou.' },
       { t: 'svg', title: 'Stavba second conditional', x: ANG.cond2(), cap: 'Obě části jsou „posunuté“ do minulosti – past simple v if-clause, <i>would</i> v hlavní větě.' },
       { t: 'grid', head: ['Pravidlo', 'Příklad'], rows: [
         ['<b>if + past simple, would / wouldn’t + základní tvar</b>', 'If we didn’t have a car, we would take the bus. · If I was rich, I wouldn’t work.'],

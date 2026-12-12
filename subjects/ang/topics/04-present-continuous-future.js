@@ -14,6 +14,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Present continuous umí popsat i budoucnost, a to tehdy, když je něco pevně domluvené s dalšími lidmi nebo zařízené. Představ si to jako zápis v diáři: čas je daný, místo rezervované a druhá strana o tom ví. Budoucí význam prozradí časový údaj (on Thursday, next week) nebo souvislost. Bez něj by věta znamenala, že děj probíhá právě teď.' },
       { t: 'def', term: 'Použití', x: 'Present continuous používáme o <b>budoucích plánech a domluvách</b>.', items: ['ať jde o něco, co už je zapsané, naplánované nebo domluvené'] },
       { t: 'ex', x: 'We’re <b>meeting</b> at 3.30 on Thursday. <i>(Máme to v diáři.)</i><br>I’m not <b>seeing</b> him on Friday. <i>(Není to naplánované.)</i><br>What time are you <b>arriving</b>? <i>(Jaký je rozpis?)</i>' },
       { t: 'svg', title: 'Tvoření a použití', x: ANG.presContFutureForm(), cap: 'Tvoření je stejné jako u present continuous – liší se jen to, že mluvíme o budoucím čase (proto je v těchto větách časový údaj).' },

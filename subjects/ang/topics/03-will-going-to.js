@@ -36,6 +36,7 @@ registerTopic({
       { t: 'ex', x: '<b>Příklady z učebnice:</b><br><b>Kladná</b>: I’ll see you on Friday. · She’ll take questions at the end of her speech.<br><b>Záporná</b>: He won’t be here for at least half an hour.<br><b>Otázka</b>: What time will he get here?<br><b>Krátká odpověď</b>: Will it work? Yes, it will. / No, it won’t.' }
     ] },
     { title: 'going to', blocks: [
+      { t: 'p', x: 'Going to spojuje budoucnost s přítomností: něco už teď ukazuje, co se stane. Buď je to naše rozhodnutí, které jsme udělali dřív, než o něm mluvíme, nebo viditelný náznak, například černé mraky. Tím se liší od will, které se hodí pro rozhodnutí v okamžiku řeči a pro názory na budoucnost bez konkrétního důkazu.' },
       { t: 'ol', items: [
         '<b>záměry a plány:</b> <i>I’m going to visit my sister tomorrow.</i> (koupil jsem si letenku a čeká mě) · <i>They’re going to open a new office in Shanghai.</i> (už se rozhodli)',
         '<b>předpověď podle toho, co teď vidíme:</b> <i>There are black clouds. It’s going to rain.</i> · <i>The train’s delayed. We’re going to be late.</i>'
@@ -53,6 +54,7 @@ registerTopic({
       ] },
     ] },
     { title: 'Budoucí možnost: may, might, could', blocks: [
+      { t: 'p', x: 'Ne vždy si budoucností jsme jisti. Will zní jako předpověď, za kterou si stojíme, kdežto may, might a could říkají „možná ano, možná ne“. V češtině bychom řekli „možná přijdu“ nebo „mohl bych přijít“. Pozor na tvar: jsou to modální slovesa, takže po nich stojí základní tvar bez to a ve 3. osobě nemají -s.' },
       { t: 'ol', items: [
         '<i>May, might</i> a <i>could</i> říkají, že je děj v budoucnu <b>možný, ale nejistý</b>: <i>I may be late. / I might be late. / I could be late.</i>',
         '<i>Could</i> často znamená i <b>návrh</b>: <i>We could call his mobile and see if he answers.</i>',

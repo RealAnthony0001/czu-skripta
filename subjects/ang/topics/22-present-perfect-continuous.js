@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Present perfect continuous popisuje činnost, která začala v minulosti a pokračuje dodnes nebo právě skončila a je vidět její následek. Od prostého present perfect se liší důrazem. „I’ve read the book“ sděluje výsledek, knihu mám přečtenou; „I’ve been reading the book“ zdůrazňuje, čím jsem trávil čas, a dočtená být nemusí. U stavových sloves jako know se průběhový tvar nepoužívá.' },
       { t: 'ol', items: [
         '<b>Neukončené činnosti</b> s <i>for</i> a <i>since</i>: A: <i>How long have you been learning to play the piano?</i> B: <i>For a few years now.</i>',
         '<b>Vysvětlení současných důsledků činnosti:</b> <i>You’ve been running, haven’t you? You’re out of breath.</i> · <i>He’s tired because he’s been working a lot lately.</i>',
@@ -26,6 +27,7 @@ registerTopic({
       { t: 'svg', title: 'Činnost a její důsledek', x: ANG.ppcContrast(), cap: 'Continuous ukazuje na <b>činnost</b>, která měla vliv na přítomnost.' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Tvar spojuje dva už známé časy: have / has been je z předpřítomného, koncovka -ing z průběhového. Podle osoby se mění jen have nebo has, been zůstává. Dobu trvání uvádí for (jak dlouho), začátek since (od kdy). Čeština v takových větách používá přítomný čas – „učím se už rok“ – a právě proto se zde tak často chybuje.' },
       { t: 'svg', title: 'Stavba present perfect continuous', x: ANG.ppcForm(), cap: 'Kladná věta: podmět + have / has + been + sloveso s -ing; záporná haven’t / hasn’t been + -ing; otázka přehodí have / has a podmět.' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [
         ['Kladná', '<b>have / has + been + verb-ing</b>', 'I/You/We/They <b>have been living</b> here for three years. · He/She/It <b>has been living</b> here since 2008.'],

@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Co se opakuje', blocks: [
+      { t: 'p', x: 'Poslední lekce spojují složitější stavby, které se ale skládají ze známých dílů: příčestí, pomocných sloves a slovosledu. Než si je zopakuješ, ověř si, že bezpečně znáš třetí tvary nepravidelných sloves – potřebuješ je ve třetím kondicionálu, po should have i v trpném rodě. U nepřímé řeči a nepřímých otázek sleduj hlavně slovosled.' },
       { t: 'grid', head: ['Lekce', 'Téma', 'Klíčový obsah'], rows: [
         ['10 Right and wrong', 'Third conditional · <i>should have</i> · blame, fault, make, do · Saying sorry', 'jiná minulost, kritika, omluvy'],
         ['11 Working together', 'Relative pronouns · Present perfect continuous · Writing emails 2 · Networking', 'vztažné věty, e-maily, kontakty'],

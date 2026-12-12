@@ -16,6 +16,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Přímá otázka může na cizího člověka působit stroze. Angličtina ji proto často zabalí do zdvořilého úvodu, podobně jako česká věta „Mohl byste mi říct…“. Význam zůstává stejný, změní se tón. Hodí se to hlavně v obchodním styku, u cizích lidí a u osobnějších témat.' },
       { t: 'ol', items: [
         'Někdy se neptáme přímo, ale začneme frázemi jako <i>Do you know…?, Could you tell me/us…?, I’d like to know…, I’d be interested to know…</i>: <i>What time does the film start?</i> → <i>Do you know what time the film <b>starts</b>?</i> · <i>Could you tell me/us what time the film <b>starts</b>?</i> · <i>What did you think of the film?</i> → <i>I’d like to know what you <b>thought</b> of the film.</i> · <i>I’d be interested to know what you thought of the film.</i>',
         'Po jedné nebo dvou nepřímých otázkách obvykle <b>přejdeme na přímé otázky</b>: <i>Do you know when they’re getting married?</i> (nepřímá) · <i>Could you tell me if it’s going to be a big wedding?</i> (nepřímá) · <i>So, how many guests are coming?</i> (přímá)',
@@ -24,6 +25,7 @@ registerTopic({
       { t: 'svg', title: 'Přímá × nepřímá otázka – pořadí slov', x: ANG.embedded(), cap: 'V nepřímé otázce stojí podmět před slovesem jako v oznamovací větě.' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Tázací slovosled má už úvodní fráze, a tak se v druhé části nemůže objevit znovu. Ta se chová jako oznamovací věta: podmět stojí před slovesem a do, does i did zmizí, přičemž čas přebírá významové sloveso. Není-li v otázce tázací slovo, spojíme obě části slovem if, které zde odpovídá českému „jestli“.' },
       { t: 'grid', head: ['Přímá otázka', 'Nepřímá otázka'], rows: [
         ['Změň pořadí slov v přímé otázce:<br><i>Why did he quit the show?</i>', 'Použij výraz + tázací slovo(a) + <b>běžný slovosled</b>:<br><i>Could you tell me why he quit the show?</i>'],
         ['<i>Are they planning to get married?</i>', 'Použij <b>if</b>, když tu není tázací slovo:<br><i>Do you know if they’re planning to get married?</i>']

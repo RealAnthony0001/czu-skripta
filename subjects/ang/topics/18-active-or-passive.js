@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Kdy činný, kdy trpný', blocks: [
+      { t: 'p', x: 'Obě věty mohou popsat stejnou událost a obě mohou být správně, liší se tím, na co upozorňují. Text o vědeckém objevu obvykle zajímá výsledek, proto je v něm trpný rod častý; ve vyprávění kamarádům působí činný rod přirozeněji. Trpný rod také umožní nejmenovat viníka, jako v oznámení „Byla udělána chyba“. Pokud pro něj nemáš důvod, zvol činný.' },
       { t: 'svg', title: 'Volba mezi činným a trpným rodem', x: ANG.activePassive(), cap: 'Trpný rod volíme, když nás zajímá děj, ne původce, nebo ho neznáme (formální a psaný styl); činný rod je přirozenější a osobnější (neformální styl). Často jde použít obojí.' },
       { t: 'ol', items: [
         'Trpný rod používáme častěji <b>při psaní než při mluvení</b>. Někdy jsou ale možné oba tvary: <i>This new technology <b>is being adopted</b> by many companies.</i> (passive) × <i>Many companies <b>are adopting</b> this new technology.</i> (active)',
@@ -29,6 +30,7 @@ registerTopic({
       { t: 'tip', x: 'Otázku, který tvar zní lépe, si v učebnici (cvičení 5) kladeš u každé dvojice vět: někdy dává smysl <b>obojí</b>, jindy je jasně lepší jen jeden tvar – třeba když původce neznáme (<i>the file has been accidentally deleted</i>).' }
     ] },
     { title: 'Příklady z učebnice', blocks: [
+      { t: 'p', x: 'Na dvojicích vět sleduj tři změny: předmět se přesunul na začátek, sloveso dostalo be a příčestí a původní podmět zmizel, nebo skončil za by. Potom se zeptej, proč autor zvolil právě tuto podobu. U návodů například není důležité, kdo surovinu míchá, u zpráv o záchraně zase záleží na tom, zda nás zajímají zachránci, nebo zachránění.' },
       { t: 'grid', head: ['Činný rod', 'Trpný rod'], rows: [
         ['Researchers in Tokyo have developed Saya, the robotic receptionist.', 'Saya, the robotic receptionist, has been developed by researchers in Tokyo.'],
         ['A rescue team rescued two backpackers in the Italian Alps yesterday.', 'Two backpackers were rescued in the Italian Alps yesterday.'],

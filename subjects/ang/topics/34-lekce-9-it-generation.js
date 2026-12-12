@@ -57,6 +57,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Interaction: Remote manager (s. 96–97)', blocks: [
+      { t: 'p', x: 'Kdo vede lidi na dálku, nevidí, jak na jeho slova reagují, a tak víc záleží na zdvořilosti a přesnosti. Žádost se přizpůsobuje tomu, jak velkou laskavost chceme: drobnost vyřídí krátká věta, větší prosba potřebuje úvod a vysvětlení. Trpný rod pomáhá mluvit o úkolech bez ukazování na konkrétního člověka.' },
       { t: 'def', term: 'Reminder (Grammar reference s. 170)', x: 'Trpný rod a žádosti:', items: ['<b>trpný rod</b> používáme, když nás zajímá děj, ne kdo ho dělá (<i>The photos can be uploaded.</i>)', 'nebo když původce neznáme (<i>All the containers will be shipped back.</i>)', 'malé žádosti jsou krátké (<i>A cup of coffee, please. Is it OK if I call you this evening?</i>)', 'větší bývají delší a vysvětlují se (<i>I know you’re busy, but this is urgent. Do you think you could phone them?</i>)'] },
       { t: 'grid', head: ['Absolvent', 'Práce na dálku'], rows: [
         ['<b>Tanya Wang</b> (MA Art)', 'umělkyně koordinující projekt v Hongkongu: 50 kontejnerů pomalovaných 50 umělci a odeslaných po světě; komunikuje e-mailem, Skype, videokonferencemi'],

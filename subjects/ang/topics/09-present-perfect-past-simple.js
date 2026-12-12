@@ -31,6 +31,7 @@ registerTopic({
       { t: 'p', x: '<b>Already, yet</b> a <b>not yet</b> popisují „nedokončený čas“: <i>already</i> vyjadřuje překvapení, že se něco stalo dřív, než se čekalo (<i>She’s only 28 but she’s already written three novels.</i>); <i>not yet</i> říká, že se něco, co se očekává, zatím nestalo (<i>He hasn’t found the right business partner yet.</i>).' }
     ] },
     { title: 'Tvoření (Form)', blocks: [
+      { t: 'p', x: 'Present perfect se skládá ze dvou částí a každá nese něco jiného: have nebo has spojuje větu s přítomností, příčestí říká, co se stalo. Mění se jen první část, podle osoby. Otázka a zápor se tvoří také s have, takže pomocné do sem nepatří. U pravidelných sloves má příčestí stejný tvar jako past simple, u nepravidelných je nutné se ho naučit (go – went – gone).' },
       { t: 'svg', title: 'Stavba present perfect', x: ANG.ppForms(), cap: 'Nepravidelná slovesa mají zvláštní tvar příčestí – viz seznam nepravidelných sloves (téma 25).' },
       { t: 'grid', head: ['Typ věty', 'Pravidlo', 'Příklad'], rows: [
         ['Kladná', '<b>have / has</b> + past participle', 'He/She/It <b>has worked</b> here for five years. · I/You/We/They <b>have been</b> to Italy.'],
