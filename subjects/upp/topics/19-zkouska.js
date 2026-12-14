@@ -1,21 +1,36 @@
-registerTopic({
-  id: 'zkouska', order: 19, icon: '🎓', title: 'Učení na zkoušku', src: 'podklady',
-  summary: 'Zkouškové otázky s vysvětlením a kartičkami k procvičení.',
-  key: [
-    '<b>d<sub>min</sub> = 1</b> → nezabezpečující kód',
-    '<b>d<sub>min</sub> ≥ 2</b> → zabezpečující kód',
-    '<b>d<sub>min</sub> ≥ 3</b> → samoopravný kód'
-  ],
-  sections: [
-    { title: '3. Minimální kódová vzdálenost', blocks: [
-      { t: 'p', x: 'Kód, který má minimální kódovou vzdálenost d<sub>min</sub> = 1, se nazývá kód ____.' },
-      { t: 'tip', x: 'Do odpovědi napiš jen <b>nezabezpečující</b>.' },
-      { t: 'def', term: 'Minimální kódová vzdálenost', x: 'Porovnej všechny dvojice různých platných slov. Nejmenší počet bitů, ve kterých se liší, je d<sub>min</sub>.' },
-      { t: 'ex', x: 'Jsou-li platná slova 000 a 001, stačí změnit poslední bit a vznikne jiné platné slovo. Příjemce proto nemusí chybu poznat.' },
-      { t: 'p', x: 'Kód zaručeně odhalí až d<sub>min</sub> − 1 chyb. Při vzdálenosti 2 tedy odhalí jednu chybu. Při vzdálenosti 3 už jednu chybu dokáže i opravit. <a href="#/binarni-kody">Podrobněji v tématu Binární kódy (P2)</a>.' }
-    ] }
-  ],
-  qa: [
-    { q: '3. Kód, který má minimální kódovou vzdálenost d<sub>min</sub> = 1, se nazývá kód ____. Doplň jedno slovo malými písmeny s diakritikou.', a: 'nezabezpečující' }
-  ]
-});
+(() => {
+  const questions = [
+    {
+      number: 3,
+      title: 'Minimální kódová vzdálenost',
+      q: 'Kód, který má minimální kódovou vzdálenost $d_{\\text{min}} = 1$, se nazývá kód ____. Doplň jedno slovo malými písmeny s diakritikou.',
+      a: 'nezabezpečující',
+      explanation: [
+        { t: 'p', x: 'Při přenosu se může jeden bit změnit. Příjemce pozná chybu, pokud dostane slovo, které do kódu nepatří. Proto nás zajímá, kolik bitů stačí změnit, aby z jednoho platného slova vzniklo jiné platné slovo.' },
+        { t: 'def', term: 'Minimální kódová vzdálenost', x: '$d_{\\text{min}}$ je nejmenší počet pozic, ve kterých se liší dvě různá platná kódová slova stejné délky.' },
+        { t: 'p', x: 'Při vzdálenosti 1 existuje alespoň jedna dvojice slov, která se liší v jediném bitu. Změnu tohoto bitu příjemce nepozná. Kód proto nezaručuje odhalení ani jedné chyby.' },
+        { t: 'ex', x: 'Pokud jsou platná slova <code>000</code> a <code>001</code>, změnou posledního bitu v <code>000</code> dostane příjemce platné <code>001</code>.' },
+        { t: 'grid', head: ['Minimální vzdálenost', 'Označení kódu', 'Co kód zaručuje'], rows: [
+          ['$d_{\\text{min}} = 1$', 'nezabezpečující', 'Jedna chyba může zůstat neodhalená.'],
+          ['$d_{\\text{min}} = 2$', 'zabezpečující', 'Odhalí jednu chybu.'],
+          ['$d_{\\text{min}} \\ge 3$', 'samoopravný', 'Opraví alespoň jednu chybu.']
+        ] },
+        { t: 'p', x: 'Obecně kód zaručeně odhalí až $d_{\\text{min}} - 1$ chyb. <a href="#/binarni-kody">Podrobněji v tématu Binární kódy (P2)</a>.' }
+      ]
+    }
+  ];
+
+  registerTopic({
+    id: 'zkouska', order: 19, icon: '🎓', title: 'Učení na zkoušku', src: 'podklady',
+    summary: 'U každé otázky najdeš přesnou odpověď, vysvětlení a příklad.',
+    sections: questions.map(({ number, title, q, a, explanation }) => ({
+      title: `Otázka č. ${number} – ${title}`,
+      blocks: [
+        { t: 'p', x: q },
+        { t: 'p', x: `Odpověď do testu: <b>${a}</b>` },
+        ...explanation
+      ]
+    })),
+    qa: questions.map(({ number, q, a }) => ({ q: `${number}. ${q}`, a }))
+  });
+})();
