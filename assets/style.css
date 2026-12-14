@@ -102,7 +102,7 @@ article{counter-reset:fig ex;font:16.5px/1.62 var(--serif)}
 article section{margin:0 0 40px}
 /* běžný text drží šířku textového sloupce, okraj zůstává pro marginálie */
 article section>*{max-width:calc(100% - var(--mw) - var(--gap))}
-article section>.vz,article section>figure,article section>.tbl,article section>.vsb,article section>.vs,article section>.flow,article section>.wide{max-width:none;clear:right}
+article section>.vz,article section>figure,article section>.tbl,article section>.vsb,article section>.flow,article section>.wide{max-width:none;clear:right}
 /* obrázek v textovém sloupci, popisek vedle na okraji; široký (viewBox ≥ 900) přes celou šířku s popiskem pod */
 figure.fig{display:grid;grid-template-columns:minmax(0,1fr) var(--mw);column-gap:var(--gap);align-items:end}
 figure.fig>.dg{grid-column:1}figure.fig>figcaption{grid-column:2;margin:0;max-width:none;padding-bottom:6px}
@@ -150,32 +150,37 @@ article b{font-weight:600}
 .mist li::before{content:"✕";position:absolute;left:0;top:1px;color:var(--bad);font:600 14px var(--sans)}
 
 /* ── tabulky: knižní (horní, střední a spodní linka) ─────── */
-.tbl{overflow-x:auto;margin:6px 0 20px;border-top:1.5px solid var(--text);border-bottom:1.5px solid var(--text)}
+/* 4A·1 – kompaktní mřížka pro výukové tabulky všech předmětů */
+.tbl{overflow-x:auto;margin:4px 0 14px;border:1px solid var(--line2);border-radius:2px;background:var(--panel)}
+.tbl table{border-collapse:separate;border-spacing:0;font:13.5px/1.36 var(--sans);font-variant-numeric:tabular-nums}
+.tbl :is(th,td){padding:4px 10px;vertical-align:middle;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2)}
+.tbl tr>:last-child{border-right:0}
+.tbl tbody tr:last-child td{border-bottom:0}
+.tbl th{background:var(--def-s);color:var(--def);border-bottom:2px solid var(--def);font:600 11px/1.4 var(--mono);letter-spacing:.055em;text-transform:uppercase;white-space:normal}
+.tbl th :is(.variable,.mx,code,sub,sup){text-transform:none;letter-spacing:normal}
+.tbl tbody tr:nth-child(even){background:var(--panel2)}
+.tbl td:first-child,.tbl :is(th,td:first-child) b{color:var(--def)}
+.tbl td:nth-child(2){font:12.5px/1.45 var(--mono)}
+@media(hover:hover){
+  .tbl tbody tr:hover{background:var(--def-s)}
+  .tbl td:hover{outline:1px solid var(--def);outline-offset:-1px}
+}
+@media(max-width:540px){
+  .tbl :is(th,td){padding:4px 5px}
+  .tbl th{font-size:10px;letter-spacing:0}
+  .tbl td{font-size:12px}
+  .tbl td:nth-child(2){font-size:11.5px}
+}
 table{border-collapse:collapse;width:100%;font:14px/1.45 var(--sans);font-variant-numeric:tabular-nums}
 th,td{padding:7px 14px 7px 0;text-align:left;vertical-align:top}
 th{font-weight:600;color:var(--text);border-bottom:1px solid var(--line2);white-space:nowrap}
 td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first-child{font-weight:600}
 /* tabulka s binárními sloupci: jen tak široká jako obsah, bity v buňkách (grid v app.js) */
-.tbl.bin{width:fit-content;max-width:100%}.tbl.bin table{width:auto}.tbl.bin td,.tbl.bin th{padding:5px 30px 5px 0;vertical-align:middle}
+.tbl.bin{width:fit-content;max-width:100%}.tbl.bin table{width:auto}.tbl.bin th{white-space:nowrap}
 .bits{display:inline-flex;gap:2px;vertical-align:middle}
 .bits i{font:600 12.5px/1 var(--mono);font-style:normal;width:19px;height:23px;display:grid;place-items:center;border:1px solid var(--line2);border-radius:2px;color:var(--text);background:var(--panel)}
 .bits i.s{background:color-mix(in oklch,var(--def) 32%,var(--panel));border-color:var(--def)}.bits i.gap{width:5px;border:0;background:none}
-/* tabulky vykreslené jinak: srovnání (.vs), glosář (.gl), karty (.cards), řádky (.rl) */
-.f{font:14px/1.45 var(--sans);margin-top:3px}.f span:not(.mx,.mx *){display:block;font:600 12px var(--sans);color:var(--muted)}
-.ct{font:600 15px var(--sans);color:var(--text)}
-.vs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:0 24px;margin:4px 0 20px;font:14px/1.5 var(--sans)}
 .c0{--c:var(--def)}.c1{--c:var(--warn)}.c2{--c:var(--ex)}
-.vh{font:600 14px var(--sans);padding:0 0 6px;color:var(--c);border-bottom:1.5px solid var(--text)}
-.vk{grid-column:1/-1;font:600 12.5px var(--sans);color:var(--muted);margin:10px 0 2px}
-.vc{padding:2px 0 8px;border-bottom:1px solid var(--line)}
-.gl{margin:4px 0 20px;font:15px/1.5 var(--sans)}
-.gr{display:grid;grid-template-columns:minmax(120px,28%) 1fr;gap:16px;padding:7px 0;border-bottom:1px solid var(--line)}.gr:first-child{border-top:1.5px solid var(--text)}.gr:last-child{border-bottom:1.5px solid var(--text)}
-.gt{font-weight:600}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:4px 28px;margin:4px 0 20px;font:14px/1.5 var(--sans)}
-.cd{padding:8px 0;border-top:1.5px solid var(--text)}
-.rl{margin:4px 0 20px;border-top:1.5px solid var(--text);border-bottom:1.5px solid var(--text);font:14px/1.5 var(--sans)}
-.rr{display:grid;grid-template-columns:minmax(120px,22%) 1fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--line)}.rr:last-child{border:0}
-.rf{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:4px 18px}.rf .f{margin:0}
 
 /* ── obrázky: bez rámu, číslovaný popisek pod ───────────── */
 .vz{margin:8px 0 28px;font:14px/1.5 var(--sans)}
@@ -511,8 +516,8 @@ article section{margin:0 0 26px}
 article p{margin:0 0 8px}article ul,article ol{margin:0 0 8px}article li{margin:2px 0}
 .box{margin:0 0 10px}.mn{font-size:13px;margin-bottom:12px}
 figure,.vz{margin:6px 0 18px}figcaption,.cap{font-size:13px;margin-top:6px}
-.tbl{margin:4px 0 14px}table{font-size:13.5px}th,td{padding:5px 12px 5px 0}
-.vs,.gl,.cards,.rl{margin:2px 0 14px}.flow{margin-top:14px}.tl{margin:10px 0 4px}
+table{font-size:13.5px}th,td{padding:5px 12px 5px 0}
+.flow{margin-top:14px}.tl{margin:10px 0 4px}
 details.qa summary{padding:7px 0}details.qa .a{font-size:14.5px;padding-bottom:9px}.qa-card{margin-bottom:18px}
 .vx{font-size:14.5px;margin-top:8px}
 /* barva sekce: nadpisy a linky sekcí se střídají v odstínech, bloky mají jemnou tintu */
@@ -521,7 +526,7 @@ article section:nth-of-type(5n+4){--sc:var(--ex)}article section:nth-of-type(5n+
 article section>h3,.qa-card>h3{max-width:calc(100% - var(--mw) - var(--gap))!important;font-size:20px;margin-bottom:8px;color:var(--sc);padding-bottom:3px;border-bottom:1.5px solid color-mix(in oklch,var(--sc) 45%,transparent)}
 article section>h3 .sn,.qa-card>h3 .sn{color:var(--sc);top:4px}
 article section b{color:color-mix(in oklch,var(--sc) 30%,var(--text))}
-.tbl,.vm,.vsb,.rl,.gr:first-child,.cd,.nm,.ic{border-top-color:var(--sc,var(--text))!important}
+.vm,.vsb,.nm,.ic{border-top-color:var(--sc,var(--text))!important}
 th{background:color-mix(in oklch,var(--sc,var(--def)) 12%,transparent);color:var(--sc,var(--text));padding-left:8px}td:first-child{padding-left:8px}
 .ti::before,.fs .no{border-color:var(--sc,var(--accent))}.ti .w,.fs .no{color:var(--sc,var(--accent))}
 .fs .no{background:color-mix(in oklch,var(--sc,var(--accent)) 18%,var(--bg))}
@@ -558,8 +563,7 @@ details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
 @media(max-width:700px){
   main{overflow-wrap:anywhere}main table{overflow-wrap:break-word}.qw-t{white-space:normal}
   .vm>*{padding:6px 9px}.vm ul{padding:0 9px}.vm .vmh{font-size:15px}.vm.lab .vms{min-width:0;font-size:10px}
-  .vs,.vsb{grid-template-columns:1fr}.vsb .vcol+.vcol{border-left:0;padding-left:0;border-top:1px solid var(--line)}
-  .gr,.rr{grid-template-columns:1fr;gap:2px}
+  .vsb{grid-template-columns:1fr}.vsb .vcol+.vcol{border-left:0;padding-left:0;border-top:1px solid var(--line)}
   .qw-p{grid-template-columns:1fr;gap:2px}
   .tcols{grid-template-columns:minmax(0,1fr)!important}
 }

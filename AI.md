@@ -94,7 +94,7 @@ Texty jsou HTML (`<b>`, `<sub>`, `<sup>`, `<i>`). Bloky v `blocks` (`t` = typ):
 | `def` | `term`, `x`, `items` | definice (modrý box): `x` = jedna úvodní věta (rod), `items` = odrážky (znaky, podmínky, příklady); delší než ~150 znaků nikdy jako souvislý blok |
 | `law` | `ref`, `x` | citace zákona / paragrafu |
 | `tip` / `warn` / `ex` | `x`, volitelně `items` | Zapamatuj si / Pozor / Příklad |
-| `table` | `head`, `rows` | podle tvaru: 2 sloupce → glosář; 1. hlavička „hledisko/kritérium/znak/prázdná“ → srovnání; jinak karty / řádky |
+| `table` | `head`, `rows` | kompaktní pruhovaná tabulka 4A·1 bez automatického formátování bitů |
 | `grid` | `head`, `rows` | obyčejná tabulka (hodnoty, výsledky příkladů); sloupec s binárními čísly (hlavička „bin“/„kód“, hodnota začínající 0 nebo stejná hlavička jako jiný binární sloupec) se vykreslí jako bitové buňky, mezera v čísle = skupina; v tabulce se zápornými čísly je první bit zvýrazněný jako znaménko |
 | `flow` | `title`, `steps: [{h, x}]` | očíslovaný postup |
 | `tree` | `title`, `root: {h, x, kids: [...]}` | strom: kořen nahoře, větve 1. úrovně vedle sebe ve sloupcích (max 4), hlubší úrovně pod nimi |

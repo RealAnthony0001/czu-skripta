@@ -41,7 +41,7 @@ const isBin = c => /^[01]{2,}( [01]+)*$/.test(c);
 const bits = (c, sg) => `<span class="bits">${[...c].map((d, i) => d === ' ' ? '<i class="gap"></i>' : `<i${sg && !i ? ' class="s"' : ''}>${d}</i>`).join('')}</span>`;
 function grid(b) {
   const v = c => String(c ?? '').trim();
-  const cols = b.head.map((h, j) => {
+  const cols = b.t === 'table' ? [] : b.head.map((h, j) => {
     const cs = b.rows.map(r => v(r[j])).filter(c => c && !/^[—–-]$/.test(c)), n = cs.filter(isBin).length;
     return { all: n >= 2 && n >= cs.length * 0.75, hint: /bin|kód|kod/i.test(h) || cs.some(c => isBin(c) && c[0] === '0') };
   });
@@ -49,7 +49,7 @@ function grid(b) {
   const bin = cols.map((c, j) => c.all && (c.hint || cols.some((d, k) => d.all && d.hint && b.head[k] === b.head[j])));
   const sg = b.rows.some(r => r.some(c => /^[−-]\s?\d/.test(v(c))));
   const cell = (c, j) => !bin[j] ? c : isBin(v(c)) ? bits(v(c), sg) : String(c ?? '').replace(/\b[01]{4,}\b/g, m => bits(m, sg));
-  return `<div class="tbl${bin.some(Boolean) ? ' bin' : ''}"><table><tr>${b.head.map(h => `<th>${h}</th>`).join('')}</tr>${b.rows.map(r => `<tr>${r.map((c, j) => `<td>${cell(c, j)}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  return `<div class="tbl${bin.some(Boolean) ? ' bin' : ''}"><table><thead><tr>${b.head.map(h => `<th scope="col">${/^[a-z]$/.test(h) ? `<span class="variable">${h}</span>` : h}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map((c, j) => `<td>${cell(c, j)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 // srovnání A × B jako „zrcadlo“: dva sloupce proti sobě kolem středového pruhu.
 // Stejný počet bodů → páry po řádcích; začínají-li oba body stejným „Hledisko:“, jde hledisko doprostřed.
@@ -72,7 +72,7 @@ function block(b) {
   switch (b.t) {
     case 'p': return `<p>${b.x}</p>`;
     case 'ul': case 'ol': return `<${b.t}>${b.items.map(i => `<li>${i}</li>`).join('')}</${b.t}>`;
-    case 'table': return table(b);
+    case 'table':
     case 'flow': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="flow">${b.steps.map((s, k) => `<div class="fs"><span class="no">${num(k + 1)}</span><b>${s.h}</b>${s.x ? `<p>${s.x}</p>` : ''}</div>`).join('')}</div></div>`;
     case 'pyramid': { const n = b.levels.length; return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="pyr">${b.levels.map((l, k) => `<div class="pl" style="width:${n > 1 ? 48 + 52 * k / (n - 1) : 100}%;--a:${(1 - k / (n + 1)).toFixed(2)}"><b>${l.h}</b>${l.x ? `<span>${l.x}</span>` : ''}</div>`).join('')}</div></div>`; }
     case 'tree': { // kořen nahoře, větve 1. úrovně vedle sebe ve sloupcích, hlubší úrovně pod nimi
@@ -97,15 +97,6 @@ function block(b) {
 }
 // štítky přednášek (t.lec): odstín podle čísla, světlost podle motivu (CSS .lec.p)
 const lecPills = (t, long) => semPills(t) + (t.lec || []).map(n => `<span class="lec p" title="Přednáška ${n}" style="--lh:${Math.round(n * 137.5 % 360)}">${long ? 'Přednáška ' : 'P'}${n}</span>`).join('');
-// tabulky se podle tvaru vykreslí jako: srovnání vedle sebe / glosář / karty / řádky s popisky
-function table({ head: h, rows: r }) {
-  const f = (c, k) => c ? `<div class="f"><span>${h[k]}</span>${c}</div>` : '';
-  if (h.length >= 3 && /^(|hledisko|kritérium|znak)$/i.test(h[0].trim()) && h.length <= 4)
-    return `<div class="vs" style="--n:${h.length - 1}">${h.slice(1).map((x, k) => `<div class="vh c${k}">${x}</div>`).join('')}${r.map(row => `<div class="vk">${row[0]}</div>${row.slice(1).map((c, k) => `<div class="vc c${k}">${c}</div>`).join('')}`).join('')}</div>`;
-  if (h.length === 2) return `<div class="gl">${r.map(row => `<div class="gr"><div class="gt">${row[0]}</div><div>${row[1]}</div></div>`).join('')}</div>`;
-  if (h.length <= 4 && r.length <= 6) return `<div class="cards">${r.map(row => `<div class="cd"><div class="ct">${row[0]}</div>${row.slice(1).map((c, k) => f(c, k + 1)).join('')}</div>`).join('')}</div>`;
-  return `<div class="rl">${r.map(row => `<div class="rr"><div class="ct">${row[0]}</div><div class="rf">${row.slice(1).map((c, k) => f(c, k + 1)).join('')}</div></div>`).join('')}</div>`;
-}
 const sid = (t, i) => `${t.id}-s${i}`;
 function topicHTML(t, i) {
   const src = t.src === 'doplneno' ? '<span class="badge sup" title="K tématu nebyly podklady – ověř v zákoně">doplněno mimo podklady</span>' : '<span class="badge src">z podkladů</span>';

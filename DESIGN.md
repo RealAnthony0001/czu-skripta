@@ -30,7 +30,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 ## Color
 
-- Grafit s nízkou chromou (hue 250) + rumělkový akcent (hue 33), sémantické barvy stejné světlosti (def modrá, warn jantar, ex růžová, ok zelená, bad červená). Každá sekce tématu má vlastní barvu `--sc` (střídá se def → ok → warn → ex → accent): nadpis a jeho linka, číslo sekce, tučný text, horní linka tabulek a srovnání, hlavička tabulky (tinta 12 %), čísla postupů a časové osy. Definice, citace, příklady a marginálie mají jemnou tintu své barvy.
+- Grafit s nízkou chromou (hue 250) + rumělkový akcent (hue 33), sémantické barvy stejné světlosti (def modrá, warn jantar, ex růžová, ok zelená, bad červená). Každá sekce tématu má vlastní barvu `--sc` (střídá se def → ok → warn → ex → accent): nadpis a jeho linka, číslo sekce, tučný text, horní linka srovnání, čísla postupů a časové osy. Definice, citace, příklady a marginálie mají jemnou tintu své barvy.
 - Dark: bg `oklch(0.145 0.006 250)`, panel `0.172`, panel2 `0.205`, text `0.93`, muted `0.72`, line `0.27`, line2 `0.41`, accent `oklch(0.70 0.18 33)`
 - Light: bg `oklch(0.975 0.003 250)`, panel `0.995`, panel2 `0.95`, text `0.22`, muted `0.47`, line `0.89`, line2 `0.72`, accent `oklch(0.54 0.19 32)`
 - Tinty `--*-s` jsou barva míchaná do `--panel` (neprůhledné – v diagramech nesmí prosvítat hrany)
@@ -41,7 +41,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 - Základ 4 px; mezi bloky 8–10, kolem obrázků 18, mezi sekcemi 26 (hustá sazba)
 - Radius: 3 px (tlačítka, pole, štítky, rám widgetu), jinak ostré
-- Shadow: žádné. Linky: 1.5 px barvou textu = začátek/konec celku (tabulka, srovnání, příklad), 1 px `--line` = dělení uvnitř
+- Shadow: žádné. Linky: 1.5 px barvou textu = začátek/konec celku (srovnání, příklad), 1 px `--line` = dělení uvnitř
 
 ## Layout and composition
 
@@ -59,7 +59,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - Citace zákona (`law`): kurzíva, odkaz na paragraf jako štítek
 - Příklad: číslovaný („Příklad 15.1“), mezi dvěma linkami
 - Zapamatuj si / Pozor: marginálie (★ / ▲)
-- Tabulky: knižní (horní a spodní linka 1.5 px, pod hlavičkou 1 px), tabular-nums
+- Výukové tabulky (`table` a `grid`) používají styl **4A·1 – Jemné pruhy**. Mřížka má linky 1 px, rohy 2 px a odsazení buněk 4 × 10 px. Záhlaví používá IBM Plex Mono 11 px, podklad `--def-s` a modrou linku 2 px. První sloupec je tučný modrý, druhý IBM Plex Mono 12,5 px, ostatní IBM Plex Sans 13,5 px s tabulkovými číslicemi. Sudé řádky mají pozadí `--panel2`. Na mobilu se odsazení zúží a široké tabulky lze posouvat vodorovně.
 - Binární sloupce v tabulkách (`grid`): bitové buňky (mono, rámeček `--line2`), tabulka jen tak široká jako obsah; má-li tabulka záporná čísla, první bit (znaménko) je podbarvený `--def`
 - Srovnání A × B (2 sloupce): „zrcadlo“ – levý sloupec zarovnaný doprava, pravý doleva, mezi nimi úzký pruh (`--panel2`) se znakem × v hlavičce (jen má-li nadpis bloku „×“ nebo žádný nadpis); stejný počet bodů → páry po řádcích s linkou, a začínají-li oba body stejným „Hledisko:“, hledisko (mono, verzálky) stojí v pruhu; jiný počet bodů → sloupce nezávisle bez párování. 3+ sloupce: sloupce oddělené svislou linkou. Pod srovnáním „Srozumitelně“ serifem
 - Widget: obrázek (`fig`), návod a řešení jako text, pak „▸ Vyzkoušej si“ a jediný hairline rám
