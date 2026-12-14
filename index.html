@@ -1,31 +1,41 @@
 <!doctype html>
 <html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ČZU Skripta</title><link rel="stylesheet" href="assets/style.css">
+<title>ČZU Skripta</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/icon.svg">
 <script>document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('theme')||'"dark"')</script></head>
 <body>
-<header class="top"><h1>📚 ČZU Skripta</h1><button id="theme">🌓</button></header>
-<main style="max-width:1280px;margin:0 auto"><header class="hero"><div><h2>Předměty</h2><p>Vyber si předmět.</p></div></header>
-<div class="grid scards">
-<a class="tcard scard" href="zpn/index.html"><div class="n">⚖</div><span class="vbadge st sup">Rozpracováno</span><b>Základy právních nauk</b><span class="s">EJE17E / EJE18E / EJE30E · PEF · zkouška, 5 kreditů</span>
-<div class="f">17 z 20 témat · 240 otázek · 28 diagramů · kvíz (10 otázek)</div>
-<p><b class="warn">Chybí:</b> správní právo, civilní proces a trestní právo (přednášky P9–P11). Texty jsou napsané ze znalostí bez podkladů, proto jsou zamčené a bez diagramů.</p></a>
-<a class="tcard scard" href="upp/index.html"><div class="n">💻</div><span class="vbadge st sup">Rozpracováno</span><b>Úvod do principu počítačů</b><span class="s">B-UPP · PEF · zápočet + zkouška (písemná + ústní)</span>
-<div class="f">19 témat (přednášky P1–P11) · 211 otázek · 52 diagramů</div>
-<p><b class="warn">Chybí:</b> přednáška P12 (paralelní výpočetní systémy) – zatím bez podkladů.</p></a>
-<a class="tcard scard" href="tros/index.html"><div class="n">🧭</div><span class="vbadge st src">Hotovo</span><b>Teorie řízení organizačních systémů</b><span class="s">TŘOS · Základy řízení · KMM PEF · písemný test + ústní dozkoušení</span>
-<div class="f">13 ze 13 témat · 100 otázek · 18 diagramů</div>
-</a>
-<a class="tcard scard" href="mlg/index.html"><div class="n">∧</div><span class="vbadge st src">Hotovo</span><b>Matematická logika a grafy</b><span class="s">MLG · KMF TF · zápočtové testy + písemná zkouška (75 min)</span>
-<div class="f">18 témat (přednášky P1–P12) · 100 otázek · 26 diagramů · interaktivní Quine–McCluskey</div>
-</a>
-<a class="tcard scard" href="alg/index.html"><div class="n">🧮</div><span class="vbadge st sup">Rozpracováno</span><b>Algoritmizace</b><span class="s">PEF · zápočet (testíky v Moodle, 6 z 10) + ústní zkouška</span>
-<div class="f">10 témat (přednášky P1–P3, P5 + cvičení) · 80 otázek · 21 diagramů · krokování strukturogramů</div>
-<p><b class="warn">Chybí:</b> přednáška P4 a další přednášky, rekurze a logické hádanky (oblasti zápočtu) – zatím bez podkladů.</p></a>
-<a class="tcard scard" href="ang/index.html"><div class="n">🇬🇧</div><span class="vbadge st src">Hotovo</span><b>Angličtina</b><span class="s">Lifestyle Intermediate · Coursebook · lekce 1–12, Grammar reference, Review</span>
-<div class="f">41 témat · 230 otázek · 57 diagramů · myšlenková mapa</div>
-</a>
-</div></main>
+<header class="top"><h1>ČZU Skripta</h1><button id="sbtn" title="Hledat">⌕</button><input id="q" type="search" placeholder="Hledat ve všech skriptech   /" aria-label="Hledat ve všech skriptech"><button id="theme" title="Přepnout motiv">◐ Motiv</button></header>
+<main class="home"><div id="results" hidden></div><div id="subjects"><nav class="sortbar" aria-label="Řazení předmětů">Řadit: <button class="lnk" data-sort="name">název</button> · <button class="lnk" data-sort="code">kód</button> · <button class="lnk" data-sort="count">počet témat</button></nav><div class="grid tlist subjects">
+<!-- karty předmětů: <a class="tcard" href="subjects/<id>/index.html"> kód, název, popis, počet témat; barva a kresba v assets/style.css -->
+<a class="tcard" href="subjects/zpn/index.html"><div class="lecs"><span class="lec code">EJE17E</span></div><b>Základy právních nauk</b>
+<span class="s">Přednášky a semináře (cvičení 1–6); trestní právo (P11) zatím bez podkladů</span><div class="f">20 z 21 témat</div></a>
+<a class="tcard" href="subjects/upp/index.html"><div class="lecs"><span class="lec code">B-UPP</span></div><b>Úvod do principu počítačů</b>
+<span class="s">Přednášky P1–P11; P12 (paralelní výpočetní systémy) zatím bez podkladů</span><div class="f">19 témat</div></a>
+<a class="tcard" href="subjects/tros/index.html"><div class="lecs"><span class="lec code">TŘOS</span></div><b>Teorie řízení organizačních systémů</b>
+<span class="s">Základy řízení · přednášky</span><div class="f">13 témat</div></a>
+<a class="tcard" href="subjects/mlg/index.html"><div class="lecs"><span class="lec code">MLG</span></div><b>Matematická logika a grafy</b>
+<span class="s">Přednášky P1–P12</span><div class="f">18 témat</div></a>
+<a class="tcard" href="subjects/alg/index.html"><div class="lecs"><span class="lec code">ALG</span></div><b>Algoritmizace</b>
+<span class="s">Přednášky P1–P3, P5 + cvičení; P4, rekurze a logické hádanky zatím bez podkladů</span><div class="f">10 témat</div></a>
+<a class="tcard" href="subjects/ang/index.html"><div class="lecs"><span class="lec code">ANG</span></div><b>Angličtina</b>
+<span class="s">Lifestyle Intermediate · lekce 1–12, Grammar reference, Review</span><div class="f">42 témat</div></a>
+</div></div></main>
 <script>$=s=>document.querySelector(s);$('#theme').onclick=()=>{const t=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.setItem('theme',JSON.stringify(t))}</script>
+<script>(()=>{let cur='',rev=false;const g=$('.subjects'),cards=[...g.querySelectorAll('.tcard')],v=c=>({name:c.querySelector('b').textContent,code:c.querySelector('.code').textContent,count:parseInt(c.querySelector('.f').textContent)}),
+cmp={name:(a,b)=>v(a).name.localeCompare(v(b).name,'cs'),code:(a,b)=>v(a).code.localeCompare(v(b).code,'cs'),count:(a,b)=>v(b).count-v(a).count||v(a).name.localeCompare(v(b).name,'cs')},
+sort=(k,r)=>{if(!cmp[k])k='name';cur=k;rev=!!r;cards.slice().sort((a,b)=>rev?cmp[k](b,a):cmp[k](a,b)).forEach(c=>g.appendChild(c));document.querySelectorAll('[data-sort]').forEach(b=>{const on=b.dataset.sort===k;b.classList.toggle('sel',on);b.setAttribute('aria-pressed',on);b.dataset.dir=on?(rev?'↑':'↓'):'';b.title=on?'Obrátit pořadí':''});try{localStorage.setItem('subjectSort',(rev?'-':'')+k)}catch(e){}};
+document.querySelectorAll('[data-sort]').forEach(b=>b.onclick=()=>sort(b.dataset.sort,b.dataset.sort===cur&&!rev));let k='name';try{k=localStorage.getItem('subjectSort')||k}catch(e){}sort(k.replace(/^-/,''),k[0]==='-')})()</script>
+<script src="assets/search.js"></script>
+<script>(()=>{const i=$('#q'),r=$('#results'),list=$('#subjects');let done=null;
+// hledání ve všech předmětech: dotaz je v #?q=…, předměty se načtou do skrytých iframe při prvním hledání
+const show=()=>{const q=decodeURIComponent(location.hash.startsWith('#?q=')?location.hash.slice(4):'').trim();if(document.activeElement!==i)i.value=q;
+r.hidden=q.length<2;list.hidden=!r.hidden;if(r.hidden)return;if(!done)r.innerHTML=SEARCH.html(q,[],{loading:true});
+SEARCH.load('').then(os=>{done=os;return SEARCH.find(os,q)}).then(gs=>{if(i.value.trim()===q||location.hash==='#?q='+encodeURIComponent(q))r.innerHTML=SEARCH.html(q,gs)})};
+i.oninput=()=>{const q=i.value.trim();history.replaceState(null,'',q.length>1?'#?q='+encodeURIComponent(q):location.pathname);show()};i.onfocus=()=>SEARCH.load('');
+$('#sbtn').onclick=()=>{document.body.classList.toggle('srch');i.focus()};
+addEventListener('keydown',e=>{const a=document.activeElement,typing=/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);
+if(e.key==='/'&&!typing&&!e.ctrlKey&&!e.metaKey){e.preventDefault();document.body.classList.add('srch');i.focus()}
+else if(e.key==='Escape'&&a===i){i.value='';i.blur();document.body.classList.remove('srch');history.replaceState(null,'',location.pathname);show()}});
+addEventListener('hashchange',show);show()})()</script>
 <script src="assets/week.js"></script>
 <script src="assets/version.js"></script><script src="assets/repo.js"></script>
 </body></html>
