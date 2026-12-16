@@ -1,6 +1,6 @@
 registerTopic({
-  id: 'algoritmy', order: 12, icon: '🧠', title: 'Algoritmy a strukturovaný návrh', src: 'podklady', lec: [5],
-  where: 'Přednáška 5 + Cvičení 5, 6',
+  id: 'algoritmy', order: 12, icon: '🧠', title: 'Algoritmy a strukturovaný návrh', src: 'podklady', lec: [5], sem: [5],
+  where: 'Přednáška 5 + Cvičení 5',
   summary: 'Vlastnosti algoritmu, ověření správnosti, složitost, způsoby zápisu (vývojový diagram, strukturogramy, pseudokód), základní konstrukce sekvence – selekce – iterace a strukturovaný návrh shora dolů; vyřešené příklady ze cvičení (MOD, MIN / MAX, matice, mocnina).',
   vocab: [
     { w: 'Algoritmus', x: 'Konečná posloupnost elementárních kroků, v níž je po každém kroku jednoznačně určeno, co bude následovat nebo zda výpočet končí.' },

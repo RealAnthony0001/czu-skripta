@@ -1,5 +1,5 @@
 registerTopic({
-  id: 'ieee754', order: 7, icon: '🔬', title: 'Reálná čísla: pohyblivá řádová čárka (IEEE 754)', src: 'podklady', lec: [2],
+  id: 'ieee754', order: 7, icon: '🔬', title: 'Reálná čísla: pohyblivá řádová čárka (IEEE 754)', src: 'podklady', lec: [2], sem: [4], where: 'Přednáška 2 + Cvičení 4',
   summary: 'Formát IEEE 754 single (32 bitů): znaménko, exponent s posunutou nulou, mantisa; speciální hodnoty (nula, ∞, NaN, denormalizovaná čísla) a varianty přesnosti – s vypočtenými příklady.',
   vocab: [
     { w: 'Pohyblivá řádová čárka', x: 'Zápis reálného čísla jako $\\pm 1{,}m \\cdot 2^{e}$ (znaménko, mantisa, exponent).' },

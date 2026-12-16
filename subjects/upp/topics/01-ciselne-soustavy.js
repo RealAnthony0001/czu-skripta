@@ -1,5 +1,5 @@
 registerTopic({
-  id: 'ciselne-soustavy', order: 1, icon: '🔢', title: 'Číselné soustavy a převody', src: 'podklady',
+  id: 'ciselne-soustavy', order: 1, icon: '🔢', title: 'Číselné soustavy a převody', src: 'podklady', sem: [1], where: 'Cvičení 1',
   summary: 'Poziční soustavy se základem Z (2, 8, 10, 16), rozvoj čísla, převody do desítkové a z desítkové soustavy, převody 2 ↔ 8 ↔ 16 po skupinách bitů a převod desetinných čísel – s vypočtenými příklady.',
   vocab: [
     { w: 'Základ soustavy Z', x: 'Počet cifer soustavy; v desítkové $Z = 10$, ve dvojkové $Z = 2$.' },

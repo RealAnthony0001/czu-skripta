@@ -40,6 +40,17 @@ registerTopic({
       ] },
       { t: 'tip', x: 'Autotesty jsou prakticky stejné typy příkladů jako ve cvičení (převody soustav, pravdivostní tabulky, logický důsledek, logické instrukce a masky, strukturogramy a algoritmy, datové struktury) – procvič si je v tomto skriptu.' }
     ] },
+    { title: 'Přehled cvičení (C1–C6)', blocks: [
+      { t: 'p', x: 'Témata v přehledu i v levém menu můžeš filtrovat podle jednotlivých cvičení (tlačítka C1–C6). Rozpis odpovídá dodaným prezentacím ze cvičení:' },
+      { t: 'table', head: ['Cvičení', 'Náplň', 'Témata ve skriptu'], rows: [
+        ['<b>C1</b>', 'Číselné soustavy a převody', '1'],
+        ['<b>C2</b>', 'Výrokový počet, ekvivalence a logický důsledek', '3, 4'],
+        ['<b>C3</b>', 'Hammingova vzdálenost, zabezpečující a samoopravné kódy, logické instrukce a masky', '8, 10'],
+        ['<b>C4</b>', 'Uložení celých čísel (přímý, posunutá nula, doplňkový kód) a reálných čísel (IEEE 754)', '6, 7'],
+        ['<b>C5</b>', 'Datové typy a struktury (statické, ukazatele, pole, záznam, objekt) a strukturovaný návrh algoritmů', '12, 14, 15'],
+        ['<b>C6</b>', 'Dynamické a speciální datové struktury (seznam, zásobník, fronta, soubor, databáze) a pevné disky (HDD)', '15, 16, 17']
+      ] }
+    ] },
     { title: 'Zkouška a hodnocení', blocks: [
       { t: 'flow', title: 'Průběh zkoušky', steps: [
         { h: 'Zápočet', x: 'podmínka pro připuštění' },

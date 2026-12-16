@@ -1,5 +1,5 @@
 registerTopic({
-  id: 'dynamicke-datove-struktury', order: 15, icon: '🔗', title: 'Dynamické datové struktury, ukazatele a rekurze', src: 'podklady', lec: [8],
+  id: 'dynamicke-datove-struktury', order: 15, icon: '🔗', title: 'Dynamické datové struktury, ukazatele a rekurze', src: 'podklady', lec: [8], sem: [5, 6],
   where: 'Přednáška 8 + Cvičení 5, 6',
   summary: 'Dynamické datové struktury a ukazatele (new, delete, NULL), rekurzivní definice typu, rekurze (pravidla, typy, faktoriál), jednosměrný lineární seznam se všemi operacemi, binární strom a graf – s vyřešenými příklady ze cvičení.',
   vocab: [

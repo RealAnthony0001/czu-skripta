@@ -1,5 +1,5 @@
 registerTopic({
-  id: 'specialni-datove-struktury', order: 16, icon: '📚', title: 'Zásobník, fronta, tabulka, soubor a databáze', src: 'podklady', lec: [9],
+  id: 'specialni-datove-struktury', order: 16, icon: '📚', title: 'Zásobník, fronta, tabulka, soubor a databáze', src: 'podklady', lec: [9], sem: [6],
   where: 'Přednáška 9 + Cvičení 6',
   summary: 'Speciální datové struktury: zásobník (LIFO, PUSH, POP), fronta (FIFO, cyklická fronta), tabulka (klíč, hash tabulky, kolize), soubor (sekvenční a s přímým přístupem, operace) a přechod od souborů k databázovým systémům (SŘBD, DDL, DML, DCL, DQL).',
   vocab: [

@@ -1,5 +1,5 @@
 registerTopic({
-  id: 'technicke-vybaveni-1', order: 17, icon: '🔧', title: 'Technické vybavení I: základní deska, procesor a paměti', src: 'podklady', lec: [10],
+  id: 'technicke-vybaveni-1', order: 17, icon: '🔧', title: 'Technické vybavení I: základní deska, procesor a paměti', src: 'podklady', lec: [10], sem: [6],
   where: 'Přednáška 10 + Cvičení 6',
   summary: 'Komponenty osobního počítače, základní deska (čipset, BIOS, sběrnice), výkon a taktování procesoru, CISC × RISC, fázové a proudové zpracování instrukcí (pipelining, superskalární a hyperskalární architektura, Core), paměti (RAM, cache, pevný disk, optická média, flash, SSD) a výpočet parametrů disku.',
   vocab: [

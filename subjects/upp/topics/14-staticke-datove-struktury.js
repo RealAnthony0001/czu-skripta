@@ -1,6 +1,6 @@
 registerTopic({
-  id: 'staticke-datove-struktury', order: 14, icon: '🧱', title: 'Statické datové struktury', src: 'podklady', lec: [7],
-  where: 'Přednáška 7 + Cvičení 5, 6',
+  id: 'staticke-datove-struktury', order: 14, icon: '🧱', title: 'Statické datové struktury', src: 'podklady', lec: [7], sem: [5],
+  where: 'Přednáška 7 + Cvičení 5',
   summary: 'Proměnné, konstanty a datové typy (bool, char, int, float), složené struktury – pole, soubor, množina, záznam, objekt, matice (diagonály) a hierarchie složených struktur s příklady deklarací a přístupu k položkám.',
   vocab: [
     { w: 'Datová proměnná', x: 'Symbolické označení paměťového místa; obsah se může měnit.' },
