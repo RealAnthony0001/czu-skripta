@@ -53,14 +53,43 @@ registerTopic({
       { t: 'p', x: 'Logický důsledek vystihuje, co znamená „z toho plyne“: kdykoli platí všechny předpoklady, musí platit i závěr. Na řádcích, kde některý předpoklad neplatí, nezáleží. Správnost úsudku tedy nezávisí na tom, zda jsou předpoklady skutečně pravdivé, ale jen na tom, zda mohou platit bez závěru. Najdeš-li jediné ohodnocení, kde předpoklady platí a závěr ne, máš protipříklad a úsudek je chybný.' },
       { t: 'def', term: 'Logický důsledek', x: 'Z výroků $P = \\{v_{1}, \\dots, v_{n}\\}$ logicky vyplývá výrok $d$ $(P \\models d)$, právě když <b>pro všechna ohodnocení, při nichž jsou všechny $v_{i}$ pravdivé, je pravdivý i $d$</b>.', items: ['ekvivalentně: formule $(v_{1} \\land \\dots \\land v_{n}) \\to d$ je <b>tautologie</b>', 'nebo: formule $(v_{1} \\land \\dots \\land v_{n} \\land \\neg d)$ je <b>kontradikce</b>'] },
       { t: 'svg', title: 'Logický důsledek jako inkluze', x: UPP.consequenceDiagram(), cap: 'Množina ohodnocení, kde platí všechny premisy, leží celá uvnitř množiny ohodnocení, kde platí závěr $d$ – to je $P \\models d$. Bod mimo by byl protipříklad (premisy platí, $d$ ne).' },
-      { t: 'flow', title: 'Postup ověření úsudku', steps: [
-        { h: 'Pojmenuj výroky', x: 'p: prší, q: vezmu deštník, r: zmoknu …' },
-        { h: 'Přelož premisy a závěr', x: '$v_{1}$, $v_{2}$, … a d' },
-        { h: 'Sestav tabulku', x: 'sloupce pro všechny premisy a pro d' },
-        { h: 'Posuď řádky', x: 've všech řádcích, kde jsou všechny premisy 1, musí být $d = 1$' }
-      ] },
-      { t: 'ex', x: '<b>Prší a vezmu si deštník → nezmoknu. Vezmu si deštník. ⇒ nezmoknu?</b> p: prší, q: deštník, r: zmoknu. $v_{1}$: $(p \\land q) \\to \\neg r$, $v_{2}$: $q$, d: $\\neg r$. Pro $p = 0$, $q = 1$, $r = 1$ jsou obě premisy pravdivé, ale $d = 0$. <b>Neplyne.</b>' },
       { t: 'warn', x: 'Úsudek může mít pravdivé premisy i závěr a přesto být <b>neplatný</b>. Logika zkoumá jen <b>vztah</b> premis a závěru, ne jejich pravdivost ve skutečnosti.' }
+    ] },
+    { title: 'Jak zapsat a spočítat úsudek s více předpoklady', blocks: [
+      { t: 'p', x: 'Když má úsudek více předpokladů ($v_{1}, v_{2}, \\dots, v_{n}$), potřebujeme vyjádřit, že <b>všechny předpoklady platí současně</b>, a ptáme se, zda z toho nutně plyne závěr $d$. Proto jednotlivé předpoklady spojíme <b>konjunkcí ($\\land$)</b> a celý jejich součin připojíme k závěru <b>implikací ($\\to$)</b>. Každý složený předpoklad přitom uzavři do závorek, aby se nezměnilo pořadí vyhodnocení.' },
+      { t: 'p', x: '$$\\left((v_{1}) \\land (v_{2}) \\land \\dots \\land (v_{n})\\right) \\to d$$' },
+      { t: 'flow', title: 'Postup formalizace a výpočtu', steps: [
+        { h: '1. Legenda proměnných', x: 'elementární výroky zapiš jako kladné věty ($p, q, r \\dots$); zápor řeš spojkou $\\neg$' },
+        { h: '2. Přepis premis a závěru', x: 'každou větu zadání přepiš zvlášť jako $v_{1}, v_{2}, \\dots, v_{n}$ a otázku jako $d$' },
+        { h: '3. Sestavení formule', x: 'premisy spoj konjunkcí $\\land$ (v závorkách) a s $d$ je spoj implikací $\\to$' },
+        { h: '4. Vyhodnocení', x: 'v tabulce o $2^{k}$ řádcích ověř, zda vyjde tautologie (nebo hledej protipříklad)' }
+      ] },
+      { t: 'table', head: ['Způsob výpočtu', 'Co sestavíš', 'Kdy závěr plyne / neplyne'], rows: [
+        ['Implikací (standardní tabulka)', 'Jednu formuli $(v_{1} \\land \\dots \\land v_{n}) \\to d$.', '<b>Samé 1</b> (tautologie) → plyne; aspoň jedna <b>0</b> → neplyne (řádek s 0 je protipříklad).'],
+        ['Porovnáním sloupců (z definice)', 'V tabulce sloupce pro $v_{1}, \\dots, v_{n}$ a pro $d$.', 'Zkontroluješ <b>jen řádky, kde jsou všechny premisy 1</b>: musí v nich být i $d = 1$. Ostatní řádky přeskočíš.'],
+        ['Sporem (kontradikce)', 'Formuli $v_{1} \\land \\dots \\land v_{n} \\land \\neg d$ (nebo dosazování od závěru).', '<b>Samé 0</b> (kontradikce) → plyne; řádek s <b>1</b> → protipříklad (premisy platí, ale $d = 0$).']
+      ] },
+      { t: 'ex', x: '<b>Příklad 1 – úsudek platí (2 premisy, 2 proměnné):</b> <i>„Buď je zkoušející shovívavý, nebo je kurz neužitečný. Zkoušející není shovívavý. Plyne z toho, že kurz není užitečný?“</i><br><b>Legenda:</b> $p$ = zkoušející je shovívavý, $q$ = kurz je užitečný.<br><b>Premisy a závěr:</b> $v_{1} = p \\oplus \\neg q$, $v_{2} = \\neg p$, závěr $d = \\neg q$.<br><b>Složená formule:</b> $((p \\oplus \\neg q) \\land \\neg p) \\to \\neg q$.' },
+      { t: 'grid', head: ['p', 'q', '$v_{1}: p \\oplus \\neg q$', '$v_{2}: \\neg p$', '$v_{1} \\land v_{2}$', '$d: \\neg q$', '$(v_{1} \\land v_{2}) \\to d$'], rows: [
+        ['0', '0', '1', '1', '<b>1</b>', '<b>1</b>', '<b>1</b>'],
+        ['0', '1', '0', '1', '0', '0', '1'],
+        ['1', '0', '0', '0', '0', '1', '1'],
+        ['1', '1', '1', '0', '0', '0', '1']
+      ] },
+      { t: 'p', x: 'Jediný řádek, kde platí obě premisy současně ($v_{1} \\land v_{2} = 1$), je $(p, q) = (0, 0)$ – a v něm platí i závěr $d = 1$. Výsledný sloupec implikace je samé 1 (tautologie), takže závěr z předpokladů <b>logicky vyplývá</b>.' },
+      { t: 'ex', x: '<b>Příklad 2 – úsudek neplatí (2 premisy, 3 proměnné):</b> <i>„Jestliže prší a vezmu si deštník, nezmoknu. Vezmu si deštník. Plyne z toho, že nezmoknu?“</i><br><b>Legenda:</b> $p$ = prší, $q$ = vezmu si deštník, $r$ = zmoknu.<br><b>Premisy a závěr:</b> $v_{1} = (p \\land q) \\to \\neg r$, $v_{2} = q$, závěr $d = \\neg r$.<br><b>Složená formule:</b> $(((p \\land q) \\to \\neg r) \\land q) \\to \\neg r$.' },
+      { t: 'grid', head: ['p', 'q', 'r', '$v_{1}: (p \\land q) \\to \\neg r$', '$v_{2}: q$', '$v_{1} \\land v_{2}$', '$d: \\neg r$', '$(v_{1} \\land v_{2}) \\to d$'], rows: [
+        ['0', '0', '0', '1', '0', '0', '1', '1'],
+        ['0', '0', '1', '1', '0', '0', '0', '1'],
+        ['0', '1', '0', '1', '1', '1', '1', '1'],
+        ['<b>0</b>', '<b>1</b>', '<b>1</b>', '<b>1</b>', '<b>1</b>', '<b>1</b>', '<b>0</b>', '<b>0</b>'],
+        ['1', '0', '0', '1', '0', '0', '1', '1'],
+        ['1', '0', '1', '1', '0', '0', '0', '1'],
+        ['1', '1', '0', '1', '1', '1', '1', '1'],
+        ['1', '1', '1', '0', '1', '0', '0', '1']
+      ] },
+      { t: 'p', x: 'Na řádku $(p, q, r) = (0, 1, 1)$ jsou obě premisy pravdivé ($v_{1} = 1$, $v_{2} = 1$), ale závěr je nepravdivý ($d = 0$), takže výsledná implikace dá <b>0</b>. Formule není tautologie → závěr <b>nevyplývá</b> (neprší, mám deštník, a přesto zmoknu – třeba pod sprchou).<br><b>Rychle sporem bez celé tabulky:</b> chceme najít případ, kdy $d = 0$ a všechny premisy jsou 1. Z $d = \\neg r = 0$ plyne $r = 1$, z $v_{2} = q = 1$ plyne $q = 1$. Aby platila $v_{1} = (p \\land 1) \\to 0$, musí být $p \\land 1 = 0$, tedy $p = 0$. Protipříklad $(0, 1, 1)$ tak najdeš za pár vteřin.' },
+      { t: 'tip', x: '<b>Na zkoušce a ve widgetu:</b> v písemce vždy uveď legendu proměnných, seznam premis $v_{1} \\dots v_{n}$, závěr $d$ a tabulku s mezivýsledky. V interaktivním widgetu výše ověříš úsudek s více premisami tak, že do $\\varphi$ napíšeš jejich konjunkci (např. <code>((a ∧ b) → ¬c) ∧ b</code>) a do $\\psi$ závěr (<code>¬c</code>).' }
     ] },
     { title: 'Úsudky ze cvičení 2 – řešení', blocks: [
       { t: 'p', x: 'Slovní úsudek řeš ve třech krocích: pojmenuj jednoduché výroky, přepiš předpoklady i závěr do formulí a hledej protipříklad. Hlídej hlavně směr implikace a druh spojky „nebo“ – tam vzniká nejvíc chyb. Obsah vět při řešení ignoruj; závěr, který zní rozumně, ještě nemusí z předpokladů plynout.' },
