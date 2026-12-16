@@ -35,7 +35,7 @@ registerTopic({
       { t: 'tip', x: 'Rychlé čtení záporného čísla: zneguj bity, přičti 1 a výsledek označ minus. $1111\\ 1100 \\to 0000\\ 0011 + 1 = 0000\\ 0100 = 4$ → hodnota <b>−4</b>.' }
     ] },
     { title: 'Sčítání v doplňkovém kódu', blocks: [
-      { t: 'p', x: 'Čísla A = ($a_{n - 1}$ … $a_{0}$) a B = ($b_{n - 1}$ … $b_{0}$) jsou n-bitová čísla v doplňkovém kódu.' },
+      { t: 'p', x: 'V doplňkovém kódu se kladná i záporná čísla sčítají stejným binárním postupem bez ohledu na znaménko. Čísla $A = (a_{n - 1} \\dots a_{0})$ a $B = (b_{n - 1} \\dots b_{0})$ jsou $n$-bitová čísla v doplňkovém kódu, kde nejvyšší bit zleva ($n - 1$) je znaménkový.' },
       { t: 'flow', title: 'Postup', steps: [
         { h: 'Přenosy C', x: '$c_{0} = 0$; $c_{i + 1} = 1$, pokud alespoň <b>dvě</b> z hodnot $a_{i}$, $b_{i}$, $c_{i}$ jsou 1' },
         { h: 'Součet S', x: '$s_{i} = a_{i} \\oplus b_{i} \\oplus c_{i}$' },
@@ -43,9 +43,6 @@ registerTopic({
       ] },
       { t: 'warn', x: '<b>SUM a CARRY v testu:</b> SUM = řetězec S ($n$ bitů), CARRY = <b>celý řetězec přenosů $C = c_{n}$ … $c_{0}$</b> ($n + 1$ bitů, poslední je vždy $c_{0} = 0$), ne jen přenos z nejvyššího řádu. Oba jsou podle slajdu binární řetězce; uváděj je <b>binárně i šestnáctkově</b> (bity se seskupí po čtveřicích zprava, CARRY má 9 bitů → 3 hex. číslice: 1 $0000\\ 0000 = 100_{16}$).' },
       { t: 'widget', name: 'dopln', how: ['Vyber počet bitů a zadej čísla $x$ a $y$; operaci + nebo −.', 'Kroky ukazují zakódování operandů, sčítání po bitech s přenosy, příznak přetečení $v = c_{n} \\oplus c_{n - 1}$ a výsledek.', 'Odčítání $x - y$ se počítá jako $x + (-y)$.', 'Poslední krok shrne odpověď ve tvaru testu: SUM a CARRY (celý řetězec C) binárně i šestnáctkově a platnost.'], sol: '<b>$100 + 50$ v 8 bitech:</b> $01100100 + 00110010 = 10010110$, $c_{8} = 0$, $c_{7} = 1$ → $v = 1$ = <b>přetečení</b> (150 se do rozsahu −128 … 127 nevejde). <b>$5 - 3$ ve 4 bitech:</b> $0101 + 1101 = (1)0010 = 2$; přenos z nejvyššího řádu se zahodí, $v = 0$ → výsledek je správný.', title: 'Sčítání a odčítání v doplňkovém kódu s příznakem přetečení' },
-      { t: 'def', term: 'Validační kritérium', x: 'Podle příznaku <b>v</b> se pozná, zda je součet použitelný:', items: ['<b>$v = 1$</b> → došlo k <b>přeplnění</b>: S není součtem $A + B$ a nelze ho v $n$ bitech vyjádřit', '$\\boldsymbol{v = 0} \\to S$ vyjadřuje $A + B$ (přenos z nejvyššího řádu se zahazuje)'] },
-      { t: 'ex', x: '<b>4 bity: $(+5) + (-4)$:</b> $A = 0101$, $B = 1100$. Přenosy: $c_{0} = 0$, $c_{1} = 0$, $c_{2} = 0$, $c_{3} = 1$, $c_{4} = 1$. $S = 0001$. $v = c_{4} \\oplus c_{3} = 1 \\oplus 1 = 0$ → výsledek platí: <b>+1</b>.' },
-      { t: 'ex', x: '<b>4 bity: $(+5) + (+4)$:</b> $A = 0101$, $B = 0100$ → $S = 1001$, přenosy $c_{3} = 1$, $c_{4} = 0$ → $v = 1$ → <b>přeplnění</b> (správně 9 se do −8…7 nevejde; 1001 by se četlo jako −7).' },
       { t: 'ex', x: '<b>8 bitů: $X = -117$, $Y = -32$ (typ testové úlohy).</b> $117 = 0111\\ 0101$ → negace $1000\\ 1010 \\to +1 \\to X = \\boldsymbol{1000\\ 1011}$; $32 = 0010\\ 0000$ → $1101\\ 1111 \\to +1 \\to Y = \\boldsymbol{1110\\ 0000}$. Přenos vznikne jen v nejvyšším řádu $(1 + 1)$.' },
       { t: 'grid', head: ['řád', '8', '7', '6', '5', '4', '3', '2', '1', '0'], rows: [
         ['C (carry)', '<b>1</b>', '<b>0</b>', '0', '0', '0', '0', '0', '0', '0'],
@@ -54,8 +51,27 @@ registerTopic({
         ['S (sum)', '', '0', '1', '1', '0', '1', '0', '1', '1']
       ] },
       { t: 'p', x: '<b>SUM = $0110\\ 1011 = \\mathrm{6B}_{16}$</b>, <b>CARRY = 1 $0000\\ 0000 = 100_{16}$</b>, $v = c_{8} \\oplus c_{7} = 1 \\oplus 0 = 1$ → <b>neplatný</b> (přetečení): −149 je pod −128, S by se četlo jako +107.' },
-      { t: 'ex', x: '<b>8 bitů: $100 + 50 = 150$</b> přeteče (rozsah ≤ 127): $0110\\ 0100 + 0011\\ 0010 = 1001\\ 0110$ (−106).' },
-      { t: 'tip', x: 'Přetečení nastane jen při sčítání dvou čísel <b>stejného znaménka</b>, které dá opačné znaménko. Čísla opačného znaménka nikdy nepřetečou.' }
+      { t: 'ex', x: '<b>8 bitů: $100 + 50 = 150$</b> přeteče (rozsah ≤ 127): $0110\\ 0100 + 0011\\ 0010 = 1001\\ 0110$ (−106).' }
+    ] },
+    { title: 'Jak se počítá příznak přetečení (overflow)', blocks: [
+      { t: 'p', x: 'U čísel bez znaménka stačí sledovat přenos z nejvyššího řádu ($c_{n}$). V doplňkovém kódu to ale <b>nestačí</b>: při sčítání záporných čísel přenos $c_{n} = 1$ vzniká běžně i u úplně správného výsledku (třeba $+5 + (-4) = +1$). Proto se porovnávají <b>dva nejvyšší přenosy</b> v řetězci $C = c_{n}\\,c_{n - 1}\\,\\dots\\,c_{1}\\,c_{0}$: přenos <b>do</b> znaménkového bitu ($c_{n - 1}$, druhý bit zleva) a přenos <b>ze</b> znaménkového bitu ($c_{n}$, první bit zleva).' },
+      { t: 'def', term: 'Validační kritérium (příznak přetečení v)', x: 'Příznak přetečení je nonekvivalence (XOR) dvou nejvyšších přenosů: <b>$v = c_{n} \\oplus c_{n - 1}$</b>.', items: [
+        '<b>$v = 0$</b> (přenosy $c_{n}$ a $c_{n - 1}$ jsou <b>stejné</b>: 0,0 nebo 1,1) → bez přeplnění, $S$ vyjadřuje správný součet $A + B$ (případný přenos $c_{n} = 1$ se zahazuje)',
+        '<b>$v = 1$</b> (přenosy $c_{n}$ a $c_{n - 1}$ se <b>liší</b>: 0,1 nebo 1,0) → došlo k <b>přeplnění (overflow)</b>, součet $A + B$ se do $n$ bitů nevejde a $S$ je neplatné'
+      ] },
+      { t: 'flow', title: 'Výpočet příznaku v krok za krokem', steps: [
+        { h: '1. Spočítej přenosy C', x: 'zprava od $c_{0} = 0$ až po $c_{n}$ (celkem $n + 1$ bitů; pro 4 bity $c_{4}\\dots c_{0}$, pro 8 bitů $c_{8}\\dots c_{0}$)' },
+        { h: '2. Vyber $c_{n}$ a $c_{n - 1}$', x: 'vezmi <b>první dva bity zleva</b> v řetězci $C$ (přenos ze znaménkového řádu a přenos do něj)' },
+        { h: '3. Proveď XOR', x: '$v = c_{n} \\oplus c_{n - 1}$: stejné bity dají 0 (platí), různé dají 1 (přetečení)' }
+      ] },
+      { t: 'p', x: '<b>Proč vzorec $c_{n} \\oplus c_{n - 1}$ funguje?</b> Podívej se na samotný znaménkový řád ($n - 1$): při sčítání dvou <b>kladných</b> čísel ($0 + 0$) nemůže vzniknout přenos ven ($c_{n} = 0$), takže když z nižších řádů přijde $c_{n - 1} = 1$, přepne znaménkový bit součtu na 1 (záporný výsledek → přetečení, $0 \\oplus 1 = 1$). Při sčítání dvou <b>záporných</b> čísel ($1 + 1$) naopak vždy vznikne přenos ven ($c_{n} = 1$); aby znaménkový bit zůstal 1, musí přijít i $c_{n - 1} = 1$, jinak vyjde v součtu 0 (kladný výsledek → přetečení, $1 \\oplus 0 = 1$). U čísel <b>opačného znaménka</b> ($0 + 1$ nebo $1 + 0$) platí vždy $c_{n} = c_{n - 1}$, takže $v = 0$ a přetečení nikdy nenastane.' },
+      { t: 'grid', head: ['$c_{n}$', '$c_{n - 1}$', '$v = c_{n} \\oplus c_{n - 1}$', 'Výsledek', '4bitový příklad (rozsah $-8 \\dots +7$)'], rows: [
+        ['0', '0', '<b>0</b>', 'platí', '$(+2) + (+3) = +5$: $0010 + 0011 = 0101$, $C = \\boldsymbol{00}100$'],
+        ['1', '1', '<b>0</b>', 'platí ($c_{4}$ se zahodí)', '$(+5) + (-4) = +1$: $0101 + 1100 = 0001$, $C = \\boldsymbol{11}000$'],
+        ['0', '1', '<b>1</b>', '<b>přetečení nahoru</b>', '$(+5) + (+4) = +9$: $0101 + 0100 = 1001$ ($-7$), $C = \\boldsymbol{01}000$'],
+        ['1', '0', '<b>1</b>', '<b>přetečení dolů</b>', '$(-5) + (-4) = -9$: $1011 + 1100 = 0111$ ($+7$), $C = \\boldsymbol{10}000$']
+      ] },
+      { t: 'tip', x: '<b>Rychlá křížová kontrola:</b> přetečení nastane právě tehdy, když sčítáš dvě čísla <b>stejného znaménka</b> ($a_{n - 1} = b_{n - 1}$) a výsledek má <b>opačné znaménko</b> ($s_{n - 1} \\ne a_{n - 1}$). Čísla opačného znaménka nikdy nepřetečou.' }
     ] },
     { title: 'Násobení a dělení mocninou dvojky', blocks: [
       { t: 'versus', cols: [
