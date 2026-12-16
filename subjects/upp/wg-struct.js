@@ -94,8 +94,9 @@
       if (a === 'pop') { if (!ui.z.length) { ui.msg = 'POP z prázdného zásobníku nejde (SP = 1).'; return; } const x = ui.z.pop(); ui.msg = `POP: SP se sníží na ${ui.z.length + 1}, vyjmuta položka z pozice ${ui.z.length + 1} → <b>${x}</b>. Vybíráme v opačném pořadí, než jsme vkládali (LIFO).`; }
     },
     view: ui => {
-      const o = [...Array(6)].map((_, i) => (ui.z[i] !== undefined ? box(120, 190 - i * 34, 70, 32, 'fE', ui.z[i]) : rect(120, 190 - i * 34, 70, 32, 'pd')) + text(110, 211 - i * 34, i + 1, 'e sm mu mo')).join('') + line(250, 190 - ui.z.length * 34 + 16, 196, 190 - ui.z.length * 34 + 16, 'lW', 'end') + text(256, 190 - ui.z.length * 34 + 20, `SP = ${ui.z.length + 1}`, 'sm bd tW');
-      return WG.svg(svg(420, 240, o, 420)) + WG.note(ui.msg);
+      const base = 208;
+      const o = [...Array(6)].map((_, i) => (ui.z[i] !== undefined ? box(120, base - i * 34, 70, 32, 'fE', ui.z[i]) : rect(120, base - i * 34, 70, 32, 'pd')) + text(110, base + 21 - i * 34, i + 1, 'e sm mu mo')).join('') + line(250, base - ui.z.length * 34 + 16, 196, base - ui.z.length * 34 + 16, 'lW', 'end') + text(256, base - ui.z.length * 34 + 20, `SP = ${ui.z.length + 1}`, 'sm bd tW');
+      return WG.svg(svg(420, 256, o, 420)) + WG.note(ui.msg);
     }
   }));
   WG.reg('fronta', root => WG.app(root, {
@@ -105,12 +106,13 @@
       const max = 5;
       if (a === 'clr') { Object.assign(ui, { q: [], zf: 1, kf: 0, df: 0, c: 0, msg: 'Prázdná fronta: ZF = 1, KF = 0, DF = 0.' }); return; }
       if (a === 'put') { if (ui.df === max) { ui.msg = 'Fronta je plná (DF = max).'; return; } ui.kf = (ui.kf + 1) % max; ui.q[ui.kf] = String.fromCharCode(65 + ui.c++ % 26); ui.df++; ui.msg = `Vloženo ${ui.q[ui.kf]}: KF = (KF + 1) % ${max} = ${ui.kf}${ui.kf === 0 ? ' (zalomení na začátek pole)' : ''}.`; }
-      if (a === 'get') { if (!ui.df) { ui.msg = 'Fronta je prázdná.'; return; } const x = ui.q[ui.zf]; ui.q[ui.zf] = undefined; ui.zf = (ui.zf + 1) % max; ui.df--; ui.msg = `Vyjmuto ${x} (první vložené, FIFO): ZF = (ZF + 1) % ${max} = ${ui.zf}.`; }
+      if (a === 'get') { if (!ui.df) { ui.msg = 'Fronta je prázdná.'; return; } const x = ui.q[ui.zf]; ui.q[ui.zf] = undefined; ui.zf = (ui.zf + 1) % max; ui.df--; ui.msg = `Vyjmuto ${x} (první vložené, FIFO): ZF = (ZF + 1) % ${max} = ${ui.zf}${ui.zf === 0 ? ' (zalomení na začátek pole)' : ''}.`; }
     },
     view: ui => {
-      const max = 5, X = 60, o = [...Array(max)].map((_, i) => text(X + i * 70 + 35, 16, i, 'c sm mu mo') + (ui.q[i] !== undefined ? box(X + i * 70, 24, 66, 40, 'fE', ui.q[i]) : rect(X + i * 70, 24, 66, 40, 'pd'))).join('')
-        + line(X + ui.zf * 70 + 33, 100, X + ui.zf * 70 + 33, 68, 'lD', 'end') + text(X + ui.zf * 70 + 33, 116, `ZF = ${ui.zf}`, 'c sm bd tD') + line(X + ui.kf * 70 + 33, 138, X + ui.kf * 70 + 33, 68, 'lW', 'end') + text(X + ui.kf * 70 + 33, 154, `KF = ${ui.kf}`, 'c sm bd tW');
-      return WG.svg(svg(420, 165, o, 440)) + `<div class="qw-kv"><span>DF = (KF − ZF + max + 1) % max</span><span class="mo">(${ui.kf} − ${ui.zf} + 6) % 5 = ${(ui.kf - ui.zf + 6) % 5}</span><span>počet prvků DF (proměnná)</span><span class="mo">${ui.df}</span></div>` + WG.note(ui.msg)
+      const max = 5, X = 60, y0 = 62, o = [...Array(max)].map((_, i) => text(X + i * 70 + 33, y0 - 6, i, 'c sm mu mo') + (ui.q[i] !== undefined ? box(X + i * 70, y0, 66, 40, 'fE', ui.q[i]) : rect(X + i * 70, y0, 66, 40, 'pd'))).join('')
+        + text(X + ui.zf * 70 + 33, 15, `ZF = ${ui.zf}`, 'c sm bd tD') + line(X + ui.zf * 70 + 33, 22, X + ui.zf * 70 + 33, y0 - 18, 'lD', 'end')
+        + line(X + ui.kf * 70 + 33, y0 + 70, X + ui.kf * 70 + 33, y0 + 44, 'lW', 'end') + text(X + ui.kf * 70 + 33, y0 + 86, `KF = ${ui.kf}`, 'c sm bd tW');
+      return WG.svg(svg(460, 158, o, 460)) + `<div class="qw-kv"><span>DF = (KF − ZF + max + 1) % max</span><span class="mo">(${ui.kf} − ${ui.zf} + 6) % 5 = ${(ui.kf - ui.zf + 6) % 5}</span><span>počet prvků DF (proměnná)</span><span class="mo">${ui.df}</span></div>` + WG.note(ui.msg)
         + (ui.df === max ? WG.note('Samotným vzorcem se plná fronta (max prvků) nedá odlišit od prázdné – proto se délka drží i v samostatné proměnné DF.', 'warn') : '');
     }
   }));
@@ -118,11 +120,14 @@
   // ---------- hash tabulka ----------
   WG.reg('hash', root => WG.app(root, {
     state: { k: 'NOVAK, SVOBODA, KRAL, HORAK, BLAHA, NEMEC', m: 7 },
-    top: ui => `${WG.lbl('Klíče:')}${WG.txt('k', ui.k, 'příjmení velkými písmeny', 36)}${WG.lbl('řádků tabulky:')}${WG.sel('m', [5, 7, 11].map(v => [v, v]), ui.m)}`,
+    top: ui => `${WG.lbl('Klíče:')}${WG.txt('k', ui.k, 'příjmení velkými písmeny', 44)}${WG.lbl('řádků tabulky:')}${WG.sel('m', [5, 7, 11].map(v => [v, v]), ui.m)}`,
     input: ui => { ui.m = +ui.m; },
     view: ui => {
       const m = +ui.m, keys = ui.k.toUpperCase().split(/[\s,;]+/).filter(Boolean).slice(0, 10), bad = keys.find(k => /[^A-Z]/.test(k));
+      if (!keys.length) return WG.note('Zadej alespoň jeden klíč (písmena A–Z bez diakritiky).');
       if (bad) return WG.note(`Klíč „${bad}“ smí obsahovat jen písmena A–Z bez diakritiky.`, 'bad');
+      const dup = keys.find((k, i) => keys.indexOf(k) !== i);
+      if (dup) return WG.note(`Klíč „${dup}“ je zadaný vícekrát – klíč musí být jedinečný (duplicitní klíč není hash kolize).`, 'bad');
       const h = k => [...k].reduce((a, c) => a + c.charCodeAt(0) - 64, 0) % m, sum = k => [...k].reduce((a, c) => a + c.charCodeAt(0) - 64, 0);
       const rows = [...Array(m)].map((_, t) => ({ t, own: keys.filter(k => h(k) === t) })), col = rows.filter(r => r.own.length > 1);
       return WG.tbl(['klíč k', 'součet pořadí písmen', `h(k) = součet mod ${m}`], keys.map(k => ({ cls: col.some(r => r.own.includes(k)) ? 'no' : '', cells: [k, sum(k), h(k)] })))
