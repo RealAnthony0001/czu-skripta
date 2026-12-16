@@ -176,7 +176,25 @@
       const rec = [...sent].map((c, i) => (i + 1 === ui.e ? 1 - +c : +c)).join('');
       S.push({ title: ui.e ? `Přenos: chyba na pozici ${ui.e}` : 'Přenos bez chyby', what: ui.e ? `Přenosem se převrátil bit na pozici ${ui.e}. Přijato: <b>${rec}</b>.` : 'Přenos proběhl bez chyby, přijato je totéž.', why: 'Chybu zadáváš nahoře („chyba na pozici“), aby sis zkusil, jak ji kód najde.', change: ui.e ? 'Přijaté slovo se liší na jedné pozici.' : 'Beze změny.', view: ptab(n, rec, lab, p => (p === ui.e ? 'no' : '')) });
       const sy = [...Array(k)].map((_, i) => cov(i).reduce((s, p) => s ^ +rec[p - 1], 0)), pos = sy.reduce((s, x, i) => s + (x << i), 0);
-      S.push({ title: 'Kontrola: syndrom', what: `Pro každé i spočteme XOR všech pozic, které p<sub>i</sub> pokrývá (včetně p<sub>i</sub>): ${sy.map((x, i) => `s<sub>${i + 1}</sub> = ${x}`).join(', ')}.`, why: 'Je-li skupina v pořádku, vyjde 0. Syndrom s<sub>k</sub>…s<sub>1</sub> je binárně číslo chybné pozice.', change: pos ? `Syndrom ${[...sy].reverse().join('')}₍₂₎ = <b>${pos}</b> → chyba na pozici ${pos}.` : 'Syndrom je 000… → bez chyby.', view: ptab(n, rec, lab, p => sy.some((x, i) => x && cov(i).includes(p) && p === 1 << i) ? 'hi' : '') });
+      const syRow = upto => `<div class="qw-kv"><span>syndrom (${[...Array(k)].map((_, j) => `s<sub>${k - j}</sub>`).join('')})</span><span>${[...Array(k)].map((_, j) => { const idx = k - 1 - j; return idx <= upto ? `<b>${sy[idx]}</b>` : '<span class="mu">?</span>'; }).join(' ')}</span></div>`;
+      for (let i = 0; i < k; i++) {
+        const g = cov(i), vals = g.map(p => +rec[p - 1]), ones = vals.reduce((a, b) => a + b, 0), v = sy[i];
+        S.push({
+          title: `Kontrola s${i + 1} (skupina p${i + 1})`,
+          what: `Skupina p<sub>${i + 1}</sub> pokrývá pozice ${g.join(', ')} (přijaté bity: ${g.map((p, j) => `poz. ${p} = ${vals[j]}`).join(', ')}). Počet jedniček je ${ones} (${ones % 2 ? 'lichý' : 'sudý'}).`,
+          why: 'Sudá parita: bez chyby musí být ve skupině sudý počet jedniček (XOR = 0). Lichý počet (XOR = 1) znamená, že chybný bit leží v této skupině.',
+          change: `s<sub>${i + 1}</sub> = ${vals.join(' ⊕ ')} = <b>${v}</b> ${v ? '(chyba v této skupině)' : '(skupina v pořádku)'}`,
+          view: ptab(n, rec, lab, p => (g.includes(p) ? (p === 1 << i ? (v ? 'no' : 'ok') : 'hi') : '')) + syRow(i)
+        });
+      }
+      const syBin = [...sy].reverse().join('');
+      S.push({
+        title: 'Složení syndromu',
+        what: `Jednotlivé výsledky kontrol složíme od nejvyššího k nejnižšímu: ${[...Array(k)].map((_, j) => `s<sub>${k - j}</sub> = ${sy[k - 1 - j]}`).join(', ')} → binární číslo <b>${syBin}₍₂₎ = ${pos}</b>.`,
+        why: 'Každá pozice má unikátní kombinaci paritních skupin, která odpovídá přímo jejímu binárnímu číslu.',
+        change: pos ? `Syndrom ${syBin}₍₂₎ = <b>${pos}</b> → chyba je na pozici ${pos}.` : `Syndrom ${syBin}₍₂₎ = <b>0</b> → přenos bez chyby.`,
+        view: ptab(n, rec, lab, p => (p === pos ? 'no' : '')) + syRow(k - 1)
+      });
       const fixed = [...rec].map((c, i) => (i + 1 === pos ? 1 - +c : +c)).join('');
       S.push({ title: pos ? `Oprava pozice ${pos}` : 'Nic se neopravuje', what: pos ? `Bit na pozici ${pos} převrátíme zpět: <b>${fixed}</b>.` : 'Přijaté slovo je správné.', why: 'Syndrom přímo ukazuje, který bit je chybný, proto ho stačí převrátit.', change: fixed === sent ? 'Opravené slovo je shodné s odeslaným ✓' : 'Opravené slovo se liší od odeslaného (chyb bylo víc, než SEC zvládne).', view: ptab(n, fixed, lab, p => (p === pos ? 'ok' : '')) + (ui.e && fixed === sent ? WG.note('Chyba byla nalezena a opravena.', 'ok') : '') });
       return S;
