@@ -168,6 +168,7 @@ function search(q) {
 }
 const qPh = () => scope() === 'here' ? 'Hledat v předmětu   /' : 'Hledat ve všech skriptech   /';
 function nav() {
+  const prevTop = $('#side .snav')?.scrollTop || 0;
   const nd = topics.filter(t => !locked(t) && inG(t));
   const ct = topics.find(t => location.hash === '#/' + t.id && !locked(t));
   $('#side').innerHTML = `<div class="shead">${gTabs()}${semBar()}<div class="prog"><i style="width:${nd.length ? nd.filter(t => done.has(t.id)).length / nd.length * 100 : 0}%"></i></div>
@@ -176,7 +177,8 @@ function nav() {
   ${window.QUIZZES?.length ? `<a href="#/kviz" class="${/^#\/kviz(\/|$)/.test(location.hash) ? 'cur' : ''}"><span class="n">?</span>Kvízy</a>` : ''}
   </div><div class="snav"><div class="grp">Témata</div>
   ${topics.map((t, i) => !inG(t) || !inS(t) ? '' : locked(t) ? `<a class="lock" title="Nedodělané – chybí podklady"><span class="n">${num(i)}</span>${t.title}</a>` : `<a href="#/${t.id}" class="${location.hash === '#/' + t.id ? 'cur' : ''}" title="${t.title}"><span class="n">${num(i)}</span><span class="tt">${t.title}</span>${lecPills(t)}${done.has(t.id) ? '<span class="ok">✔</span>' : ''}</a>${ct === t ? tocHTML(t) : ''}`).join('')}</div>`;
-  const sn = $('#side .snav'), cur = sn?.querySelector('a.cur'); // aktuální téma ať je v seznamu vidět
+  const sn = $('#side .snav'), cur = sn?.querySelector('a.cur'); // zachovej scroll a aktuální téma drž viditelné
+  if (sn) sn.scrollTop = prevTop;
   if (cur && (cur.offsetTop < sn.scrollTop || cur.offsetTop + cur.offsetHeight > sn.scrollTop + sn.clientHeight)) sn.scrollTop = cur.offsetTop - sn.clientHeight / 3;
 }
 // kartičky: náhodné pořadí, sebehodnocení Vím / Nevím, na konci opakování nezvládnutých

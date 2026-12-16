@@ -65,11 +65,11 @@ input,select{font-family:inherit}
 /* ── rozvržení: strom navigace | text s okrajem ──────────── */
 .layout{display:grid;grid-template-columns:256px minmax(0,1fr)}
 main{padding:36px 36px 96px 68px;min-width:0;max-width:1320px;width:100%;container-type:inline-size}
-nav.side{position:sticky;top:var(--top);height:calc(100vh - var(--top));display:flex;flex-direction:column;border-right:1px solid var(--line);font-size:13.5px;background:var(--bg)}
+nav.side{position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100dvh - var(--top));display:flex;flex-direction:column;border-right:1px solid var(--line);font-size:13.5px;background:var(--bg)}
 .shead{flex:none;padding:14px 0 8px}
-.snav{position:relative;flex:1 1 0;min-height:0;overflow:auto;padding:0 0 24px}
+.snav{position:relative;flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 0 calc(28px + env(safe-area-inset-bottom))}
 nav.side a{display:flex;gap:8px;align-items:baseline;padding:3px 14px 3px 18px;text-decoration:none;color:var(--text);line-height:1.4}
-nav.side a:hover{color:var(--accent)}
+@media(hover:hover){nav.side a:hover{color:var(--accent)}}
 nav.side a.cur{font-weight:600;color:var(--text)}nav.side a.cur .n{color:var(--accent)}
 nav.side a .n{color:var(--muted);width:20px;flex:none;font:11.5px var(--mono);font-weight:400}
 nav.side a .ok{margin-left:auto;color:var(--ok);font-size:12px}
@@ -81,7 +81,7 @@ nav.side .grp{font:600 12px var(--sans);color:var(--muted);margin:14px 18px 4px}
 .toc{margin:2px 0 8px 27px;border-left:1px solid var(--line)}
 .toc a{padding:2px 12px 2px 12px!important;color:var(--muted)!important;font-size:12.5px;font-weight:400!important}
 .toc a span{font:11px var(--mono);color:var(--muted);flex:none;min-width:28px;padding-top:1px}
-.toc a:hover{color:var(--text)!important}.toc a.act{color:var(--text)!important;box-shadow:inset 2px 0 var(--accent)}.toc a.act span{color:var(--accent)}
+@media(hover:hover){.toc a:hover{color:var(--text)!important}}.toc a.act{color:var(--text)!important;box-shadow:inset 2px 0 var(--accent)}.toc a.act span{color:var(--accent)}
 
 /* ── hlavička stránky ───────────────────────────────────── */
 .crumb,.bc{color:var(--muted);font:13px var(--sans);margin-bottom:8px}.crumb a,.bc a{color:var(--muted);text-decoration:none}.crumb a:hover,.bc a:hover{color:var(--accent)}
@@ -554,7 +554,7 @@ details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
 @media(max-width:860px){
   .burger{display:inline-flex}
   .layout{grid-template-columns:1fr}
-  nav.side{position:fixed;z-index:15;left:0;top:var(--top);width:300px;max-width:88vw;transform:translateX(-100%);transition:transform .16s var(--ease);border-right:1px solid var(--line2)}
+  nav.side{position:fixed;z-index:15;left:0;top:var(--top);bottom:0;height:auto;width:300px;max-width:88vw;transform:translateX(-100%);transition:transform .16s var(--ease);border-right:1px solid var(--line2)}
   body.nav nav.side{transform:none}
   main{padding:20px 16px 72px}
   article section>h3 .sn,.qa-card>h3 .sn{position:static;margin:0 8px 0 0;vertical-align:2px}
