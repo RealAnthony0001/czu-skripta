@@ -95,15 +95,33 @@ registerTopic({
         ['souběžný přístup více uživatelů', 'systémy ho potřebují nebo umožňují'],
         ['ochrana dat proti zneužití', 'ne každý smí provádět s daty jakékoli operace nebo vidět všechny informace']
       ] },
-      { t: 'versus', title: 'Báze dat', cols: [
-        { h: 'Tradiční pohled', items: ['báze dat = samostatné soubory', 'aplikace k nim přistupují <b>přímo</b>'] },
-        { h: 'Databázový pohled', items: ['vzájemně <b>integrované soubory</b> přístupné přes <b>SŘBD</b>', 'databáze = množina vzájemně souvisejících dat k určité problematice; SŘBD = programový aparát pro popis a manipulaci s daty'] }
-      ] },
+      { t: 'versus', title: 'Báze dat: tradiční × databázový pohled', cols: [
+        { h: 'Tradiční pohled', items: ['báze dat = samostatné soubory navržené pro konkrétní program', 'aplikace k souborům přistupují <b>přímo</b>', 'změna struktury souboru znamená přepsat všechny programy, které ho čtou'] },
+        { h: 'Databázový pohled', items: ['vzájemně <b>integrované soubory</b> uložené centrálně bez zbytečné duplicity', 'aplikace k datům přistupují <b>výhradně přes SŘBD</b>', 'struktura dat je oddělená od aplikačních programů'] }
+      ], x: 'Představ si firmu, kde fakturace, sklad i pošta potřebují adresy zákazníků. Při tradičním pohledu má každý program vlastní soubor: když se zákazník přestěhuje, musí se adresa změnit na třech místech, a když přibude nový údaj (třeba telefon), musí se upravit všechny tři programy. Při databázovém pohledu je adresa uložena na jednom místě a všechny tři programy se na ni ptají společného „správce“ (SŘBD). Změna se provede jednou a hned ji vidí všichni.' },
       { t: 'svg', title: 'Soubory × databáze', x: UPP.dbmsDiagram(), cap: 'Vlevo má každá aplikace vlastní soubor (redundance, hrozí nekonzistence); vpravo aplikace sdílejí jednu integrovanou databázi přes SŘBD.' },
-      { t: 'ul', items: [
-        '<b>Vlastnosti databázových systémů:</b> oddělené struktury aplikačních programů a datových souborů; přístup k datům jen prostřednictvím programů databázového systému; dotazy nejsou pevné; souběžný přístup více uživatelů; ochrana dat – přístupová práva.',
-        '<b>DDL</b> (Data Definition Language) – popis dat · <b>DML</b> (Data Manipulation Language) – popis algoritmu práce s daty · <b>DCL</b> (Data Control Language) – ochrana přístupu k datům · <b>DQL</b> (Data Query Language) – uživatelské dotazy: <b>SQL</b> (Structured Query Language), <b>QBE</b> (Query By Example).'
+      { t: 'def', term: 'Databáze a SŘBD (Systém řízení báze dat)', x: 'Databázový systém odděluje samotná data od programů, které s nimi pracují, a vkládá mezi ně specializovanou řídicí vrstvu:', items: [
+        '<b>databáze</b> = množina vzájemně souvisejících, integrovaných dat k určité problematice',
+        '<b>SŘBD</b> (DBMS) = programový aparát pro popis dat, manipulaci s nimi, dotazování, souběžný přístup a ochranu dat',
+        '<b>databázový systém</b> = databáze + SŘBD dohromady'
       ] },
+      { t: 'p', x: 'Databázový pohled tím přímo odstraňuje slabiny samostatných souborů. Aplikace už neřeší, v jakých blocích na disku data leží – jen pošle požadavek SŘBD, který zajistí pět klíčových vlastností:' },
+      { t: 'ul', items: [
+        '<b>Oddělení struktury dat od aplikačních programů:</b> data a jejich popis žijí v databázi, ne napevno v kódu každého programu; úprava uložení dat proto nerozbije aplikace.',
+        '<b>Přístup k datům jen prostřednictvím SŘBD:</b> jediný správce hlídá <b>konzistenci</b> i <b>integritu</b> (data odpovídají pravidlům a neukládají se zbytečně víckrát).',
+        '<b>Dotazy nejsou pevné:</b> není nutné předem programovat jednoúčelové výpisy – uživatel si může kdykoli položit nový dotaz nad libovolnou kombinací uložených údajů.',
+        '<b>Souběžný přístup více uživatelů:</b> SŘBD řídí současné čtení a změny tak, aby si více uživatelů či aplikací navzájem nepřepsalo práci.',
+        '<b>Ochrana dat – přístupová práva:</b> každý uživatel nebo role smí vidět a měnit jen tu část databáze, ke které má oprávnění.'
+      ] },
+      { t: 'p', x: 'Aby mohli správci, programátoři i koncoví uživatelé se SŘBD komunikovat, poskytuje databázový systém čtyři specializované jazyky (v praxi bývají sjednoceny pod jazyk <b>SQL</b>):' },
+      { t: 'table', head: ['Jazyk', 'Celý název', 'K čemu slouží'], rows: [
+        ['<b>DDL</b>', 'Data Definition Language', '<b>popis dat</b> – definice struktury databáze, tabulek, sloupců a jejich datových typů'],
+        ['<b>DML</b>', 'Data Manipulation Language', '<b>manipulace s daty</b> – vkládání, úprava a mazání záznamů'],
+        ['<b>DCL</b>', 'Data Control Language', '<b>ochrana přístupu k datům</b> – nastavování uživatelských účtů a přístupových práv'],
+        ['<b>DQL</b>', 'Data Query Language', '<b>uživatelské dotazy</b> – vyhledávání a výběr dat; typicky <b>SQL</b> (Structured Query Language) nebo grafické <b>QBE</b> (Query By Example)']
+      ] },
+      { t: 'ex', x: '<b>Čtyři jazyky na jedné evidenci zákazníků:</b> pomocí <b>DDL</b> správce vytvoří strukturu tabulky <i>Zakaznici</i> (ID, jméno, adresa); pomocí <b>DML</b> aplikace přidá nového zákazníka nebo mu změní adresu; pomocí <b>DQL</b> (SQL / QBE) si uživatel vyhledá všechny zákazníky z Prahy; pomocí <b>DCL</b> správce nastaví, že účetní smí adresy jen číst, ale nesmí je mazat.' },
+      { t: 'p', x: 'Podle toho, jakým způsobem databázový systém data vnitřně organizuje a propojuje, rozlišujeme čtyři základní typy databází:' },
       { t: 'table', head: ['Typ databáze', 'Příklady'], rows: [
         ['<b>relační</b> – data v provázaných tabulkách', 'MySQL, MSSQL'],
         ['<b>objektově relační</b> – relační uložení, jedním z typů dat je objekt', 'Oracle, Informix, DB2'],
