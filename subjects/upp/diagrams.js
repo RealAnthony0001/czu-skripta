@@ -134,21 +134,25 @@ const UPP = (() => {
 
   // 12) které pozice pokrývá který paritní bit
   const hammingGrid = () => {
-    const x0 = 150, w = 70, names = ['p₁', 'p₂', 'd₁', 'p₃', 'd₂', 'd₃', 'd₄'];
-    let o = text(10, 40, 'pozice', 'bd') + text(10, 78, 'binárně', 'sm mu') + text(10, 108, 'bit', 'bd');
+    const x0 = 165, w = 72, names = ['p₁', 'p₂', 'd₁', 'p₃', 'd₂', 'd₃', 'd₄'], masks = ['..1', '.1.', '1..'];
+    let o = text(10, 34, 'pozice', 'bd') + text(10, 62, 'binárně', 'sm mu') + text(10, 96, 'bit', 'bd');
     names.forEach((n, i) => {
       const p = i + 1;
-      o += text(x0 + i * w + w / 2, 40, p, 'c bd') + text(x0 + i * w + w / 2, 78, p.toString(2).padStart(3, '0'), 'c mo sm mu') + box(x0 + i * w + 4, 88, w - 8, 30, n[0] === 'p' ? 'fA' : 'b', n);
+      o += text(x0 + i * w + w / 2, 34, p, 'c bd') + text(x0 + i * w + w / 2, 62, p.toString(2).padStart(3, '0'), 'c mo sm mu') + box(x0 + i * w + 4, 74, w - 8, 30, n[0] === 'p' ? 'fA' : 'b', n);
     });
     [0, 1, 2].forEach(k => {
-      const y = 135 + k * 38;
-      o += text(10, y + 23, `p${'₁₂₃'[k]} kontroluje`, 'bd');
+      const y = 118 + k * 38;
+      o += text(10, y + 20, `p${'₁₂₃'[k]} hlídá`, 'bd') + text(90, y + 20, `(${masks[k]})`, 'mo sm mu');
       for (let i = 0; i < 7; i++) {
         const hit = ((i + 1) >> k) & 1;
         o += rect(x0 + i * w + 4, y, w - 8, 30, hit ? (i + 1 === 1 << k ? 'fA' : 'fD') : 'pd') + (hit ? text(x0 + i * w + w / 2, y + 20, '●', 'c') : '');
       }
     });
-    return svg(720, 280, o + text(360, 272, 'pozice i patří pod p<tspan dy="3" font-size="9">k</tspan><tspan dy="-3">, když má její binární zápis jedničku na k-tém místě zprava</tspan>', 'c sm mu'));
+    o += rect(10, 246, 18, 14, 'fA') + text(34, 258, 'sám paritní bit', 'sm mu') +
+      rect(145, 246, 18, 14, 'fD') + text(169, 258, 'datový bit v jeho paritě', 'sm mu') +
+      rect(330, 246, 18, 14, 'pd') + text(354, 258, 'tento řádek pozici nehlídá', 'sm mu') +
+      text(360, 286, 'příklad: sloupec 5 (101₂) hlídá p₃ a p₁, ne p₂ → při chybě vyjde syndrom s₃s₂s₁ = 101₂ = 5', 'c sm bd tD');
+    return svg(720, 302, o);
   };
 
   // 13) von Neumannovo schéma

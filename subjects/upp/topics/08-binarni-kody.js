@@ -39,22 +39,24 @@ registerTopic({
       { t: 'warn', x: 'Paritní bit odhalí chybu v <b>lichém počtu</b> bitů; dvě chyby se navzájem „vyruší“ a zůstanou nepoznány.' }
     ] },
     { title: 'Samoopravný kód – Hammingův kód SEC', blocks: [
-      { t: 'p', x: 'Z m datových bitů ($d_{1}$ … $d_{m}$) vytvoříme kód přidáním <b>k paritních bitů</b> ($p_{1}$ … $p_{k}$); slova mají délku $m + k$. Hledáme $d_{\\text{min}} = 3$ – podmínka:' },
+      { t: 'p', x: 'Jediný paritní bit pozná, <i>že</i> nastala chyba, ale neví <i>kde</i>. Abys mohl chybný bit i opravit, musí kontrola ukázat <b>přesné číslo pozice chyby</b> (1 až $m + k$), nebo 0 (bez chyby) – to je celkem $m + k + 1$ možných výsledků. Každý paritní bit dává při kontrole jednu odpověď „sedí / nesedí“ (0 nebo 1), takže $k$ paritních bitů rozliší nejvýše $2^{k}$ stavů. Odtud plyne podmínka počtu paritních bitů pro $m$ datových bitů ($d_{1} \\dots d_{m}$) a $k$ paritních bitů ($p_{1} \\dots p_{k}$):' },
       { t: 'def', term: 'Podmínka počtu paritních bitů', x: '$m + k + 1 \\le 2^{k}$. Pro $m = 4$ vychází $k = 3$ $(4 + 3 + 1 = 8 \\le 8)$; pro $m = 8$ vychází $k = 4$ $(8 + 4 + 1 = 13 \\le 16)$.' },
+      { t: 'p', x: '<b>Proč jsou paritní bity právě na pozicích 1, 2, 4, 8 … (mocniny dvojky)?</b> V binárním zápisu mají mocniny dvojky vždy <b>jedinou jedničku</b> (<code>001</code>, <code>010</code>, <code>100</code>). Každý paritní bit proto leží jen ve své vlastní kontrolní skupině a nezasahuje do ostatních paritních bitů – každý se dá spočítat přímo z datových bitů. Každá pozice ve slově je pak hlídaná unikátní kombinací paritních bitů, která odpovídá přímo jejímu binárnímu číslu.' },
       { t: 'flow', title: 'Konstrukce Hammingova kódu', steps: [
-        { h: 'Očísluj pozice', x: '1, 2, 3, 4, …' },
-        { h: 'Parity na mocniny 2', x: 'pozice 1, 2, 4, 8, 16 … jsou paritní bity' },
-        { h: 'Zbytek datové bity', x: '$d_{1}$, $d_{2}$, … postupně na ostatní pozice' },
-        { h: 'Spočti parity', x: 'p na pozici $2^{i}$ pokrývá pozice, jejichž binární zápis má bit i jedničkový' }
+        { h: 'Očísluj pozice', x: '1, 2, 3, 4, … a napiš si je binárně (<code>001</code>, <code>010</code>, <code>011</code> …)' },
+        { h: 'Parity na mocniny 2', x: 'pozice 1, 2, 4, 8 … jsou paritní bity $p_{1}, p_{2}, p_{3}, p_{4} \\dots$' },
+        { h: 'Zbytek datové bity', x: '$d_{1}, d_{2}, \\dots$ postupně na ostatní pozice (3, 5, 6, 7 …)' },
+        { h: 'Spočti parity', x: '$p_{k}$ hlídá všechny pozice, které mají v binárním zápisu <b>1 na $k$-tém místě zprava</b> (sudá parita = XOR)' }
       ] },
       { t: 'grid', head: ['Pozice', '1', '2', '3', '4', '5', '6', '7', '8'], rows: [
         ['Bit', '$p_{1}$', '$p_{2}$', '$d_{1}$', '$p_{3}$', '$d_{2}$', '$d_{3}$', '$d_{4}$', '$p_{4}$']
       ] },
-      { t: 'svg', title: 'Co který paritní bit kontroluje (m = 4, k = 3)', x: UPP.hammingGrid(), cap: 'Chybný bit pozná syndrom: jeho číslo je binárně složené z výsledků kontrol $p_{3}$ $p_{2}$ $p_{1}$.' },
+      { t: 'svg', title: 'Co který paritní bit kontroluje (m = 4, k = 3)', x: UPP.hammingGrid(), cap: 'Jak obrázek číst: podívej se na binární číslo sloupce. Řádek $p_{1}$ hlídá sloupce končící jedničkou (<code>..1</code>: pozice 1, 3, 5, 7), $p_{2}$ jedničku uprostřed (<code>.1.</code>: 2, 3, 6, 7) a $p_{3}$ první jedničku (<code>1..</code>: 4, 5, 6, 7). Červený puntík je sám paritní bit, modré puntíky jsou datové bity, ze kterých se počítá jeho sudá parita. Při kontrole pak nesedící řádky dají zespoda nahoru ($s_{3}s_{2}s_{1}$) přímo binární číslo chybné pozice.' },
+      { t: 'p', x: '<b>Jak díky tomu funguje oprava chyby (syndrom)?</b> Představ si, že se při přenosu pokazí bit na <b>pozici 5</b> (binárně <code>101</code>). V obrázku vidíš ve sloupci 5 puntíky v řádcích $p_{3}$ a $p_{1}$, ale ne v řádku $p_{2}$. Příjemce přepočítá sudou paritu všech tří řádků: v řádku $p_{3}$ parita nesedí ($s_{3} = 1$), v řádku $p_{2}$ sedí ($s_{2} = 0$) a v řádku $p_{1}$ nesedí ($s_{1} = 1$). Když tyto výsledky složíš v pořadí $s_{3}s_{2}s_{1}$, vyjde <code>101</code>$_{2} = \\boldsymbol{5}$ – tedy přesné číslo pozice, kterou stačí převrátit zpět.' },
       { t: 'ul', items: [
-        '<b>$p_{1}$</b> (pozice 1): 1 bit použij, 1 vynech → $p_{1} = d_{1} \\oplus d_{2} \\oplus d_{4} \\oplus d_{5} \\oplus d_{7} \\oplus d_{9} \\oplus \\dots$',
-        '<b>$p_{2}$</b> (pozice 2): 2 bity použij, 2 vynech → $p_{2} = d_{1} \\oplus d_{3} \\oplus d_{4} \\oplus d_{6} \\oplus d_{7} \\oplus d_{10} \\oplus \\dots$',
-        '<b>$p_{3}$</b> (pozice 4): 4 použij, 4 vynech → $p_{3} = d_{2} \\oplus d_{3} \\oplus d_{4} \\oplus d_{8} \\oplus \\dots$ (pozice 5–7, 12–15)'
+        '<b>$p_{1}$</b> (pozice 1, <code>..1</code>): 1 bit použij, 1 vynech → $p_{1} = d_{1} \\oplus d_{2} \\oplus d_{4} \\oplus d_{5} \\oplus d_{7} \\oplus d_{9} \\oplus \\dots$',
+        '<b>$p_{2}$</b> (pozice 2, <code>.1.</code>): 2 bity použij, 2 vynech → $p_{2} = d_{1} \\oplus d_{3} \\oplus d_{4} \\oplus d_{6} \\oplus d_{7} \\oplus d_{10} \\oplus \\dots$',
+        '<b>$p_{3}$</b> (pozice 4, <code>1..</code>): 4 použij, 4 vynech → $p_{3} = d_{2} \\oplus d_{3} \\oplus d_{4} \\oplus d_{8} \\oplus \\dots$ (pozice 5–7, 12–15)'
       ] },
       { t: 'ex', x: '<b>Data 1011</b> $(d_{1} = 1, d_{2} = 0, d_{3} = 1, d_{4} = 1)$: $p_{1} = 1 \\oplus 0 \\oplus 1 = \\boldsymbol{0}$, $p_{2} = 1 \\oplus 1 \\oplus 1 = \\boldsymbol{1}$, $p_{3} = 0 \\oplus 1 \\oplus 1 = \\boldsymbol{0}$. Kódové slovo (pozice 1–7): <b>0110011</b>.<br><b>Oprava:</b> přijato 0110<b>1</b>11 (chyba na pozici 5). Kontrola: $s_{1}$ = poz. 1,3,5,7 = 0⊕1⊕1⊕1 = 1; $s_{2}$ = poz. 2,3,6,7 = 1⊕1⊕1⊕1 = 0; $s_{3}$ = poz. 4,5,6,7 = 0⊕1⊕1⊕1 = 1. Syndrom $(s_{3}s_{2}s_{1}) = 101 = \\boldsymbol{5}$ → bit na pozici 5 negujeme.' },
       { t: 'widget', name: 'hamming', how: ['Vyber počet datových bitů m (4 nebo 8), zadej data a případně pozici chyby.', 'Kroky: rozmístění paritních bitů na pozice 1, 2, 4, 8 → výpočet parit → kódové slovo → přenos s chybou → syndrom → oprava.', 'Syndrom $s_{k}$…$s_{1}$ je binárně číslo chybné pozice.'], title: 'Hammingův kód SEC krok za krokem (zkus vlastní data a chybu)', cap: 'Vyber $m = 4$ nebo 8, zadej datové bity a pozici chyby; widget spočte parity, syndrom a opraví chybný bit.' },
