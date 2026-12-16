@@ -115,6 +115,29 @@ registerTopic({
         { h: 'Plošný strukturogram', items: ['výhody: názorný publikační nástroj, časová následnost je potlačena méně (stačí sledovat směr shora dolů a „zanořování“), umožňuje jen strukturované konstrukce', 'částečné nevýhody: není kam zapsat názvy celků (menší srozumitelnost); při konstrukci shora dolů bývá obtížné odhadnout velikost ploch'] }
       ], x: 'Stromečkový strukturogram je jako obsah knihy – ukazuje, z čeho se úloha skládá (kapitoly a podkapitoly), ale ne v jakém pořadí se kroky dějí. Plošný strukturogram je jako samotný text: čteš ho shora dolů a vnořené obdélníky odpovídají vnořeným cyklům a podmínkám. Proto je plošný lepší do publikací, stromečkový pro postupné zjemňování návrhu. Oba mají společné to hlavní: nedovolí nakreslit „spaghetti“ algoritmus, protože existují jen tři povolené stavební kameny.' }
     ] },
+    { title: 'Znaky a klíčová slova pseudokódu', blocks: [
+      { t: 'p', x: 'Pseudokód spojuje běžná česká klíčová slova s matematickými a programátorskými operátory tak, aby šel algoritmus číst nezávisle na konkrétním programovacím jazyce. Největší pozornost si zaslouží rozdíl mezi přiřazením (<code>:=</code>) a porovnáním rovnosti (<code>=</code>), a dvojice celočíselných operátorů <code>div</code> a <code>mod</code>.' },
+      { t: 'grid', head: ['Znak / klíčové slovo', 'Význam', 'Příklad'], rows: [
+        ['<code>:=</code> (nebo <code>←</code>)', '<b>přiřazení</b> – spočte výraz vpravo a uloží ho do proměnné vlevo', '<code>x := x + 1</code> (zvětší x o 1)'],
+        ['<code>;</code>', '<b>oddělovač příkazů</b> v posloupnosti', '<code>x := 9; y := 7;</code>'],
+        ['<code>začátek … konec</code>', '<b>složený příkaz (blok)</b> – sdruží více příkazů (tělo cyklu, větve, programu; program končí <code>konec.</code>)', '<code>začátek x := x − 1; y := y + 2; konec;</code>'],
+        ['<code>čti(x)</code> / <code>piš(x)</code>', '<b>vstup / výstup</b> – načte hodnotu ze vstupu, resp. vypíše výsledek', '<code>čti(A); piš(MOD);</code>'],
+        ['<code>P[i]</code>, <code>M[i][j]</code>', '<b>indexování</b> – i-tý prvek pole, resp. prvek matice v řádku i a sloupci j', '<code>MAX := P[1]</code>'],
+        ['<code>EOF(F)</code>', '<b>konec souboru</b> (End of File) – pravda, když už v souboru F nejsou další data', '<code>dokud ne EOF(F) opakuj</code>'],
+        ['<code>+</code>, <code>−</code>, <code>*</code> (<code>·</code>), <code>/</code>', '<b>aritmetické operace</b> – součet, rozdíl, součin, reálné dělení', '<code>7 / 2 = 3,5</code>'],
+        ['<code>div</code>', '<b>celočíselné dělení</b> – jen celá část podílu (bez zbytku)', '<code>17 div 5 = 3</code> · <code>7 div 2 = 3</code>'],
+        ['<code>mod</code>', '<b>zbytek po celočíselném dělení</b>', '<code>17 mod 5 = 2</code> · sudé: <code>x mod 2 = 0</code>'],
+        ['<code>=</code>', '<b>porovnání rovnosti</b> (nic nemění, vrací pravda/nepravda)', '<code>jestliže x = 0 pak …</code>'],
+        ['<code>&lt;&gt;</code> (nebo <code>≠</code>)', '<b>nerovnost</b> („nerovná se“)', '<code>dokud číslo &lt;&gt; 0 opakuj</code>'],
+        ['<code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code> (<code>≤</code>), <code>&gt;=</code> (<code>≥</code>)', '<b>porovnání velikosti</b> (menší, větší, menší/větší nebo rovno)', '<code>dokud MOD &gt;= B opakuj</code>'],
+        ['<code>and</code> / <code>or</code> / <code>not</code> (<code>ne</code>)', '<b>logické operátory</b> – a zároveň / nebo / negace podmínky', '<code>x &gt; 0 and x &lt; 10</code> · <code>ne EOF(F)</code>'],
+        ['<code>jestliže … pak … [jinak …]</code>', '<b>selekce (větvení)</b> – při splnění podmínky větev <code>pak</code>, jinak <code>jinak</code>', '<code>jestliže x &lt; y pak x := x + 2 jinak y := y * 3</code>'],
+        ['<code>dokud … opakuj …</code>', '<b>cyklus s podmínkou na začátku</b> – opakuje se, dokud podmínka platí (může proběhnout 0×)', '<code>dokud MOD ≥ B opakuj MOD := MOD − B;</code>'],
+        ['<code>opakuj … dokud …</code>', '<b>cyklus s podmínkou na konci</b> – proběhne vždy aspoň 1×', '<code>opakuj čti(x) dokud x &gt; 0;</code>'],
+        ['<code>pro i od a do b opakuj …</code>', '<b>cyklus s pevným počtem opakování</b> – proměnná i projde celá čísla od a do b', '<code>pro i od 1 do 4 opakuj …</code>']
+      ] },
+      { t: 'tip', x: 'Nezaměňuj <b><code>:=</code></b> (zapisuje novou hodnotu do proměnné) a <b><code>=</code></b> (jen se ptá, jestli jsou dvě hodnoty stejné). Stejně tak <b><code>/</code></b> je běžné dělení, zatímco <b><code>div</code></b> vrací jen celou část podílu.' }
+    ] },
     { title: 'Příklady ze cvičení: MOD, mocnina, posloupnost', blocks: [
       { t: 'p', x: 'U cyklu sleduj hodnotu, která se po každém průchodu mění. Při výpočtu zbytku opakovaným odečítáním se například průběžná hodnota zmenšuje o dělitele. Jakmile je menší než dělitel, další odečtení by vedlo k zápornému číslu a cyklus končí.' },
       { t: 'ex', x: '<b>MOD A, B</b> – zbytek po celočíselném dělení A číslem B (A, B celá kladná, načtená ze vstupu). Postup: od A odečítáme B tak dlouho, dokud zbytek není menší než B.' },
