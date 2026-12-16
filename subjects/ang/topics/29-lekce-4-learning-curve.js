@@ -58,6 +58,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Interaction: Training solutions (s. 44–45)', blocks: [
+      { t: 'p', x: 'V závěrečném úkolu lekce 4 navrhuješ vhodná školení pro zaměstnance firmy podle jejich silných a slabých stránek. Současně si zopakuješ vyjadřování dovedností a porovnávání možností.' },
       { t: 'def', term: 'Reminder (Grammar reference s. 167 a 172)', x: 'Dovednosti a srovnávání:', items: ['u dovedností používáme <i>can / could</i>, ale <b>be able to</b> v základním tvaru: <i>I’d like to be able to give good presentations. I won’t be able to do a course on Saturdays.</i>', 'porovnáváme komparativem a superlativem: <i>This course will be more interesting than that one. It’s the best course for me.</i>'] },
       { t: 'p', x: 'Firma a&k (Stockholm) vyrábí elektronické karty a bezpečnostní systémy. Školitel Oskar mluví se třemi zaměstnanci:' },
       { t: 'grid', head: ['Zaměstnanec', 'Potřeba školení'], rows: [

@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Použití (Use)', blocks: [
+      { t: 'p', x: 'Modální slovesa pro povinnost, dovolení a doporučení vyjadřují, co člověk smí, musí nebo by měl udělat. Liší se mírou závaznosti a zejména v záporu mají odlišný význam.' },
       { t: 'ol', items: [
         '<b>can / can’t</b> – když něco je nebo není dovoleno: <i>You can’t park here during the daytime.</i> · <i>You can park here after six o’clock at night.</i>',
         '<b>must, have to, need to</b> – když je něco nutné nebo povinné: <i>We must / have to / need to turn left here.</i>',

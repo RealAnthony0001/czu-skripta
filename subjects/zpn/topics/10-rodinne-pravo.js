@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Předmět, zásady a prameny rodinného práva', blocks: [
+      { t: 'p', x: 'Rodinné právo upravuje nejbližší osobní a majetkové vztahy v rodině a chrání zejména zájem dětí a slabších členů domácnosti. Od roku 2014 je součástí občanského zákoníku.' },
       { t: 'def', term: 'Rodinné právo', x: 'Upraveno v části druhé zákona č. 89/2012 Sb., občanského zákoníku (§ 655–975). Předmětem jsou vztahy:', items: ['mezi <b>manžely</b>; mezi <b>partnery</b>', 'mezi <b>rodiči a dětmi</b> a mezi jinými příbuznými', 'mezi účastníky <b>náhradní rodinné výchovy</b> – dětmi a osobami, kterým byly děti svěřeny do náhradní rodinné výchovy podle zákona'] },
       { t: 'icons', title: 'Zásady a principy rodinného práva', items: [
         { i: '💍', h: 'Dobrovolnost', x: 'svobodné rozhodnutí při vstupu do manželství; důraz na citovou stránku' },
@@ -91,6 +92,7 @@ registerTopic({
       { t: 'warn', x: 'Dnes (2026) už platí <b>novela 268/2025 Sb.</b> (účinná od 1. 1. 2026): rozlišení nesporného a sporného rozvodu se <b>ruší</b>, zavádí se <b>smluvený rozvod</b> a ruší se podmínka šesti měsíců odděleného soužití. Podrobnosti v sekci o novele na konci tématu.' }
     ] },
     { title: 'Společné jmění manželů (SJM)', blocks: [
+      { t: 'p', x: 'Uzavřením manželství nevznikají jen osobní práva a povinnosti, ale také zvláštní majetkové společenství obou manželů. Zákon určuje, co do společného jmění spadá automaticky a jak si ho manželé nebo soud mohou upravit jinak.' },
       { t: 'def', term: 'Společné jmění manželů', x: 'To, co manželům náleží, má majetkovou hodnotu a není vyloučeno z právních poměrů.', items: ['zákonný režim vzniká <b>uzavřením manželství</b> a končí <b>zánikem manželství</b>'] },
       { t: 'svg', title: 'Režimy SJM', x: ZPN.sjmRezimy(), cap: 'Nahoře SJM, pod ním tři možné režimy: zákonný (platí automaticky od sňatku), smluvený (manželé si ho upraví smlouvou) a založený rozhodnutím soudu (zrušení, zúžení, oddělená jmění). Pod krajními boxy je, co režim obsahuje.' },
       { t: 'versus', title: 'Co do SJM patří × nepatří (zákonný režim)', x: 'Do SJM zásadně patří to, co manželé získají za trvání manželství svou činností nebo co plyne z jejich majetku – mzda, auto koupené ze mzdy, ale i dluhy. Nepatří do něj to, co je osobní nebo co jeden z manželů získal „bez přičinění“ druhého: dar, dědictví, odkaz, věci k osobní potřebě, a také to, co nahrazuje jeho výlučný majetek. Pozor na zisk: výnos z výlučného majetku (např. nájemné z bytu, který jeden z manželů zdědil) do SJM patří, i když byt sám ne. Když Marie zdědí byt, byt je jen její; nájemné, které z něj za trvání manželství plyne, je ale společné.', cols: [
@@ -147,6 +149,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Rodinný závod a podnikání manželů', blocks: [
+      { t: 'p', x: 'V praxi je běžné, že na rodinném podnikání pracuje více příbuzných, aniž by mezi sebou sepisovali pracovní nebo společenské smlouvy. Občanský zákoník proto zavedl zvláštní úpravu rodinného závodu, která chrání podíl zúčastněných členů rodiny.' },
       { t: 'def', term: 'Rodinný závod (§ 700–707 OZ)', x: 'Soubor obchodního jmění sloužící podnikatelským účelům, který vlastní některý člen rodiny a na jehož provozu se trvalou prací podílejí členové širší rodiny, aniž by byli společníky (obchodní) společnosti nebo měli sjednánu pracovní smlouvu.', items: ['zaveden novým občanským zákoníkem (účinnost 1. 1. 2014)'] },
       { t: 'ul', items: [
         '<b>Členové</b>: společně pracující manželé (nebo alespoň jeden z nich), jejich příbuzní do <b>třetího stupně</b> a osoby s manžely sešvagřené do <b>druhého stupně</b> – pokud pro rodinu nebo rodinný závod <b>trvale pracují</b>.',

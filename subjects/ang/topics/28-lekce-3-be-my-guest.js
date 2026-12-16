@@ -53,6 +53,7 @@ registerTopic({
       { t: 'tip', x: 'Učebnice se ptá, jaké vlastnosti má dokonalý hostitel a dokonalý host a zda by lidé ve tvé kultuře řekli něco jinak; u dárků také, které z nich jsou tabu.' }
     ] },
     { title: 'Interaction: The visit (s. 32–33)', blocks: [
+      { t: 'p', x: 'Závěrečná komunikační část lekce 3 procvičuje hostitelství v praxi – od výběru vhodného obchodního dárku až po řešení různých situací při návštěvě zahraničních partnerů.' },
       { t: 'def', term: 'Reminder (Grammar reference s. 171)', x: 'Odmítnutí a quantifiers:', items: ['zdvořilé odmítnutí: omluva, důvod nebo alternativa (<i>Oh, I’m so sorry but we’re going to be on holiday then. · It was delicious but I’m on a diet.</i>)', '<b>many, a few, few, too many</b> s počitatelnými podstatnými jmény (<i>How many visitors are coming?</i>)', '<b>much, a little, little, too much</b> s nepočitatelnými (<i>I don’t have much information about their visit.</i>)'] },
       { t: 'p', x: '<b>Dárky pro obchodní kontakt</b> (diskuze z učebnice): key ring, local handicrafts (např. dřevěná krabička), a book, the company calendar, a bouquet of flowers, a potted plant, a packet of tea / coffee, quality chocolates, a pen with the company logo, tickets for a cultural event. Zeptej se: které dárky jsou oblíbené a co je tabu?' },
       { t: 'ul', items: [

@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Co je řízení', blocks: [
+      { t: 'p', x: 'Kdykoli na společném úkolu pracuje více lidí, nestačí samotná odbornost jednotlivců – někdo musí vytyčit cíl, sladit práci ostatních a hlídat výsledek. Právě odtud vychází pojem řízení neboli management.' },
       { t: 'def', term: 'Řízení', x: '„Řízení je dosahování cílů prostřednictvím jiných lidí.“', items: ['<b>subjektivní, cílevědomá činnost lidí</b>, která je <b>objektivně nutná</b>', 'poznává a využívá objektivní zákonitosti přírody a společnosti', 'na jejich základě stanovuje <b>cíle, prostředky, průběh a kontrolu</b> stanovené činnosti'] },
       { t: 'tip', x: 'Úspěšně řídit znamená <b>znát, mít pravomoc, chtít a stačit</b>. „Řízení je nejstarší umění a nejmladší povolání.“' },
       { t: 'p', x: 'Jakmile je lidská činnost založena na <b>dělbě práce</b>, musí někdo součinnost jednotlivců <b>organizovat a koordinovat</b>, <b>určovat cíle</b> a <b>kontrolovat jejich dosažení</b>. Takové činnosti se souhrnně nazývají <b>řízení – management</b>.' },

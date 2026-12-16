@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Kartézský součin a relace', blocks: [
+      { t: 'p', x: 'Když potřebujeme matematicky zachytit vztah mezi prvky dvou množin (například kdo má přístup ke kterému účtu nebo které číslo je menší než jiné), vytvoříme nejprve množinu všech uspořádaných dvojic – kartézský součin – a vybereme z ní dvojice, pro které vztah platí.' },
       { t: 'def', term: 'Binární relace', x: 'Jakákoli podmnožina $R$ kartézského součinu $A \\times B$.', items: ['je-li $A = B$, mluvíme o relaci <b>na množině $A$</b>', 'místo $(a, b) \\in R$ píšeme $a\\,R\\,b$'] },
       { t: 'p', x: 'Množiny říkají, co kam patří; relace popisují <b>vztahy mezi prvky</b> – uspořádání dat („menší než“), rozdělení do skupin (ekvivalence), funkce (zvláštní relace) nebo hrany orientovaného grafu.' },
       { t: 'ex', x: '<b>Disponent:</b> $K$ = klienti banky, $U$ = běžné účty, $k\\,D\\,u$ ⇔ $k$ je disponentem účtu u. Relace $D$ je podmnožinou $K \\times U$.' },

@@ -120,6 +120,7 @@ registerTopic({
       { t: 'svg', title: 'Binární strom', x: UPP.treeDiagram(), cap: 'Kořen je uzel 8; z něj vede do každého uzlu jediná cesta.' }
     ] },
     { title: 'Graf', blocks: [
+      { t: 'p', x: 'Zatímco strom zachycuje hierarchii bez cyklů, mnoho praktických situací – dopravní sítě, počítačové sítě nebo vztahy mezi objekty – obsahuje libovolná propojení i cykly. Nejobecnější nelineární strukturou pro takové vztahy je graf.' },
       { t: 'def', term: 'Graf', x: 'Skládá se z konečné množiny <b>uzlů (U)</b> a konečné množiny <b>hran (H)</b>; hrana je spojnicí dvou uzlů.' },
       { t: 'table', head: ['Pojem', 'Význam'], rows: [
         ['neorientovaná hrana', 'spojuje <b>neuspořádanou</b> dvojici uzlů'],

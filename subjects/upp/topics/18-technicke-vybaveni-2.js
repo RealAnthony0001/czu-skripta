@@ -34,6 +34,7 @@ registerTopic({
       { t: 'ul', items: ['<b>Video BIOS</b>: podobný BIOSu systému; základní instrukce tvořící rozhraní mezi hardwarem adaptéru a softwarem v systému.', '<b>Grafický procesor</b>: základ adaptéru (čipová sada); určuje podporované funkce a výkon.', '<b>Paměť adaptéru</b>: ukládají se do ní obrazy v době zpracování; <b>její velikost určuje maximální rozlišení a počet barev</b>.', '<b>Konvertor digitálního signálu na analogový</b>: převádí digitální obraz na analogové signály zobrazitelné na monitoru.', '<b>Konektor pro sběrnici</b>: starší typy PCI, novější AGP, PCI Express.', '<b>Ovladač</b>: komunikace mezi softwarem a nainstalovaným adaptérem.'] }
     ] },
     { title: 'Barevný model RGB a barevná hloubka', blocks: [
+      { t: 'p', x: 'Aby grafická karta mohla poslat monitoru konkrétní barvu každého pixelu, musí ji zakódovat číselně. Obrazovky pracují se světlem, které samy vyzařují, a každou barvu skládají ze tří základních složek – červené, zelené a modré.' },
       { t: 'def', term: 'RGB (Red Green Blue)', x: '<b>Aditivní</b> míchání vyzařovaného světla, používané ve všech monitorech a projektorech.', items: ['nepotřebuje vnější světlo (monitor zobrazuje i v naprosté tmě)', 'smíchá se červené, zelené a modré světlo různými cestami k reprodukci obsáhlého pole barev'] },
       { t: 'svg', title: 'Aditivní míchání RGB a subtraktivní CMY', x: UPP.colorDiagram(), cap: 'RGB: $R + G$ = žlutá, $G + B$ = azurová, $R + B$ = purpurová, vše dohromady = bílá. CMY: $C + M$ = modrá, $M + Y$ = červená, $C + Y$ = zelená, vše dohromady = (tmavě) černá.' },
       { t: 'ul', items: [
@@ -81,6 +82,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Počítačová síť: předpoklady a síťová karta', blocks: [
+      { t: 'p', x: 'Propojení počítačů do sítě umožňuje sdílet tiskárny, datová úložiště i samotná data bez nutnosti je fyzicky přenášet. Aby spolu zařízení dokázala komunikovat, musí být splněny hardwarové i softwarové předpoklady a každá síťová karta musí mít jedinečnou adresu.' },
       { t: 'def', term: 'Počítačová síť', x: 'Souhrnné označení pro technické prostředky, které realizují <b>spojení a výměnu informací mezi dvěma a více komunikujícími uzly</b>, propojenými komunikačními kanály.', items: ['komunikace probíhá podle určitých pravidel (<b>protokolů</b>) za účelem sdílení společných zdrojů nebo výměny zpráv', 'způsob propojení uzlů udává <b>topologie</b> sítě', 'uzly jsou počítače a servery, tiskárny, datová úložiště, měřicí a zabezpečovací zařízení'] },
       { t: 'icons', title: 'Předpoklady síťového spojení', items: [
         { i: '🔗', h: 'Přenosové médium', x: 'kabely, vzduch …; konektory, anténa' },
@@ -92,6 +94,7 @@ registerTopic({
       { t: 'def', term: 'Fyzická adresa MAC (media access control)', x: 'Každá síťová karta má v paměti <b>jedinečný 48bitový identifikátor</b> daný z výroby.', items: ['celosvětově jednoznačná <b>šestibajtová adresa</b> ve tvaru XX-XX-XX-XX-XX-XX (6 dvojic hex cifer)', 've Windows ji zjistíme příkazem <code>ipconfig /all</code> v příkazovém řádku', 'na základě fyzické adresy příjemce (odesílatele) se v síti posílají data'] }
     ] },
     { title: 'Přenosová média a drátové sítě (IEEE 802.3)', blocks: [
+      { t: 'p', x: 'Signál mezi uzly sítě se může šířit různým fyzickým prostředím – podle použitého média se liší dosažitelná rychlost, maximální vzdálenost i odolnost proti rušení. Základní druhy přenosových médií jsou:' },
       { t: 'ul', items: [
         '<b>Metalické kabely</b> – změna napětí mezi vodiči: koaxiální kabely, <b>kroucená dvojlinka</b> (telefonní, datová UTP).',
         '<b>Optické kabely</b> – přenos světla.',

@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Závazkové právo a závazek', blocks: [
+      { t: 'p', x: 'Závazkové právo upravuje každodenní výměnu zboží, služeb a plnění mezi konkrétními osobami – od nákupu v obchodě po dlouhodobé dodavatelské smlouvy. Jeho základem je relativní právní vztah mezi věřitelem a dlužníkem.' },
       { t: 'def', term: 'Závazek (obligace)', x: 'Relativní právní vztah, ve kterém má <b>věřitel</b> právo na plnění (pohledávka) a <b>dlužník</b> povinnost plnit (dluh).', items: ['předmětem je plnění: dlužník musí něco <b>dát, konat, zdržet se nebo strpět</b>', '§ 1722: plnění musí být <b>majetkové povahy</b> a odpovídat zájmu věřitele, i když tento zájem není jen majetkový', 'věřitel může požadovat plnění jen po dlužníkovi, ne po třetích osobách'] },
       { t: 'table', head: ['', 'Absolutní práva', 'Relativní práva'], rows: [
         ['Účinky', 'vůči <b>každému</b> (erga omnes)', 'jen vůči <b>určité osobě</b> (inter partes)'],

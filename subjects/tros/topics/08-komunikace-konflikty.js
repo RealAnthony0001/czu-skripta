@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Komunikační proces', blocks: [
+      { t: 'p', x: 'Řízení probíhá výhradně prostřednictvím předávání informací – manažer zadává úkoly, vysvětluje cíle a získává zpětnou vazbu. Kvalita komunikace proto přímo rozhoduje o tom, zda bude i dobře navržený příkaz pochopen a splněn.' },
       { t: 'def', term: 'Komunikace', x: 'Sdílení informací. V řízení jde o <b>předávání zpráv mezi lidmi</b>.', items: ['ať chceme nebo nechceme, komunikujeme prakticky neustále, verbálně i neverbálně', 'řídící působení se realizuje právě komunikací', 'proces řízení určuje <b>obsah</b> (co má objekt udělat), komunikace hledá <b>formu</b> (jak to zadat, aby to bylo jasné)', 'špatné nařízení správně sdělené zůstane špatné; dobré nařízení špatně sdělené se pro nepochopení stane nevhodným'] },
       { t: 'svg', title: 'Komunikační proces', x: TROS.komunikace(), cap: 'Komunikátor zakóduje sdělení a pošle ho médiem komunikantovi, který ho dekóduje; cestou působí rušení a bariéry a zpětná vazba ověřuje, jak bylo sdělení pochopeno.' },
       { t: 'ul', items: [

@@ -130,6 +130,7 @@ registerTopic({
       ] },
     ] },
     { title: 'Věcná práva a vlastnické právo', blocks: [
+      { t: 'p', x: 'Na rozdíl od smluv, které zavazují jen konkrétní smluvní strany, dávají věcná práva přímou moc nad určitou věcí a musí je respektovat úplně každý. Nejsilnějším a nejúplnějším věcným právem je vlastnické právo.' },
       { t: 'def', term: 'Věcná práva (absolutní majetková práva)', x: 'Práva k věci, která dávají úplné nebo částečné právní panství nad určitou věcí.', items: ['úprava v OZ (§ 976–1720); předmětem je věc (hmotná, nehmotná i věcná práva, pokud to jejich povaha připouští), určená individuálně', 'působí <b>proti všem</b> (erga omnes) – ostatní se musí zdržet zásahu nebo strpět výkon práva', 'které právo k majetku je absolutní, určuje jen zákon (taxativní výčet)', 'nepromlčují se; rozhoduje osud věci, nikoli osoby, která k ní právo má'] },
       { t: 'tree', title: 'Struktura věcných práv v OZ', root: { h: 'Věcná práva', x: '§ 976 an.', kids: [
         { h: 'Obecná ustanovení', x: '§ 976–986' },

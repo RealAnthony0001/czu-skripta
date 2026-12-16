@@ -55,6 +55,7 @@ registerTopic({
       { t: 'tip', x: 'Před faktorizací vždy nejdřív odstraň nedosažitelné stavy – úloha $9(a)$ má 8 stavů, ale dosažitelných je jen 5 (1, 3, 4, 6, 8) a po sloučení zbudou 3.' }
     ] },
     { title: 'Myhillova–Nerodova ekvivalence', blocks: [
+      { t: 'p', x: 'Počet stavů minimálního deterministického automatu není náhodný – je jednoznačně určen samotným jazykem $L$. Ukazuje to Myhillova–Nerodova ekvivalence, která sdružuje slova se stejnými přípustnými pokračováními.' },
       { t: 'def', term: 'Pravý kontext a M–N ekvivalence', x: 'Pro jazyk $L$ a slovo $u$ je <b>pravý kontext</b> $u \\setminus L = \\{v \\in \\Sigma^{*} \\mid uv \\in L\\}$.', items: ['Myhillova–Nerodova ekvivalence $\\sim_L$ slučuje slova se stejným pravým kontextem: $u \\sim_L v \\Leftrightarrow u \\setminus L = v \\setminus L$'] },
       { t: 'p', x: 'Třídy této ekvivalence odpovídají stavům minimálního automatu: dvě slova jsou „ve stejném stavu“, když je musíme doplnit úplně stejnými konci, aby patřila do $L$.' },
       { t: 'ex', x: '<b>$L = \\{111, 1011\\}$ (otázka z přednášky):</b> třídy podle pravého kontextu:<br>$\\varepsilon \\to \\{111, 1011\\}$ · $1 \\to \\{11, 011\\}$ · $10 \\to \\{11\\}$ · $11$ a $101 \\to \\{1\\} \\cdot 111$ a $1011 \\to \\{\\varepsilon\\}$ · všechna ostatní slova $(0, 00, 110, 1111, \\dots) \\to \\emptyset$.<br>Vychází <b>6 tříd</b>, minimální automat pro $L$ má tedy 6 stavů (včetně pasti pro $\\emptyset$).' }

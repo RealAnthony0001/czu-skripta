@@ -99,6 +99,7 @@ registerTopic({
       { t: 'svg', title: 'Od návrhu zákona po jeho život po vyhlášení (doplněno mimo slajdy)', x: ZPN.legislativeProcess(), cap: 'Postup podle čl. 41–52 Ústavy; platnost a účinnost viz téma Právní normy.' }
     ] },
     { title: 'Moc výkonná – prezident, vláda, státní zastupitelství', blocks: [
+      { t: 'p', x: 'Výkonná moc uvádí zákony přijaté Parlamentem do praxe a zajišťuje každodenní správu státu. Podle Ústavy ČR ji tvoří prezident republiky jako hlava státu, vláda jako vrcholný orgán výkonné moci a soustava státního zastupitelství.' },
       { t: 'nums', title: 'Prezident republiky', items: [
         { n: '5', u: 'let', x: 'funkční období (čl. 55, 57)' },
         { n: '2', u: 'období po sobě', x: 'nejvýše' },

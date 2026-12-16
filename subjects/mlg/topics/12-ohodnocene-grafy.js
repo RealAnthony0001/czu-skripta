@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Ohodnocený graf a minimální kostra', blocks: [
+      { t: 'p', x: 'V praxi mívají spojení mezi body svou cenu, délku nebo časovou náročnost – tehdy hranám přiřazujeme číselná ohodnocení. Častou optimalizační úlohou je propojit všechny vrcholy souvislého grafu s co nejmenším celkovým součtem vah, tedy najít minimální kostru.' },
       { t: 'def', term: 'Minimální kostra', x: 'Kostra souvislého ohodnoceného grafu, jejíž součet ohodnocení všech hran je minimální mezi všemi kostrami.', items: ['minimálních koster může být více, všechny stejně dobré', 'např. trojúhelník se třemi hranami váhy 1 má tři minimální kostry se součtem 2'] },
       { t: 'p', x: 'Typická úloha: kolik kabelu, potrubí nebo silnic minimálně potřebujeme, aby bylo propojeno všechno se vším (ne nutně napřímo).' }
     ] },

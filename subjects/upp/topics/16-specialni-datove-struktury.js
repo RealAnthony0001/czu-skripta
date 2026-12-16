@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Zásobník (LIFO)', blocks: [
+      { t: 'p', x: 'Zásobník funguje stejně jako hromada talířů na sobě: nový talíř položíš nahoru a při odebírání bereš zase ten horní. Tato jednoduchá strategie se v počítačích hojně využívá například při volání podprogramů nebo při vyhodnocování výrazů.' },
       { t: 'def', term: 'Zásobník', x: 'Datová struktura Z, do které se objekty vkládají a vybírají podle strategie <b>LIFO (Last In First Out)</b>.', items: ['<b>vrchol zásobníku (SP – stack pointer)</b> ukazuje na <b>první volnou položku</b>', '<b>dno</b> obsahuje první vloženou položku, která podle LIFO opustí zásobník jako poslední'] },
       { t: 'svg', title: 'Zásobník a fronta', x: UPP.stackQueueDiagram(), cap: 'Zásobník se plní i vyprazdňuje na jednom konci (vrchol SP); fronta se plní na konci a vyprazdňuje na začátku.' },
       { t: 'p', x: '<b>Implementace:</b> pole pevné nebo proměnné délky, nebo spojový seznam. Deklarace: <code>typ_polozky Zasobnik[MAX]; int SP;</code> a na začátku, je-li zásobník prázdný, <code>SP = 1</code>. Položkou může být jakákoli hodnota (celé číslo, reálné číslo, záznam …); MAX udává maximální rozsah.' },
@@ -32,6 +33,7 @@ registerTopic({
       { t: 'p', x: '<b>Příkazy C# (cvičení):</b> <code>Stack st = new Stack();</code> <code>st.Push(element)</code> · <code>st.Pop()</code> · <code>st.Count</code> (počet prvků) · <code>st.Contains(element)</code>.' }
     ] },
     { title: 'Fronta (FIFO)', blocks: [
+      { t: 'p', x: 'Fronta zachovává pořadí příchodu stejně jako fronta u pokladny: kdo přišel jako první, je také jako první obsloužen. Používá se všude tam, kde se požadavky zpracovávají postupně, například ve vyrovnávacích pamětech nebo tiskových frontách.' },
       { t: 'def', term: 'Fronta', x: 'Datová struktura F, do které se objekty vkládají a vybírají podle strategie <b>FIFO (First In First Out)</b>.', items: ['vkládá se na <b>konec</b>, vyjímá ze <b>začátku</b>', 'implementuje se polem pevné nebo proměnné délky, nebo spojovým seznamem'] },
       { t: 'p', x: '<b>Deklarace:</b> <code>typ_polozky Fronta[MAX]; int ZF, KF, DF;</code> – ZF začátek, KF konec a DF délka fronty. Vložení vloží položku na konec; při vyjmutí se vyjme položka ze začátku a <b>všechny ostatní se přesunou o jednu pozici</b> k začátku, nebo se jen posune ukazatel.' },
       { t: 'def', term: 'Cyklická fronta', x: 'Aby nebylo nutné při každém vyjmutí všechny položky přesouvat, pole se „zacyklí“:', items: ['posun začátku při vyjmutí: <b>ZF = (ZF + 1) % max</b>', 'posun konce při vložení: <b>KF = (KF + 1) % max</b> (% = zbytek po celočíselném dělení)', 'délka: <b>DF = (KF − ZF + max + 1) % max</b>'] },
@@ -41,6 +43,7 @@ registerTopic({
       { t: 'p', x: '<b>Příkazy C# (cvičení):</b> <code>Queue qt = new Queue();</code> <code>qt.Enqueue(element)</code> (přidání) · <code>qt.Dequeue()</code> (odebrání) · <code>qt.Count</code> · <code>qt.Contains(element)</code>. Program z cvičení vloží 1, 2, 3, vypíše 1, 2, 3 (<code>foreach</code>), pak „The number of elements in the Queue 3“ a „Does the Queue contain True“ (<code>Contains(3)</code>).' }
     ] },
     { title: 'Tabulka', blocks: [
+      { t: 'p', x: 'Když potřebujeme rychle vyhledávat záznamy podle určitého identifikátoru (například podle příjmení nebo čísla zaměstnance), ukládáme je do tabulky. Způsob organizace tabulky rozhoduje o tom, zda záznam najdeme přímo, procházením nebo pomocí rozptylovací funkce.' },
       { t: 'def', term: 'Tabulka', x: 'Posloupnost (pole) <b>záznamů (řádků)</b> identifikovatelných hodnotou <b>přístupového (identifikačního) klíče</b> (key, ID).', items: ['<b>ve vodorovném směru</b> je záznam heterogenní (různé datové typy údajů)', '<b>ve svislém směru</b> je to homogenní pole záznamů identifikovatelných klíčem'] },
       { t: 'p', x: 'Značení: <b>k</b> = identifikační klíč (klíčová hodnota jednoznačně určující záznam), <b>$A_{k}$</b> = adresa klíče, tj. adresa záznamu s hodnotou klíče k – ve většině případů <b>index (pořadí) záznamu v tabulce</b>. Klíč může být libovolného typu, obvykle celé číslo (int) nebo řetězec (string).' },
       { t: 'table', head: ['Dělení', 'Druhy'], rows: [
@@ -53,6 +56,7 @@ registerTopic({
       { t: 'widget', fig: UPP.hashDiagram(), figcap: 'Rozptylovací funkce zobrazí velký rozsah klíčů do malé tabulky; různé klíče se stejným $h(k)$ jsou synonyma a vzniká kolize.', name: 'hash', how: ['Do pole napiš klíče (písmena A–Z) oddělené čárkou; vyber počet řádků tabulky.', 'První tabulka počítá h(k) = (součet pořadí písmen) mod počet řádků; druhá ukazuje, kde který klíč leží.', 'Červeně jsou <b>kolize</b> – různé klíče se stejným $h(k)$.'], sol: 'NOVAK $(63 \\bmod 7 = 0)$, SVOBODA $(78 \\bmod 7 = 1)$, KRAL $(42 \\bmod 7 = 0)$, HORAK $(53 \\bmod 7 = 4)$, BLAHA $(24 \\bmod 7 = 3)$, NEMEC $(40 \\bmod 7 = 5)$ → <b>NOVAK a KRAL mají $h = 0$: kolize</b> (synonymické položky).', title: 'Hash tabulka a kolize (zkus vlastní klíče)' },
     ] },
     { title: 'Soubor', blocks: [
+      { t: 'p', x: 'Data, která mají přežít ukončení programu, se ukládají na vnější paměťová média do souborů. Strukturu datového souboru tvoří hierarchie pojmů od celého souboru až po jednotlivé položky a unikátní klíč:' },
       { t: 'ul', items: [
         '<b>Soubor</b> – množina dat (záznamů) kompletních k určitému zpracování, popisujících vybrané vlastnosti reálných objektů.',
         '<b>Záznam</b> – popisuje vybrané vlastnosti jediného objektu.',

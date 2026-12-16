@@ -23,6 +23,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Kupní smlouva: základ', blocks: [
+      { t: 'p', x: 'Kupní smlouva je nejčastější smluvní typ v každodenním životě i v podnikání – slouží k úplatnému převodu vlastnického práva k věci. Občanský zákoník ji upravuje jednotně pro podnikatele i běžné občany.' },
       { t: 'def', term: 'Kupní smlouva (§ 2079)', x: '<b>Prodávající</b> odevzdá kupujícímu věc a umožní mu nabýt vlastnické právo, <b>kupující</b> věc převezme a zaplatí kupní cenu.', items: ['neplyne-li ze smlouvy nebo zvyklostí něco jiného, plní strany současně', 'předmětem je <b>věc</b> (vlastnické právo k věci), ne činnost – úplatná činnost je smlouva příkazního typu, pracovní apod.', 'jedna úprava pro podnikatele i nepodnikatele (§ 2079–2183)'] },
       { t: 'ul', items: [
         '<b>Rozsah úpravy:</b> obecná ustanovení o koupi; koupě movité věci; koupě nemovité věci; vedlejší ujednání; zvláštní ustanovení o prodeji zboží v obchodě; zvláštní ustanovení o koupi závodu.',
@@ -45,6 +46,7 @@ registerTopic({
       { t: 'p', x: '<b>Prodej zboží v obchodě:</b> dodá-li prodávající věc na místo určené kupujícím, převezme ji kupující při dodání, jinak při prodeji; převzetím nabývá vlastnictví. Při samoobslužném prodeji nabývá vlastnictví <b>zaplacením</b>; do té doby může věc vrátit na místo.' }
     ] },
     { title: 'Vady, záruka a vedlejší ujednání', blocks: [
+      { t: 'p', x: 'Pokud zakoupená věc neodpovídá smlouvě, nastupují práva z vadného plnění, případně sjednaná záruka za jakost. Kupní smlouvu lze navíc doplnit vedlejšími ujednáními, která upravují podmínky prodeje.' },
       { t: 'ul', items: [
         '<b>Vada:</b> věc nemá vlastnosti stanovené v § 2095, 2096 (jakost, množství, provedení); vadou je i dodání jiné věci. Chybějící věci, o kterých plyne z prohlášení prodávajícího či dokladu o předání, že jich bylo dodáno méně, se vadou neřeší.',
         'Právo z vadného plnění zakládá vada, kterou má věc <b>při přechodu nebezpečí škody</b>, i když se projeví později. Projeví-li se vada do <b>6 měsíců</b>, má se za to, že existovala už při převzetí.',
@@ -143,6 +145,7 @@ registerTopic({
       { t: 'ex', x: '<b>Vzorová smlouva o dílo</b> (dřevostavba): objednatel předá stavební povolení a staveniště; cena podle rozpočtu s fakturací zálohou, měsíčními soupisy a konečnou fakturou; záruka za jakost 60 měsíců od předání; smluvní pokuta objednatele 0,5 % z dlužné částky za den prodlení, zhotovitele 500 Kč za den prodlení s dokončením; vyšší moc posouvá termín nejdéle o 30 dní. Jde o příklad ujednání, ne o zákonné hodnoty.' }
     ] },
     { title: 'Nájem a pacht', blocks: [
+      { t: 'p', x: 'Když nechceme věc koupit do vlastnictví, ale jen ji po určitou dobu užívat za úplatu, uzavíráme nájemní smlouvu. Pokud má nájemce právo věc nejen užívat, ale i brát z ní užitky (například úrodu ze zemědělského pozemku), jde o pacht.' },
       { t: 'def', term: 'Nájemní smlouva (§ 2201)', x: '<b>Pronajímatel</b> přenechá nájemci věc k dočasnému užívání, <b>nájemce</b> za to platí nájemné.', items: ['lze pronajmout věc nemovitou, nezuživatelnou věc movitou, část nemovité věci i věc, která teprve vznikne, lze-li ji dostatečně určit (§ 2202)', 'je-li věc zapsána ve veřejném seznamu, zapíše se i nájemní právo, navrhne-li to vlastník nebo s jeho souhlasem nájemce (§ 2203)', 'neujednají-li strany dobu, jde o nájem na <b>dobu neurčitou</b>; nájem na dobu delší než 50 let se považuje za neurčitý (první půlstoletí lze vypovědět jen z ujednaných důvodů)'] },
       { t: 'table', head: ['Téma', 'Pravidlo'], rows: [
         ['Povinnosti pronajímatele', 'přenechat věc k ujednanému nebo obvyklému účelu; udržovat ji ve stavu k užívání; zajistit nerušené užívání. Odevzdá věc v ujednané době, jinak den po vyzvání, se vším potřebným'],
@@ -191,6 +194,7 @@ registerTopic({
       { t: 'def', term: 'Pacht (§ 2332)', x: '<b>Propachtovatel</b> přenechá pachtýři věc k dočasnému užívání <b>a požívání</b>, pachtýř platí pachtovné nebo poskytne poměrnou část výnosu.', items: ['pachtýř (na rozdíl od nájemce) má právo požívací; předmětem je plodonosná věc (např. pozemek, les)', 'při smlouvě o více věcech se posoudí podle povahy hlavní věci', 'je-li věc ve veřejném seznamu, zapíše se i pachtovní právo', 'bez souhlasu propachtování, přenechání užívání nebo změna hospodářského určení umožňuje výpověď bez výpovědní doby', 'pacht na dobu neurčitou lze vypovědět v 6měsíční výpovědní době tak, aby skončil koncem pachtovního roku (zemědělský 1. 10.–30. 9., jinak kalendářní)', 'pacht na ≥ 3 roky: strana může nejméně 6 měsíců před koncem vyzvat k potvrzení pokračování; souhlas do 3 měsíců prodlouží pacht o původní dobu'] }
     ] },
     { title: 'Darování, směna a další smlouvy', blocks: [
+      { t: 'p', x: 'Kromě prodeje a nájmu upravuje občanský zákoník i řadu dalších smluvních typů pro bezúplatný převod, výměnu věcí, půjčování peněz či věcí a poskytování služeb.' },
       { t: 'def', term: 'Darovací smlouva (§ 2055)', x: 'Dárce projevuje štědrost, <b>bezúplatně</b> převádí dar na obdarovaného, který není vázán k protiplnění.', items: ['lze darovat i veškerý současný majetek; budoucího majetku jen polovinu (§ 2058 odst. 1)', 'darování věci, kterou dárce ještě nemá, vyžaduje závazek, že ji nabude (§ 2058 odst. 2)', 'plnění ze společenské úsluhy není darování (§ 2055 odst. 2) – nechybí úmysl právně se zavázat', 'pouhý ústní slib daru nelze vymáhat', 'dárce se může vyvázat z nesplněného slibu při nepředvídatelné změně poměrů (§ 2059)'] },
       { t: 'ul', items: [
         '<b>Forma:</b> písemná u věci zapsané ve veřejném seznamu (§ 2057 odst. 1), tj. zpravidla u nemovitostí; také když nedojde k odevzdání věci zároveň s projevem vůle (§ 2057 odst. 2).',

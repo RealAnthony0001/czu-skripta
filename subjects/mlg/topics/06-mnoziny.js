@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Co je množina', blocks: [
+      { t: 'p', x: 'Množina je jeden ze základních stavebních kamenů matematiky i informatiky – umožňuje sloučit libovolné přesně určené objekty do jednoho celku a pracovat s nimi jednotně.' },
       { t: 'def', term: 'Množina (pseudodefinice)', x: 'Souhrn přesně specifikovaných a navzájem rozlišitelných objektů, kterým říkáme <b>prvky</b>.', items: ['$x \\in M$ znamená, že $x$ leží v $M$', '$x \\notin M$ znamená, že $x$ v $M$ neleží'] },
       { t: 'p', x: 'Teorie množin je samostatná matematická disciplína; v předmětu zůstáváme u tzv. <b>naivní teorie množin</b>, která stačí pro praktickou práci. Množiny se hodí všude, kde pracujeme se soubory objektů: dotaz do databáze vybírá množinu záznamů, datový typ je množina hodnot proměnné, jev v pravděpodobnosti je množina výsledků.' },
       { t: 'ul', items: [
@@ -37,6 +38,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Množinové vztahy a operace', blocks: [
+      { t: 'p', x: 'Jednotlivé množiny můžeme mezi sebou porovnávat (zda jedna leží uvnitř druhé, nebo zda jsou totožné) a pomocí množinových operací z nich tvořit nové množiny, podobně jako ve výrokové logice spojujeme výroky.' },
       { t: 'def', term: 'Podmnožina, rovnost, vlastní podmnožina', x: 'Tři základní vztahy mezi množinami:', items: ['$\\boldsymbol{A \\subseteq B} \\Leftrightarrow (\\forall x \\in U)(x \\in A \\Rightarrow x \\in B)$', '$\\boldsymbol{A = B} \\Leftrightarrow (\\forall x \\in U)(x \\in A \\Leftrightarrow x \\in B)$', '<b>$A \\subsetneq B$</b> ⇔ $(A \\subseteq B) \\land (A \\ne B)$', 'vztah ⊆ se nazývá množinová inkluze'] },
       { t: 'grid', head: ['Operace', 'Definice', 'Slovy'], rows: [
         ['průnik $A \\cap B$', '$\\{x \\in U \\mid x \\in A \\land x \\in B\\}$', 'prvky, které jsou v obou'],

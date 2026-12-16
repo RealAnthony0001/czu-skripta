@@ -15,6 +15,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Řešené příklady – krok za krokem', blocks: [
+      { t: 'p', x: 'Při čtení strukturogramu je nejlepší procházet program krok za krokem a zapisovat si aktuální hodnoty proměnných i dosavadní výstup. Následující řešené příklady z cvičení ukazují, jak sledovat cykly, podmínky, čtení vstupní řady i volání funkcí; v interaktivním widgetu si je můžeš odkrokovat a u Ř3 a Ř5 zkusit i vlastní vstupy.' },
       { t: 'widget', name: 'strukt', title: 'Krokování strukturogramu', p: 'r1', list: ['r1', 'r2', 'r3', 'r4', 'r5', 'n1', 'n2'],
         fig: ALG.prog('r1'), figcap: 'Ř1: $a = 1$, $b = 10$; dokud $a \\lt b$: a zvětši o 2, b zmenši o 1 a vypiš hvězdičku. Svislý pruh vlevo označuje tělo cyklu.',
         how: ['Vyber program; v obrázku se žlutě zvýrazní blok, který se právě provádí (červeně podmínka cyklu, která už neplatí), modrý proužek ukazuje větev selekce, kterou výpočet jde.', 'Vpravo jsou hodnoty proměnných po kroku, dosavadní výstup a u úloh s „načti“ zbytek vstupu.', 'Vstupní řadu u Ř3 a Ř5 můžeš přepsat a zkoušet vlastní čísla.', 'Šipkami ◀ ▶ (nebo klávesami) se pohybuješ po krocích.'],

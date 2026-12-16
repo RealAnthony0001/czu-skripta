@@ -36,6 +36,7 @@ registerTopic({
       { t: 'law', ref: 'Mates, Wokoun, s. 135 (citováno na slajdu)', x: 'Veřejná správa je správou veřejných záležitostí, která je uskutečňována ve veřejném zájmu, jakožto projev, resp. součást výkonné moci. Vzhledem k tomu, že jde o organizovanou činnost, musí být svěřena určitému subjektu, který zaručuje, že bude vykonávána. Tímto subjektem je v první řadě stát a dále jiné subjekty, které k tomu byly státem zákonem zmocněny… Veřejná správa je tvořena dvěma subsystémy, a to státní správou a samosprávou.' }
     ] },
     { title: 'Správní právo a správněprávní vztahy', blocks: [
+      { t: 'p', x: 'Na rozdíl od soukromého práva, kde stojí účastníci v rovném postavení, řeší správní právo vztahy mezi úřady a občany či firmami při výkonu veřejné moci. Úřad v nich vystupuje z nadřazeného postavení, ale smí jednat jen v mezích zákona.' },
       { t: 'def', term: 'Správní právo', x: 'Odvětví <b>veřejného práva</b>, jehož normy upravují společenské vztahy vznikající v oblasti <b>veřejné správy</b> (při uskutečňování výkonné moci).', items: [
         'je <b>právním řádem veřejné správy</b>; má blízko k právu ústavnímu (to určuje místo výkonné moci v dělbě moci)',
         'vztah <b>nadřízenosti a podřízenosti</b>',
@@ -149,6 +150,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Správní řízení: pojem, zásady, účastníci', blocks: [
+      { t: 'p', x: 'Kdykoli úřad rozhoduje o konkrétním právu nebo povinnosti určité osoby – například o stavebním povolení nebo o pokutě za přestupek – postupuje podle pevně daných pravidel správního řízení.' },
       { t: 'def', term: 'Správní řízení', x: 'Postup, při němž vykonavatelé veřejné správy rozhodují o <b>právech a povinnostech</b> adresátů veřejné správy (FO a PO).', items: [
         'týká se <b>konkrétní věci</b> (stavba, přestupek) a <b>individuálně určených osob</b> (vlastník lesa J. P., podnikatel K. K.)',
         'je upraveno <b>správním řádem</b> a zvláštními zákony (právo nahlížet do spisu, povinnost postupovat hospodárně)',

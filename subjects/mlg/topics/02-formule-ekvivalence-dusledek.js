@@ -50,6 +50,7 @@ registerTopic({
       { t: 'tip', x: 'Hodnotu „1“ ve sloupci $\\neg (\\neg B \\lor C)$ dostaneš jen tehdy, když je $\\neg B \\lor C$ nepravdivé, tj. $\\neg B = 0$ a $C = 0$ $(B = 1, C = 0)$. Takovou zkratkou si ušetříš čas při počítání.' }
     ] },
     { title: 'Tautologie, kontradikce a splnitelnost', blocks: [
+      { t: 'p', x: 'Když spočítáme celou pravdivostní tabulku formule, může poslední sloupec obsahovat samé jedničky, samé nuly, nebo obojí. Podle toho formule dělíme do tří základních kategorií, na kterých stojí další pojmy ekvivalence i důsledku.' },
       { t: 'def', term: 'Tautologie · kontradikce · splnitelná formule', x: 'Formule se dělí podle pravdivosti při různých ohodnoceních:', items: ['<b>tautologie</b> je pravdivá při každém ohodnocení', '<b>kontradikce</b> je nepravdivá při každém ohodnocení', '<b>splnitelná</b> je pravdivá aspoň při jednom ohodnocení', 'tautologii / kontradikci někdy značíme jen symbolem 1 / 0'] },
       { t: 'svg', title: 'Jak spolu souvisejí druhy formulí', x: MLG.vennFormule(), cap: 'Splnitelné formule mají aspoň jednu 1; tautologie (samé 1) je jejich zvláštní případ, kontradikce (samé 0) splnitelná není. Příklady: $A \\land B$, $A \\lor \\neg A$, $A \\land \\neg A$.' },
       { t: 'ex', x: '<b>$(A \\lor \\neg B \\lor \\neg C) \\Rightarrow (A \\land B)$</b> – jak se tabulka čte.' },
@@ -82,6 +83,7 @@ registerTopic({
       { t: 'tip', x: 'U <b>splnitelnosti</b> nemusíš sestavovat celou tabulku – stačí najít <b>jedno</b> ohodnocení, které formuli učiní pravdivou (u ($b$) např. $E = 1$: pak je celá implikace pravdivá). Naopak <b>nesplnitelnost</b> (kontradikci) je nutné ukázat pro všechna ohodnocení nebo úvahou jako u ($d$).' }
     ] },
     { title: 'Logická ekvivalence', blocks: [
+      { t: 'p', x: 'Stejnou podmínku nebo logické tvrzení lze často zapsat několika různými formulemi. Kdy můžeme jednu formuli beze změny významu nahradit druhou, určuje pojem logické ekvivalence.' },
       { t: 'def', term: 'Logická ekvivalence ϕ ≡ ψ', x: 'Formule $\\varphi$ a $\\psi$ jsou logicky ekvivalentní právě tehdy, když nabývají stejných pravdivostních hodnot při každém ohodnocení.', items: ['mají stejnou pravdivostní tabulku', '<b>věta:</b> $\\varphi$ a $\\psi$ jsou ekvivalentní právě tehdy, když je formule <b>$\\varphi \\Leftrightarrow \\psi$</b> tautologií'] },
       { t: 'warn', x: 'Nezaměňuj <b>⇔</b> (spojka uvnitř formule, vytváří novou formuli) a <b>≡</b> (tvrzení o dvou formulích „mají stejnou tabulku“). Vztah: $\\varphi \\equiv \\psi$ platí, právě když $\\varphi \\Leftrightarrow \\psi$ je tautologie.' },
       { t: 'grid', head: ['Dvojice (přednáška)', 'Ekvivalentní?', 'Poznámka'], rows: [
@@ -102,6 +104,7 @@ registerTopic({
       { t: 'tip', x: 'U ($b$): $A \\Rightarrow C$ je jen <i>důsledek</i> formule $(A \\Rightarrow B) \\land (B \\Rightarrow C)$ (tranzitivita implikace), ne její ekvivalent. Protipříklad: $A = 1$, $B = 0$, $C = 1$ → $A \\Rightarrow C = 1$, ale $(A \\Rightarrow B) \\land (B \\Rightarrow C) = 0 \\land 1 = 0$.' }
     ] },
     { title: 'Logický důsledek', blocks: [
+      { t: 'p', x: 'V úsudcích a důkazech nepotřebujeme, aby závěr platil vždy – stačí, aby musel platit pokaždé, když platí všechny předpoklady. Právě tento vztah přesně formalizuje logický důsledek.' },
       { t: 'def', term: 'Logický důsledek ϕ ⊨ ψ', x: 'Formule $\\psi$ je logickým důsledkem formule $\\varphi$, pokud je $\\psi$ pravdivá při každém ohodnocení, při kterém je pravdivá $\\varphi$.', items: [] },
       { t: 'def', term: 'Důsledek množiny formulí Γ ⊨ ψ', x: '$\\psi$ je pravdivá při každém ohodnocení, při kterém jsou pravdivé <b>všechny</b> formule z množiny Γ.' },
       { t: 'law', ref: 'Věty', x: '$\\varphi \\models \\psi$ ⇔ formule <b>$\\varphi \\Rightarrow \\psi$</b> je tautologie. $\\varphi \\equiv \\psi$ ⇔ ($\\varphi \\models \\psi$ a zároveň $\\psi \\models \\varphi$).' },

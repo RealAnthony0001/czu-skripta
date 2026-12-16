@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Orientovaný graf a stupně', blocks: [
+      { t: 'p', x: 'Když u spojnic záleží i na směru (jednosměrné ulice, tok dat, závislosti činností), přecházíme od neorientovaných grafů k orientovaným. Každá hrana má určený počátek a konec, a u každého vrcholu proto rozlišujeme výstupní a vstupní stupeň.' },
       { t: 'def', term: 'Orientovaný graf', x: 'Trojice $G = (V, E, p)$, kde:', items: ['V je neprázdná konečná množina vrcholů, $E$ konečná množina hran', '$p$: $E \\to \\{(a, b) \\mid a, b \\in V\\}$ přiřazuje hraně uspořádanou dvojici', 'bez vícenásobných hran je orientovaný graf totéž co <b>relace $E$ na $V$</b>', 'bez smyček navíc antireflexivní relace'] },
       { t: 'ex', x: '<b>Přednáška:</b> $V = \\{a, b, c, d, e\\}$, $p(e_{1}) = (a, b)$, $p(e_{2}) = (c, c)$ – smyčka, $p(e_{3}) = (e, d)$, $p(e_{4}) = (b, c)$, $p(e_{5}) = (b, d)$, $p(e_{6}) = (d, e)$. Vrchol $b$ má stupeň ($\\deg^{+}$, $\\deg^{-}$) = (2, 1).' },
       { t: 'p', x: 'Izomorfismus funguje stejně jako u neorientovaných grafů, jen musí zachovat i směr: (a, $b$) je hrana $G_{1} \\Leftrightarrow (I(a), I(b))$ je hrana $G_{2}$. Sled, tah, cesta a kružnice se definují stejně, ale hranami se smí jít jen <b>po směru</b>.' }
@@ -32,6 +33,7 @@ registerTopic({
       ], x: 'Silná souvislost je přísnější: každý silně souvislý graf je i slabě souvislý, opačně to neplatí. Graf $a \\to b$ ← $c$ je slabě souvislý (jako obyčejný graf je to cesta), ale silně ne – z $b$ se nedostaneš nikam. V dopravě odpovídá silná souvislost městu, kde se po jednosměrkách dostaneš odkudkoli kamkoli; slabá jen tomu, že silnice tvoří jeden celek.' }
     ] },
     { title: 'Eulerovský tah v orientovaném grafu', blocks: [
+      { t: 'p', x: 'Podobně jako u neorientovaných grafů se ptáme, zda lze projít všechny hrany právě jednou – tentokrát ale jen ve směru šipek. O existenci uzavřeného či otevřeného Eulerovského tahu rozhoduje rovnost vstupních a výstupních stupňů.' },
       { t: 'law', ref: 'Věty (problém popeláře s jednosměrkami)', x: 'Slabě souvislý orientovaný graf má <b>uzavřený</b> Eulerovský tah, právě když pro každý vrchol platí $\\deg^{-}(a) = \\deg^{+}(a)$. Má <b>otevřený</b> Eulerovský tah, právě když existuje právě jeden vrchol z s $\\deg^{+}(z) = \\deg^{-}(z) + 1$, právě jeden vrchol k s $\\deg^{+}(k) = \\deg^{-}(k) - 1$ a pro ostatní platí rovnost. Tah pak začíná v z a končí v k.' },
       { t: 'tip', x: 'Do každého vrcholu, kterým tah „projde“, musí vést stejně hran dovnitř jako ven. Jen start má o jednu výstupní hranu víc a cíl o jednu vstupní.' },
       { t: 'p', x: 'Eulerovský orientovaný graf bez vrcholů stupně (0, 0) musí být slabě souvislý (Cvičení 5, úloha 2: grafy a) a $c$) jedním tahem nakreslit jdou, $b$) ne).' }

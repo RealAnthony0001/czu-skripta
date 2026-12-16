@@ -22,6 +22,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Graf, diagram a prostý graf', blocks: [
+      { t: 'p', x: 'Teorie grafů modeluje situace, ve kterých záleží jen na tom, které objekty jsou spolu spojené, nikoli na jejich přesné poloze v prostoru. Základním objektem je neorientovaný graf, ve kterém hrany nemají určený směr.' },
       { t: 'def', term: 'Neorientovaný graf', x: 'Trojice $G = (V, E, p)$, kde:', items: ['V je neprázdná konečná množina <b>vrcholů</b>', '$E$ je konečná množina <b>hran</b>', '$p$: $E \\to \\{\\{a, b\\} \\mid a, b \\in V\\}$ určuje, které vrcholy hrana spojuje', 'konkrétní obrázek grafu na papíře je <b>diagram</b> grafu – jeden graf má mnoho diagramů'] },
       { t: 'p', x: 'Grafy popisují úlohy typu „body a spojnice“: města a silnice, lidé a známosti, počítače a kabely. Podstatné je jen to, <b>co je s čím spojené</b>, ne délka nebo tvar čar.' },
       { t: 'ul', items: [
@@ -34,6 +35,7 @@ registerTopic({
       { t: 'tip', x: 'V $K_{n}$ má každý vrchol stupeň $n - 1$; ze součtu stupňů tedy plyne, že $K_{n}$ má $n(n - 1)/2$ hran ($K_{4}$ má 6, $K_{5}$ 10).' }
     ] },
     { title: 'Stupeň vrcholu, skóre a izomorfismus', blocks: [
+      { t: 'p', x: 'Protože tentýž graf lze nakreslit mnoha různými způsoby, potřebujeme rychlé číselné charakteristiky (stupeň vrcholu a skóre grafu) i přesné kritérium pro rozpoznání, kdy dva různé obrázky představují stejný graf.' },
       { t: 'def', term: 'Stupeň a skóre', x: '$\\deg(a) = |\\{e \\in E \\mid a \\in p(e)\\}|$ – počet hran, které vrchol obsahují.', items: ['skóre grafu je posloupnost $(\\deg(v_{1}), \\dots, \\deg(v_{n}))$', 'dvě skóre jsou shodná, liší-li se jen pořadím, proto se píše nerostoucí'] },
       { t: 'law', ref: 'Věta (princip sudosti)', x: 'Součet stupňů všech vrcholů libovolného grafu je sudý – každá hrana přispěje ke dvěma vrcholům, součet je tedy $2 \\cdot |E|$.' },
       { t: 'def', term: 'Izomorfismus', x: 'Grafy $G_{1}$ a $G_{2}$ jsou izomorfní, existuje-li bijekce $I : V_{1} \\to V_{2}$ taková, že:', items: ['$\\{a, b\\}$ je hranou $G_{1} \\Leftrightarrow \\{I(a), I(b)\\}$ je hranou $G_{2}$'] },

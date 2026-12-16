@@ -122,6 +122,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Spolehlivost organizačního systému', blocks: [
+      { t: 'p', x: 'Organizační systém tvoří lidé, technika i informační vazby, a proto v něm vždy hrozí chyba nebo výpadek. Abychom dokázali odhadnout, s jakou pravděpodobností celek splní svůj úkol při různém počtu stupňů řízení, zavádí se pojem spolehlivosti.' },
       { t: 'def', term: 'Spolehlivost', x: 'Pravděpodobnost <b>p</b>, že systém reaguje na známý podnět očekávanou reakcí (např. bezporuchovost linky $p = 0{,}98$).', items: ['<b>nespolehlivost $h = 1 - p$</b> (zde 0,02)', 'OS je stochastický, nikdy nemá $p = 100\\ \\%$'] },
       { t: 'grid', head: ['Veličina', 'Značka', 'Jednotka', 'Příklad'], rows: [
         ['Spolehlivost', 'p', 'bezrozměrná (pravděpodobnost 0–1), zapisuje se i v %', '$0{,}98 = 98\\ \\%$'],

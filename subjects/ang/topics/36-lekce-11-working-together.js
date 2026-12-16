@@ -43,6 +43,7 @@ registerTopic({
       { t: 'p', x: 'Úloha: napiš e-mail Lindě McDonaldové (120–150 slov): potvrď její vystoupení v 19:00, pak ve 19:45, 20:45 a 21:45; požádej ji o vystoupení (tanec, písnička), o účast na třech zkouškách a o dar designových šatů pro charitu.' }
     ] },
     { title: 'Communication strategies: Networking (s. 116–117)', blocks: [
+      { t: 'p', x: 'V pracovním prostředí často rozhodují nejen odborné znalosti, ale i schopnost navazovat a udržovat profesní kontakty. Lekce 11 rozlišuje pět typů networkingu a ukazuje, které z nich kariéře pomáhají nejvíce.' },
       { t: 'def', term: 'Networking', x: 'Proces budování oboustranně výhodných vztahů s ostatními profesionály a utváření spojenectví.' },
       { t: 'grid', head: ['Pět druhů networkingu (Forret a Dougherty)', 'Poznámka'], rows: [
         ['maintaining contacts', 'udržování kontaktů'], ['socializing', 'společenské styky'],

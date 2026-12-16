@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Síť a tok', blocks: [
+      { t: 'p', x: 'Orientované ohodnocené grafy umožňují modelovat přepravu materiálu, vody nebo dat ze zdroje do cíle přes trasy s omezenou propustností. Základními pojmy těchto úloh jsou síť a přípustný tok.' },
       { t: 'def', term: 'Síť', x: 'Orientovaný nezáporně ohodnocený souvislý graf bez smyček a násobných hran s určenými vrcholy $s \\ne t$, pro které $\\deg^{-}(s) = \\deg^{+}(t) = 0$.', items: ['s je <b>zdroj</b>, $t$ <b>stok</b> (spotřebič)', 'ohodnocení $c(e)$ je <b>kapacita</b>', '$H^{+}(v)$ značí hrany začínající ve v, $H^{-}(v)$ hrany ve v končící'] },
       { t: 'def', term: 'Tok', x: 'Ohodnocení hran $f$ takové, že:', items: ['$0 \\le f(e) \\le c(e)$ pro každou hranu', '$\\sum_{e \\in H^{-}(v)} f(e) = \\sum_{e \\in H^{+}(v)} f(e)$ pro každý vrchol $v \\ne s$, $t$ (<b>Kirchhoffův zákon</b>)', 'velikost toku $|f| = \\sum_{e \\in H^{+}(s)} f(e) = \\sum_{e \\in H^{-}(t)} f(e)$'] },
       { t: 'p', x: 'Představ si potrubí: kapacita je průměr trubky, tok množství vody. Ve spojích se voda neztrácí ani nevzniká, jen ze zdroje vytéká a do stoku přitéká.' }
@@ -40,6 +41,7 @@ registerTopic({
       { t: 'ex', src: 'Cvičení 5, úloha 7a', x: '$s \\to B$ 5, $s \\to C$ 7, $B \\to t$ 6, $C \\to t$ 5, $C \\to B$ 2, $B \\to C$ 3. Maximální tok <b>11</b> (do $t$ vedou hrany s kapacitou $6 + 5$), minimální řez je dán vrcholy <b>s, $B$, $C$</b>.' }
     ] },
     { title: 'Projekt a kritická cesta', blocks: [
+      { t: 'p', x: 'Stejný aparát orientovaných sítí slouží i k plánování projektů složených z navazujících činností. Hledáme nejdelší cestu od začátku do konce, protože právě ona určuje nejkratší možnou dobu dokončení celého projektu.' },
       { t: 'def', term: 'Projekt a kritická cesta', x: 'Síť je <b>projekt</b>, neobsahuje-li orientovaný cyklus a leží-li každý vrchol na nějaké orientované cestě z s do $t$.', items: ['<b>kritická cesta</b> je každá orientovaná cesta z s do $t$ s maximální délkou', 'vrchol na ní je <b>kritický</b>'] },
       { t: 'p', x: 'Hrany jsou činnosti s dobou trvání, vrcholy události („vše před tím je hotovo“). Činnost může začít, až skončí všechny, které do jejího počátku vedou – proto se bere <b>maximum</b>, a délka kritické cesty je nejkratší možná doba celého projektu.' },
       { t: 'flow', title: 'Hledání kritické cesty', steps: [

@@ -63,6 +63,7 @@ registerTopic({
       { t: 'tip', x: 'Stavba normy z tématu o právních normách (hypotéza – dispozice – sankce) se v zákoně nehledá po částech zákona, ale po <b>větách</b> jednoho nebo několika paragrafů.' }
     ] },
     { title: 'Konec zákona a novela (doplněno)', blocks: [
+      { t: 'p', x: 'Závěr každého zákona obsahuje důležitá ustanovení, která propojují novou úpravu s tou dosavadní a určují přesný okamžik, odkdy se podle ní postupuje. Pozdější změny zákona se provádějí novelou.' },
       { t: 'ul', items: [
         '<b>Přechodná ustanovení</b>: jak postupovat u vztahů vzniklých před účinností (u OZ společná, přechodná a závěrečná část § 3015–3081).',
         '<b>Zrušovací ustanovení</b>: které starší předpisy se rušejí (OZ nahradil zákon č. 40/1964 Sb.).',

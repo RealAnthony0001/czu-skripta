@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Podstata rozhodování', blocks: [
+      { t: 'p', x: 'Každý manažer denně stojí před situacemi, které mají více možných řešení a vyžadují volbu dalšího postupu. Právě kvalita těchto voleb určuje směřování a výsledky celé organizace.' },
       { t: 'def', term: 'Rozhodování', x: 'Jedna z paralelních (průběžných) manažerských funkcí; kvalita rozhodovacích procesů zásadně ovlivňuje fungování organizace.', items: ['<b>rozhodnutí = řešení problému = podstata podnikového řízení</b>', 'výběr ze dvou či více alternativ na všech řídících stupních a ve všech oblastech'] },
       { t: 'p', x: 'Rozhodovací proces řeší rozhodovací problémy (s více variantami řešení): posuzování variant a výběr optimální. <b>Problém</b> je odchylka mezi žádoucím a skutečným stavem – může být <b>reálný</b> (různý stupeň naléhavosti) nebo <b>potenciální</b> (reakce na hrozby a příležitosti, prevence).' },
       { t: 'versus', title: 'Tři varianty rozhodnutí', cols: [

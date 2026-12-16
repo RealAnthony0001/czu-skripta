@@ -20,6 +20,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Nejdřív v kostce: o čem téma je', blocks: [
+      { t: 'p', x: 'Než se pustíme do přehledu jednotlivých škol a autorů, je užitečné ujasnit si, co vlastně pojem manažerské funkce znamená a jaký společný základ mají všechny klasifikace.' },
       { t: 'def', term: 'Manažerské funkce', x: '<b>Typické činnosti</b>, které manažer ve své práci vykonává, a zároveň <b>podstatné činnosti</b>, které musí zvládnout.', items: ['za zakladatele této koncepce se považuje Francouz <b>Henri Fayol</b>', 'v roce <b>1916</b> je definoval jako pět „funkcí správy“'] },
       { t: 'p', x: 'Téma odpovídá na jednoduchou otázku: <b>co vlastně manažer celý den dělá?</b> Různí autoři na ni během 20. století odpovídali různými seznamy funkcí. Seznamy se liší počtem a názvy, ale jádro mají společné: <b>naplánovat → zajistit zdroje a lidi → vést je → zkontrolovat výsledek</b>. Kdo pochopí tohle jádro, snadno si zapamatuje i jednotlivé autory.' },
       { t: 'ex', x: '<b>Firma chce zvýšit měsíční výrobu.</b> Manažer nejdřív <b>naplánuje</b>, o kolik a do kdy; pak <b>zorganizuje</b> stroje, materiál a peníze; <b>vybere a rozmístí</b> lidi (např. přidá směnu); <b>vede</b> je – dává úkoly a motivuje; nakonec <b>kontroluje</b>, jestli se plán plní, a případně ho upraví. Přitom celou dobu <b>analyzuje</b> problémy, <b>rozhoduje</b> a <b>koordinuje</b>.' },

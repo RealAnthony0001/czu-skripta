@@ -40,6 +40,7 @@ registerTopic({
       { t: 'tip', x: 'Ověř si tabulku Eulerovou formulí: u krychle $8 + 6 = 12 + 2$, u dvacetistěnu $12 + 20 = 30 + 2$. Navíc $k \\cdot v = 2e$ (součet stupňů) a $n \\cdot s = 2e$ (každá hrana patří dvěma státům).' }
     ] },
     { title: 'Barvení grafu', blocks: [
+      { t: 'p', x: 'Barvení vrcholů řeší konfliktní úlohy – například rozvržení zkoušek do nejmenšího počtu termínů, přiřazení frekvencí vysílačům nebo obarvení států na mapě tak, aby sousedé neměli stejnou barvu.' },
       { t: 'def', term: 'k-obarvení a chromatické číslo', x: 'k-obarvení grafu $G = (V, E, p)$ je zobrazení $c$: $V \\to \\{1, \\dots, k\\}$, které vrcholům spojeným hranou přiřadí různé hodnoty.', items: ['<b>$\\chi (G)$</b> je nejmenší k, pro které k-obarvení existuje'] },
       { t: 'grid', head: ['Graf', '$\\chi$', 'Proč'], rows: [
         ['$D_{n}$ (bez hran)', '1', 'nic se nedotýká'],

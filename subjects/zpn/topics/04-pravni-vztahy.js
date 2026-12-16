@@ -178,6 +178,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Objekt právního vztahu – věci', blocks: [
+      { t: 'p', x: 'Každý právní vztah směřuje k určitému předmětu – k tomu, čeho se práva a povinnosti stran týkají. V majetkových vztazích je nejčastějším objektem věc, kterou občanský zákoník vymezuje podstatně šířeji než běžná řeč.' },
       { t: 'def', term: 'Věc v právním smyslu (§ 489)', x: 'Vše, co je rozdílné od osoby a slouží potřebě lidí.' },
       { t: 'versus', title: 'Věc × není věc', x: 'Občanský zákoník chápe věc velmi široce: věcí je vše, co je odlišné od člověka a slouží potřebě lidí – nejen hmotné předměty, ale i práva. Aby byla něco věcí, musí to být užitečné, ovladatelné a existovat samostatně ve vnějším světě. Zákon však výslovně vyjímá lidské tělo a jeho části a živé zvíře, které je smysly nadanou živou bytostí. Na zvířata se pravidla o věcech použijí jen obdobně a jen tehdy, pokud to jejich povaha připouští – psa tedy koupit lze, ale zacházet s ním jako s předmětem ne.', cols: [
         { h: 'Věc – znaky', items: ['odlišnost od osoby', 'užitečnost', 'ovladatelnost', 'autonomní existence ve vnějším světě'] },

@@ -76,6 +76,7 @@ registerTopic({
       ] } }
     ] },
     { title: 'Pole, soubor a množina', blocks: [
+      { t: 'p', x: 'Mezi homogenní složené datové struktury patří struktury složené z položek stejného datového typu. Liší se tím, jak k prvkům přistupujeme (přímo přes index, postupně od začátku, nebo jen testujeme příslušnost) a zda musíme počet prvků znát předem.' },
       { t: 'def', term: 'Pole (array)', x: 'Položky jsou stejného typu a identifikují se <b>indexem</b>: $A_{0}$, $A_{1}$, …, $A_{N}$ nebo $A[0]$, $A[1]$, …, $A[N]$.', items: ['k položkám lze přistupovat <b>přímo</b> přes index', 'rozsah N je nutné znát předem (nebo nechat rezervu a sledovat, kam až je pole platně naplněno)'] },
       { t: 'svg', title: 'Pole v paměti', x: UPP.arrayDiagram(), cap: 'Pole <code>int A[6]</code> zabírá souvislé místo v paměti: každý prvek má adresu (100, 102, …) a index od nuly. Adresa $A[i] = 100 + i \\cdot 2$ (int = 2 B), proto $A[2]$ leží na 104.' },
       { t: 'p', x: '<b>Deklarace pole</b> určuje datový typ položek, jméno pole a počet prvků. V C++: <code>JménoTypu JménoPole[velikost];</code> – prvky se číslují <b>od 0</b> (v Pascalu <b>od 1</b>). Textový řetězec je pole znaků: <code>char retezec[] = "Nějaký text";</code> (v C++ i třída <code>string</code>).' },
@@ -86,6 +87,7 @@ registerTopic({
       { t: 'svg', title: 'Množina 1…8 jako řetězec osmi bitů', x: UPP.setDiagram(), cap: 'Sjednocení = OR, průnik = AND, rozdíl = AND NOT – tytéž logické instrukce, které se už znají ze strojového kódu.' }
     ] },
     { title: 'Záznam a objekt', blocks: [
+      { t: 'p', x: 'Když chceme v jedné proměnné spojit údaje různých typů, které popisují tentýž objekt reálného světa (například kód, název, cenu a DPH jednoho zboží), pole nestačí. K tomu slouží nehomogenní struktury – záznam a jeho objektové rozšíření třída.' },
       { t: 'def', term: 'Záznam (record, struct)', x: 'Položky <b>různých datových typů</b> (jednoduchých i složených), identifikované <b>jmény</b>.', items: ['přístup přes <b>tečkovou notaci</b>: <code>Zaznam.polozka</code> (případně výběrem jednoho záznamu a lokálními odkazy na položky)'] },
       { t: 'ex', x: '<code>struct TypZbozi { int KodZbozi; char NazevZbozi[]; float CenaZbozi; bool VcetneDPH; }; TypZbozi Zbozi;</code><br>Přístup: <code>Zbozi.KodZbozi = 1025;</code> (kód – celé číslo, název – textový řetězec, cena – reálné číslo, VcetneDPH – logická hodnota).<br><b>Pascal:</b> <code>var Zbozi: record kod_zbozi: integer; nazev_zbozi: string; cena_zbozi: real; vcetne_DPH: boolean; end;</code> → <code>Zbozi.nazev_zbozi := \'Pocitac\';</code>' },
       { t: 'p', x: 'Vztahy mezi záznamy se zachycují <b>E-R diagramem</b> (Entity Relationship): <b>entita ≈ typ záznam</b>, <b>relation ≈ vztah</b> mezi entitami, <b>atribut ≈ položka záznamu</b>.' },

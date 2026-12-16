@@ -116,6 +116,7 @@ registerTopic({
       { t: 'tip', x: 'Normativní právní akty, normativní smlouvy (vč. mezinárodních) a nálezy Ústavního soudu patří mezi <b>absolutně závazné prameny práva</b> v ČR.' }
     ] },
     { title: 'Právní řád ČR a hierarchie předpisů', blocks: [
+      { t: 'p', x: 'Jednotlivé zákony, vyhlášky a nařízení nestojí vedle sebe na stejné úrovni – vytvářejí přehlednou pyramidu podle právní síly, takže předpis nižší síly nesmí odporovat předpisu vyšší síly.' },
       { t: 'def', term: 'Právní řád ČR', x: 'Souhrn všech platných a účinných pramenů práva na území státu.', items: ['tvoří ho všechny právní předpisy ČR a v nich obsažené právní normy', 'právní předpis = soubor norem vydaný státem uznanou formou'] },
       { t: 'p', x: 'Předpisy se liší podle <b>stupně právní síly</b>, <b>orgánu, který je vydal</b>, a <b>formy</b>.' },
       { t: 'pyramid', title: 'Hierarchie předpisů (nahoře nejvyšší síla)', levels: [

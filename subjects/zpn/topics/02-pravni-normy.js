@@ -142,6 +142,7 @@ registerTopic({
       { t: 'ex', x: 'Zákon č. 166/2026 Sb. „kterým se mění zákon č. 375/2022 Sb.“ = <b>novela</b>; Čl. I obsahuje změny, účinnost je uvedena v závěrečném článku. Totéž u nařízení vlády a vyhlášky.' }
     ] },
     { title: 'Aplikace, analogie a interpretace', blocks: [
+      { t: 'p', x: 'Právní norma je napsaná obecně pro všechny podobné případy, ale soud nebo úřad musí rozhodnout konkrétní spor. Převod obecného pravidla na konkrétní případ se nazývá aplikace práva a neobejde se bez výkladu (interpretace) a někdy ani bez analogie.' },
       { t: 'def', term: 'Aplikace práva', x: 'Kvalifikovaná forma realizace práva orgány veřejné moci (soudy, správní úřady).', items: ['konkrétní skutkový stav se podřadí pod právní normu', 'výsledkem je akt aplikace práva (rozhodnutí o právech a povinnostech FO a PO)', 'šíře: používání norem státními orgány i chování osob podle práva'] },
       { t: 'flow', title: 'Postup při aplikaci práva', steps: [
         { h: 'Skutkový stav', x: 'zjištění přímo nebo dokazováním' },

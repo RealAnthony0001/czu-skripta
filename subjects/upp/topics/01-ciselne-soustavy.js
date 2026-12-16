@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Soustava se základem Z', blocks: [
+      { t: 'p', x: 'V běžném životě zapisujeme čísla v desítkové soustavě, ale stejný princip pozičního zápisu funguje pro libovolný základ $Z$. Hodnota každé cifry závisí na jejím místě v zápisu – násobí se příslušnou mocninou základu.' },
       { t: 'def', term: 'Rozvoj čísla', x: '$Č_{10} = k_{n}Z^{n} + \\dots + k_{1}Z^{1} + k_{0}Z^{0} + k_{-1}Z^{-1} + \\dots + k_{-m}Z^{-m}$, kde $k \\in \\{0, 1, \\dots, Z - 1\\}$ je cifra a Z základ soustavy.' },
       { t: 'p', x: 'Počítače pracují ve <b>dvojkové soustavě</b>, protože je mnohem snazší (a spolehlivější) rozlišit dva stavy (proud teče / neteče) než deset. Dlouhé binární zápisy se pro člověka zkracují v <b>osmičkové</b> a <b>šestnáctkové</b> soustavě; převod mezi nimi je snadný a jednoznačný (konečné číslo zůstane konečné).' },
       { t: 'svg', title: 'Mapa převodů', x: UPP.soustavyMap(), cap: 'Mezi osmičkovou a šestnáctkovou soustavou není přímý převod – vždy přes dvojkovou.' },

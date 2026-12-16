@@ -79,6 +79,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Základní kapitál, vklady, podíl', blocks: [
+      { t: 'p', x: 'Aby obchodní korporace mohla začít podnikat a nést finanční závazky, vkládají do ní společníci majetkové hodnoty. Z těchto vkladů vzniká základní kapitál a podle jejich poměru se zpravidla odvíjí podíl společníka na řízení i zisku.' },
       { t: 'def', term: 'Základní kapitál (ZK)', x: 'Peněžní vyjádření souhrnu peněžitých i nepeněžitých vkladů všech společníků; vyjadřuje se v české měně.', items: ['povinně se vytváří v <b>k.s., s.r.o. a a.s.</b>; výše se zapisuje do OR, stanoví-li to zákon', 'je součástí <b>vlastního kapitálu</b> (vlastní zdroje financování na straně pasiv: ZK, rezervní fond, fondy ze zisku, zisk a ztráta)'] },
       { t: 'table', head: ['ZK podle ZOK', 'Pravidlo'], rows: [
         ['<b>v.o.s.</b>', 'ze zákona ZK nevytváří'],
@@ -182,6 +183,7 @@ registerTopic({
       { t: 'tip', x: 'Kde hledat: obchodní a další veřejné rejstříky – <b>justice.cz</b>; živnostenský rejstřík – <b>rzp.cz</b>; evidence zemědělských podnikatelů – <b>eagri.cz</b>; ARES (MF).' }
     ] },
     { title: 'Členové orgánů: smlouva o výkonu funkce a odpovědnost', blocks: [
+      { t: 'p', x: 'Obchodní korporace je právnická osoba, a proto za ni jednají lidé v jejích volených orgánech. Jejich vztah ke společnosti, odměňování i přísné povinnosti při řízení upravuje smlouva o výkonu funkce a zákonná pravidla péče řádného hospodáře.' },
       { t: 'def', term: 'Smlouva o výkonu funkce (kapitálová společnost)', x: 'Smlouva mezi korporací a členem orgánu o právech a povinnostech při výkonu funkce.', items: [
         'sjednává se <b>písemně</b>; ji i její změny <b>schvaluje nejvyšší orgán</b>',
         'není-li odměna sjednána v souladu se ZOK, je výkon funkce <b>bezplatný</b>',

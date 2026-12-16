@@ -156,6 +156,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Bezdůvodné obohacení (§ 2991 an.)', blocks: [
+      { t: 'p', x: 'Někdy člověk získá majetkový prospěch na úkor druhého, aniž by k tomu měl platný právní důvod – třeba když mu někdo omylem pošle peníze na špatný účet nebo plní podle neplatné smlouvy. Takovou nerovnováhu napravuje institut bezdůvodného obohacení.' },
       { t: 'def', term: 'Bezdůvodné obohacení', x: 'Kdo se <b>obohatí</b> majetkovým prospěchem <b>na úkor jiného</b> bez spravedlivého důvodu, musí obohacení vydat (§ 2991 odst. 1).', items: ['věřitelem je ochuzený', 'dlužníkem je obohacený'] },
       { t: 'p', x: 'Podle přednášky jde o: plnění bez právního důvodu, plnění z právního důvodu, který odpadl, protiprávní užití cizí hodnoty, plnění za někoho, kdo měl plnit sám, a plnění jiného bez platného závazku. Obohacení nemusí vzniknout protiprávním jednáním (na rozdíl od odpovědnosti za škodu). Které případy vydání nepodléhají, stanoví § 2992. Promlčení: subjektivní 3letá a objektivní 10letá lhůta. Další typy <i>(doplněno)</i>:' },
       { t: 'table', head: ['Případ', 'Význam', 'Příklad'], rows: [

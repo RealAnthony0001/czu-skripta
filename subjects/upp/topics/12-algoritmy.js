@@ -88,6 +88,7 @@ registerTopic({
       { t: 'widget', fig: UPP.complexityDiagram(), figcap: 'Pro $n = 10$ je $2^{n}$ už přes tisíc, $n!$ přes tři miliony; křivky $n \\cdot \\log n$ a n zůstávají dole.', name: 'slozitost', how: ['Posuvníkem měníš n; tabulka ukazuje hodnotu každé funkce a sloupec vpravo její řád (logaritmická délka).', 'Sleduj, jak se $\\log n$ a n liší od $2^{n}$ a $n!$.'], sol: 'Pro <b>$n = 10$</b>: $\\log_2$ $n \\approx 3{,}3$; $n = 10$; n · $\\log_2$ $n \\approx 33$; $n^{2} = 100$; $n^{3} = 1\\ 000$; $2^{n} = 1\\ 024$; <b>$n! = 3\\ 628\\ 800$</b>.', title: 'Jak rychle rostou funkce složitosti (posuvník n)', cap: 'Zvyšuj n a sleduj, jak se $2^{n}$ a $n!$ vymknou kontrole.' },
     ] },
     { title: 'Zápis a znázornění algoritmu', blocks: [
+      { t: 'p', x: 'Tentýž algoritmus lze zachytit různě podrobně podle toho, zda ho potřebujeme srozumitelně vysvětlit člověku, přehledně navrhnout jeho strukturu, nebo ho přímo předat počítači. Rozlišujeme tři základní způsoby zápisu:' },
       { t: 'ul', items: [
         '<b>volným textem</b> – kuchařka, manuál,',
         '<b>graficky</b> – vývojové diagramy (diagramy aktivit v UML2), stromečkový strukturogram, plošný strukturogram,',

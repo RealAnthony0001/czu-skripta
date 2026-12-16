@@ -37,6 +37,7 @@ registerTopic({
       { t: 'p', x: 'Past continuous (<i>was / were + -ing</i>) popisuje <b>děje v průběhu</b> a <b>pozadí</b> příběhu – viz podrobně téma 13. V učebnici: <i>We <b>were joking around</b> when we came up with the plan.</i>' }
     ] },
     { title: 'Past perfect', blocks: [
+      { t: 'p', x: 'Když vyprávíme o minulosti a potřebujeme jasně odlišit, která ze dvou minulých událostí nastala ještě dřív, použijeme předminulý čas (<i>past perfect</i>). Tvoří se pro všechny osoby stejně pomocí <b>had + past participle</b> a používá se především ve třech situacích:' },
       { t: 'ol', items: [
         '<b>Dřívější děj.</b> Past perfect používáme o dějích nebo událostech, které se staly <b>před jiným dějem v minulosti</b>. Můžeme ho použít i o něčem, co trvalo do určitého bodu v minulosti nebo skončilo krátce předtím. Často je spolu s past simple: <i>Steve <b>had turned</b> 30 when he <b>got fired</b>.</i> · <i>Ben didn’t know he <b>had bought</b> a girl’s mountain bike when he <b>went</b> cycling.</i>',
         '<b>Zkušenost před určitým bodem v minulosti.</b> Často s příslovci <i>ever, never, already, yet, just</i>: <i>It was the best thing that <b>had ever happened</b> to me.</i> · <i>The film <b>had already started</b> when we arrived.</i>',

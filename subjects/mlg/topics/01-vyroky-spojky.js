@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Výrok a jeho pravdivost', blocks: [
+      { t: 'p', x: 'Výroková logika pracuje jen s takovými větami, kterým lze jednoznačně přisoudit pravdivostní hodnotu – buď platí, nebo neplatí. Otázky, rozkazy ani neurčitá zvolání mezi výroky nepatří.' },
       { t: 'def', term: 'Elementární výrok', x: 'Oznamovací věta, o které má smysl rozhodovat, jestli je pravdivá.', items: ['chápeme ji jako nedělitelný celek'] },
       { t: 'versus', title: 'Elementární výrok × ne-výrok', cols: [
         { h: 'Je elementární výrok', items: ['Mám dnes narozeniny.', '$3^{3} = 9$.', 'Ve třídě je přesně 30 studentů.', 'Na Marsu kdysi existoval život.'] },
@@ -49,6 +50,7 @@ registerTopic({
       { t: 'tip', x: 'Tabulku si zapamatuj po sloupcích: <b>∧</b> má jedinou jedničku (1,1), <b>∨</b> jedinou nulu (0,0), <b>⇒</b> jedinou nulu (1,0), <b>⇔</b> jedničky tam, kde jsou hodnoty stejné.' }
     ] },
     { title: 'Výrokové formule', blocks: [
+      { t: 'p', x: 'Abychom mohli ze základních výroků a logických spojek skládat složitější výrazy a přesně odlišit správně zapsaný výraz od nesmyslné změti znaků, zavádí se výroková formule rekurzivní definicí.' },
       { t: 'def', term: 'Výroková formule (rekurzivně)', x: 'Formule se tvoří takto:', items: ['každá výroková proměnná i každá výroková konstanta je formule', 'jsou-li $E$ a $F$ formule, jsou formulemi také $(\\neg E)$, $(E \\land F)$, $(E \\lor F)$, $(E \\Rightarrow F)$, $(E \\Leftrightarrow F)$', 'jiné formule nejsou'] },
       { t: 'p', x: 'Místo „výroková formule“ říkáme jen <b>formule</b>. „Jiné formule nejsou“ znamená, že zápis, který nejde takto poskládat (chybí operand, špatný symbol), formule není.' },
       { t: 'grid', head: ['Zápis', 'Formule?', 'Proč'], rows: [

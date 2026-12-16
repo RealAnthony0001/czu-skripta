@@ -80,6 +80,7 @@ registerTopic({
       { t: 'svg', title: 'Kompilátor, interpret a virtuální stroj', x: UPP.translateDiagram(), cap: 'Kompilátor přeloží celý program jednou do spustitelného kódu; interpret překládá a provádí příkaz po příkazu a při každém spuštění znovu; virtuální stroj (JVM) spouští mezikód (Byte Code), který běží na každé platformě.' }
     ] },
     { title: 'Komponentová architektura aplikací a události', blocks: [
+      { t: 'p', x: 'Větší aplikace se nepíše jako jeden nepřehledný kus kódu, ale rozděluje se na samostatné vrstvy (komponenty) podle toho, co mají na starosti – od zobrazení pro uživatele přes výpočetní pravidla až po ukládání dat. V grafických programech navíc běh neřídí pevné pořadí příkazů, ale reakce na události.' },
       { t: 'icons', title: 'Tři komponenty aplikace (uživatelského software)', items: [
         { i: '🖼️', h: 'Prezentační logika', x: 'uživatelské rozhraní' },
         { i: '⚙️', h: 'Aplikační logika', x: 'business logika, obchodní služby' },

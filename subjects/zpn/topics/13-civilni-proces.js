@@ -24,6 +24,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Pojem a prameny občanského práva procesního', blocks: [
+      { t: 'p', x: 'Hmotné právo říká, kdo má jaká práva a povinnosti, ale teprve procesní právo určuje, jak se jich domoci u soudu, když je druhá strana dobrovolně nesplní. V soukromoprávních sporech tento postup upravuje občanské právo procesní.' },
       { t: 'def', term: 'Občanské právo procesní', x: 'Soubor právních norem upravujících postup soudů a účastníků, příp. jiných osob v řízení.', items: [
         'cílem je <b>ochrana porušených či ohrožených subjektivních práv</b>',
         'rozhoduje se o věcech <b>soukromého</b> hmotného práva – občanského, obchodního, rodinného a pracovního – pokud je podle zákona neprojednávají jiné orgány',
@@ -170,6 +171,7 @@ registerTopic({
       { t: 'p', x: 'Soud hodnotí důkazy <b>podle své úvahy</b> – každý jednotlivě i všechny ve vzájemné souvislosti a přihlíží ke všemu, co vyšlo za řízení najevo (zásada volného hodnocení důkazů). Ve sporném nalézacím řízení je soud <b>vázán návrhy účastníků</b>.' }
     ] },
     { title: 'Rozhodnutí: rozsudek, usnesení, platební rozkaz', blocks: [
+      { t: 'p', x: 'Výsledkem soudního řízení je rozhodnutí soudu, jehož forma závisí na tom, zda soud řeší podstatu samotného sporu, procesní otázku v průběhu řízení, nebo zkráceně rozhoduje o zaplacení peněžité částky.' },
       { t: 'def', term: 'Rozsudek', x: 'Rozhodnutí <b>ve věci samé</b> (v meritu).', items: [
         'obsahuje: určení soudu, účastníků, označení věci (č. j., sp. zn.), <b>výrok</b>, <b>odůvodnění</b>, <b>poučení o opravném prostředku</b> a o možnosti výkonu rozhodnutí',
         'nelze-li jej napadnout řádným opravným prostředkem, je v <b>právní moci</b>; uplyne-li marně lhůta k plnění, je i <b>vykonatelný</b>'
@@ -231,6 +233,7 @@ registerTopic({
       { t: 'ex', x: 'Pepa žaluje Járu o zaplacení 120 000 Kč z kupní smlouvy u okresního soudu podle Járova bydliště (<b>obecná místní příslušnost</b>). Soud vydá <b>rozsudek</b> „zaplatit do 3 dnů od právní moci“. Rozsudek je Járovi doručen; Jára se do <b>15 dnů</b> neodvolá → <b>právní moc</b>. Za další 3 dny bez platby → <b>vykonatelnost</b>. Pepa podá návrh <b>soudnímu exekutorovi</b>, který exekuci sám nařídí (např. srážky ze mzdy).' }
     ] },
     { title: 'Rozhodčí řízení', blocks: [
+      { t: 'p', x: 'Majetkové spory nemusí vždy rozhodovat jen státní soud – strany se mohou dohodnout, že spor svěří nezávislým rozhodcům. Rozhodčí řízení bývá rychlejší a neveřejné, ale má svá zákonná omezení.' },
       { t: 'def', term: 'Rozhodčí řízení (arbitráž)', x: 'Mimosoudní způsob řešení <b>majetkových sporů</b> nezávislými a nestrannými rozhodci jako alternativa civilního procesu.', items: [
         'upraveno zákonem č. <b>216/1994 Sb.</b>, o rozhodčím řízení a o výkonu rozhodčích nálezů (účinnost 1. 1. 1995)',
         'je <b>neveřejné</b>, rychlé, často levnější; <b>jednoinstanční</b> a méně formální',

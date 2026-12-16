@@ -36,6 +36,7 @@ registerTopic({
       { t: 'tip', x: 'Zdroj ukazuje také e-mail čtenáře, který se po třech letech bez práce ptá, jak se při pohovoru prezentovat; je psán formálně, s oslovením <i>Dear Ms Kellaway</i> a zakončením <i>Yours sincerely</i>.' }
     ] },
     { title: 'Communication strategies: Giving advice (s. 62–63)', blocks: [
+      { t: 'p', x: 'V pracovním i osobním životě často radíme kolegům nebo přátelům, jak vyřešit problém. Angličtina rozlišuje škálu frází od velmi opatrného návrhu až po přímé varování – volba závisí na tom, jak blízký vztah s druhým máme.' },
       { t: 'warn', x: '<b>Advice</b> je nepočitatelné podstatné jméno: ask for / give / get <i>some advice</i> nebo <i>a bit of / a piece of advice</i>. ✗ <i>an advice, advices</i>.' },
       { t: 'p', x: 'Dva rozhovory: v prvním Kelly (kolegyně) potřebuje několik dní volna v rušném období, ve druhém radí Jake, co dělat po pohovoru (v USA je běžné poslat poděkování e-mailem a potom zavolat).' },
       { t: 'grid', head: ['Fráze pro radu', 'Příklad z rozhovoru', 'Důraz'], rows: [
@@ -53,6 +54,7 @@ registerTopic({
       ], x: 'Rada je jen nabídka; jak ji přijmeme, ukazují reakce. Kladnou odpovědí (<i>That’s a great idea</i>) dáváme najevo, že se jí zřejmě řídíme. Zdrženlivá odpověď (<i>Maybe, but…</i>, <i>I’ll think about it</i>) znamená, že nás rada nepřesvědčila nebo nám brání překážka, např. cena nebo jazyk.' }
     ] },
     { title: 'Interaction: Helping new people (s. 64–65)', blocks: [
+      { t: 'p', x: 'Závěrečná část lekce 6 se zaměřuje na nástup do nového zaměstnání – jak zmírnit nervozitu prvního dne, vysvětlit firemní pravidla a dát nováčkovi užitečné rady.' },
       { t: 'def', term: 'Reminder (Grammar reference s. 167 a 168)', x: 'Pravidla a rady:', items: ['<b>have to</b> (<i>We have to sign in every morning.</i>)', '<b>don’t have to</b> (<i>You don’t have to pay for tea and coffee.</i>)', '<b>not allowed to</b> (<i>We’re not allowed to smoke in the building.</i>)', 'radu dáváme více či méně důrazně podle vztahu: <i>You should arrive early for your first day. · You might want to introduce yourself to the other staff. · What you could do is work with someone with more experience.</i>'] },
       { t: 'p', x: 'Článek <i>Fight those first-day nerves</i>: podle průzkumu agentury Pertemps mezi 500 uchazeči trpělo akutními nervy první den 72 %; z nich 46 % uvedlo, že je to stresující víc než stěhování.' },
       { t: 'grid', head: ['Výraz', 'Význam'], rows: [

@@ -21,6 +21,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Operační systém a třívrstvá architektura', blocks: [
+      { t: 'p', x: 'Samotný hardware počítače nedokáže přímo spouštět běžné uživatelské programy ani mezi nimi rozdělovat procesor a paměť. Tuto roli přebírá operační systém jako prostřední vrstva mezi hardwarem a aplikacemi.' },
       { t: 'def', term: 'Operační systém', x: 'Souhrn všech systémových programů.', items: ['tvoří <b>základní programové vybavení počítače</b>', 'obsluhuje veškeré technické prostředky', 'poskytuje systémové služby aplikačním programům', 'spouští se obvykle automaticky; kromě uživatelského prostředí je pro uživatele neviditelný'] },
       { t: 'p', x: 'Po zapnutí počítače se nejprve spustí operační systém; až je vše připraveno, lze spouštět aplikační programy. Nejčastější jsou OS řady <b>MS Windows</b> a <b>Linux</b>.' },
       { t: 'svg', title: 'Vrstvy mezi uživatelem a hardwarem', x: UPP.osLayersDiagram(), cap: 'Každá vrstva komunikuje jen se sousední – podle typu komunikace vznikají čtyři rozhraní.' },
@@ -31,6 +32,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Hlavní úkoly (služby) operačního systému', blocks: [
+      { t: 'p', x: 'Bez ohledu na konkrétní platformu plní každý operační systém čtyři základní oblasti služeb: zajišťuje ovládání počítače, skrývá detaily hardwaru, rozděluje systémové prostředky mezi běžící programy a hlídá bezpečnost přístupu k datům.' },
       { t: 'icons', items: [
         { i: '🕹️', h: 'Ovládání počítače', x: 'spouštění programů, předávání vstupních dat, výstup výsledků; poskytuje uživatelské rozhraní' },
         { i: '🧩', h: 'Abstrakce hardwaru', x: 'aplikační rozhraní s jednoduchými funkcemi; pro přímé ovládání HW používá ovladače zařízení' },
@@ -146,6 +148,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Uváznutí (deadlock)', blocks: [
+      { t: 'p', x: 'Pokud více procesů potřebuje současně několik sdílených zdrojů, může nastat situace, kdy každý proces drží část zdrojů a čeká na další, které ale drží jiný čekající proces. Žádný z nich pak nemůže pokračovat ani své zdroje uvolnit – systém se zasekne.' },
       { t: 'def', term: 'Uváznutí', x: 'Stav, kdy <b>všechny spuštěné procesy čekají na zdroj</b>, tj. na událost (uvolnění zdroje), která ale nenastane.', items: ['jiné názvy: zamrznutí, zaseknutí, smrtelné objetí, smrtelný zámek, dead lock'] },
       { t: 'svg', title: 'Uváznutí dvou procesů na dvou zdrojích', x: UPP.deadlockDiagram(), cap: 'P1 drží A a čeká na B, P2 drží B a čeká na A – cyklická čekání, žádný proces neskončí.' },
       { t: 'svg', title: 'Přístupy k uváznutí na ose času', x: UPP.deadlockApproach(), cap: 'Prevence a vyhýbání se zasahují před uváznutím, detekce až po něm, ignorování nikdy.' },
