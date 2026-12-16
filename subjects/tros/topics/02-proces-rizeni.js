@@ -51,6 +51,7 @@ registerTopic({
       { t: 'tip', x: 'Jednotlivé fáze a stádia <b>nelze oddělit</b>. Každá fáze obsahuje celý cyklus. Systémově: plánování → dlouhodobé cíle a projekt organizačního systému; organizování → organizační normy a vytváření organizačních jednotek; operativní řízení → operativní cíle a realizace chování.' }
     ] },
     { title: 'Matice fází a stádií (pole 11–33)', blocks: [
+      { t: 'p', x: 'Propojením tří fází procesu řízení (plánování, organizování, operativní řízení) se třemi stádii (informace, rozhodování, realizace a kontrola) vzniká přehledná matice devíti činností označených poli 11 až 33. Umožňuje rozlišit, co se řeší na vyšších stupních při přípravě a co na nižších při samotné realizaci.' },
       { t: 'svg', title: 'Integrace časového a věcného hlediska', x: TROS.matice(), cap: 'Tabulka spojuje fáze procesu řízení (plánování, organizování, operativní řízení) se stádii (informace, rozhodování, realizace a kontrola); pole 11 až 33 jsou jednotlivé činnosti.' },
       { t: 'ul', items: [
         '<b>Plánování (11–13)</b> provádí vyšší stupně řízení, často kolektivním rozhodnutím užšího vedení. Vstup: informace o trhu, konkurenci, kapacitě trhu. Pole 12 = výběr jedné z variant plánu → schválení.',

@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Pravdivostní tabulka formule', blocks: [
+      { t: 'p', x: 'Pravdivostní tabulka umožňuje mechanicky vyhodnotit libovolnou výrokovou formuli pro všechny možné kombinace hodnot jejích proměnných. Výsledný sloupec pak hned ukáže, zda jde o tautologii, kontradikci, nebo splnitelnou formuli.' },
       { t: 'flow', title: 'Postup', steps: [
         { h: 'Vypiš proměnné', x: 'spočítej, kolik jich je ($n$) – tabulka bude mít $2^{n}$ řádků' },
         { h: 'Rozepiš řádky', x: 'systematicky od samých jedniček k samým nulám (binárně dolů): 11, 10, 01, 00 resp. 111, 110, … 000' },
@@ -132,6 +133,7 @@ registerTopic({
       { t: 'p', x: 'Třetí tvrzení je důsledkem: platí-li $H$ i $M$, plyne z předpokladu $H \\Rightarrow \\neg (P \\land M)$, že nesmí platit $P$ (jinak by $P \\land M$ platilo).' }
     ] },
     { title: 'Slovní úlohy (převod na formule)', blocks: [
+      { t: 'p', x: 'U slovních logických úloh nejde o odhad z běžného smyslu vět, ale o přesný převod tvrzení do výrokových formulí. Jakmile vyhledáš všechna ohodnocení (modely), v nichž platí všechny podmínky najednou, snadno ověříš, které závěry z nich nutně plynou.' },
       { t: 'flow', title: 'Postup', steps: [
         { h: 'Zaveď proměnné', x: 'každé jednoduché tvrzení (pozvu tetu, jdu do bazénu…) dostane jedno písmeno' },
         { h: 'Přepiš věty na formule', x: 'každá podmínka z textu = jedna formule; předpoklady spoj konjunkcí' },

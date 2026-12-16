@@ -53,6 +53,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Implementace algoritmu v programu', blocks: [
+      { t: 'p', x: 'Aby počítač mohl algoritmus skutečně spustit, je potřeba ho přepsat ze schématu nebo pseudokódu do konkrétního programovacího jazyka a přeložit do strojového kódu. Základní konstrukce (sekvence, selekce, iterace) přitom zůstávají stejné, mění se jen jejich zápis.' },
       { t: 'flow', title: 'Fáze implementace algoritmu', steps: [
         { h: 'Úprava algoritmu', x: 'doplnění pro konkrétní programovací jazyk' },
         { h: 'Základní struktury', x: 'sekvence, selekce, iterace ve zvoleném jazyce' },
@@ -105,6 +106,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Vodopád a agilní vývoj', blocks: [
+      { t: 'p', x: 'Životní cyklus softwaru lze řídit dvěma hlavními způsoby: <b>tradičním (vodopádovým)</b>, který projde všechny fáze od analýzy po nasazení jednou za sebou, nebo <b>agilním (iterativním)</b>, který stejný postup opakuje v krátkých cyklech po menších částech aplikace.' },
       { t: 'svg', title: 'Tradiční (vodopádový) a agilní (iterativní) vývoj', x: UPP.lifecycleDiagram(), cap: 'Vodopád prochází fáze jednou za sebou; agilní vývoj opakuje malý „vodopád“ v každé iteraci (sprintu) a po každé předvede hotový kousek.' },
       { t: 'ol', items: [
         '<b>Analýza</b> – specifikace uživatelských požadavků, konceptuální a procesní model.',

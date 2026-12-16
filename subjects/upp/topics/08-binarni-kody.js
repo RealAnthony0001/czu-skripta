@@ -24,6 +24,7 @@ registerTopic({
       { t: 'ex', x: '<b>Příklad:</b> $X = 0110$, $Y = 1100$ → liší se na 1. a 3. pozici → $d(X, Y) = 2$. Kód $\\{000, 011, 101, 110\\}$ má $d_{\\text{min}} = 2$ (liší se vždy $v \\ge 2$ bitech) – je zabezpečující (sudá parita).' }
     ] },
     { title: 'Rozdělení kódů podle d<sub>min</sub>', blocks: [
+      { t: 'p', x: 'Schopnost kódu odhalit nebo dokonce opravit chybu při přenosu závisí přímo na jeho minimální kódové vzdálenosti $d_{\\text{min}}$. Čím víc bitů je potřeba změnit, aby se jedno platné slovo změnilo na jiné, tím větší prostor neplatných slov mezi nimi leží.' },
       { t: 'svg', title: 'Minimální Hammingova vzdálenost a schopnost kódu', x: UPP.dminDiagram(), cap: 'Čím dál jsou kódová slova od sebe, tím víc chyb se pozná nebo opraví.' },
       { t: 'p', x: 'Každý kód, který splňuje definici, má $d_{\\text{min}} \\ge 1$ a žádné zabezpečení. <b>Zabezpečující kód</b> má $d_{\\text{min}} \\ge 2$ a detekuje obecně <b>$d_{\\text{min}} - 1$</b> chyb. <b>Samoopravný kód</b> má $d_{\\text{min}} \\ge 3$ a opraví obecně <b>$(d_{\\text{min}} - 1)$ div 2</b> chyb.' },
       { t: 'tip', x: 'Paritní bit: $d_{\\text{min}} = 2$ → detekce 1 chyby, ale <b>nelze opravit</b> (nevíme kde). Hammingův kód: $d_{\\text{min}} = 3$ → detekce 2, oprava 1 chyby.' }

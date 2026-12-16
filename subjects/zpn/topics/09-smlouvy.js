@@ -66,6 +66,7 @@ registerTopic({
       { t: 'def', term: 'Adhezní smlouva (§ 1789)', x: 'Smlouva, jejíž základní podmínky určila jedna strana nebo se řídí jejími pokyny a druhá je reálně nemohla ovlivnit.', items: ['typicky formuláře a obchodní podmínky („take it or leave it“)', 'slabší strana je zvláštně chráněna'] }
     ] },
     { title: 'Uzavření smlouvy: oferta a akceptace', blocks: [
+      { t: 'p', x: 'Smlouva nevzniká pouhým nezávazným vyjednáváním, ale až shodou dvou projevů vůle: dostatečně určitého návrhu na uzavření smlouvy (<b>oferty</b>) a jeho včasného přijetí (<b>akceptace</b>). Následující schéma zachycuje průběh vzniku smlouvy včetně případu přijetí s odchylkou.' },
       { t: 'svg', title: 'Jak vzniká smlouva', x: ZPN.kontrakt(), cap: 'Zleva doprava: předsmluvní jednání → oferta → akceptace → smlouva. Spodní řada ukazuje, jak může přijetí vypadat; růžově je případ, kdy smlouva zatím nevznikla (nová nabídka). Čísla v kroužcích jsou pořadí kroků, § jsou paragrafy NOZ.' },
       { t: 'table', head: ['Pojem', 'Pravidlo'], rows: [
         ['<b>Smlouva</b> (§ 1724–1725)', 'dvoustranné nebo vícestranné právní jednání, kterým strany zřizují mezi sebou závazek; je uzavřena, jakmile si strany ujednaly její obsah'],

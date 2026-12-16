@@ -25,6 +25,7 @@ registerTopic({
       { t: 'tip', x: 'Proč $n - 1$? Strom postavíš tak, že začneš jedním vrcholem a každý další připojíš jednou hranou. Hrana navíc by spojila dva už propojené vrcholy a vznikla by kružnice; hrana méně by nějaký vrchol odpojila.' }
     ] },
     { title: 'Podgraf, faktor a kostra', blocks: [
+      { t: 'p', x: 'Z jednoho grafu můžeme odebírat vrcholy i hrany a získat jeho jednodušší části. Podle toho, zda ponecháme všechny původní vrcholy a zda výsledný graf tvoří strom, rozlišujeme podgraf, faktor a kostru.' },
       { t: 'svg', title: 'Podgraf, faktor a kostra téhož grafu', x: MLG.podgrafy(), cap: 'Plné červené čáry zůstávají, čárkované hrany a vrcholy se vynechaly.' },
       { t: 'p', x: '<b>Podgraf</b> vznikne vynecháním některých vrcholů a hran $(V\' \\subseteq V, E\' \\subseteq E)$ – hrany z $E\'$ ale musí spojovat jen vrcholy, které zůstaly, proto s vynechaným vrcholem $e$ mizí i jeho hrany. <b>Faktor</b> je podgraf, který si ponechá <b>všechny vrcholy</b> a vynechává jen hrany; může mít kružnici nebo být nesouvislý (zde ab, cd, de). <b>Kostra</b> je faktor, který je navíc <b>strom</b>: souvislý, bez kružnice, s $n - 1$ hranami (zde 4).' },
       { t: 'p', x: 'Kostra existuje jen u souvislého grafu. Z jednoho grafu jich obvykle vybereme mnoho – liší se tím, které hrany vynecháme.' }

@@ -46,6 +46,7 @@ registerTopic({
       { t: 'tip', x: 'Při míchání and a or používej závorky (doplněno: and má obvykle přednost před or). <span class="mo">x = 3 and y &gt; 3 or x &lt; 5</span> se čte jako <span class="mo">(x = 3 and y &gt; 3) or x &lt; 5</span>.' }
     ] },
     { title: 'Intervaly na číselné ose', blocks: [
+      { t: 'p', x: 'Jednoduchou podmínkou na proměnnou $x$ zapíšeme polopřímku, ale pro uzavřený interval nebo sjednocení více úseků musíme podmínky spojit operátory <b>and</b> a <b>or</b>. Průnik dvou polopřímek (<b>and</b>) vymezí vnitřek intervalu, sjednocení (<b>or</b>) spojí oddělené části.' },
       { t: 'svg', title: 'Úlohy 1–5 z tabule', x: ALG.osa(), cap: 'Každý řádek je jedna podmínka; tlustá čára ukazuje čísla x, pro která platí. Plný kroužek = krajní bod patří do množiny (≥, ≤), čára až k okraji = interval pokračuje do nekonečna.' },
       { t: 'grid', head: ['Úloha', 'Množina', 'Podmínka'], rows: [
         ['1', '$\\langle 3; \\infty)$', 'x &gt;= 3'],

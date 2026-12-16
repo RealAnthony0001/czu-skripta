@@ -30,6 +30,7 @@ registerTopic({
       { t: 'tip', x: 'Time management se začal rozvíjet v 70. letech 20. století jako reakce na rostoucí nároky moderního života; s technologiemi se dál vyvíjí.' }
     ] },
     { title: 'Čtyři generace plánování času', blocks: [
+      { t: 'p', x: 'Přístup k plánování času se postupně vyvíjel od jednoduchých seznamů úkolů přes kalendáře a určování priorit až po hledání rovnováhy mezi prací a osobním životem. Každá nová generace na předchozí navazuje a doplňuje ji o další rozměr.' },
       { t: 'svg', title: 'Čtyři generace plánování času', x: TROS.generace(), cap: 'Každá generace přidává k předchozí nový rozměr.' },
       { t: 'p', x: '<b>I. generace</b> je praktická a jednoduchá, chybí jí strategický rozměr. <b>II. generace</b> je spíš organizace než prioritizace. <b>III. generace</b> přináší efektivitu (Eisenhowerova matice). <b>IV. generace</b> je o rovnováze práce a osobního života a o umění říkat „NE“.' },
       { t: 'p', x: 'Každá generace odráží, jak lidé postupně chápou a organizují svůj čas: od zápisu, přes kalendář a priority až k rovnováze celého života.' },

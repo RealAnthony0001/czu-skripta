@@ -76,6 +76,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Druhy živností', blocks: [
+      { t: 'p', x: 'Živnostenský zákon rozlišuje živnosti podle toho, jak přísné podmínky stát pro jejich provozování vyžaduje. Základní hranice vede mezi živnostmi <b>ohlašovacími</b> (volné, řemeslné, vázané) a <b>koncesovanými</b>, u nichž je nutné výslovné povolení státu.' },
       { t: 'svg', title: 'Rozdělení živností', x: ZPN.zivnostiStrom(), cap: 'Živnosti se dělí na ohlašovací a koncesované. Ohlašovací se dál dělí na řemeslné, vázané (obě s odbornou způsobilostí, oranžově) a volné (bez ní, modře). U každé větve je příloha ŽZ, kde jsou vyjmenované, a okamžik vzniku oprávnění.' },
       { t: 'table', head: ['Druh', 'Podmínka', 'Příklady'], rows: [
         ['<b>Řemeslná</b> (příloha 1)', 'odborná způsobilost – např. doklad o středním vzdělání s výučním listem v oboru, doklad o uznání odborné kvalifikace', 'řeznictví, uzenářství, pekařství, cukrářství'],

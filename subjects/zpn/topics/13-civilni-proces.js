@@ -56,6 +56,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Druhy řízení: nalézací, zajišťovací, vykonávací', blocks: [
+      { t: 'p', x: 'Občanské soudní řízení neslouží jen k samotnému rozhodování sporů, ale pokrývá celý proces od zjištění práva přes jeho prozatímní ochranu až po nucený výkon rozhodnutí. Následující schéma rozděluje civilní proces na tři základní druhy řízení.' },
       { t: 'svg', title: 'Druhy občanského soudního řízení', x: ZPN.druhyRizeni(), cap: 'Horní box je celé občanské soudní řízení (OSŘ + ZŘS). Dělí se na tři druhy: nalézací (modře, soud zjišťuje, co je právem), zajišťovací (oranžově, prozatímní ochrana) a vykonávací (červeně, vynucení). Nalézací se dál dělí na sporné a nesporné; pod boxy jsou jejich typické znaky.' },
       { t: 'def', term: 'Řízení nalézací', x: 'Řízení, v němž soud zjišťuje (nalézá), co je právem nebo povinností, nebo co právo tvoří.', items: [
         'výsledkem je autoritativní rozhodnutí: <b>rozsudek</b>, <b>usnesení</b>, nebo rozhodnutí ve zkráceném řízení (<b>platební rozkaz</b>, směnečný a šekový platební rozkaz)'
@@ -145,6 +146,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Průběh řízení v prvním stupni a dokazování', blocks: [
+      { t: 'p', x: 'Sporné řízení před soudem prvního stupně postupuje v pevně daném sledu od doručení žaloby přes přípravu a ústní jednání s dokazováním až po vyhlášení rozhodnutí. Klíčovou roli hraje včasné předložení všech důkazů, které vynucuje zásada koncentrace řízení.' },
       { t: 'flow', title: 'Sporné řízení krok za krokem', steps: [
         { h: 'Žaloba', x: 'řízení je zahájeno dnem, kdy žaloba došla soudu' },
         { h: 'Příprava jednání', x: 'soud vyzve žalovaného k vyjádření, ustanoví znalce, zajistí důkazy – aby šlo rozhodnout při jediném jednání; vždy se pokusí o smírné řešení' },

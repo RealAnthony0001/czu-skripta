@@ -30,6 +30,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Prostředí', blocks: [
+      { t: 'p', x: 'Pracovní plocha prostředí Snap! je rozdělená do čtyř hlavních částí: vlevo vybíráš bloky z barevných kategorií, uprostřed z nich skládáš skripty, vpravo nahoře sleduješ výsledek na scéně a dole spravuješ jednotlivé objekty.' },
       { t: 'svg', title: 'Rozložení okna Snap!', x: ALG.snapOkno(), cap: 'Nahoře lišta s menu, nastavením a tlačítky Start / Pauza / Stop. Vlevo paleta bloků, uprostřed plocha, kam se bloky skládají do skriptů, vpravo nahoře scéna, kde objekty kreslí, a pod ní ohrada se všemi objekty a scénou.' },
       { t: 'p', x: 'Skripty jsou vázané na objekty. Objekty se zobrazují na scéně, vzhled se mění kostýmy (karta Kostýmy) a mají i zvuky. Objekty lze také klonovat.' },
       { t: 'table', head: ['Kategorie', 'Co obsahuje'], rows: [

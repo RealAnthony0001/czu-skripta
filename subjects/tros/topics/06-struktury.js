@@ -19,6 +19,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Organizační struktura', blocks: [
+      { t: 'p', x: 'Velký podnik nelze řídit jako jednu neuspořádanou skupinu lidí – proto se dělí do stupňovité hierarchie organizačních jednotek od podniku přes divize a závody až po provozy a jednotky organizace práce (JOP).' },
       { t: 'svg', title: 'Organizační stupně velkého podniku', x: TROS.orgStupne(), cap: 'Strom podniku: OS1 podnik → OS2 divize → OS3 závody → OS4 provozy. Pod provozem leží JOP, které už nejsou samostatný organizační stupeň.' },
       { t: 'def', term: 'Organizační stupeň', x: 'OJ stejného typu, přibližně stejné velikosti a stejného významu na stejné rozlišovací úrovni.', items: ['relativně materiálně, energeticky, organizačně a ekonomicky samostatný druh OJ', 'stupně: <b>podnik, divize, závod, provoz</b>'] },
       { t: 'def', term: 'Organizační jednotka a JOP', x: '<b>OJ</b> je dána určitým počtem výkonných (manuálních) pracovníků s určitým množstvím výrobních prostředků.', items: ['realizuje výrobní proces nebo jeho část', 'vede ji jediný přímý vedoucí', '<b>JOP</b> = dále nedělitelná OJ (jednotka organizace práce, např. směna)'] },

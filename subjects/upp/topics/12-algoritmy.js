@@ -98,6 +98,7 @@ registerTopic({
       { t: 'p', x: 'V grafu algoritmu je jeden <b>počátek</b> (začátek postupu) a jeden <b>konec</b>. <b>Výkonný</b> uzel (n v grafu) má jeden vstup a jeden výstup: po kroku následuje vždy jednoznačně určený krok. <b>Rozhodovací (predikátový)</b> uzel (m v grafu) podle splnění nebo nesplnění podmínky vede na dva různé následující bloky. <b>Slučovací</b> uzel (m v grafu) sloučí dva bloky do jednoho.' }
     ] },
     { title: 'Základní konstrukce a strukturovaný návrh', blocks: [
+      { t: 'p', x: 'Každý strukturovaný algoritmus lze poskládat pouze ze tří základních řídicích konstrukcí: <b>sekvence</b> (kroky za sebou), <b>selekce</b> (větvení podle podmínky) a <b>iterace</b> (opakování v cyklu). Následující schéma ukazuje jejich tvar ve vývojovém diagramu.' },
       { t: 'svg', title: 'Sekvence, selekce, iterace', x: UPP.controlDiagram(), cap: 'Iterace s podmínkou na začátku: nejdřív slučovací blok, pak rozhodovací; jedna šipka se vrací ke slučování, druhá pokračuje.' },
       { t: 'table', head: ['Konstrukce', 'Obsah'], rows: [
         ['<b>Sekvence</b>', 'jen výkonné bloky seřazené za sebou'],

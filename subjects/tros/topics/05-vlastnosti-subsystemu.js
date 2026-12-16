@@ -44,6 +44,7 @@ registerTopic({
       { t: 'tip', x: 'Problém proporcionality bývá typický pro rychle rostoucí mladé podniky. Rozvoj znamená stálé odchylky od rovnováhy, na které musí ŘSS rychle a správně reagovat; pomalá nebo špatná reakce bývá důvodem konce podnikání.' }
     ] },
     { title: 'Stabilita a hierarchie', blocks: [
+      { t: 'p', x: 'Subsystémy organizačního systému se neliší jen obsahem, ale i tím, jak rychle reagují na změny a jaké postavení mají vůči sobě navzájem. Diagram níže srovnává stabilitu devíti subsystémů 1. řádu podle podílu hmotného a lidského prvku.' },
       { t: 'svg', title: 'Stabilita subsystémů 1. řádu', x: TROS.stabilita(), cap: 'Čím výš je subsystém v hierarchii, tím je méně stabilní: rychle reaguje na změny a vyžaduje minimum investic. Čím níž, tím je stabilnější, ale reaguje pomalu a stojí víc investic.' },
       { t: 'ul', items: [
         'Stabilita je <b>pozitivní vlastnost</b>: chování lze předvídat. Vysoká stabilita ale znamená pomalou, nepružnou reakci na změny.',

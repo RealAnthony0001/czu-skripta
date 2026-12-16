@@ -21,6 +21,7 @@ registerTopic({
       { t: 'tip', x: 'Čitelná symbolická podoba strojového kódu se nazývá <b>assembler</b> (jazyk symbolických instrukcí).' }
     ] },
     { title: 'Formát strojové instrukce', blocks: [
+      { t: 'p', x: 'Strojová instrukce je v paměti uložena jako posloupnost bitů rozdělená na několik pevných polí. Procesor z nich vyčte, jakou operaci má provést, odkud vzít vstupní data, kam uložit výsledek a případně kde hledat další instrukci.' },
       { t: 'svg', title: 'Části strojové instrukce', x: UPP.instrFormat(), cap: 'Operační kód říká, co dělat; adresy říkají, s čím, kam a co dál.' },
       { t: 'p', x: '<b>Operační kód</b> určuje, jaká instrukce se bude vykonávat. <b>Adresa vstupního operandu(ů)</b> identifikuje operand(y), se kterým(i) instrukce pracuje, <b>adresa výstupního operandu(ů)</b> říká, kam se po provedení uloží výsledek. <b>Adresa následující instrukce</b> určuje, jakou instrukci provést jako další; není-li uvedena, provede se bezprostředně následující.' },
       { t: 'p', x: 'Operand (vstupní i výstupní) může být umístěn v <b>hlavní paměti</b> (určen adresou) nebo v <b>registru procesoru</b>.' }

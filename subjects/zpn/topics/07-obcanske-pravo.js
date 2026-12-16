@@ -235,6 +235,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Věcná práva k věci cizí', blocks: [
+      { t: 'p', x: 'Vedle vlastnického práva k vlastní věci zná občanský zákoník také věcná práva, která dávají oprávněné osobě určitou moc nad věcí patřící někomu jinému. Tato práva působí absolutně (vůči všem) a omezují vlastníka v nakládání s věcí.' },
       { t: 'tree', title: 'Čtyři věcná práva k věci cizí', root: { h: 'Věcná práva k věci cizí', kids: [
         { h: 'Právo stavby', x: 'pozemek je zatížen právem stavebníka mít na povrchu nebo pod povrchem stavbu (i dosud nezřízenou); samo je věcí nemovitou; nelze zřídit na pozemku zatíženém právem příčícím se účelu stavby; u zastaveného pozemku jen se souhlasem zástavního věřitele' },
         { h: 'Věcná břemena', x: 'omezují vlastníka nemovité věci ve prospěch oprávněného: něco strpět, něčeho se zdržet, něco vykonat', kids: [
@@ -260,6 +261,7 @@ registerTopic({
       { t: 'p', x: '<b>(doplněno)</b> Předkupní právo může být u nemovitosti sjednáno jako věcné (zapsané v katastru) – viz téma Vybrané smlouvy.' }
     ] },
     { title: 'Ochrana vlastnictví', blocks: [
+      { t: 'p', x: 'Zasáhne-li někdo neoprávněně do vlastnického práva, může se vlastník bránit u soudu pomocí vlastnických žalob. Volba konkrétní žaloby závisí na tom, zda někdo věc přímo zadržuje, nebo vlastníka ruší jiným způsobem.' },
       { t: 'tree', title: 'Čím se bránit', root: { h: 'Ochrana vlastnického práva', x: '§ 1040–1044; prevence a obecné prostředky ochrany subjektivních práv', kids: [
         { h: 'Věc neprávem zadržena', kids: [
           { h: 'Vlastnická (reivindikační, vindikační) žaloba', x: '§ 1040–1041 – vydání věci, vyklizení bytu; nutná identifikace věci' }

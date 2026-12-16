@@ -61,6 +61,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Veřejná správa: státní správa a samospráva', blocks: [
+      { t: 'p', x: 'Veřejná správa zajišťuje chod veřejných záležitostí ve veřejném zájmu a dělí se na dvě základní větve: <b>státní správu</b> vykonávanou orgány státu a <b>samosprávu</b> vykonávanou veřejnoprávními korporacemi (zejména obcemi a kraji). Obě složky se přitom v praxi prolínají prostřednictvím přenesené působnosti.' },
       { t: 'svg', title: 'Struktura veřejné správy', x: ZPN.verejnaSprava(), cap: 'Veřejná správa (nahoře) se dělí na státní správu (červeně, vykonává ji stát – výčet orgánů pod boxem) a samosprávu (oranžově), kterou vykonávají veřejnoprávní korporace: územní, zájmové a profesní. Dole: obec a kraj mají vedle vlastní (samostatné) působnosti i přenesenou, v níž vykonávají státní správu.' },
       { t: 'p', x: 'Veřejná správa je <b>nejdůležitějším pojmem</b> správního práva. Vždy v ní vystupuje subjekt jako <b>nositel veřejné moci</b> (zásada nerovnosti) a vykonává ji na základě zákonů – jde o činnost <b>podzákonnou</b>.' },
       { t: 'icons', title: 'Funkce veřejné správy', items: [
@@ -196,6 +197,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Přezkoumání: opravné a dozorčí prostředky', blocks: [
+      { t: 'p', x: 'Správní rozhodnutí nemusí být konečné – správní řád dává možnost jeho zákonnost i správnost přezkoumat u nadřízeného orgánu. Podle toho, zda přezkum vyvolá sám účastník, nebo úřad z moci úřední, rozlišujeme prostředky <b>opravné</b> a <b>dozorčí</b>.' },
       { t: 'svg', title: 'Opravné × dozorčí prostředky', x: ZPN.prezkumSpravni(), cap: 'Přezkoumání správního aktu vykonávají instančně vyšší orgány vůči nižším (víceinstanční princip). Vlevo opravné prostředky, které podává účastník, rozdělené na řádné a mimořádné; vpravo dozorčí prostředky, které orgán uplatňuje z moci úřední. Dole vpravo autoremedura.' },
       { t: 'versus', title: 'Opravné × dozorčí prostředky', x: 'Rozdíl je v tom, kdo přezkum spustí. Opravný prostředek je dispoziční úkon účastníka – je na něm, zda ho podá, a směřuje ke zrušení nebo změně rozhodnutí. Dozorčí prostředek uplatňuje správní orgán z moci úřední; účastník může dát jen podnět, ale nárok na zahájení nemá. Když Pepa nesouhlasí s pokutou, podá odvolání (opravný prostředek); když nadřízený úřad sám zjistí, že pravomocné rozhodnutí je nezákonné, zahájí přezkumné řízení (dozorčí prostředek).', cols: [
         { h: 'Opravné prostředky', items: ['podání <b>účastníka</b> (dispoziční úkon)', '<b>řádné</b> – proti nepravomocnému: odvolání, rozklad, odpor', '<b>mimořádné</b> – proti pravomocnému: obnova řízení na návrh účastníka'] },

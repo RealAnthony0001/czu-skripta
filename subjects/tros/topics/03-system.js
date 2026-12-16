@@ -56,6 +56,7 @@ registerTopic({
       { t: 'tip', x: 'Zvýšením rozlišovací úrovně se z podniku (1. úroveň) dostaneme k subsystémům 1. řádu (2. úroveň), 2. řádu (3. úroveň) atd. – viz téma Organizační systém.' }
     ] },
     { title: 'Typologie systémů', blocks: [
+      { t: 'p', x: 'Systémy lze třídit podle různých hledisek – například podle vazeb s okolím, složitosti, předvídatelnosti chování nebo schopnosti přizpůsobit se změnám. Následující přehled ukazuje, kam v každém z těchto členění spadá podnik.' },
       { t: 'svg', title: 'Typologie systémů – kde leží podnik', x: TROS.typologie(), cap: 'U každého hlediska je zvýrazněno, jaký je podnik.' },
       { t: 'p', x: '<b>Příklady:</b> abstraktní systémy jsou matematické a ekonomické modely; uzavřené jsou laboratorní experimenty, otevřené plně napojené na okolí; absolutní zkoumání zachycuje všechny vlastnosti (hypotetické, nepoužitelné), redukované jen podstatné prvky a vazby; prospektivní jsou simulační a prognostické modely, retrospektivní účetnictví; jednoduché je termostat, složitý počítač nebo mobil, velmi složitý trh nebo národní hospodářství; deterministická je technologická linka v omezeném čase; neadaptivním systémům je ohrožena existence.' },
       { t: 'warn', x: 'Lektorka na slajdech uvádí podnik jako „relativně izolovaný systém“, skripta (Hron) „relativně uzavřený“ – jde o totéž: nejčastější kombinace otevřeného a uzavřeného systému. Čistě uzavřené i čistě otevřené systémy jsou jen výjimkou.' },

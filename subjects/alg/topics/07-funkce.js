@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Dekompozice: plánování dovolené', blocks: [
+      { t: 'p', x: 'Složitý úkol se jen těžko řeší najednou – proto ho rozdělíme na menší samostatné části (<b>podprogramy / funkce</b>), z nichž každá vyřeší jeden dílčí problém. Následující strom volání ukazuje takové rozložení na příkladu plánování dovolené z přednášky.' },
       { t: 'svg', title: 'Strom volání podprogramů', x: ALG.dovolena(), cap: 'Hlavní program volá Dovolenou, ta postupně Kam, Jak a Odjezd; Kam volá Termín, Destinaci a Platbu. Červená čísla jsou pořadí, v jakém se podprogramy na tabuli volaly. Každý obdélník je samostatný podprogram, který se dá navrhnout zvlášť.' },
       { t: 'p', x: 'Na tabuli se vedle stromu zapisoval <b>zásobník</b>: při každém zavolání se připsalo číslo místa, kam se vrátit, a po dokončení podprogramu se přeškrtlo (s mezivýsledky jako termín 1. 11.–3. 11., destinace Island, platba 492 EUR).' },
       { t: 'tip', x: 'Proč funkce (doplněno): stejný podprogram (Platba) lze volat z více míst, každou část lze navrhnout a otestovat zvlášť a hlavní program zůstane krátký a čitelný.' }

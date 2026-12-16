@@ -17,6 +17,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Přídavná jména: použití a tvoření', blocks: [
+      { t: 'p', x: 'Když v angličtině porovnáváme dvě věci, používáme 2. stupeň (<b>komparativ</b>), pro výběr ze tří a více věcí 3. stupeň (<b>superlativ</b>). Tvar přídavného jména přitom závisí na jeho délce: krátká berou koncovky <i>-er / -est</i>, dlouhá slova <i>more / most</i>.' },
       { t: 'svg', title: 'Srovnání měst z učebnice', x: ANG.compBars(), cap: 'Nahoře náklady na život (cost of living) a velikost měst. Dole tři příklady tvoření stupňů.' },
       { t: 'ol', items: [
         '<b>Komparativ</b> používáme pro srovnání <b>dvou</b> věcí: <i>Beijing is larger than Moscow.</i> · <i>Beijing is more expensive than Mexico City but it is less expensive than Moscow.</i>',

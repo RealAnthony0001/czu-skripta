@@ -50,6 +50,7 @@ registerTopic({
       { t: 'tip', x: 'PS2 a TS2 jsou „vzdálené“ podpůrné subsystémy (leží v rozích matice nejdál od hlavní diagonály).' }
     ] },
     { title: 'Subsystémy a fáze procesu řízení', blocks: [
+      { t: 'p', x: 'Jednotlivé fáze procesu řízení nezajišťuje v podniku jeden útvar, ale vždy určitá kombinace subsystémů. Následující schéma přehledně ukazuje, které subsystémy se podílejí na plánování, organizování a operativním řízení.' },
       { t: 'svg', title: 'Fáze procesu řízení a podílející se subsystémy', x: TROS.fazeSub(), cap: 'Vybarvená pole ukazují, který subsystém se kterou fází účastní a čím.' },
       { t: 'p', x: '<b>Plánování</b> (informační záležitost) stanoví cílové chování a dává podklady pro varianty plánu. <b>Organizování</b> vytváří faktické podmínky pro splnění cílů: ŘSS jako koordinátor schvaluje organizační jednotky, vedoucí, zdroje, termíny a technologie. <b>Operativní řízení</b> (vedení lidí) porovnává skutečnost s požadavkem a odstraňuje odchylky – dříve = snadněji.' }
     ] },
@@ -77,6 +78,7 @@ registerTopic({
       { t: 'tip', x: 'Oblasti mají <b>stejné prvky, jiné vazby</b> (řádky matice); procesy mají <b>stejné vazby, jiné prvky</b> (sloupce). Proto jsou subsystémy nezastupitelné.' }
     ] },
     { title: 'Rozlišovací úrovně a organizační stupně', blocks: [
+      { t: 'p', x: 'Na tentýž organizační systém se můžeme dívat z nadhledu jako na jeden celek, nebo ho postupně rozkládat na stále menší a podrobnější části. Tomuto zjemňování pohledu říkáme zvyšování rozlišovací úrovně.' },
       { t: 'svg', title: 'Rozlišovací úrovně jako vnořené celky', x: TROS.uroveni(), cap: 'Čím hlubší úroveň, tím podrobnější pohled na tentýž systém.' },
       { t: 'p', x: 'Zvyšování rozlišovací úrovně (desagregace) umožňuje <b>přesnější analýzu problému a odstranění skutečných příčin odchylek</b> – nehledáme následek, ale příčinu.' },
       { t: 'tip', x: 'Organizační stupně: <b>OS1 podnik → OS2 divize → OS3 závod → OS4 provoz</b>; pod provozem leží JOP. Podrobně v tématu Struktury.' }

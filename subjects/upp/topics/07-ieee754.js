@@ -36,6 +36,7 @@ registerTopic({
       { t: 'tip', x: 'Dekódování: $x = (-1)^{s} \\cdot (1 + m) \\cdot 2^{e\' - 127}$.' }
     ] },
     { title: 'Speciální hodnoty', blocks: [
+      { t: 'p', x: 'Krajní hodnoty exponentu $e\'$ (samé nuly a samé jedničky) si norma IEEE 754 vyhrazuje pro zvláštní případy, které nelze zapsat běžným normalizovaným tvarem $1{,}m \\cdot 2^{e}$ – patří sem nula, nekonečno, nedefinovaná hodnota NaN a velmi malá denormalizovaná čísla.' },
       { t: 'svg', title: 'Speciální hodnoty na ose čísel', x: UPP.ieeeSpecial(), cap: 'Význam určují exponent $e\'$ a mantisa m; znaménko jen rozlišuje +0 / −0 $a \\pm \\infty$ (u NaN je libovolné).' },
       { t: 'p', x: '<b>Nula</b> (+0 / −0) má $e\'$ i m ze samých nul. <b>Nekonečno</b> (±∞) má $e\'$ ze samých jedniček a $m = 0$. <b>NaN</b> (nedefinováno) má $e\'$ ze samých jedniček a <b>nenulovou</b> mantisu. <b>Velmi malá (denormalizovaná) čísla</b> mají $e\'$ ze samých nul a <b>nenulovou</b> mantisu, jejich tvar je ±0,$m \\cdot 2^{e}$.' },
       { t: 'p', x: 'Denormalizovaná čísla zaplňují mezeru mezi nulou a nejmenším normalizovaným číslem.' }
