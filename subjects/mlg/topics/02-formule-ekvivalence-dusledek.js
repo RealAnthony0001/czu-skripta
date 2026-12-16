@@ -152,7 +152,7 @@ registerTopic({
         ['0', '0', '0', '1', '0', '1', 'ne']
       ] },
       { t: 'p', x: 'Platí-li všechna makléřova tvrzení současně, je vždy <b>$C = 0$</b>: byt nesmí být světlý. V nabídce tedy není žádný světlý byt, tedy ani světlý byt s výtahem a dvěma koupelnami, jak chtěl zákazník. Zbývají jen tmavé byty: buď s výtahem a jednou koupelnou, nebo bez výtahu se dvěma koupelnami.' },
-      { t: 'ex', x: '<b>Svatba (cvičení 1, úl. 8).</b> $T$ – teta Máňa, $F$ – děda František, $K$ – bratranec Karel. Podmínky: $(F \\land K) \\Rightarrow T$; $T \\lor F \\lor K$ (aspoň jeden z nich); $\\neg F \\Rightarrow \\neg T$ (bez dědy nepozvou tetu).' },
+      { t: 'ex', src: 'Cvičení 1, úloha 8', x: '<b>Svatba.</b> $T$ – teta Máňa, $F$ – děda František, $K$ – bratranec Karel. Podmínky: $(F \\land K) \\Rightarrow T$; $T \\lor F \\lor K$ (aspoň jeden z nich); $\\neg F \\Rightarrow \\neg T$ (bez dědy nepozvou tetu).' },
       { t: 'grid', head: ['$T$', '$F$', 'K', 'Splňuje všechny podmínky'], rows: [
         ['1', '1', '1', 'ano'],
         ['1', '1', '0', 'ano'],

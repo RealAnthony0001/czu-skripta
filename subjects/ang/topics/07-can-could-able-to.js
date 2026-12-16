@@ -35,7 +35,7 @@ registerTopic({
         { h: 'can / could', items: ['přítomnost: <i>I can remember the name of my first teacher.</i>', 'minulost: <i>I could learn faster when I was younger.</i>', 'bez zvláštního tvaru pro 3. osobu'] },
         { h: 'be able to', items: ['budoucnost: <i>will be able to</i>', 'po <i>to</i>: <i>I’d like to be able to swim</i>', 'jako podmět: <i>Being able to type is a useful skill</i>'] }
       ], x: '<i>Can</i> a <i>could</i> jsou modální slovesa a nemají všechny tvary – nemají infinitiv, budoucí čas ani tvar na <i>-ing</i>. Proto tam, kde ho potřebuješ, vypomůže <i>be able to</i>: „chtěl bych umět plavat“ = <i>I’d like to be able to swim</i>.' },
-      { t: 'ex', x: 'Cvičení z lekce: <i>The world’s changing so fast. We all need <b>to be able to</b> learn new things.</i> – po <i>need to</i> už nemůže stát <i>can</i>.' }
+      { t: 'ex', src: 'Cvičení z lekce', x: '<i>The world’s changing so fast. We all need <b>to be able to</b> learn new things.</i> – po <i>need to</i> už nemůže stát <i>can</i>.' }
     ] }
   ],
   mistakes: [

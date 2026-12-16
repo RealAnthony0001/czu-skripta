@@ -36,7 +36,7 @@ registerTopic({
         ['<code>* ukazatel = …</code>', 'přiřazení hodnoty na místo, kam ukazuje'],
         ['<code>delete ukazatel</code>', 'uvolnění alokované paměti']
       ] },
-      { t: 'ex', x: '<b>Pascal (cvičení):</b> <code>var U, V: ^integer;</code> → <code>new(U); new(V); U^ := −33; V^ := 57; … dispose(U); dispose(V);</code> (přidělení a uvolnění míst, uložení hodnot na adresy U a V).' }
+      { t: 'ex', src: 'Cvičení 5', x: '<b>Pascal:</b> <code>var U, V: ^integer;</code> → <code>new(U); new(V); U^ := −33; V^ := 57; … dispose(U); dispose(V);</code> (přidělení a uvolnění míst, uložení hodnot na adresy U a V).' }
     ] },
     { title: 'Operace s ukazateli – příklad ze cvičení', blocks: [
       { t: 'p', x: 'Ukazatel uchovává adresu a na této adrese leží vlastní hodnota. Při čtení přiřazení se proto nejprve podívej na jeho levou stranu. Hvězdička před ukazatelem v zápisu C++ znamená, že přepisuješ obsah cílového místa, zatímco přiřazením přímo do ukazatele měníš adresu.' },

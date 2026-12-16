@@ -136,8 +136,9 @@ article b{font-weight:600}
 /* příklad: číslovaný, mezi dvěma linkami */
 .box.ex{border-top:1px solid var(--line2);border-bottom:1px solid var(--line);padding:10px 0 6px;margin:4px 0 18px}
 .box.ex:not(.sol){counter-increment:ex}
-.box.ex .lb{display:block;color:var(--ex);margin-bottom:4px}
-.box.ex:not(.sol) .lb::after{content:" " var(--tn) "." counter(ex)}
+.box.ex .lb{display:flex;align-items:baseline;gap:8px;color:var(--ex);margin-bottom:4px}
+.box.ex:not(.sol) .lb .exn::after{content:" " var(--tn) "." counter(ex)}
+.box.ex .exsrc{color:var(--muted);font:500 12px var(--sans);padding-left:8px;border-left:1px solid var(--line2)}
 /* marginálie: zapamatuj si / pozor */
 .box.mn .lb{display:block}.box.tip .lb{color:var(--text)}.box.tip .lb::before{content:"★ ";color:var(--muted)}
 .box.warn .lb{color:var(--warn)}.box.warn .lb::before{content:"▲ "}

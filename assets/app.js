@@ -90,6 +90,7 @@ function block(b) {
       return `${b.fig ? `<figure class="vz fig${wide(b.fig)}"><div class="dg">${b.fig}</div>${figcap(b.title, b.figcap)}</figure>` : ''}${b.how ? `<div class="how"><span class="lb">Jak číst a ovládat</span><ul>${b.how.map(i => `<li>${i}</li>`).join('')}</ul></div>` : ''}${b.sol ? `<div class="box ex sol"><span class="lb">Řešení vzorového příkladu</span>${b.sol}</div>` : ''}<div class="vz wgv"><div class="wgl">Vyzkoušej si${!b.fig && b.title ? ': ' + b.title : ''}</div><div class="wg" data-wi="${WGB.length - 1}"></div>${b.cap ? `<p class="cap">${b.cap}</p>` : ''}</div>`;
     case 'def': return `<div class="box def"><span class="lb">${b.term}</span>${boxBody(b)}</div>`;
     case 'law': return `<div class="box law"><span class="lb">${b.ref}</span>${boxBody(b)}</div>`;
+    case 'ex': return `<div class="box ex"><div class="lb"><span class="exn">${LBL.ex}</span>${b.src ? `<span class="exsrc">${b.src}</span>` : ''}</div>${boxBody(b)}</div>`;
     default: { const m = b.t === 'tip' || b.t === 'warn'; // tip a pozor jdou na okraj stránky (marginálie)
       return `<${m ? 'aside' : 'div'} class="box ${b.t}${m ? ' mn' : ''}"><span class="lb">${LBL[b.t] || b.t}</span>${boxBody(b)}</${m ? 'aside' : 'div'}>`; }
   }

@@ -102,7 +102,7 @@ registerTopic({
         ['f) Je doma, nebo ve škole. Je-li doma, hraje hry. ⇒ nehraje-li hry, je ve škole?', '$p \\lor q$, $p \\to r$ ⊢ $\\neg r \\to q$', '<b>ANO</b> (obměna implikace)'],
         ['g) Jsem-li vzhůru, pracuji; spím-li, jsem v posteli. Buď jsem vzhůru, nebo spím. Pracuji-li, nejsem v posteli; spím-li, nepracuji. ⇒ jsem v posteli?', '$(p \\to q) \\land (r \\to s)$, $p \\oplus r$, $(q \\to \\neg s) \\land (r \\to \\neg q)$ ⊢ s', '<b>NE</b> ($p = 1$, $q = 1$, $r = 0$, $s = 0$ – jsem vzhůru, pracuji, nejsem v posteli)']
       ] },
-      { t: 'ex', x: '<b>Samostatný příklad (cvičení 2):</b> P1: Logiku umím právě tehdy, když umím uvažovat $(l \\leftrightarrow u)$. P2: Nejsem hloupý $(\\neg h)$. P3: Buď umím uvažovat, nebo jsem hloupý $(u \\oplus h)$. ⇒ Umím logiku (l)? Premisy jsou pravdivé jen pro $l = 1$, $u = 1$, $h = 0$ – a tam je $l = 1$. <b>Plyne.</b> (Z P2 a P3 plyne $u = 1$, z P1 pak $l = 1$.)' }
+      { t: 'ex', src: 'Cvičení 2', x: '<b>Samostatný příklad:</b> P1: Logiku umím právě tehdy, když umím uvažovat $(l \\leftrightarrow u)$. P2: Nejsem hloupý $(\\neg h)$. P3: Buď umím uvažovat, nebo jsem hloupý $(u \\oplus h)$. ⇒ Umím logiku (l)? Premisy jsou pravdivé jen pro $l = 1$, $u = 1$, $h = 0$ – a tam je $l = 1$. <b>Plyne.</b> (Z P2 a P3 plyne $u = 1$, z P1 pak $l = 1$.)' }
     ] },
     { title: 'Booleova algebra a fuzzy logika', blocks: [
       { t: 'p', x: 'Booleova algebra pracuje s proměnnými z $\\{0, 1\\}$ a třemi operacemi: <b>logický součet (+)</b>, <b>součin (·)</b> a <b>doplněk (¬)</b>. Priorita od nejvyšší: doplněk, součin, součet – proto lze místo $((x \\cdot y) + z)$ psát $x \\cdot y + z$. Výrokový počet tvoří Booleovu algebru: 1 = pravdivý výrok, 0 = nepravdivý, + = ∨, · = ∧.' },

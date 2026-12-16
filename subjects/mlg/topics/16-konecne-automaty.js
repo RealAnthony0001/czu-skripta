@@ -58,7 +58,7 @@ registerTopic({
       ] },
       { t: 'ex', x: '<b>Počet jedniček dělitelný třemi</b> $(\\Sigma = \\{0, 1\\})$: stavy 0, 1, 2 = počet jedniček modulo 3. Nula stav nemění, jednička posune o jedna dál $(2 \\to 0)$. Počáteční i jediný přijímající stav je 0.' },
       { t: 'ex', x: '<b>Obsahuje BABA</b> $(\\Sigma = \\{A, B\\})$: stavy $I$ – nic, II – „$B$“, III – „BA“, IV – „BAB“, $V$ – „BABA“ nalezeno (past, přijímající). Pozor na návraty: ve stavu III („BA“) a znaku $A$ se vzor rozpadne a začínáme znovu (I); ve stavu IV („BAB“) a znaku $B$ zůstává konec „$B$“ (II). Tabulka: →I: $A \\to I$, $B$→II · II: A→III, $B$→II · III: $A \\to I$, $B$→IV · IV: $A \\to V$, $B$→II · ←$V$: $A \\to V$, $B \\to V$.' },
-      { t: 'ex', x: '<b>Čísla dělitelná pěti (Cvičení 6, úloha 4a, $\\Sigma$ = číslice):</b> stačí sledovat poslední číslici – přijímá se, když je 0 nebo 5, a slovo nezačíná nulou (kromě samotné 0).' },
+      { t: 'ex', src: 'Cvičení 6, úloha 4a', x: '<b>Čísla dělitelná pěti ($\\Sigma$ = číslice):</b> stačí sledovat poslední číslici – přijímá se, když je 0 nebo 5, a slovo nezačíná nulou (kromě samotné 0).' },
       { t: 'tip', x: 'U jazyků „začíná na …“ stačí jednou ověřit začátek a pak zůstat v přijímací pasti; u „končí na …“ si automat musí pamatovat, kolik z konce vzoru má právě přečteno, a umět se správně vracet.' }
     ] },
     { title: 'Regulární jazyky a operace s nimi', blocks: [

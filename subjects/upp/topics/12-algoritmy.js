@@ -36,7 +36,7 @@ registerTopic({
         'brát hodnoty <b>blízké mezi přípustnosti</b> a ověřit reakci na <b>nepřípustná data</b>.'
       ] },
       { t: 'p', x: 'Průběh se zapisuje do <b>testovací tabulky</b>: sloupce jsou proměnné $P_{1}$ … $P_{n}$ a vyhodnocení podmínek rozhodovacích kroků 1 … m, řádky jsou jednotlivé kroky algoritmu.' },
-      { t: 'ex', x: '<b>Určete hodnoty x, y, z po provedení algoritmu</b> (cvičení 5): x := 9; y := 7; z := $x + y$; jestliže $x \\lt y$ pak x := $x + 2$ jinak y := $y \\cdot 3$.<br>$z = 16$; podmínka $9 \\lt 7$ neplatí → větev „jinak“: $y = 7 \\cdot 3 = 21$. Výsledek: <b>$x = 9$, $y = 21$, $z = 16$</b>.' },
+      { t: 'ex', src: 'Cvičení 5', x: '<b>Určete hodnoty x, y, z po provedení algoritmu:</b> x := 9; y := 7; z := $x + y$; jestliže $x \\lt y$ pak x := $x + 2$ jinak y := $y \\cdot 3$.<br>$z = 16$; podmínka $9 \\lt 7$ neplatí → větev „jinak“: $y = 7 \\cdot 3 = 21$. Výsledek: <b>$x = 9$, $y = 21$, $z = 16$</b>.' },
       { t: 'ex', x: '<b>Cyklus s testovací tabulkou:</b> x := 8; y := x div 2; z := $y \\cdot 5$; pro i od 1 do 4 opakuj { x := $x - 1$; y := $y + 2$; z := z div 2 }. Počáteční hodnoty: $x = 8$, $y = 4$, $z = 20$.',  },
       { t: 'grid', head: ['i', '1', '2', '3', '4'], rows: [
         ['x', '7', '6', '5', '4'],

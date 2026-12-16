@@ -67,7 +67,7 @@ registerTopic({
         ['(f) (7, 7, 5, 4, 3, 2, 2, 2)', '<b>ne</b>'],
         ['(g) (5, 5, 4, 4, 4, 3, 3, 2)', 'ano']
       ] },
-      { t: 'ex', x: '<b>Vizitky (Cvičení 4, úloha 6):</b> 9 obchodníků, stupně 8, 7, 6, 5, 4, 3, 2, 1 a neznámé z (Zbyšek). Ze sudosti součtu $(36 + z)$ je z sudé; redukce skóre projde jen pro <b>$z = 4$</b>. Zbyšek ztratil <b>4 vizitky</b> – řešení je jediné.' },
+      { t: 'ex', src: 'Cvičení 4, úloha 6', x: '<b>Vizitky:</b> 9 obchodníků, stupně 8, 7, 6, 5, 4, 3, 2, 1 a neznámé z (Zbyšek). Ze sudosti součtu $(36 + z)$ je z sudé; redukce skóre projde jen pro <b>$z = 4$</b>. Zbyšek ztratil <b>4 vizitky</b> – řešení je jediné.' },
       { t: 'ex', x: '<b>Radkova oslava (přednáška):</b> stupně hostů 9 (Martin zná všechny), 4 (jeho přítelkyně), 8 (Pavel), 6, 6 (Karel, Mojmír), 7 (Filip), 3 (Magda), 2, 2 (Lenka, Monika) a neznámé $r$ (Radek). Součet hostů je 47, takže $r$ musí být liché. Z lichých hodnot 1, 3, 5, 7, 9 projde redukce skóre jen pro $r = 5$ – Radek tedy zná <b>5 hostů</b>, víc (ani méně) jich znát nemůže.' }
     ] },
     { title: 'Sled, tah, cesta a souvislost', blocks: [
