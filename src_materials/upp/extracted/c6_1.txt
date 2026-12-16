@@ -1,0 +1,263 @@
+## Slide 1
+6. Cvičení UPP
+ 
+Datové typy a struktury – algoritmy – vybavení PC + další info
+
+Ing. David Novák
+davidnovak@pef.czu.cz
+
+Notes:
+Zdroj:
+
+ CVIČEBNICE Z PŘEDMĚTU 
+VÝPOČETNÍ SYSTÉMY 
+
+## Slide 2
+Dynamické datové struktury 
+
+Výhody 
+velká pružnost struktur – vznikají za běhu programu a mohou měnit velikost podle potřeby 
+snadná změna vnitřního uspořádání prvků 
+dokáží věrně postihnout i dosti složité struktury 
+
+Nevýhody 
+méně pohodlný přístup k jednotlivým prvkům – lze vstoupit do struktury pouze jediným hlavním ukazatelem 
+přístupové operace je nutné zvlášť programovat 
+určitá paměťová režie na propojovací ukazatele 
+
+## Slide 3
+
+Jednosměrný lineární seznam 
+
+nejjednodušší dynamická datová struktura 
+skupina položek propojených ukazateli do řady za sebou 
+každá položka nese kromě vlastní informace (Info) ještě ukazatel na svého následníka v seznamu - Dalsi 
+celý seznam je zpřístupněn hlavním ukazatelem Seznam, který ukazuje na první položku seznamu 
+poslední položka v seznamu má v ukazateli Dalsi hodnotu f ukazatelem Aktual alse (neukazuje nikam) 
+Dynamické datové struktury 
+
+## Slide 4
+
+Jednosměrný lineární seznam 
+
+## Slide 5
+Zásobník
+
+Zásobník je datová struktura Z, do které se objekty vkládají a vybírají podle strategie LIFO (Last In First Out) 
+
+Notes:
+
+Vrchol zásobníku (SP – stack pointer) ukazuje na první volnou položku zásobníku 
+Dno zásobníku obsahuje první vloženou položku, která podle strategie LIFO opustí zásobník jako poslední 
+
+## Slide 6
+
+Vložení položky (Px) - operace vloží položku Px na vrchol zásobníku, tj. na pozici SP 
+
+ PUSH 
+Zásobník
+
+## Slide 7
+Zásobník
+
+Vyjmutí položky – operace vyjme položku z vrcholu (z pozice SP-1) zásobníku. 
+
+POP 
+
+## Slide 8
+Zásobník
+
+// typ_polozky  int, float, … 
+typ_polozky Zasobnik[MAX]; 
+int SP; 
+{ 
+SP = 1; 
+} 
+
+Deklarace zásobníku: (C) 
+
+Implementace zásobníku se provádí pomocí 
+	pole pevné nebo proměnné délky 
+	pomocí spojového seznamu 
+
+## Slide 9
+Příkazy C#
+
+Stack st = new Stack()
+Stack.push(element)
+Stack.pop()
+Stack.Count
+Stack.Contains(element)
+
+Zásobník
+
+## Slide 10
+Fronta
+
+Fronta je datová struktura F, do které se objekty vkládají a vybírají podle strategie FIFO (First In First Out) 
+
+Notes:
+Nque 
+
+## Slide 11
+Operace s frontou
+
+Cyklická fronta 
+Posun začátku fronty při vyjmutí položky: 
+ZF = (ZF + 1) % max % - zbytek po celočíselném dělení 
+Posun konce fronty při vložení položky: 
+KF = (KF + 1) % max 
+Délka fronty: 
+DF = (KF – ZF + max + 1) % max 
+
+Notes:
+Aby nebylo nutné při každém vyjmutí položky z fronty přesouvat všechny ostatní položky, lze tuto operaci řešit i pomocí tzv. cyklické fronty 
+
+## Slide 12
+Fronta
+
+Implementace fronty se provádí
+pomocí pole pevné nebo proměnné délky 
+pomocí spojového seznamu 
+Deklarace fronty (C )
+
+// typ_polozky  int, float, … 
+typ_polozky Fronta[MAX]; 
+int ZF,KF,DF; 
+{ 
+ZF = 1; KF = 1; DF = 0; 
+Notes:
+
+Položkou může být jakákoliv hodnota, tj. celé číslo (integer), reálné číslo (real), záznam (record) nebo jiná. 
+Hodnota MAX udává maximální rozsah fronty 
+Hodnota ZF udává začátek, hodnota KF konec a hodnota DF délku fronty. 
+Na začátku, je-li fronta prázdná, obsahuje ZF a KF hodnotu 1,  DF je rovno nule 
+
+## Slide 13
+Fronta
+
+Přidání elementu
+Queue.enqueue(element) 
+Deklarace fronty C#
+Queue qt = new Queue() 
+Odebrání
+Queue.dequeue() 
+Další příkazy
+Count  - Queue.Count
+
+Contains - Queue.Contains(element)
+Notes:
+Nque 
+
+## Slide 14
+static void Main(string[] args)
+  {
+   Queue qt = new Queue();
+   qt.Enqueue(1);
+   qt.Enqueue(2);
+   qt.Enqueue(3);
+
+   foreach (Object obj in qt)
+   {
+    Console.WriteLine(obj);
+   }
+    Console.WriteLine(); Console.WriteLine();
+    Console.WriteLine("The number of elements in the Queue " + qt.Count);
+    Console.WriteLine("Does the Queue contain " + qt.Contains(3));
+    Console.ReadKey();
+   }
+
+## Slide 15
+Soubor
+
+označuje množinu dat, která jsou kompletní k určitému zpracování a popisují vybrané vlastnosti reálných objektů 
+Záznam 
+soubor se skládá ze záznamů, které popisují vybrané vlastnosti jediného objektu 
+Položka záznamu 
+popisuje určitou vlastnost objektu 
+Klíč záznamu 
+jedna z položek záznamu, která je pro každý záznam jedinečná (unikátní) 
+
+## Slide 16
+Soubory
+
+Soubory dat jsou navrženy podle potřeb konkrétních programů, které je používají – s tím souvisí problémy: 
+redundance a konzistence 
+
+redundance = opakovaný (nadbytečný) výskyt některé informace ve více souborech 
+
+ konzistence = opakovaně uložený údaj musí zachovávat stejnou hodnotu – popisuje vlastnost jediného objektu 
+
+Integrita 
+
+## Slide 17
+
+Databázové systémy 
+
+relační databáze – data uložena ve vzájemně provázaných databázových tabulkách 
+	např. MySQL 
+objektově relační databáze – relační uložení dat, kde jedním z typů dat je objekt 
+	např. ORACLE, Informix, DB2 
+objektové databáze – plné využití vlastností objektového přístupu 
+	např. Jasmina Object Database, Cache, db4object 
+XML databáze – základní jednotkou je dokument XML 
+	např. NeoCore XMS XML database (Xpriori, LLC) 
+
+## Slide 18
+Záznam dat
+
+magnetická páska (pro zálohování dat i v současnosti)
+pevný disk
+CD, DVD
+flash paměť (někdy nesprávně flash disk)
+Blu-ray
+……
+
+## Slide 19
+Pevné disky
+
+## Slide 20
+Pevné disky
+
+## Slide 21
+Příklad
+HD je složen z 2 ploten , obsahuje 20480 cylindrů. Na každé stopě je 128 sektorů. Velikost sektoru je 2048B. Disk rotuje rychlostí 5400 ot/min. Vystavovací doba mezi dvěma sousedními stopami je 1 ms. Průměrná vystavovací doba disku je 10ms
+
+A) Jaká je celková kapacita disku?
+B) Jaká bude průměrná doba přenosu 2048 B dat?
+C) Jak dlouho by trvalo (fyzické) přečtení celého disku?
+
+Notes:
+
+Max. přenosová rychlost (MB/s) = (Počet sektorů ve stopě * velikost sektoru* otáčky za minutu) / 60 sekund / 1 048 576 bytů
+
+## Slide 22
+Doba přečtení celého disku
+Doba 1 otáčky = 1/(5400/60) = 1/90 s
+Doba 1 půlotáčky (nalezení sektoru) = 1 /180s 
+Doba čtení 1 sektoru = 1 / (128 * 90) = 86,80 µs
+Doba čtení 1 stopy = 128 *doba čtení 1 sektoru = 128 * 1/(128*90 otáček za s) = = 1/120 s
+
+ Doba čtení disku = 10-2 + 20480*( 1/180 + 1/90) + 20479 * 1.10-3 (převod 1 ms na s) =  361,822 s = 6,03 min 
+
+## Slide 23
+HDD - info
+Průměrná doba vyhledávání – průměrná doba, kterou disk potřebuje k přesunu hlav z jednoho cylindru, na druhý, náhodně vybraný cylindr, udává se obvykle v ms (10-3 s) 
+Průměrná doba vyhledávání (s) = celková doba, potřebná pro vykonání určitého počtu náhodných vyhledávání různých stop / počet vyhledávání 
+Latence – průměrná doba, která je nutná k tomu, aby se hlavy dostaly nad požadovaný sektor poté, kdy se nastavily nad správnou stopu (cylindr), udává se také v ms 
+Průměrná doba přístupu – průměrná doba, kterou disk potřebuje k tomu, aby se hlava dostala nad požadovaný sektor a mohla se číst data na něm uložená 
+
+Průměrná doba přístupu (s) = součet průměrné doby vyhledávání a latence 
+
+## Slide 24
+Doplnění (externí foto)
+endl	Inserts a new-line character and flushes the stream.
+cout <<  "Output sentence";
+
+## Slide 25
+Opakování libovolného tématu
+
+…
+
+## Slide 26
+Dotazy?

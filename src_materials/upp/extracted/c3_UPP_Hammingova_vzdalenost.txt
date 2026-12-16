@@ -1,0 +1,209 @@
+## Slide 1
+3. Cvičení UPP  
+Hammingova vzdálenost, zabezepčující a samoopravné kódy. Logické instrukce
+
+Ing. David Novák
+davidnovak@pef.czu.cz
+
+## Slide 2
+Hammingova vzdálenost
+
+vzdálenost (v Hammingově metrice) těchto bodů v prostoru, tj. nejmenší počet hran, na cestě, která spojuje body X a Y. 
+
+počet bitů (souřadnic), ve kterých se X a Y od sebe liší 
+
+Trojrozměrný (krychle) - d(x, y, z)
+
+## Slide 3
+Minimální kódová vzdálenost
+
+d min minimální kódová vzdálenost
+
+kód (dmin ≥ 1)
+
+zabezpečující kód (dmin ≥ 2), lze detekovat obecně dmin - 1 chyb
+
+ samoopravný kód (dmin ≥ 3), lze opravit obecně (dmin - 1) div 2 chyb 
+
+## Slide 4
+Příklad 1
+Je dán tříbitový kód. Kódové slovo A = (1,0,0), B = (1,1,1) a C = (1,0,1). Znázorněte kódová slova v E3 a určete Hammingovu a minimální kódovou vzdálenost. 
+
+A = (1,0,0) B = (1,1,1) C = (1,0,1) 		
+d(A,B) = 2
+d(A,C) = 1
+d(B,C) = 1 
+
+dmin = 1 
+
+## Slide 5
+Příklad 2.1
+Máme k dispozici n-bitový kód a tato kódová slova: 
+	
+		 R (0,0,0,0,0) S (1,1,1,1,1) T (0,0,0,1,1) U (1,1,1,0,0)
+	
+ Určete jejich Hammingovy vzdálenosti a minimální kódovou vzdálenost. 
+
+d(R,S) = 5
+d(R,T) = 2
+d(R,U) = 3
+
+d(S,T) = 3
+d(S,U) = 2
+
+d(T,U) = 5
+
+dmin = 2 
+
+## Slide 6
+Příklad 2.2
+Máme k dispozici n-bitový kód a tato kódová slova: 
+	X (1,0,1,0,0) Y(0,0,1,0,1) Z (1,0,0,1,0)
+ Určete jejich Hammingovy vzdálenosti a minimální kódovou vzdálenost. 
+
+Pro zakódování objektů X,Y,Z navrhněte 5-bitový kód tak, aby byl samoopravný
+
+d(X,Y) = 2
+d(X,Z) = 2
+d(Y,Z) = 4
+
+dmin = 2 
+
+Např. -> X (1,1,1,0,0) Y(0,0,1,0,1) Z (1,0,0,1,0)
+
+## Slide 7
+Rozšíření kódu o paritu
+
+lichý počet 1 pro lichou paritu 
+sudý počet 1 pro sudou paritu
+
+Generátor realizuje následující booleovskou funkci: 
+
+p= x1 ⊕ x2 ⊕…⊕ xn ⊕ 1	 (lichá parita) → počet 1 v X´ je lichý 
+p= x1 ⊕ x2 ⊕…⊕ xn		 (sudá parita) → počet 1 v X´ je sudý
+
+## Slide 8
+Příklad 3 
+Přenos mezi počítačem a terminálem přes sériové rozhraní RS232 je zajištěn lichou/sudou paritou. Data se přenáší v ASCII kódu. Jaký bude paritní bit, přenáší-li se znak: @.
+
+Převést znak @ (ASCII tabulka)  dec kód – 64 
+							     0 1 0 0 0 0 0 0 
+LP		0 1 0 0 0 0 0 0 0
+
+SP 		0 1 0 0 0 0 0 0 1
+
+## Slide 9
+
+Konstrukce SEC kódu
+
+## Slide 10
+
+## Slide 11
+Pro zakódování objektů A,B,C,D,E,F,G,H navrhněte 4-bitový zabezpečující kód. 
+
+A	0	0	0	0
+B	0	0	1	1
+C	1	1	0	0
+D	1	0	1	0
+E	0	1	0	1
+F	0	1	1	0
+G	1	0	0	1
+H	1	1	1	1
+Příklad 5
+
+## Slide 12
+Rozhodněte, zda pro objekty P,Q,R,S,T je možné realizovat 5ti a 6ti bitový samoopravný kód. Jestliže ano, takovýto kód navrhněte. 
+
+P	0	0	0	0	0	0
+Q	0	0	0	1	1	1
+R	1	1	1	0	0	0
+S
+T	1	1	1	1	1	1
+Příklad 6
+
+## Slide 13
+Příklad 7
+Mějme tři registry A,B a C, kde A = (6F)16 B = (3A)16 a C =(49)16 
+Určete obsah registrů po provedení těchto instrukcí za sebou: 
+7.1) XOR C, B 	OR B, A	  XOR A, B
+	XOR C,B   <C>   XOR   <B>   → B 
+
+ A = (7F) 16 B = (0C) 16 C =(49)16 
+    XOR C,B	   	0111 0011 (B)
+    OR  B,A	  	0111 1111 (A)
+    XOR A,B 	0000 1100 (B)
+A	0110 1111
+B	0011 1010
+C	0100 1001
+
+## Slide 14
+Příklad 7
+Mějme tři registry A,B a C, kde A = (6F)16 B = (3A)16 a C =(49)16 
+Určete obsah registrů po provedení těchto instrukcí za sebou: 
+7.2) AND A, C OR A, B AND C, B 	
+A	0110 1111
+B	0011 1010
+C	0100 1001
+
+## Slide 15
+Příklad 8
+Registry A,B,C,D mají následující obsah: A = (AC)16, B = (5B)16, C = (DE)16, D = (94)16 .
+ Jaký bude obsah registrů po provedení těchto instrukcí za sebou?
+ b) OR C, B
+ AND C, A
+ AND A, D
+ XOR D, C
+
+ a)
+ AND A, D
+ XOR D, C 
+OR C, B
+ XOR B, A
+
+## Slide 16
+Příklad 9
+Registry A,B,C,D mají následující obsah: A = (A8C)16, B = (53B)16, C = (DE8)16, D = (94F)16 .
+ Napište sekvenci příkazů realizujících na bitech registrů následující operace a určete obsah registrů po provedení těchto instrukcí: 
+
+a) (C ∧ B) ⊕ (C ∨ D)
+
+b) A ∧ (B ∨ C) 
+AND	C	B
+OR	C	D
+XOR	B	D
+OR	B	C
+AND	A	C
+
+## Slide 17
+Příklad 10.a
+Máme k dispozici instrukce AND A,B; OR A,B; XOR A,B, dále máme 16-ti bitové registry A, B a konstanty (masky) m, n. Navrhněte obsah masek m a n a sled instrukcí tak, aby:
+ a) V registru A se vynuluje bit číslo 2, 8, 10 a 13, hodnoty ostatních bitů zůstanou zachovány. V registru B se nastaví bity číslo 1, 4, 6 a 8 na jedničku a bity 9 – 13 se znegují 
+
+ Poznámka: bity jsou číslovány zleva počínaje nulou
+
+p. 	0123 4567 89AB CDEF
+A 	1100 1010 1010 1110
+M 	1101 1111 0101 1011
+AND M, A
+A	1101 1011 0110 1010
+
+p. 	0123 4567 89AB CDEF
+B 	0010 0101 1100 1111
+M	0100 1010 1000 0000
+N	0000 0000 0111 1111
+
+OR M,B
+
+B	0110 1111 1100 1111
+XOR N, B
+B	0110 1111 1011 0000	
+
+## Slide 18
+Příklad 10.b
+Máme k dispozici instrukce AND A,B; OR A,B; XOR A,B, dále máme 16-ti bitové registry A, B a konstanty (masky) m, n. Navrhněte obsah masek m a n a sled instrukcí tak, aby:
+ b) V registru A se nastaví na jedničku bit číslo 1, 3, 9 a 15, hodnoty ostatních bitů zůstanou zachovány. V registru B se nastaví bity 2, 3, 5 a 10 na hodnotu nula a bity 11 – 15 se znegují
+
+ Poznámka: bity jsou číslovány zleva počínaje nulou
+
+## Slide 19
+Dotazy?

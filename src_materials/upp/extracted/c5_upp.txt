@@ -1,0 +1,324 @@
+## Slide 1
+5. Cvičení UPP
+ 
+Datové typy a struktury. Strukturovaný návrh algoritmů.
+
+Ing. David Novák
+davidnovak@pef.czu.cz
+
+Notes:
+Zdroj:
+
+ CVIČEBNICE Z PŘEDMĚTU 
+VÝPOČETNÍ SYSTÉMY 
+
+## Slide 2
+Datové typy
+Datová proměnná 
+Statická 
+	paměťové místo je přiděleno proměnné před spuštěním programu a je po celou dobu existence proměnné neměnné 
+
+Dynamická
+ 	paměťové místo je přiděleno proměnné až během vykonávání programu a může být během existence proměnné změněno 
+
+Datová konstanta  (označení neměnné hodnoty – je konstantní po celou dobu)
+
+## Slide 3
+Deklarace (ukázka Pascal) 
+	type 	jméno_typu = definice_typu 
+	const 	konstanta = hodnota 
+		konstanta : datový typ = hodnota 
+	var 	seznam_proměnných : datový_typ 
+
+   begin 	{Začátek bloku příkazů (programu)} 
+	příkaz1; 
+	příkaz2; 
+	… 
+	příkazN; 
+    end. 	{Konec programu – program končí tečkou}
+
+proměnná := výraz(hodnota)odpovídající datovému typu 
+
+## Slide 4
+Logická hodnota - boolean 
+true nebo false 
+
+Příklad 1: 
+Vytvořte proměnnou A datového typu boolean a uložte do ní hodnotu false. 
+
+Deklarace proměnné: 
+var A:boolean;
+ 
+b) Uložení hodnoty: 
+
+begin 
+    A := false; 
+end. 
+
+## Slide 5
+Znak - char 
+
+Příklad 2: 
+Vytvořte proměnnou B datového typu char a uložte do ní znak „X“. 
+
+a) Deklarace proměnné: 
+var B:char;
+
+b) Uložení hodnoty: 
+begin 
+    B := ‘X’; 
+end. 
+
+## Slide 6
+Celé číslo - integer 
+
+Číslo pevné řádové čárce 
+
+Rozsah  <-215, 215-1>
+
+Dále
+Long <-231, 231-1> nebo Byte <0, 255>. 
+
+## Slide 7
+Reálné číslo - real 
+
+Příklad 3: 
+Vytvořte proměnnou G datového typu real a uložte do ní hodnotu 59,697. Dále vytvořte proměnnou H typu real a vložte do ní hodnotu 3,18.106, proměnnou I typu real a vložte do ní obsah proměnné G. 
+
+a) Deklarace proměnné: 
+var G,H,I:real; 
+
+b) Uložení hodnoty: 
+begin 
+    G := 59.697; 
+    H := 3.18E06; 
+    I := G; 
+end. 
+
+## Slide 8
+Datový typ ukazatel 
+Příklad 4:
+Vytvořte proměnné U a V datového typu ukazatel na datový typ integer a uložte hodnotu -33 na adresu U (na místo, na které ukazuje U) a hodnotu 57 na adresu V (na místo, na které ukazuje V). 
+a) Deklarace proměnných: 
+var U,V:^integer; 
+
+b) Přidělení paměťových míst a uložení hodnot: 
+begin 
+  new(U); new(V); 		{Přidělení paměťových míst U a V} 
+    U^ := -33; 
+    V^ := 57; 
+ dispose(U); dispose(V); 	{Uvolnění paměťových míst} 
+end. 
+
+## Slide 9
+Datový typ ukazatel 
+
+Příklad 5: 
+Rozhodněte, jaký význam budou mít následující operace: (proměnné U a V jsou definovány stejně, jako v předchozím příkladu) 
+	
+	begin 
+	    U^ := V^; 
+	    U := V; 
+	    U^ := V; 
+	end. 
+
+## Slide 10
+
+Postup: 
+Význam operací: 
+	
+	a) U^ := V^ 
+Obsah adresy U (-33) je nahrazen obsahem V (57), tj. každý ukazatel ukazuje na jiné místo v paměti, ale obě místa mají obsah 57. 
+	
+	b) U := V 
+Adresa U je nahrazena adresou V, tj. oba ukazatele ukazují na stejné místo v paměti s obsahem 57. 
+	
+	c) U^ := V 
+Toto přiřazení není možné, neboť se pracuje s dvěmi odlišnými datovými typy (U^ je typu integer a V je ukazatel). 
+
+## Slide 11
+Složené (strukturované) datové typy 
+
+Homogenní složené datové typy
+
+Nehomogenní složené datové typy 
+
+datové typy s přímým přístupem – datový typ pole (array) 
+datové typy s postupným (sekvenčním) přístupem – datový typ proud (streem) 
+
+datový typ záznam (record) 
+datový typ objekt (object) 
+
+## Slide 12
+Datový typ pole - array 
+Datový typ pole (array) je takový složený typ, jehož položky jsou stejného druhu (typu). Jednotlivé položky se identifikují svým indexem (tj. pořadím položky v poli). Položky pole se pak označují názvem pole a příslušným indexem – A1, A2, …, AN nebo A[1],A[2],…,A[N]. 
+
+K položkám pole lze přistupovat přímo prostřednictvím jejich indexu. Rozsah N (počet položek v poli) je nutno znát předem nebo nechat rezervu a sledovat, kam až je pole platně naplněno. 
+
+## Slide 13
+Datový typ pole - array 
+
+Příklad 5.7: 
+Vytvořte pole A obsahující 500 celých čísel a pole B obsahující 100 celých čísel. Do 35.položky pole A vložte hodnotu -69 a do 28.položky pole B hodnotu 355. Do 12.položky pole A zkopírujte hodnotu 87.položky pole B. 
+
+a) Deklarace proměnných: 
+var 	A:array[1..500] of integer; 
+	B:array[1..100] of integer; 
+
+b) Uložení hodnot: 
+begin 
+    A[35] := -69; 
+    B[28] := 355; 
+   A[12] := B[87]; 
+end. 
+
+## Slide 14
+Datový typ soubor - file a seznam - list 
+U datového typu proud (nejčastěji typ soubor či seznam) není nutné znát předem počet položek, aktuální počet položek může být proměnlivý. K jednotlivým položkám nelze však přistupovat přímo, ale postupným procházením ostatních položek. Každá položka obsahuje kromě vlastní hodnoty (nesoucí informaci) i odkaz (ukazatel) na následující nebo předcházející položku, případně oba odkazy. 
+
+V případě uložení datového typu proud na vnějším paměťovém médiu (pevném disku) hovoříme o datovém typu soubor (file), kde vztah předchůdce/následovník je definován pořadím uložení jednotlivých položek. Pro ukončení souboru se používá tzv. koncová značka (znak EOF – End of File). 
+
+## Slide 15
+Datový typ záznam - record 
+Datový typ záznam (record) je složen z položek (podobně jako pole), které mohou být ale různých datových typů (jednoduchých ale i složených). Jednotlivé položky jsou identifikovány svými jmény (identifikátory). 
+
+Pro přístup k jednotlivým položkám záznamu se obvykle využívá „tečkové notace“ ve tvaru: 
+název_záznamu.název_položky 
+
+## Slide 16
+Příklad 8: 
+
+Vytvořte proměnnou Zbozi datového typu záznam s následujícími položkami a obsahem: 
+	kod_zbozi ( integer ) 			→1025 
+	nazev_zbozi ( string (pole znaků) ) 	→Pocitac 
+	cena_zbozi ( real ) 			→24999,90 
+	vcetne_DPH ( boolean ) 			→ true 
+
+Postup: 
+
+b) Uložení hodnot: 
+
+begin 
+    Zbozi.kod_zbozi := 1025; 
+    Zbozi.nazev_zbozi := ‘Pocitac’; 
+    Zbozi.cena_zbozi := 24999.90; 
+    Zbozi.vcetne_DPH := true;
+End.
+
+a) Deklarace proměnné: 
+
+var Zbozi:record 
+	kod_zbozi:integer; 
+	nazev_zbozi:string; 
+	cena_zbozi:real; 
+	vcetne_DPH:boolean; 
+end; 
+
+## Slide 17
+Datový typ objekt - object 
+Datový typ objekt obsahuje datové položky, jejichž zápis i použití se shodují s datovým typem záznam. Kromě toho zahrnuje také podprogramy nazývané metody, které dokáže provádět. Jedná se tedy o spojení datového typu s instrukcemi programu. 
+
+## Slide 18
+Hierarchie složených datových typů 
+hierarchických úrovních. Rozklad složeného typu je vhodné znázornit graficky jako strom
+
+Příklad 9: 
+Definujte datovou strukturu Studijni_kruh podle následujícího hierarchického rozkladu. Studentovi číslo 13 vložte následující údaje: 
+
+Jméno a příjmení → Franta Šplhoun 
+Zápočet → true 
+Zkouška → 3  
+
+## Slide 19
+
+Postup: 
+a) Deklarace typů a proměnných: 
+type Typ_Hodnoceni = record 
+	Zapocet : boolean; 
+	Zkouska : 1..4; 
+     end; 
+
+    Typ_Student = record 
+	Jmeno : string; 
+	Prijmeni : string; 
+	Hodnoceni : Typ_Hodnoceni; 
+     end; 
+var Studijni_kruh: array[1..25] of Typ_Student; 
+
+b) Uložení hodnot: 
+begin 
+    Studijni_kruh[13].Jmeno := ‘Franta’; 
+    Studijni_kruh[13].Prijmeni := ‘Splhoun’; 
+    Studijni_kruh[13].Hodnoceni.Zapocet := true; 
+    Studijni_kruh[13].Hodnoceni.Zkouska := 3; 
+end. 
+
+## Slide 20
+Algoritmy a strukturovaný návrh algoritmů
+Algoritmus je konečná posloupnost elementárních kroků (příkazů), organizovaná tak, že po provedení každého kroku je jednoznačně určeno, jaký krok bude následovat nebo zda výpočet končí. Jeho provedení umožní pro každá přípustná data mechanickým způsobem a po konečném počtu kroků získat příslušná výstupní data. 
+
+## Slide 21
+
+Stromečkové strukturogramy 
+
+## Slide 22
+Příklad 9
+Algoritmicky realizujte příkaz MOD A,B , kde MOD bude obsahovat zbytek po celočíselném dělení čísla A číslem B. A a B jsou celá kladná čísla načtená ze vstupu. 
+
+Postup
+
+	Od čísla A odečítáme číslo B tak dlouho, dokud není zbytek menší než číslo B. Tento zbytek je pak hodnotou MOD. 
+
+## Slide 23
+Pokračování Př. 9 
+
+## Slide 24
+
+Pokračování Př. 9 
+
+## Slide 25
+Příklad 10.
+Určete hodnoty x, y, z po provedení algoritmu
+	
+	začátek
+	    x := 9; 
+	    y := 7;
+	    z := x + y;
+	      jestliže x < y pak
+	           x := x + 2
+	      jinak
+	           y := y * 3
+	konec.
+	
+x = 9 , y = 21, z = 16
+
+## Slide 26
+Příklad 11
+Určete hodnoty x, y, z po provedení algoritmu
+
+	začátek
+	    x := 8; 
+	    y := x div 2;
+	    z := y * 5;
+	    pro i od 1 do 4 opakuj
+	    začátek
+	        x := x -1;
+	        y := y +2;
+	        z := z div 2;
+	    konec;
+	konec.
+i	1	2	3	4
+x	7	6	5	4
+y	6	8	10	12
+z	10	5	2	1
+x = 4 , y = 12, z = 1
+
+## Slide 27
+Příklad 12
+Určete obsah proměnných Prom1 a Prom2, při postupném čtení hodnot: 
+		
+3, 5, 8, 2, 6, 0, 4, 7
+1564, 196, 117, 3524,0
+
+## Slide 28
+Dotazy?

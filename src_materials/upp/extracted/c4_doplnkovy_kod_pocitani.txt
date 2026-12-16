@@ -1,0 +1,292 @@
+## Slide 1
+4. Cvičení UPP
+  
+Uložení celých čísel - doplňkový kód, součet čísel v doplňkovém kódu. Uložení reálných čísel - formát IEEE754 pro čísla v pohyblivé řádové čárce.
+
+Ing. David Novák
+davidnovak@pef.czu.cz
+
+## Slide 2
+Čísla v pevné řádové čárce 
+Přímý kód
+Kód s posunutou nulou
+Doplňkový kód
+
+## Slide 3
+Přímý kód 
+x´ = x 			pokud 	 	      0 ≤ x ≤ 2n-1 – 1 
+x´ = 2n-1 – x 		pokud	 -2n-1 + 1 ≤ x ≤ 0 
+Přímý n-bitový kód Kp je zobrazení množiny celých čísel x z intervalu <-2n-1 +1, 2n-1 -1> na množinu binárních kódových slov x´ délky n. Pokud binární kódová slova x´ vyjádříme celým číslem, lze toto zobrazení popsat jako:
+000…….0 kladná nula, 
+100…….0 záporná nula 
+
+## Slide 4
+Je dán 4-bitový přímý kód. Z jakého intervalu lze do něj ukládat čísla? Jakým způsobem budou v tomto kódu uložena čísla 6, -6 a -3? 
+<-2n-1 +1,   2n-1 -1>
+a) <-24-1 + 1, 24-1 - 1> → <-23 + 1,  23 - 1> →  <-8 + 1, 8 -1> →
+→  <-7, 7> 
+b) (6), → 0110 
+c) (-6), x´ = 2n-1 – x, tj. x´ = 23 – (-6) → x´ = 14 → 1110
+d) (-3), x´ = 2n-1 – x, tj. x´ = 23 – (-3) → x´ = 11 → 1011
+
+Přímý kód – Příklad 1 
+Notes:
+
+Kódové slovo x´ je totožné ze slovem x (kladné číslo 6), a proto číslo 6 bude ve 4-bitovém přímém kódu uloženo jako binární řetězec 
+
+Neboť číslo x je záporné (-6), bude ve 4-bitovém přímém kódu uloženo jako 
+
+## Slide 5
+Je dán 8-bitový přímý kód. Z jakého intervalu lze do něj ukládat čísla? Jakým způsobem budou v tomto kódu uložena čísla 57, -48 a -100? 
+Přímý kód – Příklad 2 
+
+<-2n-1 +1, 2n-1 -1>, tj. <-28-1 + 1, 28-1 - 1> → <-27 + 1, 27 - 1> →		 <-128 + 1, 128 -1> → <-127, 127> 
+b) 111001
+c) (-48)   x´ = 2n-1– x, tj. x´ = 27 – (-48) → x´ = 176 → 10110000
+d) (-100) x´ = 2n-1 – x, tj. x´ = 27 – (-100) → x´ = 228 → 11100100 
+
+Notes:
+
+Kódové slovo x´ je totožné ze slovem x (kladné číslo 57), a proto číslo 57 bude v 8-bitovém přímém kódu uloženo jako binární řetězec 111001 
+Neboť číslo x je záporné (-48), bude v 8-
+Neboť číslo x je záporné (-100), bude v 8-bitovém přímém kódu uloženo jako x´ bitovém přímém kódu uloženo jako 
+
+## Slide 6
+Kód s posunutou nulou
+Pokud binární kódová slova x´ vyjádříme celým číslem, lze toto zobrazení popsat jako: 
+x´ = x + báze posunutí 
+Pro kód používaný v IEEE 754 je báze posunutí rovna hodnotě 2n-1 – 1, tj. kódové slovo x´ lze vyjádřit jako: 
+x´ = x + 2n-1 – 1 
+Na n-bitový kód s posunutou nulou lze poté nahlížet jako na zobrazení celých čísel (kladných i záporných) z intervalu <-2n-1 + 1, 2n-1> do intervalu <0, 2n-1>.
+Notes:
+Kód s posunutou nulou se používá pro zobrazení exponentu čísel v pohyblivé řádové čárce (formát IEEE 754 – viz reálná čísla). 
+Kód s posunutou nulou (n-bitový) Kpn je zobrazení množiny celých čísel (kladných i záporných) x na množinu binárních kódových slov x´ délky n. Pokud binární kódová slova x´ vyjádříme celým číslem, lze toto zobrazení popsat jako: 
+
+## Slide 7
+Pro kód s posunutou nulou platí: 
+Kladná čísla a nula mají v prvním bitu zleva 1. 
+Záporná čísla mají v prvním bitu zleva 0. 
+Nula je zobrazena bitovým řetězcem 100…..0. 
+
+Poznámka: V následujících příkladech budeme předpokládat bázi posunutí s hodnotou 2n-1 – 1. 
+Kód s posunutou nulou
+
+## Slide 8
+
+Je dán 4-bitový kód s posunutou nulou. Z jakého intervalu lze do něj ukládat čísla? Jakým způsobem budou v tomto kódu uložena čísla 6, -6 a -3 
+
+<2n-1 +1, 2n-1>, tj. <-24-1 +1, 24-1> → <-23 + 1, 23 > → <-8 + 1 , 8 > 		→ <-7, 8>
+ (6) = x + 2n-1 - 1, tj x´ = 6 + 24-1 - 1 → x´ = 6 + 8 - 1 → x´ = 13 → 1101 
+ (-6) = x + 2n-1 - 1, tj x´ = -6 + 24-1 - 1 → x´ = -6 + 8 – 1→ x´ = 1 → 0001 
+ (-3) = x + 2n-1 - 1, tj x´ = -3 + 24-1 - 1 → x´ = -3 + 8 - 1 → x´ = 4 → 0100 
+
+Kód s posunutou nulou
+Příklad 3
+
+## Slide 9
+
+Je dán 8-bitový kód s posunutou nulou. Z jakého intervalu lze do něj ukládat čísla? Jakým způsobem budou v tomto kódu uložena čísla 57, -48 a -127 
+
+<-2n-1 - 1, 2n-1>, tj. <-28-1 - 1, 28-1 > → <-27 - 1 , 27> → <-128 - 1 , 128> → <-127, 128> 
+(57 ) x´ = x + 2n-1 - 1, tj x´ = 57 + 28-1 - 1 → x´ = 57 + 128 - 1 → x´ = 184 → 10111000
+(-48) x´ = x + 2n-1 - 1, tj x´ = -48 + 28-1 - 1 → x´ = -48 + 128 - 1 → x´ = 79 → 01001111 
+(-127) x´ = x + 2n-1 - 1, tj x´ = -127 + 28-1 – 1→ x´ = -127 + 128 - 1 → x´ = 0 → 00000000 
+
+Kód s posunutou nulou
+Příklad 4
+
+## Slide 10
+Doplňkový kód
+
+Zobrazení celých čísel z intervalu <-2n-1, 2n-1 - 1> do intervalu <0, 2n - 1>. 
+
+Pro doplňkový kód platí: 
+U nezáporného čísla je hodnota prvního bitu zleva 0. 
+U záporného čísla je hodnota prvního bitu zleva 1. 
+Hodnota nezáporného čísla x je rovna x´. 
+Hodnota záporného čísla x je rovna x´- 2n 
+
+<-2n-1, 2n-1 - 1>
+x´ = x pokud 0 ≤ x ≤ 2n-1 – 1 
+x´ = x + 2n pokud -2n-1 ≤ x < 0
+Notes:
+Doplňkový n-bitový kód je zobrazení množiny celých čísel x z intervalu <-2n-1, 2n-1 - 1> na množinu binárních kódových slov x´ délky n. Pokud binární kódová slova vyjádříme celým číslem, lze toto zobrazení popsat jako
+
+## Slide 11
+Doplňkový kód 
+Příklad 5
+Paměťová buňka má 5 bitů a jsou do ní ukládána celá čísla v doplňkovém kódu. Z jakého intervalu mohou být čísla do buňky ukládána? Jaký bude obsah buňky binárně, pokud v ní bude uloženo číslo 9 a -9? 
+
+Do 5-ti bitového doplňkového kódu lze ukládat čísla z intervalu <-2n-1, 2n-1 - 1>, <-25-1, 25-1 - 1> → <-16, 15>
+(9), → 01001
+(-9), x´ = x + 2n, tj. x = -9 + 25 → x = 23 → 10111. 
+
+## Slide 12
+Doplňkový kód -Příklad 6 
+
+ 				interval <-24-1, 24-1 - 1> → <-8, 7>, 
+Převést  110
+Doplnit 0110
+Invertovat 1001
+Přičíst hodnotu1
+	přičteme 1  
+	1 0 0 1 
+	 +      1 
+       0 0 0 1 0 přenos 
+	1 0 1 0 výsledek (-6 v doplňkovém kódu) 
+Do 4-bitové paměťové buňky jsou ukládána čísla v doplňkovém kódu. Z jakého intervalu lze do této paměťové buňky ukládat čísla? Pokud bude do buňky uloženo číslo -6, jaký tvar bude mít v binárním kódu? 
+Notes:
+Princip určení přenosu: pokud jsou v řetězci bitů, které mezi sebou sčítáme, obsaženy dvě a více jedničky, přenos je jedna. Pokud je v řetězci sčítaných bitů jedna či žádná jednička, přenos je nula. Přenos na první pozici zprava je vždy nula. Pozor, k řetězci bitů musíme přičítat i hodnotu přenášeného bitu. 
+
+## Slide 13
+Doplňkový kód -Příklad 7
+6-bitovém doplňkovém kódu jsou dána čísla X = 9 a Y = -18. Stanovte jejich součet.
+X= 1001  → doplníme do 6 bitů        X´= 001001
+Y = -18 → doplněk k 18 → invertovat→ přičíst 1
+
+	1 0 1 1 0 1 
+	+ 	   1 
+         0 0 0 0 0 1 0 	přenos 
+	1 0 1 1 1 0 	výsledek (-18 v doplňkovém kódu) → Y´ = 1 0 1 1 1 0 
+c) stanovit součet čísel X a Y. 
+
+	0 0 1 0 0 1 	hodnota X v doplňkovém kódu 
+      +    1 0 1 1 1 0 	hodnota Y v doplňkovém kódu 
+         0 0 1 0 0 0 0 	přenos (C) 
+	1 1 0 1 1 1 	součet (S) 
+
+v = c7 ⊕ c6 = 0
+Nedošlo k přetečení 
+
+## Slide 14
+Doplňkový kód - Příklad 8
+V 5-bitovém doplňkovém kódu jsou dána čísla X = -14 a Y = -10. Stanovte součet těchto čísel. 
+X= 1110  → doplníme do 5 bitů        X´= 01110
+Y = -10 → doplněk k 10 → 01010 →invertovat→ přičíst 1
+
+X´ = 1 0 0 1 0
+Y´ = 1 0 1 1 0  
+
+v = c6 ⊕ c5 = 1
+Došlo k přetečení 
+
+	1 0 0 1 0 	hodnota X 
++ 	1 0 1 1 0 	hodnota Y 
+      1 0 0 1 0 0	přenos (C) 
+	0 1 0 0 0 	součet (S) 
+Odčítání v doplňkovém kódu
+x – y = x + d(y) 
+
+## Slide 15
+Násobení v doplňkovém kódu
+Příklad 9 
+V 8-bitovém doplňkovém kódu jsou uložena čísla 9 a -9. Vynásobte tato čísla hodnotami 2 (21), 4 (22) a 8 (23). 
+
+9 → 0 0 0 0 1 0 0 1 	· 2 = 0 0 0 1 0 0 1 0 = 18 
+				· 4 = 0 0 1 0 0 1 0 0 = 36 
+				· 8 = 0 1 0 0 1 0 0 0 = 72 
+-9 → 1 1 1 1 0 1 1 1 	· 2 = 1 1 1 0 1 1 1 0 = -18 
+				· 4 = 1 1 0 1 1 1 0 0 = -36 
+				· 8 = 1 0 1 1 1 0 0 0 = -72 
+
+## Slide 16
+
+V 8-bitovém doplňkovém kódu jsou uložena čísla 29 a -29. Zjistěte výsledek podílu (div) a zbytek po dělení (mod) těchto čísel číslem 8 (23). 
+
+Dělení v doplňkovém kódu
+Příklad 10 
+a)číslo 29 v doplňkovém kódu:		 0 0 0 1 1 1 0 1 
+posun o 3 místa vpravo: 		          	          0 0 0 1 1 1 0 1 
+doplnění 0 zleva:				 0 0 0 0 0 0 1 1 1 0 1 
+výsledek 29 div 8:				 0 0 0 0 0 0 1 1 	       = 3 
+výsledek 29 mod 8:					 	 1 0 1 	       = 5 
+
+b) číslo -29 v doplňkovém kódu:		 1 1 1 0 0 0 1 1 
+posun o 3 místa vpravo:			          1 1 1 0 0 0 1 1 
+doplnění 1 zleva:				 1 1 1 1 1 1 0 0 0 1 1 
+výsledek -29 div 8:				 1 1 1 1 1 1 0 0 	       = -4 
+výsledek -29 mod 8:						 0 1 1  	       = 3 
+
+## Slide 17
+Čísla v pohyblivé řádové čárce 
+x = ± M · ze kde M = mantisa, e = exponent, z = základ pro výpočet exponentové části. 
+
+jednoduchém formátu je ve 32 bitech reálné číslo uloženo ve tvaru: 
+x = ± 1,m · 2e 
+ První bit zleva je znaménko čísla (pro nezáporná čísla je bit nulový, pro záporná čísla nabývá hodnotu jedna), 
+ Dále v 8 bitech je zaznamenán exponent (obvykle v kódu s posunutou nulou), 
+ Nakonec v 23 bitech je zaznamenána mantisa. 
+
+## Slide 18
+
+Znaménko: 0 pro nezáporná čísla, 1 pro záporná čísla, 
+ Exponent: je celé číslo, uložené v 8-bitovém kódu s posunutou nulou, báze posunutí exponentu je zn-1 – 1, tedy báze posunutí je 27 – 1 = 127, 
+ Mantisa: je reálné číslo, uloženo jako sekvence bitů a1, a2,……..a23, pro mantisu platí: 
+kde n = počet bitů, ve kterých je mantisa zaznamenána a kde ai = 1 nebo ai = 0. 
+Poznámka: Pokud je mantisa z intervalu < 1, 2), číslo je v tzv. normalizovaném tvaru. Každé číslo v pohyblivé řádové čárce lze normalizovat, tj. převést do normalizovaného tvaru.
+Čísla v pohyblivé řádové čárce 
+
+## Slide 19
+Příklad 12
+Ve 32-bitovém standardu IEEE 754 pro ukládání čísel v pohyblivé řádové čárce je uloženo reálné číslo. Jaké číslo je v těchto bitech uloženo? Hodnota bitů je:
+
+11000000111100000000000000000000  
+
+Řetězec bitů rozdělíme na znaménkový bit, bity exponentu a bity mantisy. 
+1 |10000001 |11100000000000000000000 
+z         e                           m 
+Znaménko z = 1 (ve 32 bitech je uloženo záporné číslo) 
+Notes:
+https://www.h-schmidt.net/FloatConverter/IEEE754.html
+
+## Slide 20
+Příklad 12 pokračování
+Exponent e´ = e + 2n-1 – 1, kde e´ je binární 8-bitové kódové slovo exponentu, e je exponent, vyjádřený jako celé číslo, tj. 129 = e + 28-1 – 1 → 129 = e + 127 → e = 2 
+Mantisa m = 2-1 + 2-2 + 2-3 = 0,5 + 0,25 + 0,125 → m = 0,875 
+a1 = 1, a2 = 1, ostatní = 0 
+
+Ve 32 bitech je uloženo číslo x = ± 1,m · 2e → x = - 1,875 · 22 → 		x = - 7,5. 
+
+## Slide 21
+Příklad 13
+
+Ve 32-bitovém standardu IEEE 754 pro čísla v pohyblivé řádové čárce uložte reálné číslo x = 2,5 
+
+a)
+x = ± 1,m · 2e → 2,5 = <1,2) · 2e → 2,5 = 1,25 · 21 
+
+b)
+Znaménko z = 0 (nezáporné číslo) 
+Exponent e = 1 → e´ = 1 + 127 → e´= 128, binárně 10000000 
+Mantisa m = 0,25 → m = 0 · 2-1 + 1 · 2-2 → 01000000000000000000000 
+ 
+c) Číslo x = 2,5 lze vyjádřit jako posloupnost bitů 01000000001000000000000000000000 → v šestnáctkové soustavě (40 20 00 00)16 
+
+Notes:
+a) Hledáme takovou hodnotu exponentu, abychom dostali hodnotu mantisy v normalizovaném tvaru, tj. m ∈ <1,2): 
+x = ± 1,m · 2e → 2,5 = <1,2) · 2e → 2,5 = 1,25 · 21 
+b) Nyní již lze podle předpisu zjistit hodnoty jednotlivých bitů čísla x = 2,5 
+
+## Slide 22
+Příklad 14
+
+Znaménko	 z = 1 (záporné číslo) 
+Exponent		 e = 3 → e´ = 3 + 127 → e´= 130, binárně 10000010 
+Mantisa		 m = 0,703125 →
+		0,703125 · 2 = 1,40625 > 1 	1 
+		0,40625 · 2 = 0,8125 < 1 	0 
+		0,8125 · 2 = 1,625 > 1 	1 
+		0,625 · 2 = 1,25 > 1 	1 
+		0,25 · 2 = 0,5 < 1 		0 
+		0,5 · 2 = 1 		1 
+		binárně 10110100000000000000000 
+c) Číslo x = -13,625 lze vyjádřit posloupností bitů 11000001010110100000000000000000 → v šestnáctkové soustavě vyjádřeno (C1 5A 00 00)16
+Ve 32-bitovém standardu IEEE 754 pro čísla v pohyblivé řádové čárce uložte reálné číslo x = -13, 625 
+x = ± 1,m → 2e → 13,625 = <1 ; 2) · 2e → 13,625 = 1,703125 · 23 
+Notes:
+a) Hledáme takový exponent, abychom dostali mantisu v normalizovaném tvaru, tj. m ∈ <1,2): 
+
+Nyní již lze podle předpisu zjistit hodnoty jednotlivých bitů čísla x = -13,625 
+
+## Slide 23
+Dotazy?
