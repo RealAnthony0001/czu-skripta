@@ -128,7 +128,7 @@ const UPP = (() => {
     vs.forEach(v => { const [x, y] = P(...v), k = v.join(''); o += `<circle cx="${x}" cy="${y}" r="19" class="${code.has(k) ? 'fA' : 'b'}"/>` + text(x, y + 4, k, 'c mo sm'); });
     return svg(720, 320, o +
       `<circle cx="520" cy="60" r="9" class="fA"/>` + text(540, 64, 'kódové slovo (sudá parita)', 'sm') + `<circle cx="520" cy="92" r="9" class="b"/>` + text(540, 96, 'není kódové slovo', 'sm') +
-      text(510, 140, 'hrana krychle = vzdálenost 1', 'sm mu') + text(510, 160, 'kódová slova leží vždy ≥ 2 hrany', 'sm mu') + text(510, 180, 'od sebe → dmin = 2', 'sm mu') +
+      text(510, 140, 'hrana krychle = vzdálenost 1', 'sm mu') + text(510, 160, 'kódová slova leží vždy ≥ 2 hrany', 'sm mu') + text(510, 180, 'od sebe → d<tspan dy="3" font-size="9">min</tspan><tspan dy="-3"> = 2</tspan>', 'sm mu') +
       text(510, 212, 'např. d(000, 011) = 2', 'sm mo'));
   };
 
@@ -148,7 +148,7 @@ const UPP = (() => {
         o += rect(x0 + i * w + 4, y, w - 8, 30, hit ? (i + 1 === 1 << k ? 'fA' : 'fD') : 'pd') + (hit ? text(x0 + i * w + w / 2, y + 20, '●', 'c') : '');
       }
     });
-    return svg(720, 280, o + text(360, 272, 'pozice i patří pod p_k, když má její binární zápis jedničku na k-tém místě zprava', 'c sm mu'));
+    return svg(720, 280, o + text(360, 272, 'pozice i patří pod p<tspan dy="3" font-size="9">k</tspan><tspan dy="-3">, když má její binární zápis jedničku na k-tém místě zprava</tspan>', 'c sm mu'));
   };
 
   // 13) von Neumannovo schéma
@@ -744,8 +744,8 @@ const UPP = (() => {
       return `<text x="10" y="${y + 23}" class="bd">d<tspan dy="4" font-size="10">min</tspan><tspan dy="-4"> = ${n}</tspan></text>` + line(xs[0], y + 18, xs[n], y + 18, 'ln') + xs.map((x, i) => (i === 0 || i === n ? `<circle cx="${x}" cy="${y + 18}" r="14" class="fD"/>` + text(x, y + 23, i ? 'B' : 'A', 'c bd') : `<circle cx="${x}" cy="${y + 18}" r="12" class="pd"/>`)).join('') +
         text(x0 + n * st + 40, y + 14, label, 'sm bd ' + cls) + text(x0 + n * st + 40, y + 31, why, 'sm mu');
     };
-    return svg(740, 230, text(190, 16, 'plná kolečka = kódová slova, čárkovaná = slova, která nejsou v kódu', 'sm mu') + row(32, 1, 0, 'žádné zabezpečení', 'tW', 'chyba v 1 bitu dá jiné platné slovo, nepozná se') + row(94, 2, 1, 'zabezpečující kód: detekuje d−1 chyb', 'tD', '1 chyba vede na neplatné slovo → chyba se pozná') +
-      row(156, 3, 2, 'samoopravný kód: opraví (d−1) div 2 chyb', 'tA', '1 chyba leží blíž k původnímu slovu → opraví se'), 740);
+    return svg(740, 230, text(190, 16, 'plná kolečka = kódová slova, čárkovaná = slova, která nejsou v kódu', 'sm mu') + row(32, 1, 0, 'žádné zabezpečení', 'tW', 'chyba v 1 bitu dá jiné platné slovo, nepozná se') + row(94, 2, 1, 'zabezpečující kód: detekuje d<tspan dy="3" font-size="9">min</tspan><tspan dy="-3"> − 1 chyb</tspan>', 'tD', '1 chyba vede na neplatné slovo → chyba se pozná') +
+      row(156, 3, 2, 'samoopravný kód: opraví (d<tspan dy="3" font-size="9">min</tspan><tspan dy="-3"> − 1) div 2 chyb</tspan>', 'tA', '1 chyba leží blíž k původnímu slovu → opraví se'), 740);
   };
 
   // 48) registry procesoru
