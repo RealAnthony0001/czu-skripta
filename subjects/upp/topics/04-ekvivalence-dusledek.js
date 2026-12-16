@@ -47,7 +47,7 @@ registerTopic({
         ['e) $p \\leftrightarrow q$ a $(p \\lor q) \\land (\\neg p \\lor \\neg q)$', '<b>NE</b> – pravá strana je ve skutečnosti $p \\oplus q$'],
         ['f) $p \\oplus q$ a $\\neg ((p \\lor \\neg q) \\land (\\neg p \\lor q))$', '<b>ANO</b> – $(p \\lor \\neg q) \\land (\\neg p \\lor q) \\equiv p \\leftrightarrow q$, jeho negace je $p \\oplus q$']
       ] },
-      { t: 'ex', x: '<b>c) kontrolní řádek $(p, q, r) = 001$:</b> $p \\downarrow (q \\downarrow r) = 0 \\downarrow (0 \\downarrow 1) = 0 \\downarrow 0 = 1$, ale $(p \\downarrow q) \\downarrow r = (0 \\downarrow 0) \\downarrow 1 = 1 \\downarrow 1 = 0$ → různé.' }
+      { t: 'ex', src: 'Cvičení 2', x: '<b>c) kontrolní řádek $(p, q, r) = 001$:</b> $p \\downarrow (q \\downarrow r) = 0 \\downarrow (0 \\downarrow 1) = 0 \\downarrow 0 = 1$, ale $(p \\downarrow q) \\downarrow r = (0 \\downarrow 0) \\downarrow 1 = 1 \\downarrow 1 = 0$ → různé.' }
     ] },
     { title: 'Logický důsledek', blocks: [
       { t: 'p', x: 'Logický důsledek vystihuje, co znamená „z toho plyne“: kdykoli platí všechny předpoklady, musí platit i závěr. Na řádcích, kde některý předpoklad neplatí, nezáleží. Správnost úsudku tedy nezávisí na tom, zda jsou předpoklady skutečně pravdivé, ale jen na tom, zda mohou platit bez závěru. Najdeš-li jediné ohodnocení, kde předpoklady platí a závěr ne, máš protipříklad a úsudek je chybný.' },

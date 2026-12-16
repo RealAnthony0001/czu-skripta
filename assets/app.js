@@ -129,6 +129,23 @@ function tocHTML(t) {
   const i = topics.indexOf(t);
   return `<div class="toc">${t.sections.map((s, k) => `<a href="#" data-go="${sid(t, k)}"><span>${i}.${k + 1}</span>${s.title}</a>`).join('')}${t.mistakes?.length ? `<a href="#" data-go="${t.id}-mist"><span>${i}.!</span>Časté chyby</a>` : ''}<a href="#" data-go="${t.id}-qa"><span>${i}.Q</span>Otázky</a></div>`;
 }
+function semExamples() {
+  if (!curS) return '';
+  const semObj = SEMS.find(x => x.n === curS), re = semObj?.all ? /\bcvičení\s+\d+/i : new RegExp(`\\bcvičení\\s+${curS}\\b`, 'i'), list = [];
+  const collect = strict => topics.forEach((t, ti) => {
+    if (locked(t) || !inG(t) || !inS(t)) return;
+    let en = 0;
+    (t.sections || []).forEach((s, si) => (s.blocks || []).forEach(b => {
+      if (b.t !== 'ex') return;
+      en++;
+      if (!strict || (b.src && re.test(b.src))) list.push({ t, ti, s, si, b, en });
+    }));
+  });
+  collect(true);
+  if (!list.length) collect(false);
+  if (!list.length) return '';
+  return `<div class="gh">Příklady ze cvičení ${curS}: ${semObj.h} (${list.length})</div><div class="sem-exs">${list.map(({ t, ti, s, si, b, en }) => `<div class="box ex"><div class="lb"><span class="exn-s">${LBL.ex} ${ti}.${en}</span>${b.src ? `<span class="exsrc">${b.src}</span>` : ''}<a class="exgo" href="#/${t.id}" data-sec="${sid(t, si)}">${ti}.${si + 1} ${s.title} →</a></div>${boxBody(b)}</div>`).join('')}</div>`;
+}
 function home() {
   const ok = topics.filter(t => !locked(t) && inG(t) && inS(t)), wip = topics.filter(t => locked(t) && inG(t) && inS(t)), cnt = ok.filter(t => !GROUPS || t.group), nd = cnt.filter(t => done.has(t.id)).length;
   const card = t => { const i = topics.indexOf(t), l = locked(t);
@@ -138,6 +155,7 @@ function home() {
   <div class="meta"><span>${cnt.length} témat · ${cnt.reduce((a, t) => a + (t.qa || []).length, 0)} otázek · naučeno ${nd} z ${cnt.length}</span></div></header>
   ${gTabs(1)}${semBar(1)}${curS ? `<div class="notice">Zobrazena jen témata potřebná na <b>cvičení ${curS}: ${SEMS.find(x => x.n === curS).h}</b>${SEMS.find(x => x.n === curS).all ? ' (všechna témata ze cvičení)' : ''}. Filtr platí i pro menu vlevo; zrušíš ho tlačítkem „Vše“.</div>` : ''}
   <div class="grid tlist idx">${ok.map(card).join('')}</div>
+  ${semExamples()}
   ${wip.length ? `<div class="gh">Nedodělané (${wip.length})</div><div class="notice">K těmto tématům nebyly dodány podklady, proto jsou zatím zamčená. Po dodání materiálů se odemknou.</div><div class="grid tlist" style="margin-top:12px">${wip.map(card).join('')}</div>` : ''}`;
 }
 // myšlenková mapa (#/mapa): widget 'mapa' z <předmět>/map.js – kostra předmětu + sekce a pojmy z témat

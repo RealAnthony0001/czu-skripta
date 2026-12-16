@@ -106,7 +106,7 @@ registerTopic({
         ['IV. Listy formuláře', 'počet samostatných listů jednotlivých částí'],
         ['V. Přílohy', 'stručný název a počet příloh (smlouva, plná moc…)']
       ] },
-      { t: 'ex', x: '<b>Modelové řešení – koupě bytu za 6,5 mil. Kč</b> (zadání III. semináře): prodávající chce zaplatit hned na svůj účet, je ženatý, na LV je zástavní právo banky a byt užívá nájemce.', items: [
+      { t: 'ex', src: 'Cvičení 3', x: '<b>Modelové řešení – koupě bytu za 6,5 mil. Kč</b> (zadání III. semináře): prodávající chce zaplatit hned na svůj účet, je ženatý, na LV je zástavní právo banky a byt užívá nájemce.', items: [
         '<b>Prověření:</b> list vlastnictví v nahlížení do katastru (vlastník, zástavy, plomby, věcná břemena). Zápis do katastru není „formalita“ – vlastníkem se kupující stane až vkladem.',
         '<b>Smlouva:</b> písemná, podpisy na téže listině, úředně ověřené pro katastr; nemovitost přesně označená podle katastru (parcela, LV, katastrální území).',
         '<b>Cena:</b> neplatit předem na účet prodávajícího, ale do <b>úschovy</b> (advokátní, notářské, bankovní) s uvolněním podle podmínek smlouvy, tj. po podání návrhu a vkladu. Část ceny se použije na výmaz zástavy banky – vzor smlouvy dává kupujícímu právo odstoupit, pokud zástava není vymazána do 60 dnů.',
@@ -114,7 +114,7 @@ registerTopic({
         '<b>Vklad:</b> návrh se podepisuje současně se smlouvou; poplatek 2 000 Kč; účinky zpětně ke dni podání.',
         '<b>Závěr:</b> pokud prodávající odmítne úschovu a trvá na platbě před podáním návrhu, smlouvu <b>nepodepsat</b> – bezpečnější je úschova nebo platba po podání návrhu.'
       ] },
-      { t: 'ex', x: '<b>Navazující úkol – darování bytu rodičů dceři</b> s doživotním bydlením a ochranou před prodejem:', items: [
+      { t: 'ex', src: 'Cvičení 3', x: '<b>Navazující úkol – darování bytu rodičů dceři</b> s doživotním bydlením a ochranou před prodejem:', items: [
         'darovací smlouva písemně (věc zapsaná ve veřejném seznamu, § 2057), vklad do katastru',
         'rodiče zůstanou chráněni <b>služebností bytu</b> (doživotní užívání) a ujednáním o <b>zákazu zcizení a zatížení</b>; obojí lze zapsat do katastru, jinak nepůsobí vůči třetím osobám',
         'daňové souvislosti ze zadání jsou mimo podklady <b>(doplněno)</b> – ověř v zákoně o daních z příjmů'
@@ -142,7 +142,7 @@ registerTopic({
         ['spotřební zboží k sestavení se považuje za koupi', 'zhotovení věci, pokud nespadá pod kupní smlouvu']
       ] },
       { t: 'tip', x: 'Hotovou věc koupím → kupní smlouva. Věc nechám zhotovit, opravit nebo upravit → smlouva o dílo. Opravím auto = dílo; koupím auto = koupě.' },
-      { t: 'ex', x: '<b>Vzorová smlouva o dílo</b> (dřevostavba): objednatel předá stavební povolení a staveniště; cena podle rozpočtu s fakturací zálohou, měsíčními soupisy a konečnou fakturou; záruka za jakost 60 měsíců od předání; smluvní pokuta objednatele 0,5 % z dlužné částky za den prodlení, zhotovitele 500 Kč za den prodlení s dokončením; vyšší moc posouvá termín nejdéle o 30 dní. Jde o příklad ujednání, ne o zákonné hodnoty.' }
+      { t: 'ex', src: 'Cvičení 3', x: '<b>Vzorová smlouva o dílo</b> (dřevostavba): objednatel předá stavební povolení a staveniště; cena podle rozpočtu s fakturací zálohou, měsíčními soupisy a konečnou fakturou; záruka za jakost 60 měsíců od předání; smluvní pokuta objednatele 0,5 % z dlužné částky za den prodlení, zhotovitele 500 Kč za den prodlení s dokončením; vyšší moc posouvá termín nejdéle o 30 dní. Jde o příklad ujednání, ne o zákonné hodnoty.' }
     ] },
     { title: 'Nájem a pacht', blocks: [
       { t: 'p', x: 'Když nechceme věc koupit do vlastnictví, ale jen ji po určitou dobu užívat za úplatu, uzavíráme nájemní smlouvu. Pokud má nájemce právo věc nejen užívat, ale i brát z ní užitky (například úrodu ze zemědělského pozemku), jde o pacht.' },
@@ -202,7 +202,7 @@ registerTopic({
         '<b>Odvolání daru</b>: pro <b>hrubý nevděk</b> (lhůta 1 rok; za podmínek i dědici dárce) a pro <b>nezaviněnou nouzi dárce</b>, který nemá na nutnou výživu svou ani vyživovaných osob (osobní právo dárce, jeho smrtí zaniká).',
         '<b>Darování pro případ smrti</b> (§ 2063): závisí-li na tom, že obdarovaný dárce přežije, posuzuje se zpravidla jako odkaz; odkaz je odvolatelný, darování pro případ smrti nikoli.'
       ] },
-      { t: 'ex', x: '<b>Vzorová darovací smlouva (nemovitost):</b> dárkyně prohlašuje, že vlastní pozemky, převádí je bezplatně do výlučného vlastnictví obdarovaného; na předmětu neváznou dluhy, zástavy, břemena ani nájmy; obdarovaný nabude vlastnictví <b>vkladem</b> do katastru (účinky zpětně ke dni doručení návrhu); správní poplatky hradí na základě dohody obdarovaný; podpisy ověřené, jedno vyhotovení pro katastr.' },
+      { t: 'ex', src: 'Cvičení 3', x: '<b>Vzorová darovací smlouva (nemovitost):</b> dárkyně prohlašuje, že vlastní pozemky, převádí je bezplatně do výlučného vlastnictví obdarovaného; na předmětu neváznou dluhy, zástavy, břemena ani nájmy; obdarovaný nabude vlastnictví <b>vkladem</b> do katastru (účinky zpětně ke dni doručení návrhu); správní poplatky hradí na základě dohody obdarovaný; podpisy ověřené, jedno vyhotovení pro katastr.' },
       { t: 'p', x: '<b>Směnná smlouva</b> (§ 2184 an.): každá strana převádí na druhou vlastnictví své věci. Vzor (výměna dvou pozemků) obsahuje definici věcí (parcela, LV, katastrální území), prohlášení každé strany, že je výlučným vlastníkem a věc je bez právních vad (zástavy, břemena, nájmy, exekuce, plomby), převod vlastnictví a odevzdání, konstatování, že ceny věcí jsou stejné (strany jsou vyrovnány) a že si vystaví daňové doklady, a přechod nebezpečí škody <b>převzetím</b> věci.' },
       { t: 'table', head: ['Smlouva', 'Podstata'], rows: [
         ['<b>Smlouva o úvěru</b>', 'věřitel na požádání poskytne dlužníkovi peněžní prostředky do určité částky, dlužník je vrátí a zaplatí úroky; je uzavřena už dohodou, ne až poskytnutím peněz'],

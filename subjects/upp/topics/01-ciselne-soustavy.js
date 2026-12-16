@@ -54,8 +54,8 @@ registerTopic({
         { h: 'Opakuj', x: 'až do nulového zbytku; nepoužité mocniny = 0' }
       ] },
       { t: 'widget', name: 'soustavy', how: ['Do pole napiš číslo, vyber základ zdrojové a cílové soustavy (nebo klikni na příklad).', 'Kroky ukazují: <b>rozvoj</b> do desítkové soustavy, převod z desítkové <b>odečítáním mocnin</b> a u $2 \\leftrightarrow 8$ / 16 <b>zkratku přes skupiny bitů</b>.', 'Poslední krok je výsledek; ⇄ prohodí zdrojovou a cílovou soustavu.'], sol: '<b>$\\mathrm{FF}_{16}$</b> = $15 \\cdot 16 + 15 = 255_{10} = 11111111_{2}$ (každá hexadecimální cifra = 4 bity, $F = 1111$). <b>$110010101_{2} \\to 195_{16}$</b>: od pravé strany po čtyřech bitech 0001 | 1001 | $0101 \\to 1$ | 9 | 5.', title: 'Převodník soustav s postupem – zkus si vlastní čísla' },
-      { t: 'ex', x: '<b>$(213)_{10}$ → osmičková:</b> $213 = 3 \\cdot 64 + 21$ → $21 = 2 \\cdot 8 + 5$ → <b>$(325)_{8}$</b>. <b>Šestnáctková:</b> $213 = 13 \\cdot 16 + 5$ → <b>$(\\mathrm{D5})_{16}$</b>. <b>Dvojková:</b> D5 → 1101 0101 → <b>$(\\mathrm{11010101})_{2}$</b>.' },
-      { t: 'ex', x: '<b>$(38)_{10}$ → dvojková:</b> $38 = 32 + 4 + 2$ → <b>$(100110)_{2}$</b>. $\\boldsymbol{(715)_{10}} = 512 + 128 + 64 + 8 + 2 + 1 = \\boldsymbol{(1011001011)_{2}}$.' },
+      { t: 'ex', src: 'Cvičení 1', x: '<b>$(213)_{10}$ → osmičková:</b> $213 = 3 \\cdot 64 + 21$ → $21 = 2 \\cdot 8 + 5$ → <b>$(325)_{8}$</b>. <b>Šestnáctková:</b> $213 = 13 \\cdot 16 + 5$ → <b>$(\\mathrm{D5})_{16}$</b>. <b>Dvojková:</b> D5 → 1101 0101 → <b>$(\\mathrm{11010101})_{2}$</b>.' },
+      { t: 'ex', src: 'Cvičení 1', x: '<b>$(38)_{10}$ → dvojková:</b> $38 = 32 + 4 + 2$ → <b>$(100110)_{2}$</b>. $\\boldsymbol{(715)_{10}} = 512 + 128 + 64 + 8 + 2 + 1 = \\boldsymbol{(1011001011)_{2}}$.' },
       { t: 'tip', x: 'Alternativa: <b>dělení základem se zbytkem</b> – zbytky čtené odzdola nahoru dávají cifry zprava doleva (213 : 2 …). Výsledek je stejný.' }
     ] },
     { title: 'Převody 2 ↔ 16 a 2 ↔ 8', blocks: [
@@ -69,8 +69,8 @@ registerTopic({
         { h: 'Osmičková ↔ dvojková', items: ['1 oktalová cifra = <b>trojice</b> bitů', 'dvojkové → osmičkové: dělit na trojice <b>zprava</b>, vlevo doplnit nuly', '$(3764)_{8} = 011$ 111 110 100'] }
       ] },
       { t: 'svg', title: 'Skupiny bitů od pravé strany – (110010101)₂', x: UPP.groupingDiagram(), cap: 'Čárkovaně jsou nuly doplněné zleva; každá skupina je jedna cifra výsledku.' },
-      { t: 'ex', x: '<b>$(110010101)_{2}$ → hex:</b> 1 $1001\\ 0101 \\to 0001\\ 1001\\ 0101 \\to \\boldsymbol{(195)_{16}}$. <b>→ oktalová:</b> $110\\ 010\\ 101 \\to \\boldsymbol{(625)_{8}}$.' },
-      { t: 'ex', x: '<b>$8 \\leftrightarrow 16$ přes dvojkovou:</b> $(\\mathrm{1AC37F})_{16}$ = $0001\\ 1010\\ 1100\\ 0011\\ 0111\\ 1111 = 000$ $110\\ 101\\ 100\\ 001\\ 101\\ 111\\ 111 = \\boldsymbol{(6541577)_{8}}$. Naopak $(357231)_{8} = 011$ $101\\ 111\\ 010\\ 011\\ 001 \\to 1$ 1101 1110 1001 1001 = <b>$(\\mathrm{1DE99})_{16}$</b>.' },
+      { t: 'ex', src: 'Cvičení 1', x: '<b>$(110010101)_{2}$ → hex:</b> 1 $1001\\ 0101 \\to 0001\\ 1001\\ 0101 \\to \\boldsymbol{(195)_{16}}$. <b>→ oktalová:</b> $110\\ 010\\ 101 \\to \\boldsymbol{(625)_{8}}$.' },
+      { t: 'ex', src: 'Cvičení 1', x: '<b>$8 \\leftrightarrow 16$ přes dvojkovou:</b> $(\\mathrm{1AC37F})_{16}$ = $0001\\ 1010\\ 1100\\ 0011\\ 0111\\ 1111 = 000$ $110\\ 101\\ 100\\ 001\\ 101\\ 111\\ 111 = \\boldsymbol{(6541577)_{8}}$. Naopak $(357231)_{8} = 011$ $101\\ 111\\ 010\\ 011\\ 001 \\to 1$ 1101 1110 1001 1001 = <b>$(\\mathrm{1DE99})_{16}$</b>.' },
       { t: 'warn', x: 'Skupiny se tvoří <b>od binární čárky doprava/doleva</b>, u celých čísel zprava. Dělení „zleva“ dává špatný výsledek, když počet bitů není násobkem 3 / 4.' }
     ] },
     { title: 'Desetinná čísla do dvojkové soustavy', blocks: [
@@ -80,8 +80,8 @@ registerTopic({
         { h: 'Způsob I – odečítání', items: ['odečítej záporné mocniny dvojky 0,5; 0,25; 0,125; 0,0625 …', 'u každé mocniny zapiš 1 (vejde se) nebo 0', 'skonči při nulovém zbytku nebo požadované přesnosti'] },
         { h: 'Způsob II – násobení 2', items: ['desetinnou část vynásob 2', 'celá část výsledku (0 nebo 1) je další bit za čárkou', 'pokračuj se zbytkem (odečti 1, pokud byla); stop při 0 / požadované přesnosti'] }
       ] },
-      { t: 'ex', x: '<b>$(27{,}125)_{10}$:</b> $27 = 11011$; $0{,}125 = 0{,}001$ → <b>$(11011{,}001)_{2}$</b>.' },
-      { t: 'ex', x: '<b>$(0{,}853)_{10}$, způsob II:</b> $0{,}853 \\cdot 2 = 1{,}706$ → 1 (zbytek 0,706); $0{,}706 \\cdot 2 = 1{,}412$ → 1 (0,412); $0{,}412 \\cdot 2 = 0{,}824$ → 0; $0{,}824 \\cdot 2 = 1{,}648$ → 1 (0,648); $0{,}648 \\cdot 2 = 1{,}296$ → 1 (0,296); $0{,}296 \\cdot 2 = 0{,}592$ → 0 … ⇒ <b>$(0{,}110110\\dots )_2$</b>.' },
+      { t: 'ex', src: 'Cvičení 1', x: '<b>$(27{,}125)_{10}$:</b> $27 = 11011$; $0{,}125 = 0{,}001$ → <b>$(11011{,}001)_{2}$</b>.' },
+      { t: 'ex', src: 'Cvičení 1', x: '<b>$(0{,}853)_{10}$, způsob II:</b> $0{,}853 \\cdot 2 = 1{,}706$ → 1 (zbytek 0,706); $0{,}706 \\cdot 2 = 1{,}412$ → 1 (0,412); $0{,}412 \\cdot 2 = 0{,}824$ → 0; $0{,}824 \\cdot 2 = 1{,}648$ → 1 (0,648); $0{,}648 \\cdot 2 = 1{,}296$ → 1 (0,296); $0{,}296 \\cdot 2 = 0{,}592$ → 0 … ⇒ <b>$(0{,}110110\\dots )_2$</b>.' },
       { t: 'tip', x: 'Většina desetinných čísel (např. 0,1) má ve dvojkové soustavě <b>nekonečný periodický rozvoj</b> – proto se zadává „přesnost na 4 místa za binární čárkou“ a výsledek se zkrátí.' }
     ] },
     { title: 'Řešené příklady ze cvičebnice', blocks: [

@@ -59,14 +59,14 @@ registerTopic({
       ] },
       { t: 'warn', x: 'Rozlišuj <b>lhůtu</b> (posun na pracovní den podle § 607) a <b>konkrétně určený den</b> plnění (termín) – tam se plnění musí stihnout právě v tento den. Pozor na zavádějící zjednodušení „lhůta končí v neděli = pondělí“: platí jen u lhůt, ne u data výslovně stanoveného ve smlouvě.' },
       { t: 'svg', title: 'Příklad 1 (cvičení): lhůta 8 dnů, 1. den 21. 10. 2024', x: ZPN.calendarDiagram(), cap: 'Kalendář října 2024: lhůta má osm dnů (21. až 28. 10.), ale 28. 10. je státní svátek, takže lhůta končí až v úterý 29. 10. 2024.' },
-      { t: 'ex', x: '<b>Poznámky k příkladu 1:</b> Počítá-li se 21. 10. jako rozhodná skutečnost, lhůta začne 22. 10. a skončí 29. 10. – stejný výsledek. Verze 2021: 21. 10. 2021 čtvrtek, 28. 10. svátek → pátek 29. 10. 2021.' },
+      { t: 'ex', src: 'Cvičení 2', x: '<b>Poznámky k příkladu 1:</b> Počítá-li se 21. 10. jako rozhodná skutečnost, lhůta začne 22. 10. a skončí 29. 10. – stejný výsledek. Verze 2021: 21. 10. 2021 čtvrtek, 28. 10. svátek → pátek 29. 10. 2021.' },
       { t: 'timeline', title: 'Příklad 2 (cvičení): doba 13 měsíců od 31. 1. 2024', items: [
         { when: '31. 1. 2024', h: 'Rozhodná skutečnost' },
         { when: '31. 2. 2025', h: 'Vypočtený konec', x: 'takový den není (§ 605 odst. 2)' },
         { when: 'Pá 28. 2. 2025', h: 'Skutečný konec', x: 'poslední den měsíce' }
       ] },
-      { t: 'ex', x: '<b>Poznámka k příkladu 2:</b> Verze 2021: konec 28. 2. 2022 (pondělí).' },
-      { t: 'ex', x: '<b>Další příklady:</b> a) Lhůta 1 měsíc od 31. 3. → konec 30. 4. (v dubnu není 31.). b) Lhůta 1 a půl měsíce od 10. 1. → 1 měsíc končí 10. 2., poté 15 dnů (část měsíce naposled) → konec 25. 2. c) Lhůta 2 týdny od úterý 5. 3. → úterý 19. 3. d) Doba 48 hodin začala 5. 3. ve 14:30 → skončí 7. 3. ve 14:30 (§ 608).' },
+      { t: 'ex', src: 'Cvičení 2', x: '<b>Poznámka k příkladu 2:</b> Verze 2021: konec 28. 2. 2022 (pondělí).' },
+      { t: 'ex', src: 'Cvičení 2', x: '<b>Další příklady:</b> a) Lhůta 1 měsíc od 31. 3. → konec 30. 4. (v dubnu není 31.). b) Lhůta 1 a půl měsíce od 10. 1. → 1 měsíc končí 10. 2., poté 15 dnů (část měsíce naposled) → konec 25. 2. c) Lhůta 2 týdny od úterý 5. 3. → úterý 19. 3. d) Doba 48 hodin začala 5. 3. ve 14:30 → skončí 7. 3. ve 14:30 (§ 608).' },
       { t: 'widget', name: 'lhuty', how: ['Zadej rozhodnou skutečnost (datum), délku lhůty a jednotku; nebo klikni na příklad ze skript.', 'Kroky: rozhodná skutečnost → začátek (den následující) → konec podle jednotky → posun při volném dnu → výsledek.', 'U měsíců lze přidat „polovinu měsíce“ (15 dnů, počítá se naposled); u hodin zadáš i čas.'], title: 'Kalkulačka lhůt (§ 605–608) krok za krokem', cap: 'Zadej rozhodnou skutečnost a délku lhůty; příklady ze skript jsou předvolby. Svátky jsou doplněny mimo podklady.' },
       { t: 'ul', items: [
         '<b>Procesní lhůty (správní právo procesní):</b> rozlišují se lhůty stanovené zákonem a lhůty stanovené orgánem; do běhu lhůty se nezapočítává den události.',

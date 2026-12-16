@@ -130,7 +130,7 @@ registerTopic({
         ['Svolání', 'jednatel aspoň 1× za účetní období (a hned při hrozícím úpadku); pozvánka písemně <b>nejméně 15 dnů</b> předem s návrhem usnesení; kvalifikovaný společník (≥ 10 % ZK) může žádat svolání a po 1 měsíci svolat sám'],
         ['Mimo zasedání', 'rozhodování per rollam (§ 175 an. ZOK) písemně']
       ] },
-      { t: 'ex', x: 'Na valnou hromadu podle vzoru přijdou jen společníci 1 a 2 (68 ze 102 hlasů). Usnášeníschopná je (potřeba ≥ 51 hlasů). O běžné věci rozhodne prostá většina přítomných, tedy 35 hlasů. Změna společenské smlouvy ale potřebuje ⅔ hlasů <b>všech</b> společníků: ⅔ × 102 = <b>68</b> – oba přítomní musí hlasovat pro.' },
+      { t: 'ex', src: 'Cvičení 4', x: 'Na valnou hromadu podle vzoru přijdou jen společníci 1 a 2 (68 ze 102 hlasů). Usnášeníschopná je (potřeba ≥ 51 hlasů). O běžné věci rozhodne prostá většina přítomných, tedy 35 hlasů. Změna společenské smlouvy ale potřebuje ⅔ hlasů <b>všech</b> společníků: ⅔ × 102 = <b>68</b> – oba přítomní musí hlasovat pro.' },
       { t: 'ul', items: [
         '<b>Převod podílu</b>: podle vzoru bez souhlasu valné hromady na společníka i třetí osobu; vůči společnosti účinný doručením účinné smlouvy s úředně ověřenými podpisy; převodce ručí za dluhy spojené s podílem. <b>Podíl se dědí</b>; u PO přechází na právního nástupce.',
         '<b>SJM</b>: je-li společník v manželství v zákonném režimu, podíl je součástí <b>společného jmění manželů</b> (§ 709 OZ).',

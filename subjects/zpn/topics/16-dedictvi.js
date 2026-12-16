@@ -160,7 +160,7 @@ registerTopic({
         'Nepominutelnými dědici zůstali podle NOZ jen <b>potomci</b>. Nová úprava snížila jejich nárok, a tím posílila <b>pořizovací svobodu</b> zůstavitele.',
         'Opomenutí nepominutelného dědice v závěti už <b>nezpůsobuje neplatnost závěti</b> – zakládá jen jeho právo požadovat <b>vyplacení povinného dílu</b>.'
       ] },
-      { t: 'ex', x: 'Zůstavitel má dvě děti – nezletilého Adama a zletilou Báru – a není ženatý. Ze zákona by každé dědilo <b>½</b>. Závětí odkáže vše nadaci. Adam má nárok na povinný díl <b>¾ × ½ = ⅜</b> pozůstalosti, Bára <b>¼ × ½ = ⅛</b>; nadace jim tyto částky musí vyplatit, závěť jinak platí.' },
+      { t: 'ex', src: 'Cvičení 5', x: 'Zůstavitel má dvě děti – nezletilého Adama a zletilou Báru – a není ženatý. Ze zákona by každé dědilo <b>½</b>. Závětí odkáže vše nadaci. Adam má nárok na povinný díl <b>¾ × ½ = ⅜</b> pozůstalosti, Bára <b>¼ × ½ = ⅛</b>; nadace jim tyto částky musí vyplatit, závěť jinak platí.' },
       { t: 'def', term: 'Zřeknutí se dědického práva', x: 'Dědic se může svého dědického práva předem vzdát <b>smlouvou se zůstavitelem</b>.', items: [
         'smlouva vyžaduje formu <b>veřejné listiny</b>; zrušit ji lze i písemnou formou',
         'není-li ujednáno jinak, působí zřeknutí i <b>proti potomkům</b>',

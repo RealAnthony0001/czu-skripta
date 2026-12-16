@@ -147,14 +147,14 @@ registerTopic({
     ] },
     { title: 'Příklady ze cvičení: MOD, mocnina, posloupnost', blocks: [
       { t: 'p', x: 'U cyklu sleduj hodnotu, která se po každém průchodu mění. Při výpočtu zbytku opakovaným odečítáním se například průběžná hodnota zmenšuje o dělitele. Jakmile je menší než dělitel, další odečtení by vedlo k zápornému číslu a cyklus končí.' },
-      { t: 'ex', x: '<b>MOD A, B</b> – zbytek po celočíselném dělení A číslem B (A, B celá kladná, načtená ze vstupu). Postup: od A odečítáme B tak dlouho, dokud zbytek není menší než B.' },
+      { t: 'ex', src: 'Cvičení 5', x: '<b>MOD A, B</b> – zbytek po celočíselném dělení A číslem B (A, B celá kladná, načtená ze vstupu). Postup: od A odečítáme B tak dlouho, dokud zbytek není menší než B.' },
       { t: 'svg', title: 'MOD A, B: vývojový diagram, stromečkový a plošný strukturogram', x: UPP.modFlowDiagram(), cap: 'Vlevo vývojový diagram (cyklus = slučovací kolečko + kosočtverec + zpětná šipka), uprostřed stromečkový strukturogram (čtyři větve zleva doprava, hvězdička * označuje cyklus), vpravo plošný strukturogram (vnořený obdélník pod „dokud“ bez šipek).' },
       { t: 'grid', head: ['Pseudokód', 'C++'], rows: [
         ['začátek<br>&nbsp;&nbsp;čti(A); čti(B);<br>&nbsp;&nbsp;MOD := A;<br>&nbsp;&nbsp;dokud MOD ≥ B opakuj<br>&nbsp;&nbsp;&nbsp;&nbsp;MOD := MOD − B;<br>&nbsp;&nbsp;piš(MOD);<br>konec.', 'cin &gt;&gt; A; cin &gt;&gt; B;<br>MOD = A;<br>while (MOD &gt;= B)<br>&nbsp;&nbsp;{ MOD = MOD − B; }<br>cout &lt;&lt; MOD;']
       ] },
       { t: 'p', x: 'Testovací tabulka pro $A = 17$, $B = 5$: MOD = $17 \\to 12 \\to 7 \\to 2$, protože $2 \\lt 5$, cyklus končí; výsledek <b>2</b> ($17 \\bmod 5 = 2$ ✔).' },
-      { t: 'ex', x: '<b>Obecná mocnina $X^{Y}$</b> bez funkce mocniny (X, Y celá kladná): MOC := 1; I := 1; <b>dokud $I \\le Y$</b> opakuj { MOC := MOC · X; I := $I + 1$ }; piš MOC. Test pro $X = 3$, $Y = 4$: MOC = $1 \\to 3 \\to 9 \\to 27 \\to \\boldsymbol{81}$.' },
-      { t: 'ex', x: '<b>N-tý člen geometrické posloupnosti</b> $A_{N} = A_{1} \\cdot Q^{N - 1}$: čti A1, Q, N; AN := A1; I := 1; <b>dokud $I \\le N - 1$</b> opakuj { AN := AN · Q; I := $I + 1$ }; piš AN. Test $A_{1} = 2$, $Q = 3$, $N = 5$: $2 \\cdot 3^{4} = \\boldsymbol{162}$.' },
+      { t: 'ex', src: 'Cvičení 5', x: '<b>Obecná mocnina $X^{Y}$</b> bez funkce mocniny (X, Y celá kladná): MOC := 1; I := 1; <b>dokud $I \\le Y$</b> opakuj { MOC := MOC · X; I := $I + 1$ }; piš MOC. Test pro $X = 3$, $Y = 4$: MOC = $1 \\to 3 \\to 9 \\to 27 \\to \\boldsymbol{81}$.' },
+      { t: 'ex', src: 'Cvičení 5', x: '<b>N-tý člen geometrické posloupnosti</b> $A_{N} = A_{1} \\cdot Q^{N - 1}$: čti A1, Q, N; AN := A1; I := 1; <b>dokud $I \\le N - 1$</b> opakuj { AN := AN · Q; I := $I + 1$ }; piš AN. Test $A_{1} = 2$, $Q = 3$, $N = 5$: $2 \\cdot 3^{4} = \\boldsymbol{162}$.' },
       { t: 'warn', x: 'Ve stromečkovém strukturogramu u posloupnosti je u cyklu ponechána podmínka „$I \\le Y$“ z předchozího příkladu – správně je <b>$I \\le N - 1$</b> (jak je i v plošném strukturogramu a vývojovém diagramu na téže stránce).' }
     ] },
     { title: 'Příklady ze cvičení: MIN a MAX', blocks: [
@@ -169,13 +169,13 @@ registerTopic({
         { h: 'Selekce 2', x: 'je-li prvek &lt; MIN, pak MIN := prvek' },
         { h: 'Posun', x: 'načti / vyber další prvek' }
       ] },
-      { t: 'ex', x: 'Z klávesnice 4, 9, −2, 7, 0: MAX = MIN = 4; 9 → MAX = 9; −2 → MIN = −2; 7 beze změny; 0 ukončí cyklus a <b>nezapočítá se</b>. Výstup: <b>MAX = 9, MIN = −2</b>.' },
+      { t: 'ex', src: 'Cvičení 5', x: 'Z klávesnice 4, 9, −2, 7, 0: MAX = MIN = 4; 9 → MAX = 9; −2 → MIN = −2; 7 beze změny; 0 ukončí cyklus a <b>nezapočítá se</b>. Výstup: <b>MAX = 9, MIN = −2</b>.' },
       { t: 'widget', name: 'minmax', how: ['Zadej čísla; u „klávesnice“ nula ukončí zadávání a nezapočítá se, u „pole“ se projdou všechny prvky.', 'Každý krok ukazuje dvě selekce: je prvek větší než MAX? je menší než MIN?', 'Počáteční MAX a MIN je vždy první prvek dat.'], title: 'Hledání MAX a MIN krok za krokem' },
       { t: 'tip', x: 'Počáteční MAX a MIN musí být <b>skutečný prvek</b> dat (první), ne pevná konstanta – jinak by nefungovaly pro libovolná čísla (např. všechna záporná). Datová struktura určuje strukturu programu: pole → cyklus s pevným počtem opakování, soubor → cyklus do EOF.' }
     ] },
     { title: 'Příklady ze cvičení: matice a diagonály', blocks: [
       { t: 'p', x: 'Matice M velikosti $N \\times N$ $(N = 20)$, C++ <code>int M[21][21]</code> (číslování od 1, proto rozsah 21); I = řádek, J = sloupec. <b>Hlavní diagonála:</b> $I = J$, nad ní $I \\lt J$, pod ní $I \\gt J$. <b>Vedlejší diagonála:</b> $I = N - J + 1$, nad ní $I \\lt N - J + 1$, pod ní $I \\gt N - J + 1$.' },
-      { t: 'ex', x: '<b>Zjisti počet lichých a součet sudých čísel</b> v matici celých kladných čísel (a) na vedlejší diagonále, (b) pod hlavní diagonálou. Dva vnořené cykly (I od 1 do 20, J od 1 do 20); POL := 0; SOS := 0; uvnitř selekce: <b>(a) je-li $I = 20 - J + 1$</b>, resp. <b>(b) je-li $I \\gt J$</b> → další selekce <b>je-li M[I][J] mod 2 = 0</b>, pak SOS := SOS + M[I][J], jinak POL := POL + 1. Na konci piš POL, SOS.' },
+      { t: 'ex', src: 'Cvičení 5', x: '<b>Zjisti počet lichých a součet sudých čísel</b> v matici celých kladných čísel (a) na vedlejší diagonále, (b) pod hlavní diagonálou. Dva vnořené cykly (I od 1 do 20, J od 1 do 20); POL := 0; SOS := 0; uvnitř selekce: <b>(a) je-li $I = 20 - J + 1$</b>, resp. <b>(b) je-li $I \\gt J$</b> → další selekce <b>je-li M[I][J] mod 2 = 0</b>, pak SOS := SOS + M[I][J], jinak POL := POL + 1. Na konci piš POL, SOS.' },
       { t: 'tip', x: 'Počet prvků: vedlejší diagonála má $N = 20$ prvků, pod hlavní diagonálou je $N(N - 1)/2 = 190$ prvků.' }
     ] }
   ],

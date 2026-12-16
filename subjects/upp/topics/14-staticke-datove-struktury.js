@@ -60,7 +60,7 @@ registerTopic({
         ['<b>long double</b>', 'desetinné číslo', 'obvykle 80, 96 nebo 128 bitů']
       ] },
       { t: 'p', x: 'U celých čísel lze použít upřesnění <b>signed</b> (se znaménkem, kladná i záporná) a <b>unsigned</b> (bez znaménka, jen kladná). V Pascalu (cvičení): <code>boolean</code>, <code>char</code>, <code>integer</code> rozsah $\\langle -2^{15}, 2^{15} - 1\\rangle$, dále <code>long</code> $\\langle -2^{31}, 2^{31} - 1\\rangle$ a <code>byte</code> $\\langle 0, 255\\rangle$, <code>real</code>.' },
-      { t: 'ex', x: '<b>Pascal:</b> <code>var A: boolean; B: char; G, H, I: real;</code> → <code>A := false; B := \'X\'; G := 59.697; H := 3.18E06; I := G;</code> $(H = 3{,}18 \\cdot 10^{6})$.' }
+      { t: 'ex', src: 'Cvičení 5', x: '<b>Pascal:</b> <code>var A: boolean; B: char; G, H, I: real;</code> → <code>A := false; B := \'X\'; G := 59.697; H := 3.18E06; I := G;</code> $(H = 3{,}18 \\cdot 10^{6})$.' }
     ] },
     { title: 'Složené datové struktury – přehled', blocks: [
       { t: 'p', x: 'Cena a název zboží patří k sobě, přesto má každá položka jiný typ. Do záznamu je můžeme spojit a vybírat je podle jména. Když naopak ukládáme řadu hodnot stejného typu do pole, vybíráme jednotlivou hodnotu podle indexu.' },
