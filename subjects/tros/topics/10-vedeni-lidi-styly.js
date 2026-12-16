@@ -89,6 +89,7 @@ registerTopic({
       { t: 'tip', x: 'Přesná hranice kvadrantů není v podkladu uvedena; rozumně odpovídá středu osy (kolem 30 bodů z 60) – kvadrant D = oba skóre výrazně nad středem, B = oba pod ním.' }
     ] },
     { title: 'Kvalifikace a kompetence řídících pracovníků', blocks: [
+      { t: 'p', x: 'Při obsazování vedoucích funkcí se často zaměňují dva odlišné pojmy: formální <b>kvalifikace</b> (vzdělání a délka praxe) a skutečná <b>kompetence</b> (schopnost funkci v praxi zvládnout). Následující přehled staví oba pojmy vedle sebe a ukazuje požadavky pro jednotlivé řídící stupně.' },
       { t: 'versus', cols: [
         { h: 'Kvalifikace', items: ['teoretický předpoklad: vzdělání a praxe', 'stanovuje se předem podle funkce', 'hodnotí se body: VŠ 9 b, ÚSO 4 b, SO 2 b; praxe 1–5 let po 1 b, 10 let 7 b, 15 let 8 b, 20 let 9 b'] },
         { h: 'Kompetence', items: ['skutečná schopnost funkci zvládat', 'lze určit až po jejím výkonu', 'výslednice vzdělání, praxe, schopností, motivace a pravomoci', 'předpoklady: kvalifikační, osobnostní, řídící (pravomoc a sféra působnosti) + chtít'] }

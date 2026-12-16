@@ -64,6 +64,7 @@ registerTopic({
       { t: 'ex', x: 'Pepa podepíše smlouvu „programátor, Praha, nástup 1. 3.“ a o době trvání v ní nic není. Smlouva má všechny tři podstatné náležitosti, takže PP vznikne 1. 3., a protože doba není sjednána, je na <b>dobu neurčitou</b>. Zkušební doba platí, jen pokud je sjednána písemně. Údaje o dovolené či pracovní době, které smlouva neobsahuje, mu zaměstnavatel písemně sdělí do měsíce.' }
     ] },
     { title: 'Dohody, druhy a skončení pracovního poměru (doplněno)', blocks: [
+      { t: 'p', x: 'Závislá práce se vykonává buď v pracovním poměru (na dobu neurčitou či určitou, v plném nebo zkráceném úvazku), nebo v doplňkových dohodách o pracích konaných mimo pracovní poměr (DPP a DPČ). Pracovní poměr lze za trvání měnit a ukončit jen zákonem předvídanými způsoby.' },
       { t: 'table', head: ['Druh PP', 'Pravidlo'], rows: [
         ['Na <b>dobu neurčitou</b>', 'výchozí varianta'],
         ['Na <b>dobu určitou</b> (§ 39)', 'nejdéle <b>3 roky</b> od vzniku prvního PP; opakovat (navazovat) lze max. <b>dvakrát</b>; výjimky: vážné provozní důvody, zastupování, sjednání v kolektivní smlouvě (ověřit aktuální § 39)'],
@@ -97,6 +98,7 @@ registerTopic({
       { t: 'ex', x: 'Pepa pracuje u firmy 3 roky, firma kvůli reorganizaci zruší jeho pozici. Dostane výpověď z důvodu nadbytečnosti (§ 52 písm. c). Výpovědní doba 2 měsíce, odstupné 3násobek průměrného výdělku. Kdyby Pepa byl v době podání výpovědi nemocný, výpověď by byla neplatná (ochranná doba), pokud se nejedná o organizační změnu.' }
     ] },
     { title: 'Pracovní doba, odpočinek, dovolená, mzda (doplněno)', blocks: [
+      { t: 'p', x: 'Zákoník práce chrání zdraví zaměstnance přesnými limity pracovní doby, přesčasů a povinného odpočinku a zakotvuje nárok na placenou dovolenou. Odměňování se zároveň liší podle toho, zda jde o soukromou sféru (mzda), nebo veřejnou sféru (plat).' },
       { t: 'table', head: ['Téma', 'Pravidlo'], rows: [
         ['<b>Stanovená týdenní pracovní doba</b> (§ 79)', 'max. <b>40 hodin týdně</b>; při třísměnném provozu 38,75, nepřetržitém 37,5 hodiny'],
         ['<b>Maximální týdenní</b> doba vč. přesčasu', 'průměrně max. <b>48 hodin</b> týdně vč. přesčasu za 26 týdnů (v kolektivní smlouvě až 52 týdnů)'],

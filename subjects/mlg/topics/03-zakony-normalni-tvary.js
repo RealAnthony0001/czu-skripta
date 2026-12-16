@@ -78,6 +78,7 @@ registerTopic({
       { t: 'ex', x: '$A \\Rightarrow B$ je nepravdivá jen v řádku $A = 1$, $B = 0$ → ÚKNT: <b>$(\\neg A \\lor B)$</b>. (Což je přímo „$A \\Rightarrow B \\equiv \\neg A \\lor B$“.)' }
     ] },
     { title: 'Výsledky ke cvičení 2 (převody)', blocks: [
+      { t: 'p', x: 'Následující tabulka shrnuje výsledky převodů a zjednodušování formulí ze cvičení 2 (odstranění implikace a ekvivalence, aplikace De Morganových zákonů a převody do normálních tvarů). Použij ji ke kontrole vlastního postupu krok za krokem.' },
       { t: 'grid', head: ['Úloha', 'Zadání', 'Výsledek'], rows: [
         ['1a', '$A \\Rightarrow (B \\Leftrightarrow C\')$ jen s ¬, ∧, ∨', '$A\' \\lor (B \\land C\') \\lor (B\' \\land C)$'],
         ['1b', '$(A\' \\Rightarrow B) \\Rightarrow (B \\Leftrightarrow A)\'$', '$(A\' \\land B\') \\lor (B \\land A\') \\lor (B\' \\land A)$'],

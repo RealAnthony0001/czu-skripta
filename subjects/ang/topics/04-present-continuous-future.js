@@ -21,6 +21,7 @@ registerTopic({
       { t: 'tip', x: 'Pro plán s <b>domluveným časem</b> a <b>lidmi</b> (schůzka, let, návštěva) je present continuous přirozená volba. Pro <b>osobní záměr</b>, kde nic domluveného nemusí být, se používá <i>going to</i>.' }
     ] },
     { title: 'Srovnání s going to a will', blocks: [
+      { t: 'p', x: 'V angličtině nelze pro budoucnost používat jen jednu formu – volba mezi <i>going to</i>, present continuous a <i>will</i> prozradí, zda jde o osobní úmysl, pevnou domluvu, nebo rozhodnutí až v okamžiku mluvení. Následující srovnání staví všechny tři možnosti vedle sebe na jedné situaci.' },
       { t: 'versus', title: 'Tři způsoby, jak říct „přijdu na schůzku“', cols: [
         { h: 'going to', items: ['I’m going to come to the meeting on Friday.', '= <b>I intend to be there.</b> (mám v úmyslu)'] },
         { h: 'present continuous', items: ['I’m coming to the meeting on Friday.', '= <b>It’s a planned arrangement.</b> (je to domluvené)'] },

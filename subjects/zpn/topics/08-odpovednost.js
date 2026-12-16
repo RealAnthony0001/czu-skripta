@@ -42,6 +42,7 @@ registerTopic({
       { t: 'tip', x: 'Reparační = „vrať to, co jsi způsobil“ (soukromé právo). Represivní = „zaplať státu / buď potrestán“ (veřejné právo). Oboje se může sejít u téhož skutku (řidič způsobí nehodu: přestupek/trestný čin + náhrada škody).' }
     ] },
     { title: 'Předpoklady vzniku povinnosti k náhradě škody', blocks: [
+      { t: 'p', x: 'Aby někomu vznikla povinnost nahradit škodu, nestačí samotná skutečnost, že došlo k újmě – musí být současně splněny zákonné předpoklady. Zatímco první tři (protiprávní jednání, újma a příčinná souvislost) se zkoumají vždy, čtvrtý předpoklad – zavinění – rozhoduje u subjektivní odpovědnosti.' },
       { t: 'table', head: ['Předpoklad', 'Obsah', 'Poznámka'], rows: [
         ['1. Protiprávní jednání', 'jednání (konání i opomenutí), které porušuje právní povinnost – zákonnou, smluvní, obecnou prevenční, nebo dobré mravy', 'obecně: § 2910; úmyslné jednání proti dobrým mravům: § 2909'],
         ['2. Škoda / újma', 'skutečná majetková nebo nemajetková újma', 'bez újmy není co nahrazovat'],
@@ -105,6 +106,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Objektivní × subjektivní odpovědnost, liberace, odpovědnost za jiného', blocks: [
+      { t: 'p', x: 'Soukromé právo rozlišuje dva základní režimy odpovědnosti podle toho, zda se u škůdce zkoumá zavinění. Pro praxi je zásadní rozdíl v tom, jak se může odpovědná osoba povinnosti k náhradě zprostit.' },
       { t: 'table', head: ['', 'Subjektivní', 'Objektivní'], rows: [
         ['Podmínka', 'zavinění (úmysl nebo nedbalost)', 'výsledek – vznik škody; zavinění se nezkoumá'],
         ['Zproštění', 'škůdce prokáže, že jednal s péčí (nezavinil)', 'jen <b>liberací</b> – zákonné důvody (např. vyšší moc, jednání poškozeného)'],
@@ -175,6 +177,7 @@ registerTopic({
       { t: 'ex', x: 'Anna zaplatí kupní cenu za auto, avšak smlouva se ukáže jako neplatná pro nedostatek formy. Nárok na vrácení: ze smlouvy žádný (smlouva neplatná), ale z bezdůvodného obohacení ano; kupující vrací auto, prodávající peníze. Pozor – obecná promlčecí lhůta běží i pro nárok z obohacení.' }
     ] },
     { title: 'Veřejnoprávní odpovědnost (doplněno)', blocks: [
+      { t: 'p', x: 'Vedle soukromoprávní náhrady škody existuje veřejnoprávní odpovědnost, při které porušení zákona trestá orgán veřejné moci uložením sankce. Jediný skutek může založit obě odpovědnosti současně; zvláštním případem je pak objektivní odpovědnost státu za újmu způsobenou při výkonu veřejné moci.' },
       { t: 'table', head: ['Druh', 'Kdo odpovídá', 'Základ', 'Sankce'], rows: [
         ['<b>Trestný čin</b>', 'FO od 15 let; PO (zák. 418/2011 Sb.)', 'trestní zákoník 40/2009 Sb.', 'odnětí svobody, peněžitý trest, zákaz činnosti, propadnutí věci, zrušení PO'],
         ['<b>Přestupek</b>', 'FO od 15 let; PO; podnikající FO', 'zák. 250/2016 Sb. + zvláštní zákony', 'napomenutí, pokuta, zákaz činnosti, propadnutí věci, zveřejnění rozhodnutí'],

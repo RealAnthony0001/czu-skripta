@@ -107,6 +107,7 @@ registerTopic({
       { t: 'ex', x: 'Pepa a Marie se rozvedli v březnu 2022 (právní moc) a o SJM se nedohodli ani nepodali návrh k soudu. V březnu 2025 nastoupila domněnka: auto, které 3 roky jezdila Marie, je její; byt koupený za manželství mají v podílovém spoluvlastnictví po ½; hypotéku dluží oba stejným dílem.' }
     ] },
     { title: 'Rodiče a děti', blocks: [
+      { t: 'p', x: 'Právní vztah mezi rodiči a dětmi stojí nejdříve na určení rodičovství a vzápětí na výkonu rodičovské odpovědnosti. Zatímco určení matky je jednoznačné, otcovství zákon řeší soustavou domněnek; oběma rodičům pak od narození dítěte náleží společná práva a povinnosti.' },
       { t: 'versus', title: 'Mateřství × otcovství', x: 'Mateřství je jisté – matkou je žena, která dítě porodila (mater semper certa est). Otcovství jisté není (pater incertus), proto ho zákon určuje pomocí domněnek: otcem je manžel matky; nejde-li o manžela, určí se otcovství souhlasným prohlášením rodičů, a není-li ani to, rozhodne soud. Když se dítě narodí nesezdaným rodičům, otec ho může uznat souhlasným prohlášením s matkou; když otec odmítá, matka se může obrátit na soud.', cols: [
         { h: 'Mateřství', items: ['matkou je žena, která dítě porodila', '„Mater semper certa est.“'] },
         { h: 'Otcovství', items: ['„Pater incertus.“', 'otcem je manžel matky', 'souhlasné prohlášení rodičů', 'určení otcovství soudním rozhodnutím'] }

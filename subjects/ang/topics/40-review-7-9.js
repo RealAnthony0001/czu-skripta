@@ -24,6 +24,7 @@ registerTopic({
       { t: 'svg', title: 'Tři lekce v kostce', x: ANG.rev79(), cap: 'Klíčové fráze lekcí 7–9.' }
     ] },
     { title: 'Řešení cvičení z učebnice (doplněno)', blocks: [
+      { t: 'p', x: 'Níže je přehled řešení k opakovacím cvičením z učebnice po lekcích 7–9 (přísloví s <i>if / when</i>, druhý kondicionál, trpný rod, slovní zásoba a zdvořilé žádosti). Použij ho pro rychlou kontrolu po samostatném vypracování.' },
       { t: 'grid', head: ['2 Přísloví', 'Dokončení'], rows: [
         ['If at first you don’t succeed,', 'try, try again.'], ['If a thing is worth doing,', 'it’s worth doing well.'], ['If you want a thing done well,', 'do it yourself.'],
         ['When in Rome,', 'do as the Romans do.'], ['When the cat’s away,', 'the mice will play.'], ['When one door shuts,', 'another one opens.'],

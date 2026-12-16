@@ -44,6 +44,7 @@ registerTopic({
       { t: 'tip', x: 'Správnost rozhodnutí poznáš až v realizaci. V přírodních a technických oborech lze experimentovat, v ekonomice, organizaci, obchodu a řízení ne (příliš proměnných, málo konstant; nelze podmínky opakovat).' }
     ] },
     { title: 'Kritéria, váhy a příklad', blocks: [
+      { t: 'p', x: 'Při výběru nejlepší varianty nestačí jen sepsat možnosti – musíme zvolit měřitelná kritéria, určit jejich důležitost (váhy) a převést různé jednotky na srovnatelnou stupnici. Teprve pak lze varianty objektivně obodovat a porovnat.' },
       { t: 'versus', title: 'Typy kritérií a stupnice', cols: [
         { h: 'Typy kritérií', items: ['<b>výnosová</b> – „čím více, tím lépe“ (výnosy, zisk)', '<b>nákladová</b> – „čím méně, tím lépe“ (náklady, ztráta)', '<b>kvantitativní</b> – měřitelná, jednoznačná', '<b>kvalitativní</b> – agregovanější, širší obsah'] },
         { h: 'Stupnice měření', items: ['<b>nominální</b> (jmenná): třídy rovnocenné, např. barva aut', '<b>ordinální</b> (pořadová): pořadí, nevíme o kolik', '<b>kardinální</b>: <b>intervalová</b> (o kolik) a <b>poměrová</b> (kolikrát)'] }
@@ -60,6 +61,7 @@ registerTopic({
       { t: 'widget', name: 'vahy', how: ['Pole vah (v šestinách) a výběry bodů 1–5 můžeš měnit; vážený součet se hned přepočítá.', 'Vítězná varianta je zvýrazněná.', 'Zkus stejné váhy a sleduj, jak se pořadí změní.'], sol: 'Váhy 2/6, 3/6, 1/6: V1 $(3, 3, 3) = \\boldsymbol{3{,}00}$; V2 $(1, 5, 5) = \\frac{2 \\cdot 1 + 3 \\cdot 5 + 1 \\cdot 5}{6} = \\boldsymbol{3{,}67}$; V3 $(5, 1, 2) = \\frac{2 \\cdot 5 + 3 \\cdot 1 + 1 \\cdot 2}{6} = \\boldsymbol{2{,}50}$ → vítězí <b>V2</b>.', title: 'Vícekriteriální hodnocení: změň váhy a body', cap: 'Součet bodů nezohledňuje důležitost kritérií; vážený součet ano.' },
     ] },
     { title: 'Druhy rozhodování', blocks: [
+      { t: 'p', x: 'Rozhodovací situace v podniku se výrazně liší podle toho, kolik informací máme k dispozici, na jaké úrovni řízení rozhodujeme a zda jde o rutinní, nebo zcela nový problém. Následující přehled člení rozhodování podle pěti základních hledisek.' },
       { t: 'table', head: ['Členění', 'Typy'], rows: [
         ['Podle situace', '<b>jistota</b> (dokonale informován; deterministické, optimalizační metody; hlavně produkčně-technická oblast, operativní řízení), <b>riziko</b> (známe pravděpodobnosti), <b>nejistota</b> (statistické odhady), <b>neurčitost</b> (nelze ani pravděpodobnostně)'],
         ['Podle otevřenosti', '<b>uzavřený model</b> (známe objekt, důsledky, kritérium; střední stupeň, produkce) × <b>otevřený</b> (prvky a kritéria se vyvíjejí; vyšší stupeň, organizačně-ekonomická a obchodně-řídící oblast)'],

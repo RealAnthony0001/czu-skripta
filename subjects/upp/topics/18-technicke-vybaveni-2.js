@@ -55,6 +55,7 @@ registerTopic({
       { t: 'p', x: '<b>Barva</b> je směs záření různých vlnových délek – část spektra viditelného záření odraženého předmětem. Závisí na spektrálním složení a směru dopadajícího světla, směru pohledu pozorovatele, vlastnostech povrchu a vlastnostech pozorovatele (kvalita zraku, přizpůsobení okolnímu světlu).' }
     ] },
     { title: 'Barevný model CMYK a tiskárny', blocks: [
+      { t: 'p', x: 'Zatímco monitor barvy skládá ze světla, které sám vyzařuje, tiskárna nanáší barviva na bílý papír a část dopadajícího světla pohlcuje. Proto se v tisku nepoužívá aditivní model RGB, ale subtraktivní model CMYK, a na stejném principu nanášení bodů na papír stojí i různé druhy tiskáren.' },
       { t: 'versus', cols: [
         { h: 'RGB – aditivní', items: ['míchá se vyzařované světlo', 'monitory, projektory, LCD', 'nejnižší intenzita = <b>černá</b>, nejvyšší = <b>bílá</b>'] },
         { h: 'CMYK – subtraktivní', items: ['mícháním barvy od sebe <b>odčítáme</b> – omezujeme spektrum odražené od povrchu', 'tiskárny (inkoustové, laserové), pigmenty', 'nejnižší intenzita = <b>bílá</b> (papír), nejvyšší = <b>černá</b>'] }

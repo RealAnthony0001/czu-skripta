@@ -74,6 +74,7 @@ registerTopic({
       { t: 'tip', x: '<b>Rychlá křížová kontrola:</b> přetečení nastane právě tehdy, když sčítáš dvě čísla <b>stejného znaménka</b> ($a_{n - 1} = b_{n - 1}$) a výsledek má <b>opačné znaménko</b> ($s_{n - 1} \\ne a_{n - 1}$). Čísla opačného znaménka nikdy nepřetečou.' }
     ] },
     { title: 'Násobení a dělení mocninou dvojky', blocks: [
+      { t: 'p', x: 'Stejně jako v desítkové soustavě násobíme a dělíme deseti pouhým posunem řádové čárky, ve dvojkové soustavě nahradí násobení i dělení mocninou dvojky ($2^{k}$) rychlý <b>bitový posun</b> o $k$ míst. V doplňkovém kódu je přitom klíčové, jaký bit se doplňuje na uvolněná místa, aby se u záporných čísel zachovalo znaménko.' },
       { t: 'versus', cols: [
         { h: 'Násobení $S = X \\cdot 2^{k}$', items: ['binární řetězec $X$ se <b>posune o k míst vlevo</b>', 'zprava se doplní vždy <b>0</b>', 'pozor na přeplnění'] },
         { h: 'Dělení $D = X$ div $2^{k}$', items: ['řetězec $X$ se <b>posune o k míst vpravo</b>', 'zleva se doplní <b>kopie znaménkového bitu $x_{n - 1}$</b>', '$M = X \\bmod 2^{k}$ = odsunutých k bitů'] }

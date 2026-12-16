@@ -46,6 +46,7 @@ registerTopic({
       { t: 'p', x: 'Operační systémy se liší způsobem realizace poskytovaných služeb, tj. způsobem realizace <b>rozhraní mezi vrstvami</b>.' }
     ] },
     { title: 'Rozhraní: uživatelské, ovladače, API', blocks: [
+      { t: 'p', x: 'Operační systém stojí jako prostředník mezi uživatelem, aplikacemi a hardwarem. Aby každá vrstva nemusela znát technické detaily těch ostatních, odděluje je přesně definovanými rozhraními – jiným směrem k člověku, jiným k programátorům a jiným k zařízením.' },
       { t: 'table', head: ['Rozhraní', 'Mezi kým', 'Co zajišťuje'], rows: [
         ['Uživatelské rozhraní', 'uživatel ↔ aplikace / OS', 'ovládací prvky, okna, správa obrazovky'],
         ['Aplikační rozhraní (API)', 'aplikace ↔ OS', 'funkce OS dostupné programátorům'],

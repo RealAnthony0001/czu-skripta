@@ -18,6 +18,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Počitatelná a nepočitatelná podstatná jména', blocks: [
+      { t: 'p', x: 'Než v angličtině zvolíš správný výraz množství (<i>much</i> × <i>many</i>, <i>a little</i> × <i>a few</i>), musíš určit, zda podstatné jméno patří mezi počitatelná, nebo nepočitatelná. Obě skupiny se liší jak možností tvořit množné číslo, tak shodou se slovesem.' },
       { t: 'versus', title: 'Countable × uncountable nouns', cols: [
         { h: 'Countable (počitatelná)', items: ['Mohou být v jednotném i množném čísle: <i>pizza → pizzas, egg → eggs</i>.', 'Pojí se s jednotným i množným tvarem slovesa: <i>Pizza is my favourite fast food. These pizzas don’t contain any meat.</i>'] },
         { h: 'Uncountable (nepočitatelná)', items: ['Nemají množné číslo: <i>food → ✗ foods, salt → ✗ salts</i>.', 'Pojí se jen s jednotným tvarem slovesa: <i>Processed food has a lot of added salt.</i>'] }

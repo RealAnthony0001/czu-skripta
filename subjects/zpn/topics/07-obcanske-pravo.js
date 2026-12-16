@@ -172,6 +172,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Nabytí a zánik vlastnictví', blocks: [
+      { t: 'p', x: 'Vlastnické právo k věci lze nabýt různými právními způsoby – klíčové je rozlišit, zda vzniká nově a nezávisle na komkoli dřívějším (originárně), nebo zda přechází od předchozího vlastníka (derivativně), a v jakém okamžiku k nabytí dochází.' },
       { t: 'versus', title: 'Originární × derivativní nabytí', x: 'Rozdíl je v tom, odkud nabyvatel své právo má. Při originárním (původním) nabytí vlastnictví vzniká poprvé nebo nezávisle na předchůdci – třeba když vyrobíte novou věc nebo ji někdo zkonfiskuje, protože nikdo jiný ji dříve nevlastnil. Při derivativním (odvozeném) nabytí své právo odvozujete od předchozího vlastníka: koupíte kolo, zdědíte dům.', cols: [
         { h: 'Originární (původní)', items: ['právo vzniká poprvé nebo nezávisle na předchůdci', 'nově vyrobená věc, zkonfiskovaná věc', 'přivlastnění, přírůstek, vydržení'] },
         { h: 'Derivativní (odvozené)', items: ['nabyvatel odvozuje právo od předchůdce', 'kupní či darovací smlouva, dědění', 'převod × přechod'] }

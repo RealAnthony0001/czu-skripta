@@ -21,6 +21,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Word Focus: Products (s. 80–81)', blocks: [
+      { t: 'p', x: 'Slovní zásoba osmé lekce se soustředí na výrobky, jejich obaly a dopad na životní prostředí. V tabulce níže jsou klíčová slovíčka z úvodní části lekce, která se vzápětí procvičují v kolokacích a kvízu o ekologickém životním stylu.' },
       { t: 'grid', head: ['Slovo', 'Význam'], rows: [
         ['<b>reusable</b>', 'lze použít znovu'], ['<b>organic</b>', 'týká se pěstování potravin bez umělých chemikálií'],
         ['<b>disposable</b>', 'určený k jednomu použití a vyhození'], ['<b>recycling</b>', 'zpracování použitých věcí a materiálů, aby se daly použít znovu'],

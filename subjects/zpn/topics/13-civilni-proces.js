@@ -88,6 +88,7 @@ registerTopic({
       ] }
     ] },
     { title: 'Subjekty řízení a zásady', blocks: [
+      { t: 'p', x: 'V civilním řízení vystupují různé subjekty s odlišným procesním postavením – od soudu s rozhodovací pravomocí přes účastníky až po svědky a znalce. Průběh řízení se přitom řídí procesními zásadami, které se zásadně liší mezi sporným a nesporným řízením.' },
       { t: 'table', head: ['Subjekt', 'Postavení'], rows: [
         ['<b>Soud</b>', 'nadán rozhodovací pravomocí → <b>nadřazené</b> postavení'],
         ['<b>Účastníci</b> (žalobce a žalovaný / navrhovatel a odpůrce)', 'k soudu podřazení, ale na jejich vůli záleží, zda a jak proces postupuje; <b>obligatorní</b> v každém řízení'],
