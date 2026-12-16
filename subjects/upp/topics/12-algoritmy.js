@@ -108,8 +108,14 @@ registerTopic({
       { t: 'def', term: 'Strukturovaný návrh algoritmu', x: '<b>Hierarchický rozklad</b> složité úlohy na jednodušší (postup <b>shora dolů – top-down</b>, případně v mnoha úrovních).', items: ['na všech úrovních rozkladu lze použít pouze základní struktury – <b>sekvenci, selekci a iteraci</b>', 'jiné způsoby rozkladu nejsou přípustné'] },
       { t: 'p', x: 'Příklad strukturovaného návrhu: <b>selekce vnořená do iterace</b> – v těle cyklu je rozhodovací blok se dvěma větvemi. Nestrukturovaný algoritmus (např. s libovolnými skoky) lze upravit na strukturovaný; <b>tolerovanou výjimkou</b> je předčasný výskok z cyklu.' }
     ] },
-    { title: 'Strukturogramy: stromečkové a plošné', blocks: [
-      { t: 'p', x: 'Oba zápisy zachycují stejný algoritmus, jen zdůrazňují něco jiného. Stromečkový vychází z rozkladu: nahoře je celá úloha, pod ní její části a pod nimi ještě menší části, takže se hodí při vymýšlení postupu shora dolů. Plošný ukazuje pořadí provádění a jeho tvar už připomíná hotový program. Výhodné je začít stromečkem a k plošnému zápisu přejít, až když je rozklad jasný.' },
+    { title: 'Strukturogramy: stromečkové a plošné (× vývojový diagram)', blocks: [
+      { t: 'p', x: 'Stejný algoritmus lze nakreslit třemi způsoby: <b>vývojovým diagramem</b> (graf se šipkami a kosočtverci), <b>stromečkovým strukturogramem</b> (strom rozkladu úlohy shora dolů) a <b>plošným strukturogramem</b> (obdélníky naskládané na sebe bez šipek). Na obrázku níže vidíš všechny tři zápisy vedle sebe na stejném příkladu výpočtu absolutní hodnoty.' },
+      { t: 'svg', title: 'Tři grafické zápisy téhož algoritmu', x: UPP.structCompare(), cap: 'Vlevo vývojový diagram (šipky určují směr běhu, kosočtverec = podmínka), uprostřed stromečkový strukturogram (strom ukazuje rozklad úlohy, čte se zleva doprava; ? = selekce, * = cyklus), vpravo plošný strukturogram (bez šipek, čte se shora dolů, vnořené obdélníky = vnořené konstrukce).' },
+      { t: 'table', head: ['Zápis', 'Jak ho poznáš na první pohled', 'Jak se čte'], rows: [
+        ['<b>Vývojový diagram</b>', 'Uzly (obdélníky, kosočtverce pro podmínky, kolečka) spojené <b>šipkami</b>.', 'Jdeš <b>po šipkách</b> od začátku ke konci; smí obsahovat i libovolné skoky.'],
+        ['<b>Stromečkový strukturogram</b>', '<b>Strom</b> bez šipek: nahoře celá úloha, pod ní rozklad na dílčí bloky (<code>?</code> selekce, <code>*</code> cyklus).', 'Rozklad <b>shora dolů</b>, pořadí kroků na jedné úrovni <b>zleva doprava</b>.'],
+        ['<b>Plošný strukturogram</b> (Nassi–Shneiderman)', '<b>Obdélníky nalepené na sebe</b> bez šipek; podmínka má trojúhelníkové dělení, cyklus má odsazený pruh vlevo.', 'Přímo <b>shora dolů</b> a dovnitř vnořených obdélníků – připomíná hotový kód.']
+      ] },
       { t: 'versus', cols: [
         { h: 'Stromečkový strukturogram', items: ['výhody: nelze sestavit nestrukturovaný algoritmus, lze postupně zjemňovat návrh, pojmenovávat celky, soustředit se vždy na jednu úroveň, algoritmus lze odvodit ze struktury dat', 'nevýhody: způsob kreslení není normalizován; spojnice nevyjadřují časovou následnost, ale <b>rozklad úlohy</b> (nezvyklé a nenázorné)'] },
         { h: 'Plošný strukturogram', items: ['výhody: názorný publikační nástroj, časová následnost je potlačena méně (stačí sledovat směr shora dolů a „zanořování“), umožňuje jen strukturované konstrukce', 'částečné nevýhody: není kam zapsat názvy celků (menší srozumitelnost); při konstrukci shora dolů bývá obtížné odhadnout velikost ploch'] }
@@ -141,7 +147,7 @@ registerTopic({
     { title: 'Příklady ze cvičení: MOD, mocnina, posloupnost', blocks: [
       { t: 'p', x: 'U cyklu sleduj hodnotu, která se po každém průchodu mění. Při výpočtu zbytku opakovaným odečítáním se například průběžná hodnota zmenšuje o dělitele. Jakmile je menší než dělitel, další odečtení by vedlo k zápornému číslu a cyklus končí.' },
       { t: 'ex', x: '<b>MOD A, B</b> – zbytek po celočíselném dělení A číslem B (A, B celá kladná, načtená ze vstupu). Postup: od A odečítáme B tak dlouho, dokud zbytek není menší než B.' },
-      { t: 'svg', title: 'MOD A, B: vývojový diagram a plošný strukturogram', x: UPP.modFlowDiagram(), cap: 'Cyklus je ve vývojovém diagramu slučovací + rozhodovací blok se zpětnou šipkou; ve strukturogramu vnořený obdélník pod „dokud“.' },
+      { t: 'svg', title: 'MOD A, B: vývojový diagram, stromečkový a plošný strukturogram', x: UPP.modFlowDiagram(), cap: 'Vlevo vývojový diagram (cyklus = slučovací kolečko + kosočtverec + zpětná šipka), uprostřed stromečkový strukturogram (čtyři větve zleva doprava, hvězdička * označuje cyklus), vpravo plošný strukturogram (vnořený obdélník pod „dokud“ bez šipek).' },
       { t: 'grid', head: ['Pseudokód', 'C++'], rows: [
         ['začátek<br>&nbsp;&nbsp;čti(A); čti(B);<br>&nbsp;&nbsp;MOD := A;<br>&nbsp;&nbsp;dokud MOD ≥ B opakuj<br>&nbsp;&nbsp;&nbsp;&nbsp;MOD := MOD − B;<br>&nbsp;&nbsp;piš(MOD);<br>konec.', 'cin &gt;&gt; A; cin &gt;&gt; B;<br>MOD = A;<br>while (MOD &gt;= B)<br>&nbsp;&nbsp;{ MOD = MOD − B; }<br>cout &lt;&lt; MOD;']
       ] },

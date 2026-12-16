@@ -444,28 +444,88 @@ const UPP = (() => {
     return svg(720, 275, o);
   };
 
-  // 34) vývojový diagram a plošný strukturogram: MOD A, B
+  // 34a) srovnání tří grafických zápisů algoritmu (vývojový diagram × stromečkový × plošný strukturogram)
+  const structCompare = () => {
+    const cx = 112;
+    let o = text(122, 18, '1. Vývojový diagram', 'c sm bd tA') + text(122, 33, 'šipky + kosočtverec', 'c sm mu') +
+      box(cx - 42, 44, 84, 22, 'fD', 'začátek') + line(cx, 66, cx, 76, 'ln', 'end') +
+      box(cx - 42, 76, 84, 22, 'b', 'čti(x)') + line(cx, 98, cx, 108, 'ln', 'end') +
+      path(`M${cx},108 L${cx + 48},129 L${cx},150 L${cx - 48},129 Z`, 'fW') + text(cx, 133, 'x < 0 ?', 'c sm bd') +
+      text(cx + 56, 124, 'ano', 'sm mu') + path(`M${cx + 48},129 H196 V150`, 'ln', 'end') +
+      box(160, 150, 72, 24, 'fA', 'x := −x') + path(`M196,174 V194 H${cx + 6}`, 'ln', 'end') +
+      text(cx - 18, 170, 'ne', 'sm mu') + line(cx, 150, cx, 188, 'ln', 'end') +
+      `<circle cx="${cx}" cy="194" r="6" class="b"/>` + line(cx, 200, cx, 212, 'ln', 'end') +
+      box(cx - 42, 212, 84, 22, 'b', 'piš(x)') + line(cx, 234, cx, 244, 'ln', 'end') +
+      box(cx - 42, 244, 84, 22, 'fD', 'konec') +
+      text(122, 288, 'šipky ukazují směr běhu', 'c sm mu') +
+      line(248, 12, 248, 292, 'ln ds');
+    o += text(388, 18, '2. Stromečkový strukturogram', 'c sm bd tD') + text(388, 33, 'strom rozkladu (zleva doprava)', 'c sm mu') +
+      box(318, 48, 140, 26, 'fD', 'Absolutní hodnota') +
+      line(388, 74, 388, 92, 'ln') + line(294, 92, 482, 92, 'ln') +
+      line(294, 92, 294, 108, 'ln') + line(388, 92, 388, 108, 'ln') + line(482, 92, 482, 108, 'ln') +
+      box(262, 108, 64, 26, 'b', 'čti(x)') +
+      box(340, 108, 96, 26, 'fW', '?  x < 0') +
+      box(450, 108, 64, 26, 'b', 'piš(x)') +
+      line(388, 134, 388, 152, 'ln') + line(342, 152, 434, 152, 'ln') +
+      line(342, 152, 342, 174, 'ln') + line(434, 152, 434, 174, 'ln') +
+      text(334, 167, 'ano', 'e sm mu') + text(442, 167, 'ne', 'sm mu') +
+      box(306, 174, 72, 26, 'fA', 'x := −x') +
+      box(398, 174, 72, 26, 'pd', '— (nic)') +
+      text(388, 232, '? = selekce (větvení) · * = iterace (cyklus)', 'c sm mu') +
+      text(388, 288, 'čáry = rozklad úlohy, ne šipky', 'c sm mu') +
+      line(528, 12, 528, 292, 'ln ds');
+    const sx = 542, sw = 208;
+    o += text(sx + sw / 2, 18, '3. Plošný strukturogram', 'c sm bd tW') + text(sx + sw / 2, 33, 'obdélníky nad sebou, bez šipek', 'c sm mu') +
+      rect(sx, 54, sw, 28, 'b') + text(sx + sw / 2, 72, 'čti(x)', 'c sm') +
+      rect(sx, 82, sw, 38, 'fW') + path(`M${sx},82 L${sx + sw / 2},120 L${sx + sw},82`, 'ln') +
+      text(sx + sw / 2, 98, 'x < 0 ?', 'c sm bd') + text(sx + 18, 115, 'ano', 'sm mu') + text(sx + sw - 18, 115, 'ne', 'e sm mu') +
+      rect(sx, 120, sw / 2, 32, 'fA') + text(sx + sw / 4, 140, 'x := −x', 'c sm') +
+      rect(sx + sw / 2, 120, sw / 2, 32, 'pd') + text(sx + 3 * sw / 4, 140, '— (nic)', 'c sm mu') +
+      rect(sx, 152, sw, 28, 'b') + text(sx + sw / 2, 170, 'piš(x)', 'c sm') +
+      text(sx + sw / 2, 214, 'Nassi–Shneidermanův diagram', 'c sm mu') +
+      text(sx + sw / 2, 288, 'čte se shora dolů, vnoření = blok', 'c sm mu');
+    return svg(760, 302, o, 760);
+  };
+
+  // 34) vývojový diagram, stromečkový a plošný strukturogram: MOD A, B
   const modFlowDiagram = () => {
-    const cx = 130, dia = (cy, w, h, label) => path(`M${cx},${cy - h / 2} L${cx + w / 2},${cy} L${cx},${cy + h / 2} L${cx - w / 2},${cy} Z`, 'fW') + text(cx, cy + 4, label, 'c sm');
-    let o = text(cx, 10, 'vývojový diagram', 'c sm bd tA') +
-      box(cx - 55, 20, 110, 26, 'fD', 'začátek') + line(cx, 46, cx, 58, 'ln', 'end') +
-      box(cx - 60, 58, 120, 28, 'fA', 'čti(A), čti(B)') + line(cx, 86, cx, 98, 'ln', 'end') +
-      box(cx - 60, 98, 120, 28, 'fA', 'MOD := A') + line(cx, 126, cx, 140, 'ln') +
-      `<circle cx="${cx}" cy="146" r="6" class="b"/>` + line(cx, 152, cx, 164, 'ln', 'end') +
-      dia(190, 150, 50, 'MOD ≥ B ?') + text(cx + 82, 184, 'ano', 'sm mu') + line(cx + 75, 190, cx + 110, 190, 'ln', 'end') +
-      box(cx + 110, 174, 130, 32, 'fA', 'MOD := MOD − B') + path(`M${cx + 175},174 V146 H${cx + 6}`, 'ln', 'end') +
-      text(cx + 4, 224, 'ne', 'sm mu') + line(cx, 215, cx, 240, 'ln', 'end') +
-      box(cx - 60, 240, 120, 28, 'fA', 'piš(MOD)') + line(cx, 268, cx, 282, 'ln', 'end') + box(cx - 55, 282, 110, 26, 'fD', 'konec');
-    const sx = 440, w = 240;
-    o += text(sx + w / 2, 10, 'plošný strukturogram', 'c sm bd tA') +
-      rect(sx, 20, w, 30, 'fA') + text(sx + w / 2, 40, 'čti(A); čti(B)', 'c sm') +
-      rect(sx, 50, w, 30, 'fA') + text(sx + w / 2, 70, 'MOD := A', 'c sm') +
-      rect(sx, 80, w, 30, 'fW') + text(sx + w / 2, 100, 'dokud MOD ≥ B opakuj', 'c sm bd') +
-      rect(sx, 110, 24, 34, 'fW') + rect(sx + 24, 110, w - 24, 34, 'fA') + text(sx + 24 + (w - 24) / 2, 132, 'MOD := MOD − B', 'c sm') +
-      rect(sx, 144, w, 30, 'fA') + text(sx + w / 2, 164, 'piš(MOD)', 'c sm') +
-      text(sx, 206, 'Test A = 17, B = 5:', 'sm bd') + text(sx, 226, 'MOD: 17 → 12 → 7 → 2', 'sm mo') + text(sx, 246, '2 < 5 → cyklus končí, výsledek 2', 'sm mu') +
-      text(sx, 276, 'Strukturogram nemá šipky: pořadí', 'sm mu') + text(sx, 292, 'se čte shora dolů, zanoření = vnoření.', 'sm mu');
-    return svg(720, 316, o);
+    const cx = 74, dia = (cy, w, h, label) => path(`M${cx},${cy - h / 2} L${cx + w / 2},${cy} L${cx},${cy + h / 2} L${cx - w / 2},${cy} Z`, 'fW') + text(cx, cy + 4, label, 'c sm');
+    let o = text(122, 14, '1. Vývojový diagram', 'c sm bd tA') +
+      box(cx - 44, 24, 88, 22, 'fD', 'začátek') + line(cx, 46, cx, 56, 'ln', 'end') +
+      box(cx - 48, 56, 96, 24, 'b', 'čti(A), čti(B)') + line(cx, 80, cx, 90, 'ln', 'end') +
+      box(cx - 48, 90, 96, 24, 'b', 'MOD := A') + line(cx, 114, cx, 126, 'ln') +
+      `<circle cx="${cx}" cy="132" r="5" class="b"/>` + line(cx, 137, cx, 148, 'ln', 'end') +
+      dia(172, 108, 46, 'MOD ≥ B ?') + text(cx + 58, 165, 'ano', 'sm mu') + line(cx + 54, 172, 162, 172, 'ln', 'end') +
+      box(162, 156, 80, 32, 'fA', 'MOD :=', 'MOD − B') + path(`M202,156 V132 H${cx + 5}`, 'ln', 'end') +
+      text(cx + 6, 208, 'ne', 'sm mu') + line(cx, 195, cx, 218, 'ln', 'end') +
+      box(cx - 48, 218, 96, 24, 'b', 'piš(MOD)') + line(cx, 242, cx, 254, 'ln', 'end') +
+      box(cx - 44, 254, 88, 22, 'fD', 'konec') +
+      line(252, 10, 252, 306, 'ln ds');
+    o += text(388, 14, '2. Stromečkový strukturogram', 'c sm bd tD') +
+      box(336, 30, 104, 26, 'fD', 'MOD A, B') +
+      line(388, 56, 388, 76, 'ln') + line(290, 76, 486, 76, 'ln') +
+      line(290, 76, 290, 96, 'ln') + line(356, 76, 356, 96, 'ln') + line(422, 76, 422, 96, 'ln') + line(486, 76, 486, 96, 'ln') +
+      box(260, 96, 60, 34, 'b', 'čti(A)', 'čti(B)') +
+      box(326, 96, 60, 34, 'b', 'MOD', ':= A') +
+      box(392, 96, 60, 34, 'fW', '* dokud', 'MOD ≥ B') +
+      box(458, 96, 58, 34, 'b', 'piš', '(MOD)') +
+      line(422, 130, 422, 158, 'ln') +
+      box(370, 158, 104, 34, 'fA', 'MOD :=', 'MOD − B') +
+      text(388, 224, 'hvězdička * = iterace (cyklus)', 'c sm mu') +
+      text(388, 242, 'větve se čtou zleva doprava', 'c sm mu') +
+      text(388, 274, 'Test A = 17, B = 5:', 'c sm bd') +
+      text(388, 292, 'MOD: 17 → 12 → 7 → 2', 'c sm mo') +
+      line(526, 10, 526, 306, 'ln ds');
+    const sx = 540, w = 210;
+    o += text(sx + w / 2, 14, '3. Plošný strukturogram', 'c sm bd tW') +
+      rect(sx, 30, w, 28, 'b') + text(sx + w / 2, 48, 'čti(A); čti(B)', 'c sm') +
+      rect(sx, 58, w, 28, 'b') + text(sx + w / 2, 76, 'MOD := A', 'c sm') +
+      rect(sx, 86, w, 28, 'fW') + text(sx + w / 2, 104, 'dokud MOD ≥ B opakuj', 'c sm bd') +
+      rect(sx, 114, 22, 34, 'fW') + rect(sx + 22, 114, w - 22, 34, 'fA') + text(sx + 22 + (w - 22) / 2, 135, 'MOD := MOD − B', 'c sm') +
+      rect(sx, 148, w, 28, 'b') + text(sx + w / 2, 166, 'piš(MOD)', 'c sm') +
+      text(sx + w / 2, 212, 'bez šipek: čte se shora dolů,', 'c sm mu') +
+      text(sx + w / 2, 228, 'odsazení vlevo = tělo cyklu', 'c sm mu');
+    return svg(760, 312, o, 760);
   };
 
   // ---------- T13 Programování ----------
@@ -910,5 +970,5 @@ const UPP = (() => {
     return svg(720, 372, o + model('klasicky: 6 · 5 = 30 cyklů', 36, i => 5 * i, 30) + model('pipeline: 6 + 4 = 10 cyklů', 150, i => i, 10) + model('superskalární (2 najednou): 3 + 4 = 7 cyklů', 264, i => i >> 1, 7));
   };
 
-  return { soustavyMap, groupingDiagram, byteDiagram, setsDiagram, consequenceDiagram, textDiagram, utfDiagram, wheelDiagram, shiftDiagram, ieeeDiagram, cubeDiagram, hammingGrid, vnDiagram, cycleDiagram, addrDiagram, osLayersDiagram, deadlockDiagram, controlDiagram, maskDiagram, matrixDiagram, pointerDiagram, listDiagram, stackQueueDiagram, busDiagram, colorDiagram, topologyDiagram, lifecycleDiagram, multitaskDiagram, virtMemDiagram, semaphoreDiagram, complexityDiagram, modFlowDiagram, translateDiagram, tiersDiagram, arrayDiagram, setDiagram, recordDiagram, treeDiagram, graphDiagram, fileDiagram, dbmsDiagram, hddDiagram, opticalDiagram, lcdDiagram, laserDiagram, switchDiagram, wifiDiagram, ieeeSpecial, dminDiagram, cpuRegisters, instrFormat, zdrojeLanes, deadlockApproach, flowNodes, gpuBlocks, printerTypes, procStatesDiagram, recursionDiagram, circQueueDiagram, hashDiagram, pipelineDiagram };
+  return { soustavyMap, groupingDiagram, byteDiagram, setsDiagram, consequenceDiagram, textDiagram, utfDiagram, wheelDiagram, shiftDiagram, ieeeDiagram, cubeDiagram, hammingGrid, vnDiagram, cycleDiagram, addrDiagram, osLayersDiagram, deadlockDiagram, controlDiagram, maskDiagram, matrixDiagram, pointerDiagram, listDiagram, stackQueueDiagram, busDiagram, colorDiagram, topologyDiagram, lifecycleDiagram, multitaskDiagram, virtMemDiagram, semaphoreDiagram, complexityDiagram, structCompare, modFlowDiagram, translateDiagram, tiersDiagram, arrayDiagram, setDiagram, recordDiagram, treeDiagram, graphDiagram, fileDiagram, dbmsDiagram, hddDiagram, opticalDiagram, lcdDiagram, laserDiagram, switchDiagram, wifiDiagram, ieeeSpecial, dminDiagram, cpuRegisters, instrFormat, zdrojeLanes, deadlockApproach, flowNodes, gpuBlocks, printerTypes, procStatesDiagram, recursionDiagram, circQueueDiagram, hashDiagram, pipelineDiagram };
 })();
