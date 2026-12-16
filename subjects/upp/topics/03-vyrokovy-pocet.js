@@ -17,18 +17,24 @@ registerTopic({
   ],
   sections: [
     { title: 'Výrok a logické spojky', blocks: [
-      { t: 'def', term: 'Výrokový počet', x: 'Studuje, jak pravdivostní hodnota složeného výroku závisí na způsobu spojení a na pravdivostních hodnotách jednotlivých výroků.', items: ['matematická logika <b>neřeší, zda jsou předpoklady pravdivé</b>', 'zajímá ji jen, zda <b>závěr z předpokladů vyplývá</b>'] },
+      { t: 'p', x: 'Matematická (formální) logika zkoumá správné usuzování: neřeší, zda jsou předpoklady ve skutečnosti pravdivé, ale pouze zda z nich závěr logicky vyplývá. V informatice slouží při návrhu elektronických logických obvodů počítačů i rozhodovacích podmínek v programech. Aby šlo s tvrzeními pracovat přesně, převádí je výrokový počet na symboly s hodnotou 0 nebo 1.' },
+      { t: 'def', term: 'Výrokový počet', x: 'Formalizovaná teorie výroků, která zkoumá závislost pravdivostní hodnoty složeného výroku na hodnotách dílčích výroků a jejich spojení.', items: [
+        '<b>výrok</b> je oznamovací věta, o které lze rozhodnout, zda je pravdivá (1, true), nebo nepravdivá (0, false)',
+        '<b>elementární výroky</b> ($p, q, r \\dots$) jsou dále nedělitelné; spojením logickými spojkami a závorkami vznikají <b>složené výroky (formule)</b> ($A, B \\dots$)',
+        'pravdivost složeného výroku určují jen pravdivostní hodnoty jeho částí a použité spojky, nikoli věcný význam vět'
+      ] },
+      { t: 'p', x: 'Výrokem je například „Prší.“ nebo „Číslo 8 je liché.“ (nepravdivý výrok). Výrokem naopak není otázka („Kolik je hodin?“), přání („Kéž by pršelo!“) ani tvrzení s neurčenou proměnnou („Pro celé číslo $x$ platí, že $x \\gt 3$.“), protože u něj nelze bez dosazení rozhodnout o pravdivosti.' },
       { t: 'table', head: ['Spojka', 'Význam', 'Značka', 'Příklad'], rows: [
-        ['negace', '„není pravda, že“', '¬', 'Neprší.'],
+        ['negace', '„není pravda, že“', '¬', 'Není pravda, že prší. (Neprší.)'],
         ['konjunkce', '„a (zároveň)“', '∧', 'Prší a svítí slunce.'],
         ['disjunkce', '„nebo“', '∨', 'Prší nebo svítí slunce.'],
         ['implikace', '„jestliže …, pak“', '→', 'Jestliže prší, vezmu si deštník.'],
         ['ekvivalence', '„právě tehdy, když“', '↔', 'Prší právě tehdy, když si vezmu deštník.'],
         ['nonekvivalence', '„buď … nebo“ (vylučující, XOR)', '⊕', 'Buď prší, nebo svítí slunce.'],
-        ['Shefferův operátor', '„není pravda, že … a …“ (NAND)', '↑', 'Neprší nebo nesvítí slunce.'],
-        ['Piercova šipka', '„není pravda, že … nebo …“ (NOR)', '↓', 'Neprší a ani nesvítí slunce.']
+        ['Shefferův operátor', '„není pravda, že … a …“ (NAND)', '↑', 'Není pravda, že prší a svítí slunce. (Neprší nebo nesvítí slunce.)'],
+        ['Piercova šipka', '„není pravda, že … nebo …“ (NOR)', '↓', 'Není pravda, že prší nebo svítí slunce. (Neprší a ani nesvítí slunce.)']
       ] },
-      { t: 'p', x: 'V Booleově algebře odpovídají: logický součet (+) = ∨ (OR), logický součin (·) = ∧ (AND), doplněk (¬) = negace (NON).' }
+      { t: 'p', x: 'Závorkové přepisy u NAND a NOR vycházejí z De Morganových zákonů: popření konjunkce „není pravda, že obojí“ znamená, že neplatí aspoň jedna část ($\\neg(a \\land b) \\equiv \\neg a \\lor \\neg b$), zatímco popření disjunkce znamená, že neplatí ani jedna ($\\neg(a \\lor b) \\equiv \\neg a \\land \\neg b$). V Booleově algebře odpovídají: logický součet (+) = ∨ (OR), logický součin (·) = ∧ (AND), doplněk (¬) = negace (NON).' }
     ] },
     { title: 'Pravdivostní funkce', blocks: [
       { t: 'p', x: 'U složeného výroku nás zajímá, jak jeho pravdivost závisí na pravdivosti jednotlivých částí. Každý řádek tabulky představuje jednu možnou kombinaci vstupů. Ve sloupci zvolené spojky pak přečteme jedinou výslednou hodnotu pro tuto kombinaci.' },
