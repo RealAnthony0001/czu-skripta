@@ -35,9 +35,22 @@ registerTopic({
       ] }
     ] },
     { title: 'Procesor a jeho registry', blocks: [
-      { t: 'p', x: 'Operační paměť je proti procesoru pomalá, a proto má procesor několik vlastních, velmi rychlých míst na právě zpracovávané hodnoty – registry. Některé jsou obecné, jiné mají pevnou úlohu. Čítač instrukcí si pamatuje, kde v programu jsme; skok v programu není nic jiného než zápis nové adresy do čítače. Příznaky uchovávají vlastnosti posledního výsledku, například že vyšla nula, a podle nich se rozhodují podmíněné skoky.' },
-      { t: 'svg', title: 'Registry procesoru', x: UPP.cpuRegisters(), cap: 'Šipky ukazují jen hlavní vazby: čítač instrukcí volí adresu v paměti, instrukce se načte do registru instrukcí, výsledek jde do střadače a příznaky do stavového slova.' },
-      { t: 'ul', items: ['<b>Čítač instrukcí</b> (IP, Instruction Pointer): adresa prováděné instrukce v paměti.', '<b>Registr instrukcí</b> (RI): instrukce načtená z paměti.', '<b>Stavové slovo procesoru</b> (Flag Register): příznaky nastavené podle výsledku operace, každý příznak je jeden bit.', '<b>Střadač</b> (S): výsledek provedené instrukce.', '<b>Indexregistr</b> (IND): modifikace adresy – přičítá se k adrese.'] },
+      { t: 'p', x: '<b>Procesor (CPU)</b> je řídicí a výpočetní jádro počítače. V architektuře von Neumannova typu se skládá ze tří hlavních částí, které neustále spolupracují: <b>řadiče</b>, <b>aritmeticko-logické jednotky (ALU)</b> a <b>registrů</b>. Protože je operační paměť oproti procesoru pomalá, drží procesor právě zpracovávanou instrukci, adresy i mezivýsledky přímo ve svých interních registrech.' },
+      { t: 'versus', title: 'Tři části procesoru', cols: [
+        { h: 'Řadič (Control Unit)', items: ['řídí celý procesor i ostatní moduly počítače', 'čte instrukce z paměti a <b>dekóduje</b> je', 'vysílá <b>řídicí signály</b>, přijímá <b>stavová hlášení</b>', 'sám nepočítá – jen organizuje, co se kdy provede'] },
+        { h: 'ALU (aritmeticko-logická jednotka)', items: ['provádí vlastní <b>aritmetické operace</b> (+, −, posuvy …)', 'provádí <b>logické operace</b> (AND, OR, XOR, NOT, porovnání)', 'výsledek ukládá do <b>střadače (S)</b>', 'nastavuje příznaky ve <b>stavovém slově (Flag)</b>'] },
+        { h: 'Registry', items: ['velmi rychlá paměťová místa přímo uvnitř procesoru', 'uchovávají aktuální instrukci, adresy a mezivýsledky', 'některé jsou obecné, jiné mají pevně danou funkci', 'přístup k nim je řádově rychlejší než do operační paměti'] }
+      ] },
+      { t: 'svg', title: 'Registry procesoru', x: UPP.cpuRegisters(), cap: 'Šipky ukazují hlavní vazby uvnitř procesoru: čítač instrukcí (IP) určuje adresu v paměti, načtená instrukce jde do registru instrukcí (RI), ALU ukládá výsledek do střadače (S) a vlastnosti výsledku do stavového slova (Flag Register).' },
+      { t: 'p', x: 'Každý z pěti základních registrů má při zpracování instrukce přesně vymezenou úlohu – bez některých by procesor nevěděl, kde v programu je, bez jiných by neuměl vyhodnotit podmínku nebo projít pole dat:' },
+      { t: 'table', head: ['Registr', 'Zkratka', 'Co uchovává a k čemu slouží'], rows: [
+        ['<b>Čítač instrukcí</b>', '<code>IP</code> (Instruction Pointer)', 'Drží <b>adresu</b> prováděné instrukce v operační paměti. Po načtení instrukce se automaticky zvýší o 1; <b>skok</b> v programu znamená zapsat do IP novou adresu.'],
+        ['<b>Registr instrukcí</b>', '<code>RI</code>', 'Drží samotnou <b>instrukci</b> načtenou z paměti po dobu, kdy ji řadič dekóduje a řídí její provedení (IP = <i>kde</i> instrukce je, RI = <i>co</i> je to za instrukci).'],
+        ['<b>Střadač</b>', '<code>S</code>', 'Pracovní registr, do kterého ALU ukládá <b>výsledek</b> provedené operace (často slouží i jako jeden ze vstupních operandů).'],
+        ['<b>Stavové slovo procesoru</b>', '<code>Flag Register</code>', 'Registr <b>příznaků</b> – jednotlivé bity se nastavují podle výsledku poslední operace (např. nulový výsledek, záporné znaménko, přenos, přetečení). Podle nich se rozhodují <b>podmíněné skoky</b> (větvení, cykly).'],
+        ['<b>Indexregistr</b>', '<code>IND</code>', 'Slouží k <b>modifikaci adresy</b> – jeho hodnota se přičítá k adrese v instrukci. Umožňuje například projít prvky pole v paměti stejnou instrukcí jen změnou hodnoty IND.']
+      ] },
+      { t: 'ex', x: '<b>Spolupráce procesoru na jedné instrukci:</b> řadič pošle adresu z <b>IP</b> do paměti, načte instrukci do <b>RI</b> a zvýší <b>IP</b> na další řádek programu. Instrukci v <b>RI</b> dekóduje (při modifikaci adresy přičte <b>IND</b>), načte data a spustí <b>ALU</b>. Ta spočítá výsledek do střadače <b>S</b> a podle výsledku nastaví bity ve <b>Flag Register</b> (např. že výsledek je 0). Následující podmíněný skok se podívá do <b>Flag</b> – a buď nechá <b>IP</b> pokračovat dál, nebo do něj zapíše adresu cíle skoku. Podrobný dvoufázový cyklus instrukce je v následující kapitole.' },
       { t: 'tip', x: 'Zapamatuj si: <b>IP ukazuje kam, RI drží co, S drží výsledek, Flag říká jak dopadl, IND posouvá adresu</b>.' }
     ] },
     { title: 'Programové vybavení počítače', blocks: [
