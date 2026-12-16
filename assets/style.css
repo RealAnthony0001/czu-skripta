@@ -408,6 +408,13 @@ mark{background:color-mix(in oklch,var(--accent) 30%,transparent);color:var(--te
 .qw-big{font:600 21px var(--mono);letter-spacing:.02em;word-break:break-all}
 .qw-sw{display:inline-block;width:100%;height:70px;border:1px solid var(--line2);border-radius:var(--r)}
 button.qw-b{font:14px var(--mono);padding:3px 9px;min-width:32px;justify-content:center}.qw-b.on{background:var(--def-s);color:var(--def);border-color:var(--def)}
+.qw-bits{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end;margin-bottom:10px}.qw-bg{display:flex;flex-direction:column;gap:3px}.qw-brow{display:flex;flex-wrap:wrap;gap:2px}
+button.qw-ib{font:600 12.5px/1 var(--mono);width:24px;height:28px;padding:0;justify-content:center;border-radius:3px}
+button.qw-ib.s.on{background:var(--accent-s);color:var(--accent);border-color:var(--accent)}
+button.qw-ib.e.on{background:var(--def-s);color:var(--def);border-color:var(--def)}
+button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--warn)}
+.qw-nibs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 10px}.qw-nib{display:flex;flex-direction:column;align-items:center;padding:4px 7px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);font:12px/1.3 var(--mono)}.qw-nib b{font-size:14px;color:var(--accent)}
+.qw-steps{margin:8px 0;padding:8px 12px 8px 26px;border-left:2px solid var(--def);background:var(--panel);font:13.5px/1.55 var(--sans)}.qw-steps li{margin:2px 0}.qw-steps code{font:12.5px var(--mono)}
 .qw-split{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}.qw-split>*{flex:1 1 300px;min-width:0}.qw-split>:first-child{flex:1.3 1 340px}
 
 /* ── myšlenková mapa (assets/map.js): záměrně „ručně kreslená“ ─ */

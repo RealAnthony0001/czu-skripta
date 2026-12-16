@@ -51,26 +51,105 @@
   // ---------- IEEE 754 (single) ----------
   const f32bits = x => { const d = new DataView(new ArrayBuffer(4)); d.setFloat32(0, x); return d.getUint32(0).toString(2).padStart(32, '0'); };
   const bitsF32 = b => { const d = new DataView(new ArrayBuffer(4)); d.setUint32(0, parseInt(b, 2)); return d.getFloat32(0); };
-  const num = s => { s = s.trim().replace(',', '.').toLowerCase(); return s === 'inf' || s === '∞' ? Infinity : s === '-inf' || s === '-∞' ? -Infinity : s === 'nan' ? NaN : s === '' || isNaN(+s) ? undefined : +s; };
+  const num = s => { s = s.trim().replace(',', '.').replace('−', '-').toLowerCase(); return s === 'inf' || s === '+inf' || s === '∞' ? Infinity : s === '-inf' || s === '-∞' ? -Infinity : s === 'nan' ? NaN : s === '' || isNaN(+s) ? undefined : +s; };
+  const fmtCz = n => (Object.is(n, -0) ? '−0' : isNaN(n) ? 'NaN' : n === Infinity ? '+∞' : n === -Infinity ? '−∞' : String(n).replace('-', '−').replace('.', ','));
+  const binExact = v => {
+    const s = Math.abs(v).toString(2);
+    if (!s.includes('.')) return s;
+    const [ip, fp] = s.split('.');
+    const trim = fp.replace(/0+$/, '');
+    return trim ? `${ip},${trim.length > 16 ? trim.slice(0, 16) + '…' : trim}` : ip;
+  };
   WG.reg('ieee', root => WG.app(root, {
-    state: { x: '-6,5', bits: f32bits(-6.5), hex: '' },
-    top: ui => `${WG.lbl('Číslo:')}${WG.txt('x', ui.x, 'např. −13,625', 14)}${WG.lbl('nebo hex:')}${WG.txt('hex', ui.hex, 'C0D00000', 10)}<div class="qw-row" style="width:100%">${WG.lbl('Příklady:')}${['-6,5', '1', '10', '2,5', '-13,625', '0,1', '0', 'inf'].map(x => WG.btn('pre', x, false, `data-x="${x}"`)).join('')}${WG.btn('pre', 'C0F00000', false, 'data-hex="C0F00000"')}</div>`,
-    act: (ui, a, d) => { if (a === 'pre') { if (d.hex) { ui.hex = d.hex; ui.bits = parseInt(d.hex, 16).toString(2).padStart(32, '0'); ui.x = String(bitsF32(ui.bits)).replace('.', ','); } else { ui.x = d.x; ui.bits = f32bits(num(d.x)); ui.hex = ''; } } if (a === 'bit') { const i = +d.i; ui.bits = ui.bits.slice(0, i) + (ui.bits[i] === '1' ? '0' : '1') + ui.bits.slice(i + 1); ui.x = String(bitsF32(ui.bits)).replace('.', ','); ui.hex = ''; } },
-    input: (ui, k) => { if (k === 'x') { const v = num(ui.x); if (v !== undefined) ui.bits = f32bits(v); } if (k === 'hex' && /^[0-9a-f]{1,8}$/i.test(ui.hex.trim())) { ui.bits = parseInt(ui.hex.trim(), 16).toString(2).padStart(32, '0'); ui.x = String(bitsF32(ui.bits)).replace('.', ','); } },
+    state: { x: '-6,5', bits: f32bits(-6.5), hex: 'C0D00000' },
+    top: ui => `${WG.lbl('Číslo:')}${WG.txt('x', ui.x, 'např. −13,625', 14)}${WG.lbl('nebo hex:')}${WG.txt('hex', ui.hex, 'C0D00000', 10)}<div class="qw-row" style="width:100%">${WG.lbl('Příklady:')}${['-6,5', '1', '10', '2,5', '-13,625', '0,1', '0', '-0', 'inf', 'NaN'].map(x => WG.btn('pre', x, false, `data-x="${x}"`)).join('')}${WG.btn('pre', 'C0F00000', false, 'data-hex="C0F00000"')}</div>`,
+    act: (ui, a, d) => {
+      if (a === 'pre') {
+        if (d.hex) {
+          ui.bits = parseInt(d.hex, 16).toString(2).padStart(32, '0');
+          ui.hex = d.hex.toUpperCase();
+          ui.x = fmtCz(bitsF32(ui.bits)).replace('−', '-');
+        } else {
+          ui.x = d.x;
+          ui.bits = f32bits(num(d.x));
+          ui.hex = parseInt(ui.bits, 2).toString(16).toUpperCase().padStart(8, '0');
+        }
+      }
+      if (a === 'bit') {
+        const i = +d.i;
+        ui.bits = ui.bits.slice(0, i) + (ui.bits[i] === '1' ? '0' : '1') + ui.bits.slice(i + 1);
+        ui.x = fmtCz(bitsF32(ui.bits)).replace('−', '-');
+        ui.hex = parseInt(ui.bits, 2).toString(16).toUpperCase().padStart(8, '0');
+      }
+    },
+    input: (ui, k) => {
+      if (k === 'x') {
+        const v = num(ui.x);
+        if (v !== undefined) {
+          ui.bits = f32bits(v);
+          ui.hex = parseInt(ui.bits, 2).toString(16).toUpperCase().padStart(8, '0');
+        }
+      }
+      if (k === 'hex' && /^[0-9a-f]{1,8}$/i.test(ui.hex.trim())) {
+        ui.bits = parseInt(ui.hex.trim(), 16).toString(2).padStart(32, '0');
+        ui.x = fmtCz(bitsF32(ui.bits)).replace('−', '-');
+      }
+    },
     view: ui => {
-      const b = ui.bits, s = +b[0], e = parseInt(b.slice(1, 9), 2), m = b.slice(9), mb = m.replace(/0+$/, ''), val = bitsF32(b), exact = (() => { const v = num(ui.x); return v === undefined || Math.fround(v) === v || isNaN(v); })();
-      const hex = parseInt(b, 2).toString(16).toUpperCase().padStart(8, '0'), sg = s ? '−' : '+';
-      let kind, calc;
-      if (e === 255) { kind = m.includes('1') ? 'NaN (nedefinováno)' : `${sg}∞ (nekonečno)`; calc = 'exponent e′ je samé jedničky: mantisa 0 → ±∞, mantisa nenulová → NaN'; }
-      else if (e === 0) { kind = m.includes('1') ? 'denormalizované číslo' : `${sg}0 (nula)`; calc = m.includes('1') ? `exponent e′ je samé nuly: číslo má tvar ${sg}0,m · 2<sup>−126</sup>` : 'e′ i mantisa jsou nuly'; }
-      else { kind = 'normalizované číslo'; calc = `e = e′ − 127 = ${e} − 127 = <b>${e - 127}</b> · x = ${sg}1,${mb || '0'} · 2<sup>${e - 127}</sup>`; }
-      const bitc = (i, cl) => `<button class="qw-b ${b[i] === '1' ? 'on' : ''}" data-act="bit" data-i="${i}" title="přepnout bit ${i}">${b[i]}</button>`;
-      return `<div class="qw-row" style="gap:2px;align-items:flex-end"><div><div class="lbl">znaménko</div>${bitc(0)}</div><div style="margin-left:10px"><div class="lbl">exponent e′ (8 bitů)</div>${[...Array(8)].map((_, i) => bitc(1 + i)).join('')}</div></div>
-        <div style="margin-top:6px"><div class="lbl">mantisa m (23 bitů)</div>${[...Array(23)].map((_, i) => bitc(9 + i)).join('')}</div>
-        <div class="qw-kv"><span>hexadecimálně</span><span>${hex}</span><span>druh</span><span>${kind}</span><span>exponent e′</span><span>${b.slice(1, 9)}₍₂₎ = ${e}</span><span>výpočet</span><span>${calc}</span><span>hodnota</span><span>${isNaN(val) ? 'NaN' : String(val).replace('.', ',')}</span></div>
-        ${exact ? '' : WG.note(`Číslo ${ui.x} nelze v 32 bitech zapsat přesně, uloží se nejbližší reprezentovatelné: ${String(val).replace('.', ',')}.`, 'warn')}
-        ${e > 0 && e < 255 ? WG.note(`Kódování ručně: ${sg}${(Math.abs(val)).toString(2).replace(/\.?0+$/, '').replace('.', ',')}₍₂₎ → normalizace 1,${mb || '0'} · 2<sup>${e - 127}</sup> → e′ = ${e - 127} + 127 = ${e} = ${b.slice(1, 9)}₍₂₎ → mantisa = ${mb || '0'} doplněná nulami do 23 bitů.`) : ''}
-        <p class="mu" style="font-size:13px">Klikáním na bity číslo upravuješ a vidíš, co uložená hodnota znamená.</p>`;
+      const b = ui.bits, s = +b[0], eRaw = b.slice(1, 9), e = parseInt(eRaw, 2), m = b.slice(9), mb = m.replace(/0+$/, '');
+      const val = bitsF32(b), hex = parseInt(b, 2).toString(16).toUpperCase().padStart(8, '0'), sg = s ? '−' : '+';
+      const exact = (() => { const v = num(ui.x); return v === undefined || Math.fround(v) === v || isNaN(v); })();
+      let mVal = 0;
+      const mTerms = [];
+      for (let i = 0; i < 23; i++) {
+        if (m[i] === '1') {
+          const w = 2 ** -(i + 1);
+          mVal += w;
+          if (mTerms.length < 5) mTerms.push(`2<sup>−${i + 1}</sup>`);
+        }
+      }
+      const mTermsStr = mTerms.length ? mTerms.join(' + ') + (m.split('1').length - 1 > 5 ? ' + …' : '') : '0';
+      let kind, decodeHtml, stepsHtml = '';
+      if (e === 255) {
+        kind = m.includes('1') ? 'NaN (nedefinováno)' : `${sg}∞ (nekonečno)`;
+        decodeHtml = 'e′ = 255 (samé jedničky): mantisa 0 → ±∞, mantisa nenulová → NaN';
+      } else if (e === 0) {
+        kind = m.includes('1') ? 'denormalizované číslo' : `${sg}0 (nula)`;
+        decodeHtml = m.includes('1')
+          ? `e′ = 0, skrytá číslice je 0 → x = ${sg}0,${mb}₍₂₎ · 2<sup>−126</sup> = ${fmtCz(val)}`
+          : `e′ = 0 a mantisa = 0 → ${sg}0`;
+      } else {
+        const exp = e - 127;
+        const mDec = fmtCz(+(1 + mVal).toPrecision(7));
+        const pow2 = exp >= -10 && exp <= 20 ? ` (= ${fmtCz(2 ** exp)})` : '';
+        const binFull = binExact(val);
+        kind = 'normalizované číslo';
+        decodeHtml = `(-1)<sup>${s}</sup> · (1 + m) · 2<sup>${e}−127</sup> = ${sg}${mDec} · 2<sup>${exp}</sup>${pow2} = <b>${fmtCz(val)}</b>`;
+        const padZeros = 23 - (mb.length || 0);
+        stepsHtml = `<ol class="qw-steps">
+          <li><b>Dvojkově:</b> |x| = ${fmtCz(Math.abs(val))}₍₁₀₎ = <code>${binFull}₍₂₎</code></li>
+          <li><b>Normalizace (tvar 1,m₍₂₎ · 2<sup>e</sup>):</b> <code>${sg}1,${mb || '0'}₍₂₎ · 2<sup>${exp}</sup></code> <span class="mu">(v desítkové: 1 + m = 1 + ${mTermsStr} = ${mDec}; ${mDec} · 2<sup>${exp}</sup> = ${fmtCz(Math.abs(val))})</span></li>
+          <li><b>Znaménko a exponent:</b> znaménko <code>${s}</code> (${s ? 'záporné' : 'nezáporné'}), e′ = ${exp} + 127 = <b>${e}</b> = <code>${eRaw}₍₂₎</code></li>
+          <li><b>Mantisa (23 bitů za „1,“):</b> <code>${mb || '0'}</code>${padZeros ? ` + ${padZeros} nul` : ''} → <code>${m}</code></li>
+          <li><b>Složení:</b> <code>${s} | ${eRaw} | ${m}</code> = <b><code>${hex}₍₁₆₎</code></b></li>
+        </ol>`;
+      }
+      const bitc = (i, cl, tip) => `<button class="qw-ib ${cl} ${b[i] === '1' ? 'on' : ''}" data-act="bit" data-i="${i}" title="${tip}">${b[i]}</button>`;
+      const nibs = [...Array(8)].map((_, k) => {
+        const g = b.slice(k * 4, k * 4 + 4);
+        return `<div class="qw-nib"><span>${g}</span><b>${parseInt(g, 2).toString(16).toUpperCase()}</b></div>`;
+      }).join('');
+      return `<div class="qw-bits">
+          <div class="qw-bg"><div class="lbl">znaménko (bit 31)</div><div class="qw-brow">${bitc(0, 's', 'bit 31 – znaménko (0 = +, 1 = −)')}</div></div>
+          <div class="qw-bg"><div class="lbl">exponent e′ (bity 30–23)</div><div class="qw-brow">${[...Array(8)].map((_, i) => bitc(1 + i, 'e', `bit ${30 - i} – exponent (váha 2^${7 - i} = ${1 << (7 - i)})`)).join('')}</div></div>
+          <div class="qw-bg"><div class="lbl">mantisa m (bity 22–0)</div><div class="qw-brow">${[...Array(23)].map((_, i) => bitc(9 + i, 'm', `bit ${22 - i} – mantisa (váha 2^−${i + 1} = ${fmtCz(2 ** -(i + 1))})`)).join('')}</div></div>
+        </div>
+        <div class="lbl">Rozdělení do čtveřic bitů → šestnáctkově (${hex}₍₁₆₎)</div>
+        <div class="qw-nibs">${nibs}</div>
+        <div class="qw-kv"><span>druh</span><span>${kind}</span><span>exponent</span><span>e′ = ${eRaw}₍₂₎ = ${e}${e > 0 && e < 255 ? ` → e = ${e} − 127 = <b>${e - 127}</b>` : ''}</span><span>mantisa m</span><span>${mTermsStr}${mVal ? ` = ${fmtCz(+mVal.toPrecision(7))}` : ''}</span><span>dekódování</span><span>${decodeHtml}</span><span>uložená hodnota</span><span><b>${fmtCz(val)}</b></span></div>
+        ${exact ? '' : WG.note(`Číslo ${ui.x} nelze ve 32 bitech zapsat přesně (má nekonečný binární rozvoj), uloží se nejbližší reprezentovatelné: <b>${fmtCz(val)}</b>.`, 'warn')}
+        ${stepsHtml}
+        <p class="mu" style="font-size:13px">Klikáním na libovolný bit ho přepneš (najetím myši vidíš váhu bitu).</p>`;
     }
   }));
 
