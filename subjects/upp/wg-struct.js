@@ -154,8 +154,8 @@
   const TL = { 'novy>pripraven': [110, 142, 190, 120], 'pripraven>bezi': [320, 104, 400, 104], 'bezi>pripraven': [400, 122, 320, 122], 'bezi>konec': [530, 112, 600, 112], 'bezi>ceka': [430, 134, 320, 214], 'ceka>pripraven': [250, 200, 250, 134], 'bezi>zablok': [500, 134, 500, 200], 'zablok>pripraven': [400, 236, 300, 134] };
   WG.reg('procesy', root => WG.app(root, {
     state: { s: 'novy', log: ['nový'] },
-    top: ui => `${WG.lbl('Co se stane:')}${TR[ui.s].map(([t, l]) => WG.btn('go', l, false, `data-t="${t}"`)).join('') || '<span class="mu">proces skončil</span>'}${WG.btn('reset', 'od začátku')}`,
-    act: (ui, a, d) => { if (a === 'go') { ui.s = d.t; ui.log.push(ST[d.t][0]); } if (a === 'reset') { ui.s = 'novy'; ui.log = ['nový']; } },
+    top: ui => `${WG.lbl('Co se stane:')}${TR[ui.s].map(([t, l]) => WG.btn('tr', l, false, `data-t="${t}"`)).join('') || '<span class="mu">proces skončil</span>'}${WG.btn('reset', 'od začátku')}`,
+    act: (ui, a, d) => { if (a === 'tr') { ui.s = d.t; ui.log.push(ST[d.t][0]); } if (a === 'reset') { ui.s = 'novy'; ui.log = ['nový']; } },
     view: ui => {
       const o = Object.entries(TL).map(([k, [x1, y1, x2, y2]]) => line(x1, y1, x2, y2, k.startsWith(ui.s + '>') ? 'lA' : 'ln', 'end')).join('')
         + Object.entries(ST).map(([k, [n, x, y, w, h, cls, sb]]) => box(x, y, w, h, k === ui.s ? 'fA' : cls, n, sb)).join('');

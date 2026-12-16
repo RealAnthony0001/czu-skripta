@@ -43,9 +43,9 @@
       root.addEventListener('click', e => {
         const b = e.target.closest('[data-act]'); if (!b || !root.contains(b)) return;
         const a = b.dataset.act;
-        if (a === 'next') return go(ui.step + 1);
-        if (a === 'prev') return go(ui.step - 1);
-        if (a === 'go') return go(+b.dataset.i);
+        if (o.steps && a === 'next') return go(ui.step + 1);
+        if (o.steps && a === 'prev') return go(ui.step - 1);
+        if (o.steps && a === 'go' && b.dataset.i !== undefined) return go(+b.dataset.i);
         o.act?.(ui, a, b.dataset, b); render();
       });
       root.addEventListener('input', e => {
