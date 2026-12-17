@@ -491,33 +491,35 @@ const UPP = (() => {
   const flowSSI = () => {
     const c1 = 122, c2 = 342, c3 = 582;
     let o = text(c1, 16, 'Sekvence (součet a + b)', 'c sm bd tA') +
-      box(c1 - 44, 28, 88, 22, 'fD', 'začátek') + line(c1, 50, c1, 62, 'ln', 'end') +
-      box(c1 - 48, 62, 96, 24, 'b', 'čti(a, b)') + line(c1, 86, c1, 98, 'ln', 'end') +
-      box(c1 - 48, 98, 96, 24, 'fA', 's := a + b') + line(c1, 122, c1, 134, 'ln', 'end') +
-      box(c1 - 48, 134, 96, 24, 'b', 'piš(s)') + line(c1, 158, c1, 170, 'ln', 'end') +
-      box(c1 - 44, 170, 88, 22, 'fD', 'konec') +
-      text(c1, 218, 'kroky jdou jeden za druhým', 'c sm mu') +
-      line(248, 10, 248, 232, 'ln ds');
+      box(c1 - 44, 34, 88, 22, 'fD', 'začátek') + line(c1, 56, c1, 68, 'ln', 'end') +
+      box(c1 - 48, 68, 96, 24, 'b', 'čti(a, b)') + line(c1, 92, c1, 104, 'ln', 'end') +
+      box(c1 - 48, 104, 96, 24, 'fA', 's := a + b') + line(c1, 128, c1, 140, 'ln', 'end') +
+      box(c1 - 48, 140, 96, 24, 'b', 'piš(s)') + line(c1, 164, c1, 176, 'ln', 'end') +
+      box(c1 - 44, 176, 88, 22, 'fD', 'konec') +
+      text(c1, 248, 'kroky jdou jeden za druhým', 'c sm mu') +
+      line(248, 10, 248, 260, 'ln ds');
     o += text(376, 16, 'Selekce (absolutní hodnota)', 'c sm bd tA') +
-      line(c2, 32, c2, 48, 'ln', 'end') +
-      path(`M${c2},48 L${c2 + 48},71 L${c2},94 L${c2 - 48},71 Z`, 'fW') + text(c2, 75, 'x < 0 ?', 'c sm bd') +
-      text(c2 + 54, 64, 'ano', 'sm mu') + path(`M${c2 + 48},71 H450 V98`, 'ln', 'end') +
-      box(410, 98, 80, 26, 'fA', 'x := −x') + path(`M450,124 V156 H${c2 + 6}`, 'ln', 'end') +
-      text(c2 - 18, 124, 'ne', 'sm mu') + line(c2, 94, c2, 150, 'ln', 'end') +
-      `<circle cx="${c2}" cy="156" r="6" class="b"/>` + line(c2, 162, c2, 186, 'ln', 'end') +
-      text(376, 218, 'kosočtverec + dvě větve + kolečko', 'c sm mu') +
-      line(506, 10, 506, 232, 'ln ds');
+      line(c2, 34, c2, 52, 'ln', 'end') +
+      path(`M${c2},52 L${c2 + 48},75 L${c2},98 L${c2 - 48},75 Z`, 'fW') + text(c2, 79, 'x < 0 ?', 'c sm bd') +
+      text(c2 + 54, 68, 'ano', 'sm mu') + path(`M${c2 + 48},75 H450 V102`, 'ln', 'end') +
+      box(410, 102, 80, 26, 'fA', 'x := −x') + path(`M450,128 V162 H${c2 + 6}`, 'ln', 'end') +
+      text(c2 - 18, 130, 'ne', 'sm mu') + line(c2, 98, c2, 156, 'ln', 'end') +
+      `<circle cx="${c2}" cy="162" r="6" class="b"/>` + line(c2, 168, c2, 194, 'ln', 'end') +
+      text(376, 248, 'kosočtverec + dvě větve + kolečko', 'c sm mu') +
+      line(506, 10, 506, 260, 'ln ds');
     o += text(634, 16, 'Iterace (součet 1 … n)', 'c sm bd tA') +
-      box(c3 - 48, 28, 96, 22, 'b', 's := 0; i := 1') + line(c3, 50, c3, 62, 'ln') +
-      `<circle cx="${c3}" cy="68" r="5" class="b"/>` + line(c3, 73, c3, 86, 'ln', 'end') +
-      path(`M${c3},86 L${c3 + 46},109 L${c3},132 L${c3 - 46},109 Z`, 'fW') + text(c3, 113, 'i ≤ n ?', 'c sm bd') +
-      text(c3 + 48, 102, 'ano', 'sm mu') + line(c3 + 46, 109, 654, 109, 'ln', 'end') +
-      box(654, 92, 94, 34, 'fA', 's := s + i', 'i := i + 1') +
-      path(`M701,92 V68 H${c3 + 5}`, 'ln', 'end') +
-      text(c3 + 8, 148, 'ne', 'sm mu') + line(c3, 132, c3, 160, 'ln', 'end') +
-      box(c3 - 44, 160, 88, 24, 'b', 'piš(s)') +
-      text(634, 218, 'kolečko nad kosočtvercem + návrat', 'c sm mu');
-    return svg(760, 236, o, 760);
+      box(c3 - 40, 26, 80, 22, 'b', 's := 0') + line(c3, 48, c3, 56, 'ln', 'end') +
+      box(c3 - 40, 56, 80, 22, 'b', 'i := 1') + line(c3, 78, c3, 88, 'ln') +
+      `<circle cx="${c3}" cy="93" r="5" class="b"/>` + line(c3, 98, c3, 108, 'ln', 'end') +
+      path(`M${c3},108 L${c3 + 46},131 L${c3},154 L${c3 - 46},131 Z`, 'fW') + text(c3, 135, 'i ≤ n ?', 'c sm bd') +
+      text(c3 + 48, 124, 'ano', 'sm mu') + line(c3 + 46, 131, 656, 131, 'ln', 'end') +
+      box(656, 119, 90, 24, 'fA', 's := s + i') + line(701, 143, 701, 155, 'ln', 'end') +
+      box(656, 155, 90, 24, 'fA', 'i := i + 1') +
+      path(`M701,179 V191 H754 V93 H${c3 + 5}`, 'ln', 'end') +
+      text(c3 + 8, 174, 'ne', 'sm mu') + line(c3, 154, c3, 196, 'ln', 'end') +
+      box(c3 - 44, 196, 88, 24, 'b', 'piš(s)') +
+      text(634, 248, '1 příkaz = 1 blok · návrat nad kosočtverec', 'c sm mu');
+    return svg(760, 264, o, 760);
   };
 
   // 34c) stromečkový strukturogram: příklady sekvence, selekce a iterace
@@ -567,14 +569,15 @@ const UPP = (() => {
       text(x2 + w / 2, 168, 'trojúhelník podmínky + dva sloupce', 'c sm mu') +
       line(508, 10, 508, 184, 'ln ds');
     o += text(x3 + w / 2, 16, 'Iterace (součet 1 … n)', 'c sm bd tW') +
-      rect(x3, 30, w, 24, 'b') + text(x3 + w / 2, 46, 's := 0; i := 1', 'c sm') +
-      rect(x3, 54, w, 26, 'fW') + text(x3 + w / 2, 71, 'dokud i ≤ n opakuj', 'c sm bd') +
-      rect(x3, 80, 22, 52, 'fW') +
-      rect(x3 + 22, 80, w - 22, 26, 'fA') + text(x3 + 22 + (w - 22) / 2, 97, 's := s + i', 'c sm') +
-      rect(x3 + 22, 106, w - 22, 26, 'fA') + text(x3 + 22 + (w - 22) / 2, 123, 'i := i + 1', 'c sm') +
-      rect(x3, 132, w, 24, 'b') + text(x3 + w / 2, 148, 'piš(s)', 'c sm') +
-      text(x3 + w / 2, 174, 'horní lišta + levý pruh = tělo cyklu', 'c sm mu');
-    return svg(760, 188, o, 760);
+      rect(x3, 28, w, 22, 'b') + text(x3 + w / 2, 43, 's := 0', 'c sm') +
+      rect(x3, 50, w, 22, 'b') + text(x3 + w / 2, 65, 'i := 1', 'c sm') +
+      rect(x3, 72, w, 24, 'fW') + text(x3 + w / 2, 88, 'dokud i ≤ n opakuj', 'c sm bd') +
+      rect(x3, 96, 22, 48, 'fW') +
+      rect(x3 + 22, 96, w - 22, 24, 'fA') + text(x3 + 22 + (w - 22) / 2, 112, 's := s + i', 'c sm') +
+      rect(x3 + 22, 120, w - 22, 24, 'fA') + text(x3 + 22 + (w - 22) / 2, 136, 'i := i + 1', 'c sm') +
+      rect(x3, 144, w, 22, 'b') + text(x3 + w / 2, 159, 'piš(s)', 'c sm') +
+      text(x3 + w / 2, 184, 'horní lišta + levý pruh = tělo cyklu', 'c sm mu');
+    return svg(760, 196, o, 760);
   };
 
   // 34) vývojový diagram, stromečkový a plošný strukturogram: MOD A, B
