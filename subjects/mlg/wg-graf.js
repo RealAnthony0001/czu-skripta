@@ -80,13 +80,13 @@
     steps: ui => (ui.alg === 'kruskal' ? kruskal() : ui.alg === 'jarnik' ? jarnik(ui.s) : dijkstra(ui.s))
   }));
 
-  // ---------- maximální tok (Ford–Fulkerson po zvětšujících cestách + editace kapacit) ----------
-  const tokDef = () => Object.fromEntries(TOK.E.map(([, , k], i) => ['c' + i, k]));
+  // ---------- maximální tok (Ford–Fulkerson po zvětšujících cestách + editace kapacit + všechny min. řezy) ----------
+  const tokDef = () => ({ ...Object.fromEntries(TOK.E.map(([, , k], i) => ['c' + i, k])), ci: 0 });
   function tokSteps(ui) {
     const f = {}, cap = {}, caps = TOK.E.map(([, , k], i) => Math.max(0, Math.min(99, Number.isFinite(ui['c' + i]) ? Math.round(ui['c' + i]) : k)));
     TOK.E.forEach(([a, c], i) => { f[a + c] = 0; cap[a + c] = caps[i]; });
     const isDef = caps.every((k, i) => k === TOK.E[i][2]);
-    const view = (p, mode, R) => {
+    const view = (p, mode, R, extraHtml = '') => {
       const E = TOK.E.map(([a, c, , o], i) => {
         const k = caps[i], on = p && p.some(([x, y]) => x + y === a + c || y + x === a + c);
         let cls = on ? 'lW' : 'ln';
@@ -106,7 +106,7 @@
         const outA = Object.keys(TOK.V).filter(v => !R.has(v));
         extra += text(135, 286, `A = {${[...R].join(', ')}} (zdroj)`, 'c sm bd tA') + text(565, 286, `V \\ A = {${outA.join(', ')}} (stok)`, 'c sm mu');
       }
-      return WG.svg(svg(720, 300, graf(V, E, { dir: true, r: 16 }) + extra));
+      return extraHtml + WG.svg(svg(720, 300, graf(V, E, { dir: true, r: 16 }) + extra));
     };
     const S = [{ title: 'Nulový tok', what: 'Na všech hranách je tok 0, zbytková kapacita se rovná kapacitě.', why: 'Začínáme od nejhoršího přípustného toku a budeme ho zvětšovat po cestách.', change: '|f| = 0', view: view(null) }];
     let tot = 0, stepNo = 0;
@@ -145,24 +145,37 @@
         if (R.has(c) && !R.has(a) && f[a + c] > 0) { R.add(a); reached.push(`zpětná <b>${c}→${a}</b> (teče ${f[a + c]}) → do <b>${a}</b>`); ch = true; }
       });
     }
-    const cutEdges = TOK.E.filter(([a, c]) => R.has(a) && !R.has(c)), cutCap = cutEdges.reduce((s, [a, c]) => s + cap[a + c], 0);
-    const outA = Object.keys(TOK.V).filter(v => !R.has(v));
+    // všechny minimální S–T řezy v grafu (projde všech 2^4 = 16 podmnožin mezilehlých vrcholů)
+    const mid = ['A', 'B', 'D', 'C'], allMin = [];
+    for (let mask = 0; mask < (1 << mid.length); mask++) {
+      const set = new Set(['S', ...mid.filter((_, i) => mask & (1 << i))]);
+      const edges = TOK.E.filter(([a, c]) => set.has(a) && !set.has(c));
+      const cSum = edges.reduce((s, [a, c]) => s + cap[a + c], 0);
+      if (cSum === tot) allMin.push({ set, edges, cap: cSum, key: [...set].sort().join(',') });
+    }
+    allMin.sort((x, y) => (x.key === [...R].sort().join(',') ? -1 : y.key === [...R].sort().join(',') ? 1 : x.set.size - y.set.size));
+    const ci = Math.max(0, Math.min(ui.ci || 0, allMin.length - 1)), curCut = allMin[ci];
+    const rEdges = TOK.E.filter(([a, c]) => R.has(a) && !R.has(c)), outR = Object.keys(TOK.V).filter(v => !R.has(v));
     S.push({ title: 'Kudy ještě projde tok ze zdroje? → množina A',
       what: `Zkusíme vyjít ze zdroje <b>S</b> po hranách s volnou kapacitou (tok &lt; kapacita) nebo zpět proti nenulovému toku:`
         + (reached.length ? `<br>• volné cesty (modře): ${reached.join('; ')};` : '<br>• ze zdroje <b>S</b> už žádná volná hrana nevede;')
-        + `<br>• zablokované hrany ven z A (červeně): ${cutEdges.map(([a, c]) => `<b>${a}→${c}</b> (${f[a + c]}/${cap[a + c]})`).join(', ')}.<br>Do stoku T se tedy už nedostaneme.`,
+        + `<br>• zablokované hrany ven z A (červeně): ${rEdges.map(([a, c]) => `<b>${a}→${c}</b> (${f[a + c]}/${cap[a + c]})`).join(', ')}.<br>Do stoku T se tedy už nedostaneme.`,
       why: 'Kdyby se dalo ze S po volných (nebo zpětných) hranách dojít až do T, našli bychom další zlepšující cestu. Protože T leží mimo dosažitelnou množinu A, tok už zvětšit nejde – je maximální.',
-      change: `Dosažitelné ze zdroje: <b>A = {${[...R].join(', ')}}</b> · nedosažitelné: V \\ A = {${outA.join(', ')}}`, view: view(null, 'reach', R) });
-    S.push({ title: 'Minimální řez R(A): rozříznutí sítě a součet kapacit',
-      what: `Oddělíme stranu zdroje <b>A = {${[...R].join(', ')}}</b> (červené vrcholy) od strany stoku <b>V \\ A = {${outA.join(', ')}}</b>. Do řezu R(A) patří právě hrany vedoucí <b>z A ven do V \\ A</b>: ${cutEdges.map(([a, c]) => `<b>${a}→${c}</b> (${cap[a + c]})`).join(', ')}.`,
-      why: `Každá voda ze zdroje S do stoku T musí projít přes tento řez. Všechny hrany jdoucí ven z A jsou plně vytížené (${cutEdges.map(([a, c]) => `${f[a + c]}/${cap[a + c]}`).join(', ')}), takže větší tok než ${cutCap} se skrz síť nevejde. Podle věty Ford–Fulkerson platí max. tok = kapacita min. řezu.`,
-      change: `|f| = <b>${tot}</b> = kapacita řezu R({${[...R].join(', ')}}) = ${cutEdges.map(([a, c]) => cap[a + c]).join(' + ') || '0'} = <b>${cutCap}</b>`, view: view(null, 'cut', R) });
+      change: `Dosažitelné ze zdroje: <b>A = {${[...R].join(', ')}}</b> · nedosažitelné: V \\ A = {${outR.join(', ')}}`, view: view(null, 'reach', R) });
+    const cutBar = `<div class="qw-row" style="margin:6px 0 2px">${WG.lbl(`Všechny minimální řezy (${allMin.length}):`)}${allMin.map((c, idx) => WG.btn('cut', `A = {${[...c.set].join(', ')}}`, idx === ci, `data-ci="${idx}"`)).join('')}</div>`;
+    const cutOut = Object.keys(TOK.V).filter(v => !curCut.set.has(v));
+    S.push({ title: allMin.length > 1 ? `Všechny minimální řezy (${allMin.length}) – zobrazen R({${[...curCut.set].join(', ')}})` : `Minimální řez R({${[...curCut.set].join(', ')}})`,
+      what: `Zobrazený řez odděluje <b>A = {${[...curCut.set].join(', ')}}</b> (červené vrcholy) od <b>V \\ A = {${cutOut.join(', ')}}</b>. Hrany vedoucí z A ven: ${curCut.edges.map(([a, c]) => `<b>${a}→${c}</b> (${cap[a + c]})`).join(', ')}.`
+        + (allMin.length > 1 ? `<br>V celém grafu existuje <b>${allMin.length} minimálních řezů</b> s kapacitou ${tot}: ${allMin.map(c => `{${[...c.set].join(', ')}}`).join(', ')} – tlačítky nad grafem si je můžeš přepínat.` : ''),
+      why: `Každý minimální řez má kapacitu rovnou maximálnímu toku (${tot}) a všechny jeho hrany ven z A jsou plně vytížené (${curCut.edges.map(([a, c]) => `${f[a + c]}/${cap[a + c]}`).join(', ')}). Hrany vedoucí zpět do A se do kapacity řezu nepočítají.`,
+      change: `|f| = <b>${tot}</b> = kapacita řezu R({${[...curCut.set].join(', ')}}) = ${curCut.edges.map(([a, c]) => cap[a + c]).join(' + ') || '0'} = <b>${curCut.cap}</b>`, view: view(null, 'cut', curCut.set, cutBar) });
     return S;
   }
   WG.reg('tok', root => WG.app(root, {
     state: tokDef(),
     top: ui => `${WG.lbl('Kapacity hran:')}${TOK.E.map(([a, c], i) => `${WG.lbl(`${a}→${c}`)}${WG.num('c' + i, ui['c' + i], 0, 99)}`).join('')}${WG.btn('reset', 'výchozí (přednáška)')}`,
-    act: (ui, a) => { if (a === 'reset') { Object.assign(ui, tokDef()); ui.step = 0; } },
+    input: ui => { ui.ci = 0; },
+    act: (ui, a, d) => { if (a === 'reset') { Object.assign(ui, tokDef()); ui.step = 0; } if (a === 'cut') ui.ci = +d.ci; },
     steps: tokSteps
   }));
 
