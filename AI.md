@@ -148,7 +148,7 @@ V `subjects/<předmět>/diagrams.js` uvnitř `const XXX = (() => { const { svg, 
 
 ## Vzhled
 
-Vzhled („učebnice s okrajem“, převzatý z cvut-skripta) popisuje `DESIGN.md` – při změně `style.css` nebo vykreslování v `app.js` ho udržuj aktuální. `tip` a `warn` se vykreslí jako marginálie na okraji, `svg` jako číslovaný obrázek s popiskem (`title` + `cap`), slovníček jde na okraj vedle „V kostce“ (`key`).
+Vzhled („učebnice s okrajem“, převzatý z cvut-skripta) popisuje `DESIGN.md` – při změně `style.css` nebo vykreslování v `app.js` ho udržuj aktuální. `tip` a `warn` se vykreslí jako marginálie na okraji, `svg` jako číslovaný obrázek s popiskem (`title` + `cap`), slovníček jde na okraj vedle první sekce.
 
 ## Ověření změn
 - `node tools/vyklad.js <předmět>` – žádná sekce bez souvislého výkladu.

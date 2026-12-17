@@ -96,12 +96,12 @@ nav.side .grp{font:600 12px var(--sans);color:var(--muted);margin:14px 18px 4px}
 
 /* ── text s okrajem (marginálie) ─────────────────────────── */
 @container (min-width:800px){
-  article,.intro{--mw:min(290px,30cqi);--gap:40px}
+  article{--mw:min(290px,30cqi);--gap:40px}
 }
 article{counter-reset:fig ex;font:16.5px/1.62 var(--serif)}
-article section,.intro{margin:0 0 40px}
+article section{margin:0 0 40px}
 /* běžný text drží šířku textového sloupce, okraj zůstává pro marginálie */
-article section>*,.intro>*{max-width:calc(100% - var(--mw) - var(--gap))}
+article section>*{max-width:calc(100% - var(--mw) - var(--gap))}
 article section>.vz,article section>figure,article section>.tbl,article section>.vsb,article section>.vs,article section>.flow,article section>.wide{max-width:none;clear:right}
 /* obrázek v textovém sloupci, popisek vedle na okraji; široký (viewBox ≥ 900) přes celou šířku s popiskem pod */
 figure.fig{display:grid;grid-template-columns:minmax(0,1fr) var(--mw);column-gap:var(--gap);align-items:end}
@@ -116,11 +116,8 @@ article p{margin:0 0 12px}
 article ul,article ol{margin:0 0 12px;padding-left:22px}article li{margin:3px 0}article li::marker{color:var(--muted)}
 article b{font-weight:600}
 
-/* úvod: v kostce + slovníček na okraji */
-.key .kh,.mn .mh,.mn .lb{display:block;font:600 12.5px var(--sans);letter-spacing:.01em;color:var(--muted);margin:0 0 4px}
-.key ol{list-style:none;counter-reset:k;padding:0;margin:0}
-.key li{counter-increment:k;position:relative;padding:0 0 8px 28px;margin:0}
-.key li::before{content:counter(k);position:absolute;left:0;top:3px;font:600 12px var(--mono);color:var(--accent)}
+/* slovníček a popisky marginálií na okraji */
+.mn .mh,.mn .lb{display:block;font:600 12.5px var(--sans);letter-spacing:.01em;color:var(--muted);margin:0 0 4px}
 .mn.vocab dl{margin:0}.mn.vocab dl>div{padding:0 0 9px}.mn.vocab dt{font-weight:600;color:var(--text)}.mn.vocab dd{margin:0;color:var(--muted)}
 
 /* ── bloky: bez rámečků, typografií ─────────────────────── */
@@ -529,7 +526,7 @@ body{font-size:14.5px}
 main{padding:22px 32px 72px 60px}
 .hero{margin-bottom:18px}.hero h2{font-size:30px;margin-bottom:6px}.hero p{font-size:15.5px}.meta{margin-top:8px}
 article{font:15.5px/1.55 var(--serif)}
-article section,.intro{margin:0 0 26px}
+article section{margin:0 0 26px}
 article p{margin:0 0 8px}article ul,article ol{margin:0 0 8px}article li{margin:2px 0}
 .box{margin:0 0 10px}.mn{font-size:13px;margin-bottom:12px}
 figure,.vz{margin:6px 0 18px}figcaption,.cap{font-size:13px;margin-top:6px}
@@ -553,7 +550,6 @@ th{background:color-mix(in oklch,var(--sc,var(--def)) 12%,transparent);color:var
 .box.tip.mn{background:var(--tip-s);padding:6px 10px;border-radius:var(--r)}
 .box.warn.mn{background:var(--warn-s);padding:6px 10px;border-radius:var(--r)}
 .mist li::before{color:var(--bad)}
-.key li::before{color:var(--sc,var(--accent))}
 .pl{background:color-mix(in oklch,var(--sc,var(--accent)) calc(var(--a)*40%),var(--panel))}
 .tn.d1 b{color:var(--sc,var(--def))}
 details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
