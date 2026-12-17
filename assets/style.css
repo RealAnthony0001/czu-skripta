@@ -571,7 +571,7 @@ details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
   .grid.tlist.idx .tcard{grid-template-columns:36px minmax(0,1fr)}.grid.tlist.idx .tcard .f{display:flex;grid-column:2;grid-row:3}.grid.tlist.idx .tcard .f span:not(.mx,.mx *){grid-row:auto;text-align:left}.grid.tlist.idx .tcard .lecs{grid-row:4}
   .top{gap:6px;padding:0 8px}.top .week,.top .code,.top h1 .ver{display:none}
   .top button{flex:none;padding:4px 8px}
-  .top #sbtn{display:inline-flex}
+  .top #sbtn{display:inline-flex;font-size:24px;line-height:1;min-width:34px;justify-content:center;padding:0 6px}
   .top #q{display:none;position:absolute;left:8px;right:8px;top:8px;height:32px;flex:none;z-index:2}body.srch .top #q{display:block}
   .top h1{font-size:13px}
   .top #theme .thl{display:none}.top #theme{gap:0}
