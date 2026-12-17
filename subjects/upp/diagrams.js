@@ -225,12 +225,12 @@ const UPP = (() => {
     const seq = text(105, 24, 'sekvence', 'c bd tA') + box(45, 40, 120, 34, 'fA', 'Akce 1') + box(45, 100, 120, 34, 'fA', 'Akce 2') + box(45, 160, 120, 34, 'fA', 'Akce 3') +
       line(105, 74, 105, 100, 'ln', 'end') + line(105, 134, 105, 160, 'ln', 'end');
     // selekce
-    const sel = text(360, 24, 'selekce', 'c bd tA') + dia(360, 62, 120, 50, 'podmínka') +
+    const sel = text(360, 18, 'selekce', 'c bd tA') + line(360, 26, 360, 37, 'ln', 'end') + dia(360, 62, 120, 50, 'podmínka') +
       box(255, 120, 90, 34, 'fA', 'Akce 1') + box(375, 120, 90, 34, 'fA', 'Akce 2') +
       path('M300,62 H280 V120', 'ln', 'end') + text(275, 56, 'ano', 'e sm mu') + path('M420,62 H440 V120', 'ln', 'end') + text(445, 56, 'ne', 'sm mu') +
-      path('M300,154 V185 H354', 'ln') + path('M420,154 V185 H366', 'ln') + merge(360, 185) + line(360, 191, 360, 215, 'ln', 'end');
+      path('M300,154 V185 H354', 'ln', 'end') + path('M420,154 V185 H366', 'ln', 'end') + merge(360, 185) + line(360, 191, 360, 215, 'ln', 'end');
     // iterace
-    const it = text(615, 24, 'iterace', 'c bd tA') + merge(615, 48) + line(615, 54, 615, 70, 'ln', 'end') + dia(615, 100, 130, 50, 'podmínka') +
+    const it = text(615, 18, 'iterace', 'c bd tA') + line(615, 26, 615, 42, 'ln', 'end') + merge(615, 48) + line(615, 54, 615, 75, 'ln', 'end') + dia(615, 100, 130, 50, 'podmínka') +
       line(615, 125, 615, 150, 'ln', 'end') + text(623, 143, 'ano', 'sm mu') + box(565, 150, 100, 34, 'fA', 'Akce') +
       path('M565,167 H520 V48 H609', 'ln', 'end') + path('M680,100 H710', 'ln', 'end') + text(698, 92, 'ne', 'c sm mu');
     return svg(720, 230, seq + sel + it);
@@ -446,9 +446,9 @@ const UPP = (() => {
 
   // 34a) srovnání tří grafických zápisů algoritmu (vývojový diagram × stromečkový × plošný strukturogram)
   const structCompare = () => {
-    const cx = 112;
+    const cx = 112, term = (x, y, w, h, s) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" style="rx:${h / 2}px" class="fD"/>` + text(x + w / 2, y + h / 2 + 4, s, 'c sm bd');
     let o = text(122, 18, '1. Vývojový diagram', 'c sm bd tA') + text(122, 33, 'šipky + kosočtverec', 'c sm mu') +
-      box(cx - 42, 44, 84, 22, 'fD', 'začátek') + line(cx, 66, cx, 76, 'ln', 'end') +
+      term(cx - 42, 44, 84, 22, 'začátek') + line(cx, 66, cx, 76, 'ln', 'end') +
       box(cx - 42, 76, 84, 22, 'b', 'čti(x)') + line(cx, 98, cx, 108, 'ln', 'end') +
       path(`M${cx},108 L${cx + 48},129 L${cx},150 L${cx - 48},129 Z`, 'fW') + text(cx, 133, 'x < 0 ?', 'c sm bd') +
       text(cx + 56, 124, 'ano', 'sm mu') + path(`M${cx + 48},129 H196 V150`, 'ln', 'end') +
@@ -456,7 +456,7 @@ const UPP = (() => {
       text(cx - 18, 170, 'ne', 'sm mu') + line(cx, 150, cx, 188, 'ln', 'end') +
       `<circle cx="${cx}" cy="194" r="6" class="b"/>` + line(cx, 200, cx, 212, 'ln', 'end') +
       box(cx - 42, 212, 84, 22, 'b', 'piš(x)') + line(cx, 234, cx, 244, 'ln', 'end') +
-      box(cx - 42, 244, 84, 22, 'fD', 'konec') +
+      term(cx - 42, 244, 84, 22, 'konec') +
       text(122, 288, 'šipky ukazují směr běhu', 'c sm mu') +
       line(248, 12, 248, 292, 'ln ds');
     o += text(388, 18, '2. Stromečkový strukturogram', 'c sm bd tD') + text(388, 33, 'strom rozkladu (zleva doprava)', 'c sm mu') +
@@ -489,13 +489,13 @@ const UPP = (() => {
 
   // 34b) vývojový diagram: příklady sekvence, selekce a iterace
   const flowSSI = () => {
-    const c1 = 122, c2 = 342, c3 = 582;
+    const c1 = 122, c2 = 342, c3 = 582, term = (x, y, w, h, s) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" style="rx:${h / 2}px" class="fD"/>` + text(x + w / 2, y + h / 2 + 4, s, 'c sm bd');
     let o = text(c1, 16, 'Sekvence (součet a + b)', 'c sm bd tA') +
-      box(c1 - 44, 34, 88, 22, 'fD', 'začátek') + line(c1, 56, c1, 68, 'ln', 'end') +
+      term(c1 - 44, 34, 88, 22, 'začátek') + line(c1, 56, c1, 68, 'ln', 'end') +
       box(c1 - 48, 68, 96, 24, 'b', 'čti(a, b)') + line(c1, 92, c1, 104, 'ln', 'end') +
       box(c1 - 48, 104, 96, 24, 'fA', 's := a + b') + line(c1, 128, c1, 140, 'ln', 'end') +
       box(c1 - 48, 140, 96, 24, 'b', 'piš(s)') + line(c1, 164, c1, 176, 'ln', 'end') +
-      box(c1 - 44, 176, 88, 22, 'fD', 'konec') +
+      term(c1 - 44, 176, 88, 22, 'konec') +
       text(c1, 248, 'kroky jdou jeden za druhým', 'c sm mu') +
       line(248, 10, 248, 260, 'ln ds');
     o += text(376, 16, 'Selekce (absolutní hodnota)', 'c sm bd tA') +
@@ -509,7 +509,7 @@ const UPP = (() => {
       line(506, 10, 506, 260, 'ln ds');
     o += text(634, 16, 'Iterace (součet 1 … n)', 'c sm bd tA') +
       box(c3 - 40, 26, 80, 22, 'b', 's := 0') + line(c3, 48, c3, 56, 'ln', 'end') +
-      box(c3 - 40, 56, 80, 22, 'b', 'i := 1') + line(c3, 78, c3, 88, 'ln') +
+      box(c3 - 40, 56, 80, 22, 'b', 'i := 1') + line(c3, 78, c3, 88, 'ln', 'end') +
       `<circle cx="${c3}" cy="93" r="5" class="b"/>` + line(c3, 98, c3, 108, 'ln', 'end') +
       path(`M${c3},108 L${c3 + 46},131 L${c3},154 L${c3 - 46},131 Z`, 'fW') + text(c3, 135, 'i ≤ n ?', 'c sm bd') +
       text(c3 + 48, 124, 'ano', 'sm mu') + line(c3 + 46, 131, 656, 131, 'ln', 'end') +
@@ -583,22 +583,23 @@ const UPP = (() => {
   // 34) vývojový diagram, stromečkový a plošný strukturogram: MOD A, B
   const modFlowDiagram = () => {
     const cx = 74, dia = (cy, w, h, label) => path(`M${cx},${cy - h / 2} L${cx + w / 2},${cy} L${cx},${cy + h / 2} L${cx - w / 2},${cy} Z`, 'fW') + text(cx, cy + 4, label, 'c sm');
+    const term = (x, y, w, h, s) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" style="rx:${h / 2}px" class="fD"/>` + text(x + w / 2, y + h / 2 + 4, s, 'c sm bd');
     let o = text(122, 14, '1. Vývojový diagram', 'c sm bd tA') +
-      box(cx - 44, 24, 88, 22, 'fD', 'začátek') + line(cx, 46, cx, 56, 'ln', 'end') +
-      box(cx - 48, 56, 96, 24, 'b', 'čti(A), čti(B)') + line(cx, 80, cx, 90, 'ln', 'end') +
-      box(cx - 48, 90, 96, 24, 'b', 'MOD := A') + line(cx, 114, cx, 126, 'ln') +
+      term(cx - 44, 24, 88, 22, 'začátek') + line(cx, 46, cx, 56, 'ln', 'end') +
+      box(cx - 48, 56, 96, 24, 'b', 'čti(A, B)') + line(cx, 80, cx, 90, 'ln', 'end') +
+      box(cx - 48, 90, 96, 24, 'b', 'MOD := A') + line(cx, 114, cx, 127, 'ln', 'end') +
       `<circle cx="${cx}" cy="132" r="5" class="b"/>` + line(cx, 137, cx, 148, 'ln', 'end') +
       dia(172, 108, 46, 'MOD ≥ B ?') + text(cx + 58, 165, 'ano', 'sm mu') + line(cx + 54, 172, 162, 172, 'ln', 'end') +
       box(162, 156, 80, 32, 'fA', 'MOD :=', 'MOD − B') + path(`M202,156 V132 H${cx + 5}`, 'ln', 'end') +
       text(cx + 6, 208, 'ne', 'sm mu') + line(cx, 195, cx, 218, 'ln', 'end') +
       box(cx - 48, 218, 96, 24, 'b', 'piš(MOD)') + line(cx, 242, cx, 254, 'ln', 'end') +
-      box(cx - 44, 254, 88, 22, 'fD', 'konec') +
+      term(cx - 44, 254, 88, 22, 'konec') +
       line(252, 10, 252, 306, 'ln ds');
     o += text(388, 14, '2. Stromečkový strukturogram', 'c sm bd tD') +
       box(336, 30, 104, 26, 'fD', 'MOD A, B') +
       line(388, 56, 388, 76, 'ln') + line(290, 76, 486, 76, 'ln') +
       line(290, 76, 290, 96, 'ln') + line(356, 76, 356, 96, 'ln') + line(422, 76, 422, 96, 'ln') + line(486, 76, 486, 96, 'ln') +
-      box(260, 96, 60, 34, 'b', 'čti(A)', 'čti(B)') +
+      box(260, 96, 60, 34, 'b', 'čti', '(A, B)') +
       box(326, 96, 60, 34, 'b', 'MOD', ':= A') +
       box(392, 96, 60, 34, 'fW', '* dokud', 'MOD ≥ B') +
       box(458, 96, 58, 34, 'b', 'piš', '(MOD)') +
@@ -611,7 +612,7 @@ const UPP = (() => {
       line(526, 10, 526, 306, 'ln ds');
     const sx = 540, w = 210;
     o += text(sx + w / 2, 14, '3. Plošný strukturogram', 'c sm bd tW') +
-      rect(sx, 30, w, 28, 'b') + text(sx + w / 2, 48, 'čti(A); čti(B)', 'c sm') +
+      rect(sx, 30, w, 28, 'b') + text(sx + w / 2, 48, 'čti(A, B)', 'c sm') +
       rect(sx, 58, w, 28, 'b') + text(sx + w / 2, 76, 'MOD := A', 'c sm') +
       rect(sx, 86, w, 28, 'fW') + text(sx + w / 2, 104, 'dokud MOD ≥ B opakuj', 'c sm bd') +
       rect(sx, 114, 22, 34, 'fW') + rect(sx + 22, 114, w - 22, 34, 'fA') + text(sx + 22 + (w - 22) / 2, 135, 'MOD := MOD − B', 'c sm') +
@@ -942,8 +943,8 @@ const UPP = (() => {
     const col = i => 70 + i * 145, a = (x1, y1, x2, y2) => line(x1, y1, x2, y2, 'lA', 'end');
     const lab = (i, t, l) => text(col(i), 175, t, 'c sm bd') + l.map((s, k) => text(col(i), 192 + k * 14, s, 'c sm mu')).join('');
     return svg(740, 245,
-      rect(col(0) - 40, 50, 80, 30, 'fA').replace('<rect', '<rect rx="15"') + text(col(0), 70, 'start', 'c sm') + a(col(0), 80, col(0), 112) + lab(0, 'Počátek', ['vstupy 0 · výstupy 1', '1× v grafu']) +
-      a(col(1), 8, col(1), 50) + rect(col(1) - 40, 50, 80, 30, 'fA').replace('<rect', '<rect rx="15"') + text(col(1), 70, 'konec', 'c sm') + lab(1, 'Konec', ['vstupy 1 · výstupy 0', '1× v grafu']) +
+      rect(col(0) - 40, 50, 80, 30, 'fA').replace('<rect', '<rect style="rx:15px"') + text(col(0), 70, 'start', 'c sm') + a(col(0), 80, col(0), 112) + lab(0, 'Počátek', ['vstupy 0 · výstupy 1', '1× v grafu']) +
+      a(col(1), 8, col(1), 50) + rect(col(1) - 40, 50, 80, 30, 'fA').replace('<rect', '<rect style="rx:15px"') + text(col(1), 70, 'konec', 'c sm') + lab(1, 'Konec', ['vstupy 1 · výstupy 0', '1× v grafu']) +
       a(col(2), 8, col(2), 50) + rect(col(2) - 40, 50, 80, 30, 'fD') + text(col(2), 70, 'krok', 'c sm') + a(col(2), 80, col(2), 112) + lab(2, 'Výkonný', ['vstupy 1 · výstupy 1', 'n× v grafu']) +
       a(col(3), 8, col(3), 40) + path(`M${col(3)},40 l40,25 l-40,25 l-40,-25 z`, 'fW') + text(col(3), 69, 'podmínka', 'c sm') + a(col(3) - 28, 78, col(3) - 50, 112) + a(col(3) + 28, 78, col(3) + 50, 112) + text(col(3) - 60, 104, 'ne', 'e sm mu') + text(col(3) + 60, 104, 'ano', 'sm mu') + lab(3, 'Rozhodovací', ['vstupy 1 · výstupy 2', 'm× v grafu']) +
       a(col(4) - 20, 8, col(4) - 8, 50) + a(col(4) + 20, 8, col(4) + 8, 50) + `<circle cx="${col(4)}" cy="65" r="15" class="fE"/>` + a(col(4), 80, col(4), 112) + lab(4, 'Slučovací', ['vstupy 2 · výstupy 1', 'm× v grafu']), 740);
