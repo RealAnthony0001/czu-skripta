@@ -129,6 +129,11 @@ registerTopic({
         { h: 'Výstup, konec a kontrola', x: 'Přidej výstup <code>piš(…)</code> a blok <code>konec</code>. Zkontroluj, že z každého kosočtverce vedou právě dvě popsané šipky a každá šipka někam míří.' }
       ] },
       { t: 'svg', title: 'Vývojový diagram: příklad sekvence, selekce a iterace', x: UPP.flowSSI(), cap: 'Tři konkrétní příklady ve vývojovém diagramu: součet dvou čísel (sekvence), absolutní hodnota (selekce) a součet 1 … n (iterace).' },
+      { t: 'ul', items: [
+        '<b>Sekvence (součet a + b):</b> šipka vede bez větvení od <code>začátek</code> postupně přes <code>čti(a, b)</code>, výpočet <code>s := a + b</code> a <code>piš(s)</code> až do <code>konec</code> – každý krok proběhne právě jednou.',
+        '<b>Selekce (absolutní hodnota):</b> v kosočtverci se ověří <code>x &lt; 0</code>. Pro <code>ano</code> (záporné číslo, např. −5) jde šipka doprava, změní znaménko <code>x := −x</code> (na 5) a vrátí se do slučovacího kolečka; pro <code>ne</code> (kladné číslo či 0) jde rovně dolů bez úpravy.',
+        '<b>Iterace (součet 1 … n):</b> nejdřív se nastaví <code>s := 0; i := 1</code>. V kosočtverci se testuje <code>i ≤ n</code>: dokud platí (<code>ano</code>), přičte se <code>i</code> k <code>s</code>, <code>i</code> se zvětší o 1 a šipka se vrátí <b>nad kosočtverec</b> do kolečka. Jakmile <code>i &gt; n</code> (<code>ne</code>), cyklus skončí a vypíše se <code>piš(s)</code>.'
+      ] },
       { t: 'flow', title: 'Postup v testu: 2. Stromečkový strukturogram', steps: [
         { h: 'Kořen úlohy', x: 'Nahoře nakresli jeden obdélník s názvem celého algoritmu (např. <code>Absolutní hodnota</code> nebo <code>MOD A, B</code>).' },
         { h: 'Hlavní fáze zleva doprava', x: 'Pod kořen zavěs <b>čarami bez šipek</b> základní kroky v pořadí běhu zleva doprava: obvykle <code>vstup</code> → <code>příprava</code> → <code>výpočet</code> → <code>výstup</code>.' },
@@ -136,6 +141,11 @@ registerTopic({
         { h: 'Rozklad do příkazů', x: 'Každý složitější uzel dál rozděluj shora dolů, dokud v listech stromu nezůstanou jen jednotlivé jednoduché příkazy.' }
       ] },
       { t: 'svg', title: 'Stromečkový strukturogram: příklad sekvence, selekce a iterace', x: UPP.treeSSI(), cap: 'Tytéž tři příklady ve stromečkovém strukturogramu: sekvence jako větve zleva doprava, selekce pod uzlem „?“, iterace pod uzlem „*“.' },
+      { t: 'ul', items: [
+        '<b>Sekvence (součet a + b):</b> kořen <code>Součet</code> se rozkládá na tři poduzly bez šipek. Provedou se v pořadí <b>zleva doprava</b>: nejdřív <code>čti(a, b)</code>, pak <code>s := a + b</code>, nakonec <code>piš(s)</code>.',
+        '<b>Selekce (absolutní hodnota):</b> uzel s otazníkem <code>? x &lt; 0</code> znamená větvení – provede se jen <b>jedna</b> z větví pod ním: při splnění levá větev <code>ano</code> (<code>x := −x</code>), při nesplnění pravá větev <code>ne</code> (prázdný blok <code>—</code> nic nemění).',
+        '<b>Iterace (součet 1 … n):</b> uzel s hvězdičkou <code>* dokud i ≤ n</code> značí cyklus – celý podstrom pod ním (zleva doprava <code>s := s + i</code> a pak <code>i := i + 1</code>) se opakuje tak dlouho, dokud podmínka platí.'
+      ] },
       { t: 'flow', title: 'Postup v testu: 3. Plošný strukturogram (Nassi–Shneiderman)', steps: [
         { h: 'Svislý sloupec bez šipek', x: 'Nech si na papíře dost široký pruh a skládej jednotlivé příkazy jako <b>obdélníky nalepené těsně pod sebe</b> (vstup, příprava, výpočet, výstup).' },
         { h: 'Vložení selekce', x: 'V obdélníku podmínky nakresli šikmé čáry od horních rohů doprostřed spodní hrany (nahoře podmínka, v rozích <code>ano</code> / <code>ne</code>) a pod něj rozděl pruh svisle na levý a pravý blok větví.' },
@@ -143,6 +153,11 @@ registerTopic({
         { h: 'Kontrola shora dolů', x: 'Přečti diagram jedním pohledem shora dolů: žádné šipky, každý vnořený blok je přesně uvnitř své větve nebo svého cyklu.' }
       ] },
       { t: 'svg', title: 'Plošný strukturogram: příklad sekvence, selekce a iterace', x: UPP.flatSSI(), cap: 'Tytéž tři příklady v plošném strukturogramu: sekvence jako obdélníky nad sebou, selekce s trojúhelníkovou podmínkou a dvěma sloupci, iterace s horní lištou a levým pruhem.' },
+      { t: 'ul', items: [
+        '<b>Sekvence (součet a + b):</b> čteš jednoduše <b>shora dolů</b> – nejdřív horní obdélník <code>čti(a, b)</code>, hned pod ním <code>s := a + b</code> a nakonec <code>piš(s)</code>. Žádné šipky nejsou potřeba.',
+        '<b>Selekce (absolutní hodnota):</b> v trojúhelníku nahoře se vyhodnotí <code>x &lt; 0 ?</code> a výpočet pokračuje dolů buď levým sloupcem (<code>ano</code> → <code>x := −x</code>), nebo pravým sloupcem (<code>ne</code> → nic). Pod oběma sloupci se tok zase automaticky spojí na plnou šířku.',
+        '<b>Iterace (součet 1 … n):</b> nad cyklem se provede <code>s := 0; i := 1</code>. Horní lišta <code>dokud i ≤ n opakuj</code> a levý svislý pruh tvoří „rám“ cyklu – vše uvnitř vpravo (<code>s := s + i</code>, pak <code>i := i + 1</code>) se opakuje, dokud podmínka platí; až přestane platit, výpočet pokračuje pod rámem na <code>piš(s)</code>.'
+      ] },
       { t: 'tip', x: '<b>Čtyři rychlé kontroly před odevzdáním testu:</b> (1) do stromečkového ani plošného strukturogramu <b>nikdy nekresli šipky</b>; (2) u vývojového diagramu popiš u každého kosočtverce obě větve <code>ano</code> / <code>ne</code>; (3) v cyklu <code>dokud</code> se zpětná šipka vrací <b>nad</b> kosočtverec (do slučovacího kolečka), ne až za něj; (4) otestuj si nakreslený diagram na 1–2 malých číslech (třeba $x = -3$ a $x = 5$, nebo $A = 17, B = 5$).' }
     ] },
     { title: 'Znaky a klíčová slova pseudokódu', blocks: [
