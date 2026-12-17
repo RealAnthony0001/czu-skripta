@@ -487,6 +487,96 @@ const UPP = (() => {
     return svg(760, 302, o, 760);
   };
 
+  // 34b) vývojový diagram: příklady sekvence, selekce a iterace
+  const flowSSI = () => {
+    const c1 = 122, c2 = 342, c3 = 582;
+    let o = text(c1, 16, 'Sekvence (součet a + b)', 'c sm bd tA') +
+      box(c1 - 44, 28, 88, 22, 'fD', 'začátek') + line(c1, 50, c1, 62, 'ln', 'end') +
+      box(c1 - 48, 62, 96, 24, 'b', 'čti(a, b)') + line(c1, 86, c1, 98, 'ln', 'end') +
+      box(c1 - 48, 98, 96, 24, 'fA', 's := a + b') + line(c1, 122, c1, 134, 'ln', 'end') +
+      box(c1 - 48, 134, 96, 24, 'b', 'piš(s)') + line(c1, 158, c1, 170, 'ln', 'end') +
+      box(c1 - 44, 170, 88, 22, 'fD', 'konec') +
+      text(c1, 218, 'kroky jdou jeden za druhým', 'c sm mu') +
+      line(248, 10, 248, 232, 'ln ds');
+    o += text(376, 16, 'Selekce (absolutní hodnota)', 'c sm bd tA') +
+      line(c2, 32, c2, 48, 'ln', 'end') +
+      path(`M${c2},48 L${c2 + 48},71 L${c2},94 L${c2 - 48},71 Z`, 'fW') + text(c2, 75, 'x < 0 ?', 'c sm bd') +
+      text(c2 + 54, 64, 'ano', 'sm mu') + path(`M${c2 + 48},71 H450 V98`, 'ln', 'end') +
+      box(410, 98, 80, 26, 'fA', 'x := −x') + path(`M450,124 V156 H${c2 + 6}`, 'ln', 'end') +
+      text(c2 - 18, 124, 'ne', 'sm mu') + line(c2, 94, c2, 150, 'ln', 'end') +
+      `<circle cx="${c2}" cy="156" r="6" class="b"/>` + line(c2, 162, c2, 186, 'ln', 'end') +
+      text(376, 218, 'kosočtverec + dvě větve + kolečko', 'c sm mu') +
+      line(506, 10, 506, 232, 'ln ds');
+    o += text(634, 16, 'Iterace (součet 1 … n)', 'c sm bd tA') +
+      box(c3 - 48, 28, 96, 22, 'b', 's := 0; i := 1') + line(c3, 50, c3, 62, 'ln') +
+      `<circle cx="${c3}" cy="68" r="5" class="b"/>` + line(c3, 73, c3, 86, 'ln', 'end') +
+      path(`M${c3},86 L${c3 + 46},109 L${c3},132 L${c3 - 46},109 Z`, 'fW') + text(c3, 113, 'i ≤ n ?', 'c sm bd') +
+      text(c3 + 48, 102, 'ano', 'sm mu') + line(c3 + 46, 109, 654, 109, 'ln', 'end') +
+      box(654, 92, 94, 34, 'fA', 's := s + i', 'i := i + 1') +
+      path(`M701,92 V68 H${c3 + 5}`, 'ln', 'end') +
+      text(c3 + 8, 148, 'ne', 'sm mu') + line(c3, 132, c3, 160, 'ln', 'end') +
+      box(c3 - 44, 160, 88, 24, 'b', 'piš(s)') +
+      text(634, 218, 'kolečko nad kosočtvercem + návrat', 'c sm mu');
+    return svg(760, 236, o, 760);
+  };
+
+  // 34c) stromečkový strukturogram: příklady sekvence, selekce a iterace
+  const treeSSI = () => {
+    let o = text(124, 16, 'Sekvence (součet a + b)', 'c sm bd tD') +
+      box(78, 32, 92, 26, 'fD', 'Součet') +
+      line(124, 58, 124, 78, 'ln') + line(42, 78, 206, 78, 'ln') +
+      line(42, 78, 42, 98, 'ln') + line(124, 78, 124, 98, 'ln') + line(206, 78, 206, 98, 'ln') +
+      box(10, 98, 64, 28, 'b', 'čti(a, b)') +
+      box(84, 98, 80, 28, 'fA', 's := a + b') +
+      box(174, 98, 64, 28, 'b', 'piš(s)') +
+      text(124, 164, 'větve bez šipek, čtou se zleva doprava', 'c sm mu') +
+      line(248, 10, 248, 180, 'ln ds');
+    o += text(376, 16, 'Selekce (absolutní hodnota)', 'c sm bd tD') +
+      box(322, 32, 108, 26, 'fW', '?  x < 0') +
+      line(376, 58, 376, 78, 'ln') + line(320, 78, 432, 78, 'ln') +
+      line(320, 78, 320, 100, 'ln') + line(432, 78, 432, 100, 'ln') +
+      text(312, 93, 'ano', 'e sm mu') + text(440, 93, 'ne', 'sm mu') +
+      box(280, 100, 80, 28, 'fA', 'x := −x') +
+      box(392, 100, 80, 28, 'pd', '— (nic)') +
+      text(376, 164, 'otazník ? = selekce (větvení)', 'c sm mu') +
+      line(506, 10, 506, 180, 'ln ds');
+    o += text(634, 16, 'Iterace (součet 1 … n)', 'c sm bd tD') +
+      box(568, 32, 132, 26, 'fW', '* dokud i ≤ n') +
+      line(634, 58, 634, 78, 'ln') + line(578, 78, 690, 78, 'ln') +
+      line(578, 78, 578, 100, 'ln') + line(690, 78, 690, 100, 'ln') +
+      box(534, 100, 88, 28, 'fA', 's := s + i') +
+      box(646, 100, 88, 28, 'fA', 'i := i + 1') +
+      text(634, 164, 'hvězdička * = iterace (tělo pod uzlem)', 'c sm mu');
+    return svg(760, 184, o, 760);
+  };
+
+  // 34d) plošný strukturogram (Nassi–Shneiderman): příklady sekvence, selekce a iterace
+  const flatSSI = () => {
+    const w = 212, x1 = 18, x2 = 274, x3 = 530;
+    let o = text(x1 + w / 2, 16, 'Sekvence (součet a + b)', 'c sm bd tW') +
+      rect(x1, 34, w, 30, 'b') + text(x1 + w / 2, 53, 'čti(a, b)', 'c sm') +
+      rect(x1, 64, w, 30, 'fA') + text(x1 + w / 2, 83, 's := a + b', 'c sm') +
+      rect(x1, 94, w, 30, 'b') + text(x1 + w / 2, 113, 'piš(s)', 'c sm') +
+      text(x1 + w / 2, 168, 'obdélníky těsně pod sebou', 'c sm mu') +
+      line(252, 10, 252, 184, 'ln ds');
+    o += text(x2 + w / 2, 16, 'Selekce (absolutní hodnota)', 'c sm bd tW') +
+      rect(x2, 34, w, 40, 'fW') + path(`M${x2},34 L${x2 + w / 2},74 L${x2 + w},34`, 'ln') +
+      text(x2 + w / 2, 51, 'x < 0 ?', 'c sm bd') + text(x2 + 16, 69, 'ano', 'sm mu') + text(x2 + w - 16, 69, 'ne', 'e sm mu') +
+      rect(x2, 74, w / 2, 36, 'fA') + text(x2 + w / 4, 96, 'x := −x', 'c sm') +
+      rect(x2 + w / 2, 74, w / 2, 36, 'pd') + text(x2 + 3 * w / 4, 96, '— (nic)', 'c sm mu') +
+      text(x2 + w / 2, 168, 'trojúhelník podmínky + dva sloupce', 'c sm mu') +
+      line(508, 10, 508, 184, 'ln ds');
+    o += text(x3 + w / 2, 16, 'Iterace (součet 1 … n)', 'c sm bd tW') +
+      rect(x3, 30, w, 24, 'b') + text(x3 + w / 2, 46, 's := 0; i := 1', 'c sm') +
+      rect(x3, 54, w, 26, 'fW') + text(x3 + w / 2, 71, 'dokud i ≤ n opakuj', 'c sm bd') +
+      rect(x3, 80, 22, 52, 'fW') +
+      rect(x3 + 22, 80, w - 22, 26, 'fA') + text(x3 + 22 + (w - 22) / 2, 97, 's := s + i', 'c sm') +
+      rect(x3 + 22, 106, w - 22, 26, 'fA') + text(x3 + 22 + (w - 22) / 2, 123, 'i := i + 1', 'c sm') +
+      rect(x3, 132, w, 24, 'b') + text(x3 + w / 2, 148, 'piš(s)', 'c sm') +
+      text(x3 + w / 2, 174, 'horní lišta + levý pruh = tělo cyklu', 'c sm mu');
+    return svg(760, 188, o, 760);
+  };
+
   // 34) vývojový diagram, stromečkový a plošný strukturogram: MOD A, B
   const modFlowDiagram = () => {
     const cx = 74, dia = (cy, w, h, label) => path(`M${cx},${cy - h / 2} L${cx + w / 2},${cy} L${cx},${cy + h / 2} L${cx - w / 2},${cy} Z`, 'fW') + text(cx, cy + 4, label, 'c sm');
@@ -970,5 +1060,5 @@ const UPP = (() => {
     return svg(720, 372, o + model('klasicky: 6 · 5 = 30 cyklů', 36, i => 5 * i, 30) + model('pipeline: 6 + 4 = 10 cyklů', 150, i => i, 10) + model('superskalární (2 najednou): 3 + 4 = 7 cyklů', 264, i => i >> 1, 7));
   };
 
-  return { soustavyMap, groupingDiagram, byteDiagram, setsDiagram, consequenceDiagram, textDiagram, utfDiagram, wheelDiagram, shiftDiagram, ieeeDiagram, cubeDiagram, hammingGrid, vnDiagram, cycleDiagram, addrDiagram, osLayersDiagram, deadlockDiagram, controlDiagram, maskDiagram, matrixDiagram, pointerDiagram, listDiagram, stackQueueDiagram, busDiagram, colorDiagram, topologyDiagram, lifecycleDiagram, multitaskDiagram, virtMemDiagram, semaphoreDiagram, complexityDiagram, structCompare, modFlowDiagram, translateDiagram, tiersDiagram, arrayDiagram, setDiagram, recordDiagram, treeDiagram, graphDiagram, fileDiagram, dbmsDiagram, hddDiagram, opticalDiagram, lcdDiagram, laserDiagram, switchDiagram, wifiDiagram, ieeeSpecial, dminDiagram, cpuRegisters, instrFormat, zdrojeLanes, deadlockApproach, flowNodes, gpuBlocks, printerTypes, procStatesDiagram, recursionDiagram, circQueueDiagram, hashDiagram, pipelineDiagram };
+  return { soustavyMap, groupingDiagram, byteDiagram, setsDiagram, consequenceDiagram, textDiagram, utfDiagram, wheelDiagram, shiftDiagram, ieeeDiagram, cubeDiagram, hammingGrid, vnDiagram, cycleDiagram, addrDiagram, osLayersDiagram, deadlockDiagram, controlDiagram, maskDiagram, matrixDiagram, pointerDiagram, listDiagram, stackQueueDiagram, busDiagram, colorDiagram, topologyDiagram, lifecycleDiagram, multitaskDiagram, virtMemDiagram, semaphoreDiagram, complexityDiagram, structCompare, flowSSI, treeSSI, flatSSI, modFlowDiagram, translateDiagram, tiersDiagram, arrayDiagram, setDiagram, recordDiagram, treeDiagram, graphDiagram, fileDiagram, dbmsDiagram, hddDiagram, opticalDiagram, lcdDiagram, laserDiagram, switchDiagram, wifiDiagram, ieeeSpecial, dminDiagram, cpuRegisters, instrFormat, zdrojeLanes, deadlockApproach, flowNodes, gpuBlocks, printerTypes, procStatesDiagram, recursionDiagram, circQueueDiagram, hashDiagram, pipelineDiagram };
 })();

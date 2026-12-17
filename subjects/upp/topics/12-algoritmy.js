@@ -128,18 +128,21 @@ registerTopic({
         { h: 'Iterace (cyklus dokud)', x: 'Nakresli <b>nejdřív slučovací kolečko</b>, pod něj kosočtverec s podmínkou; větev <code>ano</code> (tělo cyklu) vrať šipkou zpět do slučovacího kolečka, větev <code>ne</code> vede dál.' },
         { h: 'Výstup, konec a kontrola', x: 'Přidej výstup <code>piš(…)</code> a blok <code>konec</code>. Zkontroluj, že z každého kosočtverce vedou právě dvě popsané šipky a každá šipka někam míří.' }
       ] },
+      { t: 'svg', title: 'Vývojový diagram: příklad sekvence, selekce a iterace', x: UPP.flowSSI(), cap: 'Tři konkrétní příklady ve vývojovém diagramu: součet dvou čísel (sekvence), absolutní hodnota (selekce) a součet 1 … n (iterace).' },
       { t: 'flow', title: 'Postup v testu: 2. Stromečkový strukturogram', steps: [
         { h: 'Kořen úlohy', x: 'Nahoře nakresli jeden obdélník s názvem celého algoritmu (např. <code>Absolutní hodnota</code> nebo <code>MOD A, B</code>).' },
         { h: 'Hlavní fáze zleva doprava', x: 'Pod kořen zavěs <b>čarami bez šipek</b> základní kroky v pořadí běhu zleva doprava: obvykle <code>vstup</code> → <code>příprava</code> → <code>výpočet</code> → <code>výstup</code>.' },
         { h: 'Označení selekce (?) a cyklu (*)', x: 'Uzel větvení označ <code>? podmínka</code> a zavěs pod něj větve <code>ano</code> (vlevo) a <code>ne</code> (vpravo; prázdnou zapiš jako <code>—</code>). Uzel cyklu označ <code>* dokud podmínka</code> a pod něj zavěs tělo cyklu.' },
         { h: 'Rozklad do příkazů', x: 'Každý složitější uzel dál rozděluj shora dolů, dokud v listech stromu nezůstanou jen jednotlivé jednoduché příkazy.' }
       ] },
+      { t: 'svg', title: 'Stromečkový strukturogram: příklad sekvence, selekce a iterace', x: UPP.treeSSI(), cap: 'Tytéž tři příklady ve stromečkovém strukturogramu: sekvence jako větve zleva doprava, selekce pod uzlem „?“, iterace pod uzlem „*“.' },
       { t: 'flow', title: 'Postup v testu: 3. Plošný strukturogram (Nassi–Shneiderman)', steps: [
         { h: 'Svislý sloupec bez šipek', x: 'Nech si na papíře dost široký pruh a skládej jednotlivé příkazy jako <b>obdélníky nalepené těsně pod sebe</b> (vstup, příprava, výpočet, výstup).' },
         { h: 'Vložení selekce', x: 'V obdélníku podmínky nakresli šikmé čáry od horních rohů doprostřed spodní hrany (nahoře podmínka, v rozích <code>ano</code> / <code>ne</code>) a pod něj rozděl pruh svisle na levý a pravý blok větví.' },
         { h: 'Vložení cyklu', x: 'Nakresli horní pruh s textem <code>dokud … opakuj</code> a k němu vlevo svislý pás po celé výšce těla; dovnitř vpravo naskládej obdélníky těla cyklu.' },
         { h: 'Kontrola shora dolů', x: 'Přečti diagram jedním pohledem shora dolů: žádné šipky, každý vnořený blok je přesně uvnitř své větve nebo svého cyklu.' }
       ] },
+      { t: 'svg', title: 'Plošný strukturogram: příklad sekvence, selekce a iterace', x: UPP.flatSSI(), cap: 'Tytéž tři příklady v plošném strukturogramu: sekvence jako obdélníky nad sebou, selekce s trojúhelníkovou podmínkou a dvěma sloupci, iterace s horní lištou a levým pruhem.' },
       { t: 'tip', x: '<b>Čtyři rychlé kontroly před odevzdáním testu:</b> (1) do stromečkového ani plošného strukturogramu <b>nikdy nekresli šipky</b>; (2) u vývojového diagramu popiš u každého kosočtverce obě větve <code>ano</code> / <code>ne</code>; (3) v cyklu <code>dokud</code> se zpětná šipka vrací <b>nad</b> kosočtverec (do slučovacího kolečka), ne až za něj; (4) otestuj si nakreslený diagram na 1–2 malých číslech (třeba $x = -3$ a $x = 5$, nebo $A = 17, B = 5$).' }
     ] },
     { title: 'Znaky a klíčová slova pseudokódu', blocks: [
