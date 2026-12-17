@@ -80,48 +80,91 @@
     steps: ui => (ui.alg === 'kruskal' ? kruskal() : ui.alg === 'jarnik' ? jarnik(ui.s) : dijkstra(ui.s))
   }));
 
-  // ---------- maximální tok (Ford–Fulkerson po zvětšujících cestách) ----------
-  function tokSteps() {
-    const f = {}, cap = {}; TOK.E.forEach(([a, c, k]) => { f[a + c] = 0; cap[a + c] = k; });
+  // ---------- maximální tok (Ford–Fulkerson po zvětšujících cestách + editace kapacit) ----------
+  const tokDef = () => Object.fromEntries(TOK.E.map(([, , k], i) => ['c' + i, k]));
+  function tokSteps(ui) {
+    const f = {}, cap = {}, caps = TOK.E.map(([, , k], i) => Math.max(0, Math.min(99, Number.isFinite(ui['c' + i]) ? Math.round(ui['c' + i]) : k)));
+    TOK.E.forEach(([a, c], i) => { f[a + c] = 0; cap[a + c] = caps[i]; });
+    const isDef = caps.every((k, i) => k === TOK.E[i][2]);
     const view = (p, mode, R) => {
-      const E = TOK.E.map(([a, c, k, o]) => {
-        const on = p && p.some(([x, y]) => x + y === a + c || y + x === a + c);
+      const E = TOK.E.map(([a, c, , o], i) => {
+        const k = caps[i], on = p && p.some(([x, y]) => x + y === a + c || y + x === a + c);
         let cls = on ? 'lW' : 'ln';
-        if (mode === 'reach') cls = R.has(a) && R.has(c) && f[a + c] < k ? 'lD' : R.has(a) && !R.has(c) ? 'lA' : 'ln';
+        if (mode === 'reach') cls = (R.has(a) && R.has(c) && f[a + c] < k) ? 'lD' : (R.has(a) && !R.has(c)) ? 'lA' : 'ln';
         if (mode === 'cut') cls = R.has(a) && !R.has(c) ? 'lA' : 'ln';
         return [a, c, `${f[a + c]}/${k}`, { ...o, cls }];
       });
       const V = Object.fromEntries(Object.entries(TOK.V).map(([k, v]) => [k, [v[0], v[1], mode === 'reach' ? (R.has(k) ? 'fD' : 'b') : mode === 'cut' ? (R.has(k) ? 'fA' : 'b') : v[2] || 'b']]));
-      let extra = text(360, 18, mode === 'reach' ? 'modře = ještě volná kapacita · červeně = plné (zablokované) hrany' : mode === 'cut' ? 'čárkovaná čára = minimální řez R(A) mezi A a V \\ A' : 'popisek hrany = tok / kapacita', 'c sm mu');
-      if (mode === 'cut') extra += path('M138,32 Q178,136 276,184 T342,286', 'lA ds') + text(96, 282, 'A = {S, A} (zdroj)', 'c sm bd tA') + text(558, 282, 'V \\ A = {B, C, D, T} (stok)', 'c sm mu') + text(352, 272, 'řez R(A)', 'sm bd tA');
+      let extra = text(360, 18, mode === 'reach' ? 'modře = volná kapacita v A · červeně = plné (zablokované) hrany ven z A' : mode === 'cut' ? 'červené hrany / řez = minimální řez R(A) mezi A a V \\ A' : 'popisek hrany = tok / kapacita', 'c sm mu');
+      if (mode === 'cut') {
+        const rKey = [...R].sort().join(',');
+        if (rKey === 'A,S') extra += path('M138,32 Q178,136 276,184 T342,286', 'lA ds') + text(352, 272, 'řez R(A)', 'sm bd tA');
+        else TOK.E.filter(([a, c]) => R.has(a) && !R.has(c)).forEach(([a, c]) => {
+          const [x1, y1] = TOK.V[a], [x2, y2] = TOK.V[c], mx = x1 + (x2 - x1) * 0.68, my = y1 + (y2 - y1) * 0.68, d = Math.hypot(x2 - x1, y2 - y1) || 1, nx = -(y2 - y1) / d * 15, ny = (x2 - x1) / d * 15;
+          extra += line(mx - nx, my - ny, mx + nx, my + ny, 'lA ds');
+        });
+        const outA = Object.keys(TOK.V).filter(v => !R.has(v));
+        extra += text(135, 286, `A = {${[...R].join(', ')}} (zdroj)`, 'c sm bd tA') + text(565, 286, `V \\ A = {${outA.join(', ')}} (stok)`, 'c sm mu');
+      }
       return WG.svg(svg(720, 300, graf(V, E, { dir: true, r: 16 }) + extra));
     };
     const S = [{ title: 'Nulový tok', what: 'Na všech hranách je tok 0, zbytková kapacita se rovná kapacitě.', why: 'Začínáme od nejhoršího přípustného toku a budeme ho zvětšovat po cestách.', change: '|f| = 0', view: view(null) }];
-    let tot = 0;
-    TOK.paths.forEach((p, k) => {
-      const hops = [...p].slice(1).map((c, i) => [p[i], c]);
+    let tot = 0, stepNo = 0;
+    const applyPath = hops => {
       const res = hops.map(([x, y]) => (f[x + y] !== undefined ? cap[x + y] - f[x + y] : f[y + x]));
       const m = Math.min(...res), back = hops.filter(([x, y]) => f[x + y] === undefined);
       hops.forEach(([x, y]) => { if (f[x + y] !== undefined) f[x + y] += m; else f[y + x] -= m; });
-      tot += m;
-      S.push({ title: `Cesta ${k + 1}: ${[...p].join(' → ')} (+${m})`, what: `Zbytkové kapacity po cestě: ${hops.map(([x, y], i) => `${x}→${y}: ${res[i]}`).join(', ')}. Pošleme minimum, tedy <b>${m}</b>.`,
+      tot += m; stepNo++;
+      const nodes = [hops[0][0], ...hops.map(([, y]) => y)];
+      S.push({ title: `Cesta ${stepNo}: ${nodes.join(' → ')} (+${m})`, what: `Zbytkové kapacity po cestě: ${hops.map(([x, y], i) => `${x}→${y}: ${res[i]}`).join(', ')}. Pošleme minimum, tedy <b>${m}</b>.`,
         why: back.length ? `Cesta jde i po <b>zpětné hraně ${back.map(([x, y]) => x + '→' + y).join(', ')}</b>: tok, který už teče opačně, se tím z té hrany „vrátí“ a přesměruje jinudy.` : 'Cesta ze zdroje do spotřebiče s kladnou zbytkovou kapacitou na každé hraně.',
         change: `|f| = ${tot - m} + ${m} = <b>${tot}</b>`, view: view(hops) });
-    });
-    const R = new Set(['S']); for (let ch = true; ch;) { ch = false; TOK.E.forEach(([a, c, k]) => { if (R.has(a) && !R.has(c) && f[a + c] < k) { R.add(c); ch = true; } if (R.has(c) && !R.has(a) && f[a + c] > 0) { R.add(a); ch = true; } }); }
-    const cutEdges = TOK.E.filter(([a, c]) => R.has(a) && !R.has(c)), cutCap = cutEdges.reduce((s, [, , k]) => s + k, 0);
+    };
+    if (isDef) {
+      TOK.paths.forEach(p => applyPath([...p].slice(1).map((c, i) => [p[i], c])));
+    } else {
+      for (let it = 0; it < 30; it++) {
+        const par = { S: null }, q = ['S'];
+        while (q.length && !('T' in par)) {
+          const u = q.shift();
+          for (const [a, c] of TOK.E) {
+            if (a === u && !(c in par) && f[a + c] < cap[a + c]) { par[c] = u; q.push(c); }
+            if (c === u && !(a in par) && f[a + c] > 0) { par[a] = u; q.push(a); }
+          }
+        }
+        if (!('T' in par)) break;
+        const hops = []; for (let v = 'T'; par[v]; v = par[v]) hops.unshift([par[v], v]);
+        applyPath(hops);
+      }
+    }
+    const R = new Set(['S']), reached = [];
+    for (let ch = true; ch;) {
+      ch = false;
+      TOK.E.forEach(([a, c]) => {
+        if (R.has(a) && !R.has(c) && f[a + c] < cap[a + c]) { R.add(c); reached.push(`<b>${a}→${c}</b> (${f[a + c]}/${cap[a + c]}, volno ${cap[a + c] - f[a + c]}) → do <b>${c}</b>`); ch = true; }
+        if (R.has(c) && !R.has(a) && f[a + c] > 0) { R.add(a); reached.push(`zpětná <b>${c}→${a}</b> (teče ${f[a + c]}) → do <b>${a}</b>`); ch = true; }
+      });
+    }
+    const cutEdges = TOK.E.filter(([a, c]) => R.has(a) && !R.has(c)), cutCap = cutEdges.reduce((s, [a, c]) => s + cap[a + c], 0);
     const outA = Object.keys(TOK.V).filter(v => !R.has(v));
     S.push({ title: 'Kudy ještě projde tok ze zdroje? → množina A',
-      what: `Zkusíme vyjít ze zdroje <b>S</b> po hranách, kde ještě zbývá volná kapacita (tok &lt; kapacita):<br>• <b>S→A</b> má 5/7 (volno 2, modře) → dostaneme se do <b>A</b>;<br>• <b>S→B</b> má 4/4 (plno), <b>A→D</b> má 2/2 (plno), <b>A→C</b> má 3/3 (plno) → všechny červené cesty ven jsou zablokované.<br>Z vrcholů {${[...R].join(', ')}} už nevede ani žádná zpětná hrana s kladným tokem, takže do stoku T nedojdeme.`,
+      what: `Zkusíme vyjít ze zdroje <b>S</b> po hranách s volnou kapacitou (tok &lt; kapacita) nebo zpět proti nenulovému toku:`
+        + (reached.length ? `<br>• volné cesty (modře): ${reached.join('; ')};` : '<br>• ze zdroje <b>S</b> už žádná volná hrana nevede;')
+        + `<br>• zablokované hrany ven z A (červeně): ${cutEdges.map(([a, c]) => `<b>${a}→${c}</b> (${f[a + c]}/${cap[a + c]})`).join(', ')}.<br>Do stoku T se tedy už nedostaneme.`,
       why: 'Kdyby se dalo ze S po volných (nebo zpětných) hranách dojít až do T, našli bychom další zlepšující cestu. Protože T leží mimo dosažitelnou množinu A, tok už zvětšit nejde – je maximální.',
       change: `Dosažitelné ze zdroje: <b>A = {${[...R].join(', ')}}</b> · nedosažitelné: V \\ A = {${outA.join(', ')}}`, view: view(null, 'reach', R) });
     S.push({ title: 'Minimální řez R(A): rozříznutí sítě a součet kapacit',
-      what: `Čárkovaná čára odděluje stranu zdroje <b>A = {${[...R].join(', ')}}</b> (červené vrcholy) od strany stoku <b>V \\ A = {${outA.join(', ')}}</b>. Do řezu R(A) patří právě hrany vedoucí <b>z A ven do V \\ A</b>: ${cutEdges.map(([a, c, k]) => `<b>${a}→${c}</b> (${k})`).join(', ')}.`,
-      why: `Každá voda ze zdroje S do stoku T musí projít přes tuto čáru. Všechny hrany jdoucí ven z A jsou plně vytížené (${cutEdges.map(([a, c, k]) => `${f[a + c]}/${k}`).join(', ')}), takže větší tok než ${cutCap} se skrz síť nevejde. Podle věty Ford–Fulkerson platí max. tok = kapacita min. řezu.`,
-      change: `|f| = <b>${tot}</b> = kapacita řezu R({${[...R].join(', ')}}) = ${cutEdges.map(([, , k]) => k).join(' + ')} = <b>${cutCap}</b>`, view: view(null, 'cut', R) });
+      what: `Oddělíme stranu zdroje <b>A = {${[...R].join(', ')}}</b> (červené vrcholy) od strany stoku <b>V \\ A = {${outA.join(', ')}}</b>. Do řezu R(A) patří právě hrany vedoucí <b>z A ven do V \\ A</b>: ${cutEdges.map(([a, c]) => `<b>${a}→${c}</b> (${cap[a + c]})`).join(', ')}.`,
+      why: `Každá voda ze zdroje S do stoku T musí projít přes tento řez. Všechny hrany jdoucí ven z A jsou plně vytížené (${cutEdges.map(([a, c]) => `${f[a + c]}/${cap[a + c]}`).join(', ')}), takže větší tok než ${cutCap} se skrz síť nevejde. Podle věty Ford–Fulkerson platí max. tok = kapacita min. řezu.`,
+      change: `|f| = <b>${tot}</b> = kapacita řezu R({${[...R].join(', ')}}) = ${cutEdges.map(([a, c]) => cap[a + c]).join(' + ') || '0'} = <b>${cutCap}</b>`, view: view(null, 'cut', R) });
     return S;
   }
-  WG.reg('tok', root => WG.app(root, { steps: tokSteps }));
+  WG.reg('tok', root => WG.app(root, {
+    state: tokDef(),
+    top: ui => `${WG.lbl('Kapacity hran:')}${TOK.E.map(([a, c], i) => `${WG.lbl(`${a}→${c}`)}${WG.num('c' + i, ui['c' + i], 0, 99)}`).join('')}${WG.btn('reset', 'výchozí (přednáška)')}`,
+    act: (ui, a) => { if (a === 'reset') { Object.assign(ui, tokDef()); ui.step = 0; } },
+    steps: tokSteps
+  }));
 
   // ---------- kritická cesta ----------
   function kcSteps() {
