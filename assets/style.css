@@ -187,9 +187,9 @@ figcaption b{color:var(--text)}
 .fn::before{content:"Obr. " var(--tn,"") "." counter(fig);font:600 12px var(--mono);color:var(--accent);margin-right:8px;white-space:nowrap}
 .dg{overflow-x:auto;padding:4px 0}
 /* postup: čísla na lince */
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0 20px;counter-reset:st;padding-top:14px;border-top:1.5px solid var(--line2);margin-top:20px}
-.fs{position:relative;padding-top:12px}
-.fs .no{position:absolute;top:-28px;left:0;width:26px;height:26px;border-radius:999px;background:var(--bg);border:1.5px solid var(--accent);display:grid;place-items:center;font:600 11.5px var(--mono);color:var(--accent)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:28px 0;counter-reset:st;padding-top:14px;margin-top:14px}
+.fs{position:relative;padding:20px 20px 0 0;border-top:1.5px solid var(--line2);min-width:0}
+.fs .no{position:absolute;top:-14px;left:0;width:26px;height:26px;border-radius:999px;background:var(--bg);border:1.5px solid var(--accent);display:grid;place-items:center;font:600 11.5px var(--mono);color:var(--accent)}
 .fs b:not(.mx *){display:block;font-size:15px;line-height:1.3}.fs p{margin:4px 0 0;font-size:13.5px;color:var(--muted);line-height:1.5}
 /* pyramida */
 .pyr{display:flex;flex-direction:column;align-items:center;gap:2px}
