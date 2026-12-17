@@ -420,25 +420,6 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 .qw-steps{margin:8px 0;padding:8px 12px 8px 26px;border-left:2px solid var(--def);background:var(--panel);font:13.5px/1.55 var(--sans)}.qw-steps li{margin:2px 0}.qw-steps code{font:12.5px var(--mono)}
 .qw-split{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start}.qw-split>*{flex:1 1 300px;min-width:0}.qw-split>:first-child{flex:1.3 1 340px}
 
-/* ── myšlenková mapa (assets/map.js): záměrně „ručně kreslená“ ─ */
-.mm-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
-.mm-top input{flex:1 1 220px;min-width:0;height:28px;padding:0 10px;border:1px solid var(--line2);border-radius:var(--r);background:var(--bg);color:var(--text);font-size:13px;outline:none}.mm-top input:focus{border-color:var(--accent)}.mm-cnt{color:var(--muted);font-size:12px}
-.mm-cv{position:relative;user-select:none;-webkit-user-select:none;height:calc(100vh - 190px);min-height:420px;overflow:hidden;cursor:default;touch-action:none;background-color:var(--bg);background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
-.mm-cv.grab{cursor:grabbing}.mm-w{position:absolute;left:0;top:0;transform-origin:0 0}
-.mm-e{position:absolute;left:0;top:0;width:1px;height:1px;overflow:visible;pointer-events:none}.mm-e path{fill:none;stroke:var(--c);stroke-width:2.2;stroke-linecap:round}.mm-e path.s{stroke-width:1;opacity:.45;transform:translate(1.5px,1.2px)}
-.mm-n{position:absolute;transform:translate(-50%,-50%) rotate(var(--r));width:max-content;max-width:190px;padding:6px 11px;text-align:center;line-height:1.25;font:14px "Chalkboard SE","Comic Sans MS","Segoe Print",cursive;color:var(--text);background:var(--panel);border:2px solid var(--c);border-radius:255px 15px 225px 15px/15px 225px 15px 255px;cursor:grab;user-select:none;white-space:normal;transition:box-shadow .15s}
-.mm-n:hover{box-shadow:3px 3px 0 var(--c)}.mm-n i{font:11px var(--mono);font-style:normal;color:var(--muted);margin-left:6px}.mm-n.open i{display:none}
-.mm-n.d0{font-size:28px;font-weight:700;padding:16px 26px;background:var(--c);color:var(--on);max-width:none}
-.mm-n.d1{font-size:18px;font-weight:700;padding:10px 16px;max-width:230px;background:color-mix(in srgb,var(--c) 25%,var(--panel))}
-.mm-n.d2{font-weight:700}.mm-n.d4{font-size:12.5px;padding:4px 9px;border-width:1.5px}
-.mm-n.lock{opacity:.5;border-style:dashed}.mm-n.sel{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--c)}
-.mm-q .mm-n:not(.path):not(.hit){opacity:.3}.mm-n.hit{background:var(--law-s);border-color:var(--law)}
-.mm-hint{position:absolute;left:10px;bottom:8px;font-size:11px;color:var(--muted);pointer-events:none}
-.wg:fullscreen{background:var(--bg);display:flex;flex-direction:column}.wg:fullscreen .mm-cv{height:auto;flex:1}
-.mm-d{position:fixed;right:18px;bottom:18px;z-index:20;width:min(400px,calc(100vw - 36px));max-height:55vh;overflow:auto;padding:14px 16px;background:var(--panel2);border:1px solid var(--line2);border-top:2px solid var(--c);border-radius:var(--r)}
-.mm-d h4{margin:2px 0 8px;font-size:17px}.mm-d .btn{margin-top:10px}.mm-p{font-size:11px;color:var(--muted)}.mm-x{float:right;padding:2px 8px}
-
-
 /* ── scrollbary ─────────────────────────────────────────── */
 *{scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
 ::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-track{background:transparent}

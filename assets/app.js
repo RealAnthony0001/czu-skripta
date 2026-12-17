@@ -86,7 +86,7 @@ function block(b) {
     case 'versus': return versus(b);
     case 'grid': return grid(b);
     case 'svg': return `<figure class="vz fig${wide(b.x)}"><div class="dg">${b.x}</div>${figcap(b.title, b.cap)}</figure>`;
-    case 'widget': WGB.push(b); if (b.name === 'mapa') return `<div class="vz wgv"><div class="wg" data-wi="${WGB.length - 1}"></div></div>`;
+    case 'widget': WGB.push(b);
       return `${b.fig ? `<figure class="vz fig${wide(b.fig)}"><div class="dg">${b.fig}</div>${figcap(b.title, b.figcap)}</figure>` : ''}${b.how ? `<div class="how"><span class="lb">Jak číst a ovládat</span><ul>${b.how.map(i => `<li>${i}</li>`).join('')}</ul></div>` : ''}${b.sol ? `<div class="box ex sol"><span class="lb">Řešení vzorového příkladu</span>${b.sol}</div>` : ''}<div class="vz wgv"><div class="wgl">Vyzkoušej si${!b.fig && b.title ? ': ' + b.title : ''}</div><div class="wg" data-wi="${WGB.length - 1}"></div>${b.cap ? `<p class="cap">${b.cap}</p>` : ''}</div>`;
     case 'def': return `<div class="box def"><span class="lb">${b.term}</span>${boxBody(b)}</div>`;
     case 'law': return `<div class="box law"><span class="lb">${b.ref}</span>${boxBody(b)}</div>`;
@@ -157,8 +157,6 @@ function home() {
   ${semExamples()}
   ${wip.length ? `<div class="gh">Nedodělané (${wip.length})</div><div class="notice">K těmto tématům nebyly dodány podklady, proto jsou zatím zamčená. Po dodání materiálů se odemknou.</div><div class="grid tlist" style="margin-top:12px">${wip.map(card).join('')}</div>` : ''}`;
 }
-// myšlenková mapa (#/mapa): widget 'mapa' z <předmět>/map.js – kostra předmětu + sekce a pojmy z témat
-const mapHTML = () => `<header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> <span>mapa</span></div><h2>Myšlenková mapa</h2><p>Klikni na uzel – rozbalí se a vpravo dole uvidíš vysvětlení a odkaz do kapitoly. Najetím myší se ukáže krátký popis.</p></header>${block({ t: 'widget', name: 'mapa' })}`;
 // hledání (assets/search.js): bez ohledu na diakritiku a velikost písmen, víceslovný dotaz = všechna slova ve stejné části
 const fold = SEARCH.fold;
 // nálezy v tématech tohoto předmětu (volá se i z iframe ostatních předmětů, viz loadOthers)
@@ -190,7 +188,7 @@ function nav() {
   const nd = topics.filter(t => !locked(t) && inG(t));
   const ct = topics.find(t => location.hash === '#/' + t.id && !locked(t));
   $('#side').innerHTML = `<div class="shead">${gTabs()}${semBar()}<div class="prog"><i style="width:${nd.length ? nd.filter(t => done.has(t.id)).length / nd.length * 100 : 0}%"></i></div>
-  <a href="#/" class="${!location.hash.slice(2) ? 'cur' : ''}"><span class="n">⌂</span>Přehled</a>${window.WIDGETS?.mapa ? `<a href="#/mapa" class="${location.hash === '#/mapa' ? 'cur' : ''}"><span class="n">◇</span>Myšlenková mapa</a>` : ''}
+  <a href="#/" class="${!location.hash.slice(2) ? 'cur' : ''}"><span class="n">⌂</span>Přehled</a>
   <a href="#/anki" class="${/^#\/anki(\/|$)/.test(location.hash) ? 'cur' : ''}"><span class="n">▤</span>Anki</a>
   ${window.QUIZZES?.length ? `<a href="#/kviz" class="${/^#\/kviz(\/|$)/.test(location.hash) ? 'cur' : ''}"><span class="n">?</span>Kvízy</a>` : ''}
   </div><div class="snav"><div class="grp">Témata</div>
@@ -276,7 +274,7 @@ function route() {
   m.className = i >= 0 ? 'topic' : '';
   if (isAnki) h === 'anki' ? ankiList() : ankiDeck(h.slice(5)); else
   if (isQz) { qu ? (qz = { qu, queue: [] }, qzRender()) : qzList(); } else
-  m.innerHTML = q ? search(h.slice(3)) : i >= 0 ? topicHTML(topics[i], i) : h === 'mapa' && window.WIDGETS?.mapa ? mapHTML() : home();
+  m.innerHTML = q ? search(h.slice(3)) : i >= 0 ? topicHTML(topics[i], i) : home();
   $$('.wg').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
   document.title = (i >= 0 ? topics[i].title + ' – ' : '') + SUBJECT.name;
   if (!q && document.activeElement !== $('#q')) window._q = '';

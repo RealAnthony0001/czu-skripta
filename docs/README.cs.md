@@ -31,7 +31,6 @@ Každý předmět je rozdělený na témata a každé téma má stejné pořadí
 | **Témata** | Definice, výklad a řešené příklady podle přednášek a cvičení |
 | **Diagramy** | Číslované obrázky nakreslené k textu, s popiskem, jak je číst |
 | **Interaktivní prvky** | Algoritmy krok za krokem, převodníky čísel, pravdivostní tabulky a další |
-| **Myšlenkové mapy** | Celý předmět na jedné mapě, kterou jde přibližovat, s odkazy na témata |
 | **Kartičky** | Zkoušení přímo v prohlížeči, nebo stažení předmětu do Anki |
 | **Kvízy** | Otázky, které se opakují, dokud si je nezapamatuješ (právo a angličtina) |
 | **Hledání** | Jedno hledání ve všech předmětech |
@@ -56,11 +55,8 @@ Každý předmět je rozdělený na témata a každé téma má stejné pořadí
     <td width="50%"><img src="screenshots/diagram.webp" alt="Diagram"><p align="center"><b>Diagramy</b><br>Obrázky hned u textu, který vysvětlují</p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="screenshots/map.webp" alt="Myšlenková mapa"><p align="center"><b>Myšlenková mapa</b><br>Jak spolu témata souvisejí</p></td>
     <td width="50%"><img src="screenshots/cards.webp" alt="Kartičky"><p align="center"><b>Kartičky</b><br>Balíček ke každému tématu</p></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="screenshots/home.webp" width="70%" alt="Předměty"><p align="center"><b>Předměty</b><br>Tady všechno začíná</p></td>
+    <td width="50%"><img src="screenshots/home.webp" alt="Předměty"><p align="center"><b>Předměty</b><br>Tady všechno začíná</p></td>
   </tr>
 </table>
 

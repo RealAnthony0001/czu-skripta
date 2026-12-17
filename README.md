@@ -31,7 +31,6 @@ Each subject is split into topics, and each topic follows the same order: the es
 | **Topics** | Definitions, explanations and worked examples, based on the lectures and seminars |
 | **Diagrams** | Numbered figures drawn for the text, with a caption that says how to read them |
 | **Interactive widgets** | Algorithms step by step, number converters, truth tables and more |
-| **Mind maps** | The whole subject on one zoomable map, with links to the topics |
 | **Flashcards** | Practice in the browser, or download a subject for Anki |
 | **Quizzes** | Questions that repeat until you remember them, in Law and English |
 | **Search** | One search across every subject |
@@ -56,11 +55,8 @@ Each subject is split into topics, and each topic follows the same order: the es
     <td width="50%"><img src="docs/screenshots/diagram.webp" alt="Diagram"><p align="center"><b>Diagrams</b><br>Figures next to the text they explain</p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/map.webp" alt="Mind map"><p align="center"><b>Mind map</b><br>How the topics fit together</p></td>
     <td width="50%"><img src="docs/screenshots/cards.webp" alt="Flashcards"><p align="center"><b>Flashcards</b><br>A deck for every topic</p></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="docs/screenshots/home.webp" width="70%" alt="Subjects"><p align="center"><b>Subjects</b><br>Everything starts here</p></td>
+    <td width="50%"><img src="docs/screenshots/home.webp" alt="Subjects"><p align="center"><b>Subjects</b><br>Everything starts here</p></td>
   </tr>
 </table>
 

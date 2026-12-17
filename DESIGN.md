@@ -46,7 +46,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 ## Layout and composition
 
 - Horní lišta: drobečková navigace (Skripta / předmět, kód, verze), hledání (`/`) na rozcestníku i v předmětech s filtrem výsledků podle předmětu a volbou rozsahu v předmětu, týden semestru (akcentní štítek), GitHub, motiv. Pole, štítek týdne i tlačítka mají na desktopu výšku 30 px.
-- Strom navigace vlevo (256 px): záložky (`SUBJECT.groups`), filtr cvičení (`SUBJECT.sems`), postup naučeného, Přehled, Myšlenková mapa, Anki, Kvízy (má-li předmět), témata se štítky `C1…`/`P1…`, pod aktuálním tématem vnořený obsah stránky (sekce, časté chyby, otázky) se zvýrazněním aktuální sekce
+- Strom navigace vlevo (256 px): záložky (`SUBJECT.groups`), filtr cvičení (`SUBJECT.sems`), postup naučeného, Přehled, Anki, Kvízy (má-li předmět), témata se štítky `C1…`/`P1…`, pod aktuálním tématem vnořený obsah stránky (sekce, časté chyby, otázky) se zvýrazněním aktuální sekce
 - Hlavní plocha (max 1320 px, container query): textový sloupec + okraj `--mw = min(290px, 30cqi)` s mezerou 40 px, pokud je obsah ≥ 800 px; jinak jeden sloupec a marginálie jsou odstavce s linkou nad sebou
 - Široké prvky (srovnání, tabulky, postupy, widgety, obrázky s viewBox ≥ 900) jdou přes text i okraj a čistí plovoucí poznámky (`clear: right`)
 - Hlavička tématu: `Předmět § n`, název, podtitul (serif kurzíva), meta řádek: štítky cvičení, zdroj (`where`, např. „Přednáška 6 + Cvičení 3“), počty sekcí a otázek, „z podkladů“ / „doplněno mimo podklady“, přepínač „označit jako naučené“
@@ -66,7 +66,6 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - Otázky: seznam s +/–, odpovědi serifem; kartičky a kvízy mezi linkami
 - Štítky: `C1…` cvičení (akcent), `P1…` přednášky (barva podle čísla), kód předmětu – mono 11 px s tenkým rámem
 - Tlačítka: sekundární (průhledné s okrajem), primární `.on` (akcent); „označit jako naučené“ je textový přepínač v meta řádku
-- Myšlenková mapa: záměrně „ručně kreslená“ (výjimka ze střídmosti – jde o hravý nástroj na opakování)
 
 ## Diagramy
 
