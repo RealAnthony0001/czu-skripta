@@ -10,7 +10,7 @@ DESIGN.md               design systém (tokeny, typografie, rozvržení, kompone
 assets/search.js        společné hledání na rozcestníku a v předmětech, načíst před app.js
 assets/app.js           společný engine (vykreslení témat, hledání, kartičky)
 assets/style.css        styly (tmavý/světlý motiv přes CSS proměnné); vzhled řídí DESIGN.md
-assets/fonts/           self-hostované Noto Sans + Noto Sans Math / Literata / IBM Plex Mono (woff2 + fonts.css, OFL)
+assets/fonts/           self-hostované Noto Sans + Noto Sans Math / Literata / JetBrains Mono (woff2 + fonts.css, OFL)
 assets/dg.js            SVG helpery pro diagramy (DG)
 assets/dg-net.js        realistické ilustrace (NET, z cvut-skripta): počítače, deska, čipy, RAM, disk, AP, okna, soubory, osoby, telefon …; styly .nv-* v style.css
 subjects/<předmět>/index.html    stránka předmětu: window.SUBJECT + seznam <script> s tématy
