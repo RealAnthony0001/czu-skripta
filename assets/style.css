@@ -612,3 +612,11 @@ details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
 #reading input[type=range]{width:100%;margin:0;height:26px;accent-color:var(--accent);cursor:pointer}
 #reading output{font:13px var(--mono);color:var(--muted)}
 #reading-reset{font-size:13px;margin-top:12px;text-decoration:underline}
+
+/* Soustředění platí jen při čtení tématu. Přehledy a hledání si ponechají navigaci. */
+body:not(:has(main.topic)) .focus-option{display:none}
+.focus-option{cursor:pointer;border-top:1px solid var(--line);padding-top:12px}
+#focus-reading{accent-color:var(--accent);width:18px;height:18px}
+.focus-reading body:has(main.topic) .layout{grid-template-columns:minmax(0,1fr)}
+.focus-reading body:has(main.topic) :is(nav.side,.top .burger,.top .repo,.top .week,.top .ver,.top #q,.top #sbtn){display:none}
+.focus-reading main.topic,.focus-reading main.topic article{margin-inline:auto}

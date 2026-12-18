@@ -22,6 +22,8 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 ## Typography
 
+Režim soustředění v panelu Aa skryje v tématu boční navigaci, hledání, týden, verzi a odkaz na GitHub. Článek se vycentruje. V přehledu zůstává navigace dostupná. Volba se ukládá samostatně jako `focusReading`.
+
 Panel Aa v horní liště ukládá do localStorage (`reading`) písmo výkladu (Literata nebo Noto Sans), velikost 15–24 px, řádkování 1,4–2 a šířku sloupce 48–76 ch. Výchozí šířka 62 ch odpovídá přibližně 60–75 znakům podle textu. Běžné odstavce mají rozestup 14 px. Okraj se připočítává k šířce výkladu. Na úzké obrazovce má přednost dostupné místo.
 
 - Text: Literata (variabilní, optická velikost automaticky) 400/400i/600 (17 px / 1.7) – čtení

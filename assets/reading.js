@@ -30,6 +30,7 @@
     root.style.setProperty('--reading-font', 'var(--' + options.font + ')');
   }
   apply();
+  root.classList.toggle('focus-reading', read('focusReading') === true);
 
   addEventListener('DOMContentLoaded', () => {
     const theme = document.getElementById('theme');
@@ -62,8 +63,16 @@
       ${ranges.map(([key, label, min, max, step]) => `
         <label class="reading-row" for="read-${key}">${label}<output for="read-${key}"></output></label>
         <input type="range" id="read-${key}" name="${key}" min="${min}" max="${max}" step="${step}">`).join('')}
+      <label class="reading-row focus-option">Režim soustředění<input type="checkbox" id="focus-reading"></label>
       <button class="lnk" id="reading-reset">Obnovit výchozí sazbu</button>`;
     document.body.append(panel);
+    const focus = panel.querySelector('#focus-reading');
+    focus.checked = root.classList.contains('focus-reading');
+    focus.onchange = () => {
+      root.classList.toggle('focus-reading', focus.checked);
+      document.body.classList.remove('nav');
+      save('focusReading', focus.checked);
+    };
     const font = panel.querySelector('select');
     function sync() {
       font.value = options.font;
@@ -78,6 +87,7 @@
       save('reading', options);
     }
     panel.oninput = ({ target }) => {
+      if (target === focus) return;
       options[target.name] = target === font ? font.value : target.valueAsNumber;
       update();
     };

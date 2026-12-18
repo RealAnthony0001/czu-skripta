@@ -305,6 +305,7 @@ addEventListener('DOMContentLoaded', () => {
     const b = Object.assign(document.createElement('button'), { id: 'sbtn', textContent: '⌕', title: 'Hledat', onclick: () => { document.body.classList.toggle('srch'); i.focus(); } });
     $('.top h1').after(i); i.before(b); }
   addEventListener('keydown', e => { const i = $('#q'), a = document.activeElement, typing = /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);
+    if (e.key === '/' && i.getClientRects().length === 0 && document.documentElement.classList.contains('focus-reading') && $('main.topic')) return;
     if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey) { e.preventDefault(); document.body.classList.add('srch'); i.focus(); }
     else if (e.key === 'Escape' && a === i) { i.value = window._q = ''; i.blur(); document.body.classList.remove('srch'); location.hash = '#/'; } });
   $('#burger').onclick = () => document.body.classList.toggle('nav');
