@@ -10,6 +10,7 @@
   --bad:oklch(0.72 0.17 18);--ex:oklch(0.77 0.12 350);--ok:oklch(0.78 0.13 155);
   --tint:16%;
   --serif:"Literata","Noto Sans","Noto Sans Math",Georgia,serif;--sans:"Noto Sans","Noto Sans Math",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono","Noto Sans Math",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --reading-size:17px;--reading-leading:1.7;--reading-width:62ch;--reading-font:var(--serif);
   --r:3px;--top:48px;--ease:cubic-bezier(.2,.7,.3,1);
   --mw:0px;--gap:0px; /* šířka okraje (marginálií) – nastaví se jen na širokém obsahu */
   color-scheme:dark}
@@ -101,7 +102,9 @@ nav.side .grp{font:600 12px var(--sans);color:var(--muted);margin:14px 18px 4px}
 @container (min-width:800px){
   article{--mw:min(290px,30cqi);--gap:40px}
 }
-article{counter-reset:fig ex;font:16.5px/1.62 var(--serif)}
+article{counter-reset:fig ex;font:var(--reading-size)/var(--reading-leading) var(--reading-font);
+  max-width:calc(var(--reading-width) + var(--mw) + var(--gap));overflow-wrap:anywhere}
+article .hero p,article .box.def .lb,article .vx,article details.qa .a,article .fc .a{font-family:var(--reading-font);font-size:var(--reading-size);line-height:var(--reading-leading)}
 article section{margin:0 0 40px}
 /* běžný text drží šířku textového sloupce, okraj zůstává pro marginálie */
 article section>*{max-width:calc(100% - var(--mw) - var(--gap))}
@@ -115,7 +118,7 @@ figure.fig.wide>.dg{grid-column:1/-1}
 article section>h3{position:relative;margin:0 0 12px;font-size:23px;line-height:1.2;cursor:pointer;user-select:none;max-width:none}
 article section>h3 .sn{position:absolute;right:100%;margin-right:16px;top:6px;font:500 13px var(--mono);color:var(--accent);white-space:nowrap;font-stretch:100%}
 article section.fold>*:not(h3){display:none}article section.fold{margin-bottom:12px}article section.fold>h3{color:var(--muted)}
-article p{margin:0 0 12px}
+article p{margin:0 0 14px}
 article ul,article ol{margin:0 0 12px;padding-left:22px}article li{margin:3px 0}article li::marker{color:var(--muted)}
 article b{font-weight:600}
 
@@ -514,11 +517,10 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 body{font-size:14.5px}
 main{padding:22px 32px 72px 60px}
 .hero{margin-bottom:18px}.hero h2{font-size:30px;margin-bottom:6px}.hero p{font-size:15.5px}.meta{margin-top:8px}
-article{font:15.5px/1.55 var(--serif)}
 article section{margin:0 0 26px}
-article p{margin:0 0 8px}article ul,article ol{margin:0 0 8px}article li{margin:2px 0}
-.box{margin:0 0 10px}.mn{font-size:13px;margin-bottom:12px}
-figure,.vz{margin:6px 0 18px}figcaption,.cap{font-size:13px;margin-top:6px}
+article ul,article ol{margin:0 0 8px}article li{margin:2px 0}
+.box{margin:0 0 10px}.mn{font-size:14px;margin-bottom:12px}
+figure,.vz{margin:6px 0 18px}figcaption,.cap{font-size:14px;margin-top:6px}
 table{font-size:13.5px}th,td{padding:5px 12px 5px 0}
 .flow{margin-top:14px}.tl{margin:10px 0 4px}
 details.qa summary{padding:7px 0}details.qa .a{font-size:14.5px;padding-bottom:9px}.qa-card{margin-bottom:18px}
@@ -597,3 +599,16 @@ details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
 .mx .mmb{padding:0 .12em}.mx .mmb::before,.mx .mmb::after{content:"";position:absolute;top:0;bottom:0;width:.28em;border:.08em solid currentColor}.mx .mmb::before{left:0;border-right:0}.mx .mmb::after{right:0;border-left:0}
 .mx .mmsc{display:inline-flex;align-items:flex-start;vertical-align:middle}.mx .mmsc sup{line-height:1;vertical-align:.1em}
 .mx .mrt{align-items:center;vertical-align:middle}.mx .mrt .msurd{align-self:center;transform:scaleY(1.85);transform-origin:50% 60%}
+
+/* Nastavení čtení */
+#aa{font:600 16px var(--serif);padding-block:2px}
+#reading{position:fixed;inset:calc(var(--top) + 6px) 8px auto auto;margin:0;
+  width:min(320px,100% - 16px);max-height:calc(100dvh - var(--top) - 16px);overflow:auto;
+  padding:16px 18px;background:var(--panel);color:var(--text);border:1px solid var(--line2);
+  border-radius:8px;box-shadow:0 8px 32px #0003;font:14px/1.5 var(--sans)}
+.reading-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}
+.reading-row:first-child{margin:0;font-size:16px}
+#reading select{font:inherit;background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:4px;padding:5px}
+#reading input[type=range]{width:100%;margin:0;height:26px;accent-color:var(--accent);cursor:pointer}
+#reading output{font:13px var(--mono);color:var(--muted)}
+#reading-reset{font-size:13px;margin-top:12px;text-decoration:underline}

@@ -12,6 +12,25 @@
   const saved = read('theme');
   root.dataset.theme = themes.includes(saved) ? saved : 'dark';
 
+  const defaults = { size: 17, leading: 1.7, width: 62, font: 'serif' };
+  const options = { ...defaults, ...read('reading') };
+  const ranges = [
+    ['size', 'Velikost písma', 15, 24, 1, ' px'],
+    ['leading', 'Řádkování', 1.4, 2, 0.1, ''],
+    ['width', 'Šířka textu', 48, 76, 2, ' ch']
+  ];
+  for (const [key, , min, max] of ranges) {
+    if (!Number.isFinite(options[key]) || options[key] < min || options[key] > max) options[key] = defaults[key];
+  }
+  if (options.font !== 'sans') options.font = 'serif';
+  function apply() {
+    root.style.setProperty('--reading-size', options.size + 'px');
+    root.style.setProperty('--reading-leading', options.leading);
+    root.style.setProperty('--reading-width', options.width + 'ch');
+    root.style.setProperty('--reading-font', 'var(--' + options.font + ')');
+  }
+  apply();
+
   addEventListener('DOMContentLoaded', () => {
     const theme = document.getElementById('theme');
     function showTheme() {
@@ -27,5 +46,45 @@
       showTheme();
     };
     showTheme();
+
+    theme.insertAdjacentHTML('beforebegin', `
+      <button id="aa" popovertarget="reading" aria-label="Nastavení čtení" title="Nastavení čtení">Aa</button>`);
+    const panel = document.createElement('div');
+    panel.id = 'reading';
+    panel.setAttribute('popover', 'auto');
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-labelledby', 'reading-title');
+    panel.innerHTML = `
+      <div class="reading-row"><strong id="reading-title">Nastavení čtení</strong>
+        <button popovertarget="reading" popovertargetaction="hide" aria-label="Zavřít">×</button></div>
+      <label class="reading-row">Písmo výkladu<select name="font">
+        <option value="serif">Literata</option><option value="sans">Noto Sans</option></select></label>
+      ${ranges.map(([key, label, min, max, step]) => `
+        <label class="reading-row" for="read-${key}">${label}<output for="read-${key}"></output></label>
+        <input type="range" id="read-${key}" name="${key}" min="${min}" max="${max}" step="${step}">`).join('')}
+      <button class="lnk" id="reading-reset">Obnovit výchozí sazbu</button>`;
+    document.body.append(panel);
+    const font = panel.querySelector('select');
+    function sync() {
+      font.value = options.font;
+      for (const [key, , , , , unit] of ranges) {
+        panel.querySelector('#read-' + key).value = options[key];
+        panel.querySelector('output[for="read-' + key + '"]').value = options[key].toLocaleString('cs') + unit;
+      }
+    }
+    function update() {
+      apply();
+      sync();
+      save('reading', options);
+    }
+    panel.oninput = ({ target }) => {
+      options[target.name] = target === font ? font.value : target.valueAsNumber;
+      update();
+    };
+    panel.querySelector('#reading-reset').onclick = () => {
+      Object.assign(options, defaults);
+      update();
+    };
+    sync();
   });
 })();
