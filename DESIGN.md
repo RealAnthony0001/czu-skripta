@@ -31,7 +31,8 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 ## Color
 
 - Grafit s nízkou chromou (hue 250) + rumělkový akcent (hue 33), sémantické barvy stejné světlosti (def modrá, warn jantar, ex růžová, ok zelená, bad červená). Každá sekce tématu má vlastní barvu `--sc` (střídá se def → ok → warn → ex → accent): nadpis a jeho linka, číslo sekce, tučný text, horní linka srovnání, čísla postupů a časové osy. Definice, citace, příklady a marginálie mají jemnou tintu své barvy.
-- Dark: bg `oklch(0.145 0.006 250)`, panel `0.172`, panel2 `0.205`, text `0.93`, muted `0.72`, line `0.27`, line2 `0.41`, accent `oklch(0.70 0.18 33)`
+- Dark: bg `oklch(0.225 0.006 250)`, panel `0.255`, panel2 `0.29`, text `0.91`, muted `0.72`, line `0.34`, line2 `0.49`, accent `oklch(0.70 0.18 33)`
+- Sépie používá krémové pozadí `#f6efdf`, text `#382b20` a světlé diagramy. Tlačítko motivu střídá grafit, světlý motiv a sépii. Volba je společná pro celý web.
 - Light: bg `oklch(0.975 0.003 250)`, panel `0.995`, panel2 `0.95`, text `0.22`, muted `0.47`, line `0.89`, line2 `0.72`, accent `oklch(0.54 0.19 32)`
 - Tinty `--*-s` jsou barva míchaná do `--panel` (neprůhledné – v diagramech nesmí prosvítat hrany)
 - Štítky přednášek `P1…` (`.lec.p`): odstín podle čísla přednášky (`--lh`), světlost a chroma podle motivu (`--lcl`: 0.76 tmavý / 0.50 světlý, chroma 0.12) – čitelné v obou režimech

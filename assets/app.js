@@ -24,7 +24,6 @@ const semPills = t => SEMS ? (t.sem || []).map(n => `<span class="lec sem" title
 const semBar = big => SEMS ? `<div class="sems${big ? ' big' : ''}">${big ? '<span class="lb">Filtr podle cvičení</span>' : ''}<button data-sem="0" class="${curS ? '' : 'on'}">Vše</button>${SEMS.map(x => `<button data-sem="${x.n}" class="${curS === x.n ? 'on' : ''}" title="Cvičení ${x.n}: ${x.h}">${big ? `C${x.n} · ${x.h}` : 'C' + x.n}</button>`).join('')}</div>` : '';
 const gTabs = big => GROUPS ? `<div class="gtabs${big ? ' big' : ''}">${GROUPS.map(g => `<button data-grp="${g.id}" class="${g.id === curG ? 'on' : ''}">${big ? (g.icon || '') + ' ' + g.name : g.short || g.name}${big ? ` <small>${topics.filter(t => !locked(t) && t.group === g.id).length}</small>` : ''}</button>`).join('')}</div>` : '';
 
-const setTheme = t => { document.documentElement.dataset.theme = t; store.set('theme', t); $('#theme').innerHTML = t === 'dark' ? '☀<span class="thl"> Světlý</span>' : '☾<span class="thl"> Tmavý</span>'; $('#theme').title = 'Přepnout motiv' };
 
 // interaktivní bloky: { t: 'widget', name, title, x } – kód widgetu je v <předmět>/*.js a registruje se do window.WIDGETS[name] = (element, blok) => …
 // tělo rámečku: x = úvodní věta, volitelně items = odrážky (definice, příklady, upozornění)
@@ -301,7 +300,6 @@ const ankiTxt = () => {
 const ankiDl = () => Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([ankiTxt()], { type: 'text/plain' })), download: `anki-${SUBJECT.id}.txt` }).click();
 addEventListener('DOMContentLoaded', () => {
   topics = T.sort((a, b) => a.order - b.order);
-  $('#theme').onclick = () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
   // hledání v liště (jedno pole, nepřekresluje se při psaní); na mobilu se otevírá tlačítkem 🔍
   { const i = Object.assign(document.createElement('input'), { id: 'q', type: 'search', placeholder: qPh(), 'aria-label': 'Hledat ve skriptech', onfocus: () => loadOthers(), oninput: e => { window._q = e.target.value.trim(); if (window._q.length > 1) location.hash = '#/?q=' + encodeURIComponent(window._q); else if (location.hash.startsWith('#/?q=')) location.hash = '#/'; } });
     const b = Object.assign(document.createElement('button'), { id: 'sbtn', textContent: '⌕', title: 'Hledat', onclick: () => { document.body.classList.toggle('srch'); i.focus(); } });
@@ -310,6 +308,6 @@ addEventListener('DOMContentLoaded', () => {
     if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey) { e.preventDefault(); document.body.classList.add('srch'); i.focus(); }
     else if (e.key === 'Escape' && a === i) { i.value = window._q = ''; i.blur(); document.body.classList.remove('srch'); location.hash = '#/'; } });
   $('#burger').onclick = () => document.body.classList.toggle('nav');
-  setTheme(store.get('theme', 'dark')); route();
+  route();
 });
 addEventListener('hashchange', route);
