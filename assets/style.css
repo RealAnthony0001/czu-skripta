@@ -569,7 +569,7 @@ details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 /* matematická sazba (assets/math.js, SUBJECT.math): $…$ v řádku, $$…$$ samostatně */
-.mx{font-family:"STIX Two Math","STIX Two Text","Cambria Math","Latin Modern Math","Times New Roman",serif;font-size:1.08em;font-style:normal;white-space:normal;line-height:1.35}
+.mx{font-family:"Latin Modern Roman","Latin Modern Math","Cambria Math",serif;font-size:1em;font-style:normal;white-space:normal;line-height:1.35}
 .mx .mfrac,.mx .munder,.mx .mlr,.mx sup,.mx sub{white-space:nowrap}
 .mx i{font-style:italic;padding-right:.04em}.mx b{font-weight:700}.mx .mrm{font-style:normal}
 .mx.mdisp{display:block;text-align:center;margin:.7em 0;font-size:1.18em;white-space:normal;overflow-x:auto;overflow-y:hidden;padding:.15em 0}
