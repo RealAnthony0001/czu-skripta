@@ -23,7 +23,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 ## Typography
 
 - Text: Literata (variabilní, optická velikost automaticky) 400/400i/600 (15.5 px / 1.55) – čtení
-- UI, nadpisy, popisky, tabulky: IBM Plex Sans (variabilní; nadpisy `font-stretch: 85 %`, váha 600)
+- UI, nadpisy, popisky, tabulky: Noto Sans se záložním Noto Sans Math pro symboly (variabilní; nadpisy `font-stretch: 85 %`, váha 600)
 - Mono: IBM Plex Mono – čísla sekcí/obrázků, kódy, štítky přednášek a cvičení, `code`
 - Scale: 30 h1 · 20 h2 sekce · 15.5 podtitul (serif kurzíva) · 15.5 text · 13–13.5 okraj, popisky a tabulky · 12 mono štítky
 - Velká písmena jen u štítku „DEFINICE“; žádné kickery nad nadpisem
@@ -59,7 +59,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - Citace zákona (`law`): kurzíva, odkaz na paragraf jako štítek
 - Příklad: číslovaný („Příklad 15.1“), mezi dvěma linkami
 - Zapamatuj si / Pozor: marginálie (★ / ▲)
-- Výukové tabulky (`table` a `grid`) používají styl **4A·1 – Jemné pruhy**. Mřížka má linky 1 px, rohy 2 px a odsazení buněk 4 × 10 px. Záhlaví používá IBM Plex Mono 11 px, podklad `--def-s` a modrou linku 2 px. První sloupec je tučný modrý, druhý IBM Plex Mono 12,5 px, ostatní IBM Plex Sans 13,5 px s tabulkovými číslicemi. Sudé řádky mají pozadí `--panel2`. Na mobilu se odsazení zúží a široké tabulky lze posouvat vodorovně.
+- Výukové tabulky (`table` a `grid`) používají styl **4A·1 – Jemné pruhy**. Mřížka má linky 1 px, rohy 2 px a odsazení buněk 4 × 10 px. Záhlaví používá IBM Plex Mono 11 px, podklad `--def-s` a modrou linku 2 px. První sloupec je tučný modrý, druhý IBM Plex Mono 12,5 px, ostatní Noto Sans 13,5 px s tabulkovými číslicemi. Sudé řádky mají pozadí `--panel2`. Na mobilu se odsazení zúží a široké tabulky lze posouvat vodorovně.
 - Binární sloupce v tabulkách (`grid`): bitové buňky (mono, rámeček `--line2`), tabulka jen tak široká jako obsah; má-li tabulka záporná čísla, první bit (znaménko) je podbarvený `--def`
 - Srovnání A × B (2 sloupce): „zrcadlo“ – levý sloupec zarovnaný doprava, pravý doleva, mezi nimi úzký pruh (`--panel2`) se znakem × v hlavičce (jen má-li nadpis bloku „×“ nebo žádný nadpis); stejný počet bodů → páry po řádcích s linkou, a začínají-li oba body stejným „Hledisko:“, hledisko (mono, verzálky) stojí v pruhu; jiný počet bodů → sloupce nezávisle bez párování. 3+ sloupce: sloupce oddělené svislou linkou. Pod srovnáním „Srozumitelně“ serifem
 - Widget: obrázek (`fig`), návod a řešení jako text, pak „▸ Vyzkoušej si“ a jediný hairline rám
