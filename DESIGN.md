@@ -22,7 +22,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 ## Typography
 
-- Text: IBM Plex Serif 400/400i/600 (15.5 px / 1.55) – čtení
+- Text: Literata (variabilní, optická velikost automaticky) 400/400i/600 (15.5 px / 1.55) – čtení
 - UI, nadpisy, popisky, tabulky: IBM Plex Sans (variabilní; nadpisy `font-stretch: 85 %`, váha 600)
 - Mono: IBM Plex Mono – čísla sekcí/obrázků, kódy, štítky přednášek a cvičení, `code`
 - Scale: 30 h1 · 20 h2 sekce · 15.5 podtitul (serif kurzíva) · 15.5 text · 13–13.5 okraj, popisky a tabulky · 12 mono štítky

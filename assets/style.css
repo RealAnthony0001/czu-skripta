@@ -9,7 +9,7 @@
   --def:oklch(0.76 0.11 240);--law:oklch(0.86 0.12 100);--tip:oklch(0.86 0.01 250);--warn:oklch(0.80 0.14 72);
   --bad:oklch(0.72 0.17 18);--ex:oklch(0.77 0.12 350);--ok:oklch(0.78 0.13 155);
   --tint:16%;
-  --serif:"IBM Plex Serif","IBM Plex Sans",Georgia,serif;--sans:"IBM Plex Sans",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --serif:"Literata","IBM Plex Sans",Georgia,serif;--sans:"IBM Plex Sans",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --r:3px;--top:48px;--ease:cubic-bezier(.2,.7,.3,1);
   --mw:0px;--gap:0px; /* šířka okraje (marginálií) – nastaví se jen na širokém obsahu */
   color-scheme:dark}
