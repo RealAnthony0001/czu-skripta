@@ -96,6 +96,20 @@ function block(b) {
 // štítky přednášek (t.lec): odstín podle čísla, světlost podle motivu (CSS .lec.p)
 const lecPills = (t, long) => semPills(t) + (t.lec || []).map(n => `<span class="lec p" title="Přednáška ${n}" style="--lh:${Math.round(n * 137.5 % 360)}">${long ? 'Přednáška ' : 'P'}${n}</span>`).join('');
 const sid = (t, i) => `${t.id}-s${i}`;
+// Nezalomitelné mezery patří jen do zobrazeného textu. Zdroj pro hledání a Anki zůstává beze změny.
+function czechSpacing(text) {
+  return text.replace(/\$\$[^$]+\$\$|\$[^$]+\$|(?<![^\s(„«])[kKsSvVzZoOuU] (?=\S|$)|\d (?=(?:%|‰|°C|Kč|EUR|€|USD|[kMGT]?i?B|[kMGT]?bit|[kMGT]?Hz|[mun]?s|min|h|[cmk]?m[²³]?|[mk]?g|[mk]?l|[kmM]?W|[km]?V)(?![\p{L}\d]))/gu,
+    match => match.startsWith('$') ? match : match.slice(0, -1) + '\u00a0');
+}
+function spaceArticle(root) {
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  while (walker.nextNode()) {
+    const n = walker.currentNode;
+    if (!n.data.includes(' ') || n.parentElement.closest('svg,code,kbd,pre,script,style,button,select,textarea,.mx,.mo,.bits,.wg,[lang="en"]')) continue;
+    const spaced = czechSpacing(n.data);
+    if (spaced !== n.data) n.data = spaced;
+  }
+}
 function topicHTML(t, i) {
   const src = t.src === 'doplneno' ? '<span class="badge sup" title="K tématu nebyly podklady – ověř v zákoně">doplněno mimo podklady</span>' : '<span class="badge src">z podkladů</span>';
   const sameG = x => !GROUPS || !x.group || !t.group || x.group === t.group, prev = topics.slice(0, i).reverse().find(x => !locked(x) && sameG(x)), next = topics.slice(i + 1).find(x => !locked(x) && sameG(x));
@@ -264,6 +278,7 @@ function route() {
   if (isAnki) h === 'anki' ? ankiList() : ankiDeck(h.slice(5)); else
   if (isQz) { qu ? (qz = { qu, queue: [] }, qzRender()) : qzList(); } else
   m.innerHTML = q ? search(h.slice(3)) : i >= 0 ? topicHTML(topics[i], i) : home();
+  if (i >= 0) spaceArticle(m);
   $$('.wg').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
   document.title = (i >= 0 ? topics[i].title + ' – ' : '') + SUBJECT.name;
   if (!q && document.activeElement !== $('#q')) window._q = '';
