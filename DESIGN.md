@@ -27,10 +27,10 @@ Režim soustředění v panelu Aa skryje v tématu boční navigaci, hledání, 
 Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo výkladu (Literata nebo Noto Sans), velikost 15–24 px, řádkování 1,4–2 a šířku sloupce 48–76 ch. Výchozí šířka 62 ch odpovídá přibližně 60–75 znakům podle textu. Běžné odstavce mají rozestup 14 px. Okraj se připočítává k šířce výkladu. Na úzké obrazovce má přednost dostupné místo.
 
 - V textu témat spojuje nezalomitelná mezera jednopísmenné předložky s dalším slovem a čísla s běžnými jednotkami. Sazba nemění zdroj, TeX, SVG, kód ani widgety.
-- Text: Literata (variabilní, optická velikost automaticky) 400/400i/600 (17 px / 1.7) – čtení
+- Text: Literata (variabilní, optická velikost automaticky) 400/400i/600 (16 px / 1.6) – čtení
 - UI, nadpisy, popisky, tabulky: Noto Sans se záložním Noto Sans Math pro symboly (variabilní; nadpisy `font-stretch: 85 %`, váha 600)
 - Mono: JetBrains Mono bez programátorských ligatur – čísla sekcí/obrázků, kódy, štítky přednášek a cvičení, `code`
-- Scale: 30 h1 · 20 h2 sekce · 17 podtitul (kurzíva) a text · 14 okraj a popisky · 13.5 tabulky · 12 mono štítky
+- Scale: 30 h1 · 20 h2 sekce · 16 podtitul (kurzíva) a text · 14 okraj a popisky · 13.5 tabulky · 12 mono štítky
 - Velká písmena jen u štítku „DEFINICE“; žádné kickery nad nadpisem
 
 ## Color

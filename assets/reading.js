@@ -12,7 +12,7 @@
   const saved = read('theme');
   root.dataset.theme = themes.includes(saved) ? saved : 'dark';
 
-  const defaults = { size: 17, leading: 1.7, width: 62, font: 'serif' };
+  const defaults = { size: 16, leading: 1.6, width: 62, font: 'serif' };
   const options = { ...defaults, ...read('reading') };
   const ranges = [
     ['size', 'Velikost písma', 15, 24, 1, ' px'],

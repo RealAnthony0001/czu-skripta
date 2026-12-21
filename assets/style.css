@@ -10,7 +10,7 @@
   --bad:oklch(0.81 0.115 18);--ex:oklch(0.82 0.12 350);--ok:oklch(0.81 0.13 155);
   --tint:16%;
   --serif:"Literata","Noto Sans","Noto Sans Math",Georgia,serif;--sans:"Noto Sans","Noto Sans Math",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono","Noto Sans Math",ui-monospace,SFMono-Regular,Menlo,monospace;
-  --reading-size:17px;--reading-leading:1.7;--reading-width:62ch;--reading-font:var(--serif);
+  --reading-size:16px;--reading-leading:1.6;--reading-width:62ch;--reading-font:var(--serif);
   --r:3px;--top:48px;--ease:cubic-bezier(.2,.7,.3,1);
   --mw:0px;--gap:0px; /* šířka okraje (marginálií) – nastaví se jen na širokém obsahu */
   color-scheme:dark}
