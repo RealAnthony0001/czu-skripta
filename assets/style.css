@@ -566,7 +566,6 @@ details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
   .top #sbtn{display:inline-flex;font-size:24px;line-height:1;min-width:34px;justify-content:center;padding:0 6px}
   .top #q{display:none;position:absolute;left:8px;right:8px;top:8px;height:32px;flex:none;z-index:2}body.srch .top #q{display:block}
   .top h1{font-size:13px}
-  .top #theme .thl{display:none}.top #theme{gap:0}
   .gtabs.big{flex-wrap:wrap}.gtabs.big button{flex:1 1 auto;padding:6px 10px}
   .home{padding:10px 16px 64px}
 }
@@ -606,11 +605,15 @@ details.qa[open] summary,details.qa summary:hover{color:var(--sc,var(--accent))}
 .mx .mrt{align-items:center;vertical-align:middle}.mx .mrt .msurd{align-self:center;transform:scaleY(1.85);transform-origin:50% 60%}
 
 /* Nastavení čtení */
-#aa{font:600 16px var(--serif);padding-block:2px}
-#reading{position:fixed;inset:calc(var(--top) + 6px) 8px auto auto;margin:0;
+#options-button{padding:4px 8px}
+#options,#reading{position:fixed;inset:calc(var(--top) + 6px) 8px auto auto;margin:0;
   width:min(320px,100% - 16px);max-height:calc(100dvh - var(--top) - 16px);overflow:auto;
   padding:16px 18px;background:var(--panel);color:var(--text);border:1px solid var(--line2);
   border-radius:8px;box-shadow:0 8px 32px #0003;font:14px/1.5 var(--sans)}
+#options{width:min(224px,100% - 16px);padding:5px}
+#options button{display:grid;grid-template-columns:24px auto;text-align:left;width:100%;height:42px;border:0;padding:0 10px;font-size:14px}
+#options button:is(:hover,:focus-visible){background:var(--panel2)}
+#options strong{font:600 16px var(--serif)}
 .reading-row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:12px}
 .reading-row:first-child{margin:0;font-size:16px}
 #reading select{font:inherit;background:var(--bg);color:var(--text);border:1px solid var(--line2);border-radius:4px;padding:5px}
@@ -623,5 +626,5 @@ body:not(:has(main.topic)) .focus-option{display:none}
 .focus-option{cursor:pointer;border-top:1px solid var(--line);padding-top:12px}
 #focus-reading{accent-color:var(--accent);width:18px;height:18px}
 .focus-reading body:has(main.topic) .layout{grid-template-columns:minmax(0,1fr)}
-.focus-reading body:has(main.topic) :is(nav.side,.top .burger,.top .repo,.top .week,.top .ver,.top #q,.top #sbtn){display:none}
+.focus-reading body:has(main.topic) :is(nav.side,.top .burger,.top .week,.top .ver,.top #q,.top #sbtn){display:none}
 .focus-reading main.topic,.focus-reading main.topic article{margin-inline:auto}

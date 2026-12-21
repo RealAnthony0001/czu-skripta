@@ -37,7 +37,7 @@
     function showTheme() {
       const i = themes.indexOf(root.dataset.theme);
       const next = (i + 1) % themes.length;
-      theme.innerHTML = ['☾', '☀', '◐'][next] + '<span class="thl">' + names[next] + '</span>';
+      theme.innerHTML = ['☾', '☀', '◐'][next] + '<span class="thl">Motiv · ' + names[next] + '</span>';
       theme.title = 'Motiv nyní „' + names[i] + '“, přepnout na „' + names[next] + '“';
       theme.setAttribute('aria-label', theme.title);
     }
@@ -49,7 +49,20 @@
     showTheme();
 
     theme.insertAdjacentHTML('beforebegin', `
-      <button id="aa" popovertarget="reading" aria-label="Nastavení čtení" title="Nastavení čtení">Aa</button>`);
+      <button id="options-button" popovertarget="options" aria-label="Nabídka" title="Nabídka">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <circle cx="4" cy="10" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="16" cy="10" r="1.6"/>
+        </svg>
+      </button>
+      <div id="options" popover="auto">
+        <button id="aa" popovertarget="reading"><strong>Aa</strong> Nastavení čtení</button>
+      </div>`);
+    const menu = document.getElementById('options');
+    const repo = document.querySelector('.top .repo');
+    repo.append('GitHub');
+    menu.append(theme, repo);
+    repo.addEventListener('click', () => menu.hidePopover());
+    menu.querySelector('#aa').onclick = () => menu.hidePopover();
     const panel = document.createElement('div');
     panel.id = 'reading';
     panel.setAttribute('popover', 'auto');

@@ -22,9 +22,9 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 ## Typography
 
-Režim soustředění v panelu Aa skryje v tématu boční navigaci, hledání, týden, verzi a odkaz na GitHub. Článek se vycentruje. V přehledu zůstává navigace dostupná. Volba se ukládá samostatně jako `focusReading`.
+Režim soustředění v panelu Aa skryje v tématu boční navigaci, hledání, týden a verzi. Článek se vycentruje. V přehledu zůstává navigace dostupná. Volba se ukládá samostatně jako `focusReading`.
 
-Panel Aa v horní liště ukládá do localStorage (`reading`) písmo výkladu (Literata nebo Noto Sans), velikost 15–24 px, řádkování 1,4–2 a šířku sloupce 48–76 ch. Výchozí šířka 62 ch odpovídá přibližně 60–75 znakům podle textu. Běžné odstavce mají rozestup 14 px. Okraj se připočítává k šířce výkladu. Na úzké obrazovce má přednost dostupné místo.
+Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo výkladu (Literata nebo Noto Sans), velikost 15–24 px, řádkování 1,4–2 a šířku sloupce 48–76 ch. Výchozí šířka 62 ch odpovídá přibližně 60–75 znakům podle textu. Běžné odstavce mají rozestup 14 px. Okraj se připočítává k šířce výkladu. Na úzké obrazovce má přednost dostupné místo.
 
 - V textu témat spojuje nezalomitelná mezera jednopísmenné předložky s dalším slovem a čísla s běžnými jednotkami. Sazba nemění zdroj, TeX, SVG, kód ani widgety.
 - Text: Literata (variabilní, optická velikost automaticky) 400/400i/600 (17 px / 1.7) – čtení
@@ -52,7 +52,7 @@ Panel Aa v horní liště ukládá do localStorage (`reading`) písmo výkladu (
 
 ## Layout and composition
 
-- Horní lišta: drobečková navigace (Skripta / předmět, kód, verze), hledání (`/`) na rozcestníku i v předmětech s filtrem výsledků podle předmětu a volbou rozsahu v předmětu, týden semestru (akcentní štítek), GitHub, motiv. Pole, štítek týdne i tlačítka mají na desktopu výšku 30 px.
+- Horní lišta: drobečková navigace (Skripta / předmět, kód, verze), hledání (`/`) na rozcestníku i v předmětech s filtrem výsledků podle předmětu a volbou rozsahu v předmětu, týden semestru (akcentní štítek) a tlačítko … s nabídkou nastavení čtení, motivu a odkazu na GitHub. Pole, štítek týdne i tlačítka mají na desktopu výšku 30 px.
 - Strom navigace vlevo (256 px): záložky (`SUBJECT.groups`), filtr cvičení (`SUBJECT.sems`), postup naučeného, Přehled, Anki, Kvízy (má-li předmět), témata se štítky `C1…`/`P1…`, pod aktuálním tématem vnořený obsah stránky (sekce, časté chyby, otázky) se zvýrazněním aktuální sekce
 - Hlavní plocha (max 1320 px, container query): textový sloupec + okraj `--mw = min(290px, 30cqi)` s mezerou 40 px, pokud je obsah ≥ 800 px; jinak jeden sloupec a marginálie jsou odstavce s linkou nad sebou
 - Široké prvky (srovnání, tabulky, postupy, widgety, obrázky s viewBox ≥ 900) jdou přes text i okraj a čistí plovoucí poznámky (`clear: right`)
