@@ -479,7 +479,7 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 .nv .nv-pcb{fill:oklch(0.27 0.04 160);stroke:var(--dvs)}:is([data-theme=light],[data-theme=sepia]) .nv .nv-pcb{fill:oklch(0.86 0.05 160)}
 .nv .nv-trace{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .nv .nv-blue{fill:var(--def)}.nv text.nv-on{fill:var(--bg);font:600 14px var(--sans)}
-.nv .nv-plat{fill:oklch(0.62 0.01 250);stroke:var(--dvs)}.nv .nv-arm{stroke:var(--dvs);stroke-width:4;stroke-linecap:round}
+.nv .nv-plat{fill:var(--panel2);stroke:var(--dvs)}.nv .nv-arm{stroke:var(--dvs);stroke-width:4;stroke-linecap:round}
 .nv .nv-app{fill:var(--bg);stroke:none}.nv .nv-isl{fill:oklch(0.08 0.004 250)}.nv .nv-bat{fill:none;stroke:var(--muted);stroke-width:1.2}.nv text.nv-tiny{font:10.5px var(--sans)}
 .nv .nv-dim{fill:oklch(0.05 0.004 250);opacity:.55}.nv .nv-cell{fill:var(--panel);stroke:var(--line);stroke-width:1}.nv .nv-gut{fill:var(--panel2)}.nv text.nv-ln{font:11px var(--mono);fill:var(--muted)}
 .nv tspan.t-M{fill:var(--muted)}.nv tspan.t-A{fill:var(--accent)}.nv tspan.t-D{fill:var(--def)}.nv tspan.t-W{fill:var(--warn)}.nv tspan.t-E{fill:var(--ex)}.nv tspan.t-O{fill:var(--ok)}
@@ -628,3 +628,18 @@ body:not(:has(main.topic)) .focus-option{display:none}
 .focus-reading body:has(main.topic) .layout{grid-template-columns:minmax(0,1fr)}
 .focus-reading body:has(main.topic) :is(nav.side,.top .burger,.top .week,.top .ver,.top #q,.top #sbtn){display:none}
 .focus-reading main.topic,.focus-reading main.topic article{margin-inline:auto}
+
+/* Kontrast diagramů. Obrys pod písmem oddělí popisek i od křížící se hrany. */
+.dg{--dvs:#a1adbb;--line2:var(--dvs)}
+:is([data-theme=light],[data-theme=sepia]) :is(.dg,figcaption,.wgv>.cap){
+  --muted:#414754;--accent:#852612;--def:#074779;--warn:#703d00;--ex:#802052;
+  --ok:#075229;--bad:#8b1526;--law:#564600;--dvs:#555f69;--line2:var(--dvs)}
+.dg svg text{paint-order:stroke fill;stroke:var(--panel);stroke-width:3px;stroke-linejoin:round}
+.dg svg text:is(.nv-st,.nv-chipt){stroke:var(--scr)}
+.dg svg text.nv-st.hi{fill:#ffd68b}
+.dg svg text:is(.nv-numt,.nv-mkt,.nv-on){stroke:var(--text)}
+.dg svg text.dim,.dg svg .nv-edge.dim{opacity:1}
+.dg svg text.dim{fill:var(--muted)}
+.dg svg text.rgb-label{fill:white;stroke:black}
+.dg svg text.print-label{fill:black;stroke:white}
+.dg svg text.nv-st tspan.t-O{fill:#8debb7}

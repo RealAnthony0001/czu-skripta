@@ -77,6 +77,7 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 ## Diagramy
 
 - Obecné diagramy: `assets/dg.js` (DG) a třídy `.dg` v `style.css`; bez rámu a pozadí, číslovaný popisek vedle na okraji (široké pod obrázkem)
+- Ve všech třech motivech mají popisky SVG kontrast alespoň 7:1 vůči obrysu pod písmem (WCAG 2.2, 1.4.6). U významových čar a obrysů kontroluj alespoň 3:1 vůči sousední ploše (1.4.11). Barvy ukázek RGB a CMY zůstávají pevné.
 - `max-width` z `DG.svg(w, h, body, max)` platí – malé diagramy (strukturogramy) se nenafukují na šířku sloupce
 - Abstraktní diagramy mají sjednocené silnější čáry (`.dg svg:not(.nv)`: hrany 2 px barvou `--dvs`, barevné 2.3 px, obrysy 1.4 px, kružnice 2 px)
 - Vzorce: `assets/math.js`, třídy `.mx*` v `style.css`; Latin Modern Roman + Latin Modern Math (velikost 117 % kvůli menší výšce malých písmen), proměnné kurzívou, zlomky a odmocniny kreslené v CSS

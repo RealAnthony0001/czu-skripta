@@ -341,14 +341,14 @@ const UPP = (() => {
     return svg(720, 250,
       `<rect x="20" y="20" width="320" height="200" rx="8" style="fill:#000"/>` +
       circ(150, 100, '#ff0000', 'screen') + circ(210, 100, '#00ff00', 'screen') + circ(180, 150, '#0000ff', 'screen') +
-      `<text x="132" y="86" style="fill:#fff;font-weight:700;text-anchor:middle">R</text><text x="228" y="86" style="fill:#000;font-weight:700;text-anchor:middle">G</text><text x="180" y="176" style="fill:#fff;font-weight:700;text-anchor:middle">B</text>` +
-      `<text x="180" y="124" style="fill:#000;font-weight:700;text-anchor:middle">bílá</text>` +
-      text(260, 40, 'RGB – aditivní', 'sm') + text(320, 214, 'světlo', 'e sm mu') +
+      `<text x="132" y="86" class="rgb-label" style="font-weight:700;text-anchor:middle">R</text><text x="228" y="86" class="print-label" style="font-weight:700;text-anchor:middle">G</text><text x="180" y="176" class="rgb-label" style="font-weight:700;text-anchor:middle">B</text>` +
+      `<text x="180" y="124" class="print-label" style="font-weight:700;text-anchor:middle">bílá</text>` +
+      text(260, 40, 'RGB – aditivní', 'sm rgb-label') + text(320, 214, 'světlo', 'e sm rgb-label') +
       `<rect x="380" y="20" width="320" height="200" rx="8" style="fill:#fff"/>` +
       circ(510, 100, '#00ffff', 'multiply') + circ(570, 100, '#ff00ff', 'multiply') + circ(540, 150, '#ffff00', 'multiply') +
-      `<text x="492" y="86" style="fill:#000;font-weight:700;text-anchor:middle">C</text><text x="588" y="86" style="fill:#000;font-weight:700;text-anchor:middle">M</text><text x="540" y="180" style="fill:#000;font-weight:700;text-anchor:middle">Y</text>` +
-      `<text x="540" y="124" style="fill:#fff;font-weight:700;text-anchor:middle">≈ černá</text>` +
-      `<text x="640" y="40" style="fill:#000;font-size:11px;text-anchor:middle">CMY – subtraktivní</text><text x="690" y="214" style="fill:#555;font-size:11px;text-anchor:end">pigment</text>`);
+      `<text x="492" y="86" class="print-label" style="font-weight:700;text-anchor:middle">C</text><text x="588" y="86" class="print-label" style="font-weight:700;text-anchor:middle">M</text><text x="540" y="180" class="print-label" style="font-weight:700;text-anchor:middle">Y</text>` +
+      `<text x="540" y="124" class="rgb-label" style="font-weight:700;text-anchor:middle">≈ černá</text>` +
+      `<text x="640" y="40" class="print-label" style="font-size:11px;text-anchor:middle">CMY – subtraktivní</text><text x="690" y="214" class="print-label" style="font-size:11px;text-anchor:end">pigment</text>`);
   };
 
   // 28) topologie sítě: sběrnice, hvězda, strom – počítače a přepínače
@@ -774,7 +774,7 @@ const UPP = (() => {
     const [hx, hy] = pol(80, 8), [sx, sy] = pol(80, -55), [tx, ty] = pol(80, 40);
     let o = N.t(160, 16, 'disk bez víka (shora)', 'nv-lab c') + N.r(28, 28, 264, 238, 'nv-body', 12) + [[40, 40], [280, 40], [40, 254], [280, 254]].map(([x, y]) => N.c(x, y, 4, 'nv-face')).join('');
     o += N.c(cx, cy, 108, 'nv-plat');
-    [46, 63, 97].forEach(r => { o += `<circle cx="${cx}" cy="${cy}" r="${r}" class="nv-ar" style="stroke:var(--dvo);stroke-width:1;opacity:.5"/>`; });
+    [46, 63, 97].forEach(r => { o += `<circle cx="${cx}" cy="${cy}" r="${r}" class="nv-ar" style="stroke:var(--dvs);stroke-width:1"/>`; });
     o += `<circle cx="${cx}" cy="${cy}" r="80" class="nv-ar s-D" style="stroke-width:3"/>` + `<path d="${arc(71, 89, -70, -40)}" class="f-A s-A" style="stroke-width:2"/>`;
     o += N.c(cx, cy, 20, 'nv-face') + N.c(cx, cy, 7, 'nv-body');
     o += `<path d="M262,236 L${hx + 4},${hy + 6}" class="nv-arm" style="stroke-width:7"/>` + N.c(262, 236, 15, 'nv-body') + N.c(262, 236, 5, 'nv-face') + N.r(hx - 6, hy - 4, 14, 9, 'm-W', 2);
@@ -797,7 +797,7 @@ const UPP = (() => {
     const N = NET, st = 'LLPPPLLLPL', w = 54, x0 = 190, bits = [...st].map((c, i) => (c !== (i ? st[i - 1] : 'L') ? '1' : '0')).join('');
     // disk s výřezem
     let o = N.c(86, 118, 70, 'nv-plat') + N.c(86, 118, 16, 'nv-face') + N.c(86, 118, 7, 'nv-body') +
-      `<path d="M86,118 m-58,0 a58,58 0 1 1 116,0 a54,54 0 1 1 -108,0 a50,50 0 1 1 100,0 a46,46 0 1 1 -92,0" class="nv-ar" style="stroke:var(--dvo);stroke-width:1;opacity:.45"/>` +
+      `<path d="M86,118 m-58,0 a58,58 0 1 1 116,0 a54,54 0 1 1 -108,0 a50,50 0 1 1 100,0 a46,46 0 1 1 -92,0" class="nv-ar" style="stroke:var(--dvs);stroke-width:1"/>` +
       `<circle cx="140" cy="96" r="9" class="nv-ar s-A" style="stroke-width:2"/>` + N.flow('M149,92 L186,84', 'A', { w: 1.5, dash: 1, end: false }) + N.flow('M149,104 L186,170', 'A', { w: 1.5, dash: 1, end: false }) +
       N.t(86, 210, 'jediná spirálová stopa', 'nv-sub c') + N.t(86, 226, 'dlouhá 5,77 km', 'nv-sub c');
     let d = `M${x0},100`;
