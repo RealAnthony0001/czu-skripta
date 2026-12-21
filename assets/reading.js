@@ -15,6 +15,8 @@
   const fullWidth = 78; // Poslední poloha za pevnými šířkami 48–76 ch.
   const defaults = { size: 16, leading: 1.6, width: fullWidth, font: 'serif' };
   const options = { ...defaults, ...read('reading') };
+  // Starší verze ukládaly 62 ch i při pouhé změně písma.
+  if (options.width === 62 && !options.widthSelected) options.width = fullWidth;
   const ranges = [
     ['size', 'Velikost písma', 15, 24, 1, ' px'],
     ['leading', 'Řádkování', 1.4, 2, 0.1, ''],
@@ -27,6 +29,7 @@
   function apply() {
     root.style.setProperty('--reading-size', options.size + 'px');
     root.style.setProperty('--reading-leading', options.leading);
+    root.classList.toggle('full-width', options.width === fullWidth);
     root.style.setProperty('--reading-width', options.width === fullWidth ? '100%' : options.width + 'ch');
     root.style.setProperty('--reading-font', 'var(--' + options.font + ')');
   }
@@ -104,6 +107,7 @@
     }
     panel.oninput = ({ target }) => {
       if (target === focus) return;
+      if (target.name === 'width') options.widthSelected = true;
       options[target.name] = target === font ? font.value : target.valueAsNumber;
       update();
     };

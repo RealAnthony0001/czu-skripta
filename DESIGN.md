@@ -24,7 +24,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 Režim soustředění v panelu Aa skryje v tématu boční navigaci, hledání, týden a verzi. Článek se vycentruje. V přehledu zůstává navigace dostupná. Volba se ukládá samostatně jako `focusReading`.
 
-Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo výkladu (Literata nebo Noto Sans), velikost 15–24 px, řádkování 1,4–2 a šířku sloupce. Výchozí „Plná šířka“ využije celý prostor tématu vedle navigace a marginálií. Posuvníkem lze zvolit i pevnou šířku 48–76 ch. Běžné odstavce mají rozestup 14 px. Okraj se připočítává k šířce výkladu. Na úzké obrazovce má přednost dostupné místo.
+Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo výkladu (Literata nebo Noto Sans), velikost 15–24 px, řádkování 1,4–2 a šířku sloupce. Výchozí „Plná šířka“ využije celý prostor tématu vedle navigace. Poznámky a popisky jsou v toku textu, slovníček v pružné mřížce. Starší uložená výchozí hodnota 62 ch přechází na plnou šířku. Posuvníkem lze zvolit i pevnou šířku 48–76 ch. Běžné odstavce mají rozestup 14 px. Při pevné šířce se okraj připočítává k šířce výkladu. Na úzké obrazovce má přednost dostupné místo.
 
 - V textu témat spojuje nezalomitelná mezera jednopísmenné předložky s dalším slovem a čísla s běžnými jednotkami. Sazba nemění zdroj, TeX, SVG, kód ani widgety.
 - Text: Literata (variabilní, optická velikost automaticky) 400/400i/600 (16 px / 1.6) – čtení
@@ -54,7 +54,7 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 
 - Horní lišta: drobečková navigace (Skripta / předmět, kód, verze), hledání (`/`) na rozcestníku i v předmětech s filtrem výsledků podle předmětu a volbou rozsahu v předmětu, týden semestru (akcentní štítek) a tlačítko … s nabídkou nastavení čtení, motivu a odkazu na GitHub. Na mobilu je pod názvem pouze číslo verze bez data a času. Pole, štítek týdne i tlačítka mají na desktopu výšku 30 px.
 - Strom navigace vlevo (256 px): záložky (`SUBJECT.groups`), filtr cvičení (`SUBJECT.sems`), postup naučeného, Přehled, Anki, Kvízy (má-li předmět), témata se štítky `C1…`/`P1…`, pod aktuálním tématem vnořený obsah stránky (sekce, časté chyby, otázky) se zvýrazněním aktuální sekce
-- Hlavní plocha (přehledy max 1320 px, témata bez limitu, container query): textový sloupec + okraj `--mw = min(290px, 30cqi)` s mezerou 40 px, pokud je obsah ≥ 800 px; jinak jeden sloupec a marginálie jsou odstavce s linkou nad sebou
+- Hlavní plocha (přehledy i témata bez limitu, container query): textový sloupec + okraj `--mw = min(290px, 30cqi)` s mezerou 40 px, pokud je obsah ≥ 800 px; jinak jeden sloupec a marginálie jsou odstavce s linkou nad sebou
 - Široké prvky (srovnání, tabulky, postupy, widgety, obrázky s viewBox ≥ 900) jdou přes text i okraj a čistí plovoucí poznámky (`clear: right`)
 - Hlavička tématu: `Předmět § n`, název, podtitul (serif kurzíva), meta řádek: štítky cvičení, zdroj (`where`, např. „Přednáška 6 + Cvičení 3“), počty sekcí a otázek, „z podkladů“ / „doplněno mimo podklady“, přepínač „označit jako naučené“
 - Rejstřík předmětu: jeden sloupec, číslo | název + podtitul + štítky cvičení a přednášek | sekce | otázky | ✔; počty témat, otázek a naučených v meta řádku; zamčená témata (bez podkladů) zvlášť pod poznámkou
