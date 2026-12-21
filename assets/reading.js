@@ -13,14 +13,16 @@
   root.dataset.theme = themes.includes(saved) ? saved : 'dark';
 
   const fullWidth = 78; // Poslední poloha za pevnými šířkami 48–76 ch.
-  const defaults = { size: 16, leading: 1.6, width: fullWidth, font: 'serif' };
+  const defaults = { size: 16, leading: 1.6, layoutWidth: fullWidth, font: 'serif' };
   const options = { ...defaults, ...read('reading') };
-  // Starší verze ukládaly 62 ch i při pouhé změně písma.
-  if (options.width === 62 && !options.widthSelected) options.width = fullWidth;
+  // Původní nastavení ukládalo šířku i při pouhé změně písma.
+  // Pevnou šířku použij jen po volbě v novém rozvržení.
+  delete options.width;
+  delete options.widthSelected;
   const ranges = [
     ['size', 'Velikost písma', 15, 24, 1, ' px'],
     ['leading', 'Řádkování', 1.4, 2, 0.1, ''],
-    ['width', 'Šířka textu', 48, fullWidth, 2, ' ch']
+    ['layoutWidth', 'Šířka textu', 48, fullWidth, 2, ' ch']
   ];
   for (const [key, , min, max] of ranges) {
     if (!Number.isFinite(options[key]) || options[key] < min || options[key] > max) options[key] = defaults[key];
@@ -29,8 +31,8 @@
   function apply() {
     root.style.setProperty('--reading-size', options.size + 'px');
     root.style.setProperty('--reading-leading', options.leading);
-    root.classList.toggle('full-width', options.width === fullWidth);
-    root.style.setProperty('--reading-width', options.width === fullWidth ? '100%' : options.width + 'ch');
+    root.classList.toggle('full-width', options.layoutWidth === fullWidth);
+    root.style.setProperty('--reading-width', options.layoutWidth === fullWidth ? '100%' : options.layoutWidth + 'ch');
     root.style.setProperty('--reading-font', 'var(--' + options.font + ')');
   }
   apply();
@@ -95,7 +97,7 @@
       font.value = options.font;
       for (const [key, , , , , unit] of ranges) {
         panel.querySelector('#read-' + key).value = options[key];
-        const label = key === 'width' && options.width === fullWidth ? 'Plná šířka' : options[key].toLocaleString('cs') + unit;
+        const label = key === 'layoutWidth' && options.layoutWidth === fullWidth ? 'Plná šířka' : options[key].toLocaleString('cs') + unit;
         panel.querySelector('output[for="read-' + key + '"]').value = label;
         panel.querySelector('#read-' + key).setAttribute('aria-valuetext', label);
       }
@@ -107,7 +109,6 @@
     }
     panel.oninput = ({ target }) => {
       if (target === focus) return;
-      if (target.name === 'width') options.widthSelected = true;
       options[target.name] = target === font ? font.value : target.valueAsNumber;
       update();
     };

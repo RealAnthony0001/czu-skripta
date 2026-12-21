@@ -24,7 +24,7 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 
 Režim soustředění v panelu Aa skryje v tématu boční navigaci, hledání, týden a verzi. Článek se vycentruje. V přehledu zůstává navigace dostupná. Volba se ukládá samostatně jako `focusReading`.
 
-Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo výkladu (Literata nebo Noto Sans), velikost 15–24 px, řádkování 1,4–2 a šířku sloupce. Výchozí „Plná šířka“ využije celý prostor tématu vedle navigace. Poznámky a popisky jsou v toku textu, slovníček v pružné mřížce. Starší uložená výchozí hodnota 62 ch přechází na plnou šířku. Posuvníkem lze zvolit i pevnou šířku 48–76 ch. Běžné odstavce mají rozestup 14 px. Při pevné šířce se okraj připočítává k šířce výkladu. Na úzké obrazovce má přednost dostupné místo.
+Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo výkladu (Literata nebo Noto Sans), velikost 15–24 px, řádkování 1,4–2 a šířku sloupce. Výchozí „Plná šířka“ využije celý prostor tématu vedle navigace. Poznámky a popisky jsou v toku textu, slovníček v pružné mřížce. Starší uložené šířky přecházejí na plnou šířku, ostatní předvolby se zachovají. Nová volba se ukládá jako `layoutWidth`. Posuvníkem lze zvolit i pevnou šířku 48–76 ch. Běžné odstavce mají rozestup 14 px. Při pevné šířce se okraj připočítává k šířce výkladu. Na úzké obrazovce má přednost dostupné místo.
 
 - V textu témat spojuje nezalomitelná mezera jednopísmenné předložky s dalším slovem a čísla s běžnými jednotkami. Sazba nemění zdroj, TeX, SVG, kód ani widgety.
 - Text: Literata (variabilní, optická velikost automaticky) 400/400i/600 (16 px / 1.6) – čtení
