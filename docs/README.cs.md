@@ -70,7 +70,7 @@ python3 -m http.server                             # pak otevři http://localhos
 
 ## Další
 
-- [Jak přidávat předměty, témata, diagramy a interaktivní prvky](../AI.md)
+- [Jak přidávat předměty, témata, diagramy a interaktivní prvky](../AGENTS.md)
 - [Design systém](../DESIGN.md)
 - [Co je v plánu](../TODO.md)
 

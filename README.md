@@ -70,7 +70,7 @@ python3 -m http.server                             # then open http://localhost:
 
 ## More
 
-- [Adding subjects, topics, diagrams and widgets](AI.md) (in Czech)
+- [Adding subjects, topics, diagrams and widgets](AGENTS.md) (in Czech)
 - [Design system](DESIGN.md) (in Czech)
 - [What is planned](TODO.md) (in Czech)
 

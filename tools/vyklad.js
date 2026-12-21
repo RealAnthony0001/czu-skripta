@@ -1,5 +1,5 @@
 // Audit výkladu: kolik souvislého textu mají předměty vůči obrázkům a příkladům. Spuštění z kořene: node tools/vyklad.js
-// próza = text bloků p a úvodních vět def; „bez p“ = počet výukových sekcí bez jediného odstavce souvislého textu (pravidlo „Výklad před příklady“ v AI.md)
+// próza = text bloků p a úvodních vět def; „bez p“ = počet výukových sekcí bez jediného odstavce souvislého textu (pravidlo „Výklad před příklady“ v AGENTS.md)
 // node tools/vyklad.js <předmět> navíc vypíše chybějící nebo stručný výklad (mimo úvodní témata)
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const strip = s => String(s || '').replace(/<[^>]+>/g, '').replace(/\$\$[\s\S]*?\$\$|\$[^$]*\$/g, 'X');
