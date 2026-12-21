@@ -31,10 +31,11 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 ## Color
 
 - Grafit s nízkou chromou (hue 250) + rumělkový akcent (hue 33), sémantické barvy stejné světlosti (def modrá, warn jantar, ex růžová, ok zelená, bad červená). Každá sekce tématu má vlastní barvu `--sc` (střídá se def → ok → warn → ex → accent): nadpis a jeho linka, číslo sekce, tučný text, horní linka srovnání, čísla postupů a časové osy. Definice, citace, příklady a marginálie mají jemnou tintu své barvy.
-- Dark: bg `oklch(0.145 0.006 250)`, panel `0.172`, panel2 `0.205`, text `0.93`, muted `0.72`, line `0.27`, line2 `0.41`, accent `oklch(0.70 0.18 33)`
+- Dark: bg `oklch(0.095 0.006 250)`, panel `0.135`, panel2 `0.18`, text `0.93`, muted `0.81`, line `0.27`, line2 `0.62`, accent `oklch(0.82 0.105 33)`
+- V tmavém motivu kontroluj kontrast běžného textu včetně štítků a popisků alespoň 7:1 (WCAG 2.2, 1.4.6).
 - Light: bg `oklch(0.975 0.003 250)`, panel `0.995`, panel2 `0.95`, text `0.22`, muted `0.47`, line `0.89`, line2 `0.72`, accent `oklch(0.54 0.19 32)`
 - Tinty `--*-s` jsou barva míchaná do `--panel` (neprůhledné – v diagramech nesmí prosvítat hrany)
-- Štítky přednášek `P1…` (`.lec.p`): odstín podle čísla přednášky (`--lh`), světlost a chroma podle motivu (`--lcl`: 0.76 tmavý / 0.50 světlý, chroma 0.12) – čitelné v obou režimech
+- Štítky přednášek `P1…` (`.lec.p`): odstín podle čísla přednášky (`--lh`), světlost a chroma podle motivu (`--lcl`: 0.82 tmavý / 0.50 světlý, chroma 0.12) – čitelné v obou režimech
 - Názvy proměnných (`--panel`, `--line2`, `--accent-s` …) zůstávají kvůli widgetům a diagramům předmětů.
 
 ## Spacing, radius, shadow
