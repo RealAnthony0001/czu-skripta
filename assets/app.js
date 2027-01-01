@@ -110,12 +110,37 @@ function spaceArticle(root) {
     if (spaced !== n.data) n.data = spaced;
   }
 }
+// Odhad doby čtení tématu (minuty): ~200 slov/min + 15 s na diagram (bez otázek k procvičení, ty jsou zvlášť).
+const readCache = new WeakMap();
+function readMin(t) {
+  if (readCache.has(t)) return readCache.get(t);
+  const strip = s => String(s ?? '').replace(/<[^>]+>/g, ' ').replace(/\$\$?([^$]+)\$\$?/g, (m, x) => ' ' + (SUBJECT.math && typeof MATH !== 'undefined' ? MATH.plain(x) : x) + ' ').replace(/&[a-z]+;|&#\d+;/gi, ' ');
+  const words = s => { const m = strip(s).match(/[\p{L}\d]+(?:[.,'’-][\p{L}\d]+)*/gu); return m ? m.length : 0; };
+  const walk = v => typeof v === 'string' || typeof v === 'number' ? words(v)
+    : Array.isArray(v) ? v.reduce((a, x) => a + walk(x), 0)
+    : v && typeof v === 'object' ? Object.entries(v).reduce((a, [k, x]) => k === 't' || k === 'src' ? a : a + walk(x), 0) : 0;
+  let w = words(t.title) + words(t.summary), figs = 0;
+  for (const v of t.vocab || []) w += words(v.w) + words(v.x);
+  for (const s of t.sections || []) {
+    w += words(s.title);
+    for (const b of s.blocks || []) {
+      if (b.t === 'svg') { w += words(b.title) + words(b.cap); figs++; }
+      else if (b.t === 'widget') { w += words(b.title) + words(b.figcap) + words(b.cap) + words(b.sol) + walk(b.how); if (b.fig) figs++; }
+      else w += walk(b);
+    }
+  }
+  w += walk(t.mistakes);
+  const min = Math.max(1, Math.round(w / 200 + figs * 0.25));
+  readCache.set(t, min);
+  return min;
+}
+const fmtMin = m => m < 60 ? `${m}\u00a0min` : `${Math.floor(m / 60)}\u00a0h${m % 60 ? `\u00a0${m % 60}\u00a0min` : ''}`;
 function topicHTML(t, i) {
   const src = t.src === 'doplneno' ? '<span class="badge sup" title="K tématu nebyly podklady – ověř v zákoně">doplněno mimo podklady</span>' : '<span class="badge src">z podkladů</span>';
   const sameG = x => !GROUPS || !x.group || !t.group || x.group === t.group, prev = topics.slice(0, i).reverse().find(x => !locked(x) && sameG(x)), next = topics.slice(i + 1).find(x => !locked(x) && sameG(x));
   return `<article style="--tn:'${i}'">
   <header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> <span>§ ${i}</span></div><h2>${t.title}</h2>${t.summary ? `<p>${t.summary}</p>` : ''}
-    <div class="meta">${semPills(t)}${t.where ? `<span class="badge where">${t.where}</span>` : ''}<span>${t.sections.length} sekcí · ${(t.qa || []).length} otázek</span>${src}<button class="lnk${done.has(t.id) ? ' on' : ''}" data-done aria-pressed="${done.has(t.id)}">${done.has(t.id) ? '☑ naučeno' : '☐ označit jako naučené'}</button></div></header>
+    <div class="meta">${semPills(t)}${t.where ? `<span class="badge where">${t.where}</span>` : ''}<span>${t.sections.length} sekcí · ${(t.qa || []).length} otázek · <span title="Odhad doby čtení (200 slov/min + 15 s na diagram, bez otázek)">~${readMin(t)}\u00a0min čtení</span></span>${src}<button class="lnk${done.has(t.id) ? ' on' : ''}" data-done aria-pressed="${done.has(t.id)}">${done.has(t.id) ? '☑ naučeno' : '☐ označit jako naučené'}</button></div></header>
   ${t.vocab?.length ? `<aside class="mn vocab" id="${t.id}-vocab"><div class="mh">Slovníček</div><dl>${t.vocab.map(v => `<div><dt>${v.w}</dt><dd>${v.x}</dd></div>`).join('')}</dl></aside>` : ''}
   ${t.sections.map((s, k) => `<section id="${sid(t, k)}"><h3><span class="sn">${i}.${k + 1}</span>${s.title}</h3>${s.blocks.map(block).join('')}</section>`).join('')}
   ${t.mistakes?.length ? `<section class="mist" id="${t.id}-mist"><h3><span class="sn">${i}.!</span>Časté chyby</h3><ul>${t.mistakes.map(m => `<li>${m}</li>`).join('')}</ul></section>` : ''}
@@ -150,11 +175,12 @@ function semExamples() {
 }
 function home() {
   const ok = topics.filter(t => !locked(t) && inG(t) && inS(t)), wip = topics.filter(t => locked(t) && inG(t) && inS(t)), cnt = ok.filter(t => !GROUPS || t.group), nd = cnt.filter(t => done.has(t.id)).length;
+  const totalMin = cnt.reduce((a, t) => a + readMin(t), 0);
   const card = t => { const i = topics.indexOf(t), l = locked(t);
     return `<${l ? 'div' : 'a href="#/' + t.id + '"'} class="tcard${l ? ' lock' : ''}${done.has(t.id) ? ' done' : ''}"><div class="n">${num(i)}</div>${l || !(t.lec || t.sem) ? '' : `<div class="lecs">${lecPills(t, 1)}</div>`}<b>${t.title}</b>
-    <span class="s">${t.summary || ''}</span>${l ? '<span class="wip">Nedodělané – chybí podklady</span>' : `<div class="f"><span>${t.sections.length} sekcí</span><span>${(t.qa || []).length} otázek</span><span class="okm">${done.has(t.id) ? '✔' : ''}</span></div>`}</${l ? 'div' : 'a'}>`; };
+    <span class="s">${t.summary || ''}</span>${l ? '<span class="wip">Nedodělané – chybí podklady</span>' : `<div class="f"><span>${t.sections.length} sekcí</span><span>${(t.qa || []).length} otázek</span><span title="Odhad doby čtení">~${readMin(t)}\u00a0min</span><span class="okm">${done.has(t.id) ? '✔' : ''}</span></div>`}</${l ? 'div' : 'a'}>`; };
   return `<header class="hero"><div class="bc">${SUBJECT.code || ''}</div><h2>${SUBJECT.name}</h2><p>${SUBJECT.desc || ''}</p>
-  <div class="meta"><span>${cnt.length} témat · ${cnt.reduce((a, t) => a + (t.qa || []).length, 0)} otázek · naučeno ${nd} z ${cnt.length}</span></div></header>
+  <div class="meta"><span>${cnt.length} témat · ${cnt.reduce((a, t) => a + (t.qa || []).length, 0)} otázek · <span title="Celkový odhad doby čtení">~${fmtMin(totalMin)} čtení</span> · naučeno ${nd} z ${cnt.length}</span></div></header>
   ${gTabs(1)}${semBar(1)}${curS ? `<div class="notice">Zobrazena jen témata potřebná na <b>cvičení ${curS}: ${SEMS.find(x => x.n === curS).h}</b>${SEMS.find(x => x.n === curS).all ? ' (všechna témata ze cvičení)' : ''}. Filtr platí i pro menu vlevo; zrušíš ho tlačítkem „Vše“.</div>` : ''}
   <div class="grid tlist idx">${ok.map(card).join('')}</div>
   ${semExamples()}
