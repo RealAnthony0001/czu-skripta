@@ -309,12 +309,12 @@ details.qa .a{padding:0 0 12px 24px;font:15.5px/1.6 var(--serif)}
 .tcard .vbadge{font:600 11px var(--mono);color:var(--def)}
 /* rejstřík předmětu: jeden sloupec, čísla vlevo, počty vpravo */
 .grid.tlist.idx{grid-template-columns:minmax(0,1fr)}
-.grid.tlist.idx .tcard{grid-template-columns:44px minmax(0,1fr) 92px 92px 20px;padding:11px 0;align-items:baseline}
+.grid.tlist.idx .tcard{grid-template-columns:44px minmax(0,1fr) 92px 92px 72px 20px;padding:11px 0;align-items:baseline}
 .grid.tlist.idx .tcard b{grid-column:2}.grid.tlist.idx .tcard span.s{grid-column:2;grid-row:2}
 .grid.tlist.idx .tcard .lecs{grid-column:2;grid-row:3;justify-content:flex-start}
 .grid.tlist.idx .tcard .f{display:contents}
 .grid.tlist.idx .tcard .f span:not(.mx,.mx *){grid-row:1;text-align:right;font:12.5px var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
-.grid.tlist.idx .tcard .f span:nth-child(1){grid-column:3}.grid.tlist.idx .tcard .f span:nth-child(2){grid-column:4}.grid.tlist.idx .tcard .f span:nth-child(3){grid-column:5}
+.grid.tlist.idx .tcard .f span:nth-child(1){grid-column:3}.grid.tlist.idx .tcard .f span:nth-child(2){grid-column:4}.grid.tlist.idx .tcard .f span:nth-child(3){grid-column:5}.grid.tlist.idx .tcard .f span:nth-child(4){grid-column:6}
 /* kořenový rozcestník: kód předmětu místo emoji */
 .home{margin:0 auto;padding:14px 32px 80px}
 /* rozcestník: řazení předmětů – textové odkazy, vybraný podtržený, šipka = směr */
