@@ -110,7 +110,9 @@ registerTopic({
         { h: 'Sporné řízení', items: ['<b>dispoziční</b> – iniciativa v rukou účastníků', '<b>projednací</b> – účastníci dodají údaje a důkazy', '<b>formální (procesní) pravda</b> – podle tvrzení a důkazů stran', 'rovnost účastníků, volné hodnocení důkazů', 'veřejnost, ústnost, přímost; jednotnost; rychlost a hospodárnost'] },
         { h: 'Nesporné řízení', items: ['<b>oficialita</b> – soud jedná z úřední povinnosti', '<b>vyhledávací (inkviziční)</b> – soud provádí důkazy, které uzná za potřebné', '<b>materiální pravda</b> – přesné a úplné zjištění skutkového stavu'] }
       ] },
-      { t: 'tip', x: '<b>In dubio pro reo</b> (v pochybnostech ve prospěch žalovaného): nelze-li z dokazování zjistit, zda je žaloba po právu, soud ji musí <b>zamítnout</b>.' }
+      { t: 'def', term: 'Důkazní břemeno', x: 'Když podstatná skutečnost zůstane neprokázaná, následky zpravidla nese strana, která ji měla prokázat.' },
+      { t: 'ex', x: 'Pepa žaluje Járu o zaplacení kupní ceny. Neprokáže-li Pepa vznik dluhu, zpravidla prohraje. Prokáže-li ho a Jára tvrdí, že už zaplatil, je na Járovi, aby platbu doložil třeba výpisem z účtu.' },
+      { t: 'warn', x: 'Přednáška používá trestní zásadu <i>in dubio pro reo</i>. V civilním sporu pochybnosti automaticky neprospívají žalovanému.' }
     ] },
     { title: 'Pravomoc, příslušnost a podmínky řízení', blocks: [
       { t: 'p', x: '<b>Pravomoc</b> (§ 7 OSŘ): soudy v občanském soudním řízení projednávají a rozhodují spory a jiné právní věci z poměrů <b>soukromého práva</b>, pokud je podle zákona nerozhodují jiné orgány. <b>Příslušnost</b> pak určuje, který konkrétní soud věc rozhodne.' },
@@ -125,11 +127,12 @@ registerTopic({
       { t: 'def', term: 'Podmínky řízení', x: 'Podmínky, které musí být splněny, aby civilní řízení vůbec mohlo proběhnout:', items: [
         '<b>pravomoc a příslušnost</b> soudu',
         '<b>způsobilost být účastníkem</b>, popřípadě zastoupení (např. nezletilého)',
-        '<b>aktivní legitimace</b> (právo žalovat) a <b>pasivní legitimace</b> (povinnost být žalován)',
-        'podaná <b>žaloba</b> (podnět) a splněná <b>poplatková povinnost</b>',
+        'návrh na zahájení řízení, vyžaduje-li ho zákon',
         'není překážka <b>věci rozhodnuté</b> (<i>rei iudicatae</i>) – o stejném předmětu mezi stejnými účastníky už bylo pravomocně rozhodnuto',
         'není překážka <b>věci zahájené</b> (<i>litispendence</i>) – tatáž věc už probíhá v jiném řízení'
-      ] }
+      ] },
+      { t: 'def', term: 'Věcná legitimace', x: 'Soud při rozhodování o věci samé zkoumá, zda žalobci skutečně svědčí právo (aktivní legitimace) a žalovanému odpovídající povinnost (pasivní legitimace).' },
+      { t: 'warn', x: 'Přednáška řadí věcnou legitimaci mezi podmínky řízení. Žaluje-li Pepa místo kupujícího jeho bratra, soud věc může projednat, ale pro chybějící pasivní legitimaci žalobu zamítne.' }
     ] },
     { title: 'Žaloba a její druhy', blocks: [
       { t: 'p', x: 'Druh žaloby poznáš podle toho, jakého rozhodnutí se žalobce domáhá. Požadavek na zaplacení dlužné částky směřuje k uložení povinnosti něco splnit. U určovací žaloby má soud naopak vyslovit, zda tu určité právo nebo právní vztah je, či není.' },
@@ -138,18 +141,19 @@ registerTopic({
         { h: 'Obecné (§ 42 odst. 4 OSŘ)', items: ['kterému soudu je určeno', 'kdo je činí', 'které věci se týká a co sleduje', 'podpis a datum'] },
         { h: 'Navíc u žaloby (§ 79 OSŘ)', items: ['přesné označení účastníků (jméno, bydliště, popř. RČ / IČ; u PO firma, sídlo, IČ), příp. zástupců', 'vylíčení rozhodných skutečností s označením <b>důkazů</b> (připojit písemné důkazy)', '<b>žalobní petit</b>', 'soudní poplatek (na výzvu soudu; lze žádat o prominutí či snížení)'] }
       ] },
-      { t: 'ex', x: '<b>Petit</b> ze slajdů: „Žalovaný je povinen zaplatit žalobci částku ve výši 1 000 000 Kč s úroky z prodlení od (data splatnosti) do dne úhrady spolu s náklady soudního řízení a právního zastoupení. To vše do tří dnů od právní moci rozsudku.“ U osob se stejným jménem (otec a syn) se uvede i datum narození.' },
+      { t: 'ex', x: 'Kupní cena byla splatná 1. března 2027. <b>Petit</b> může znít „Žalovaný je povinen zaplatit žalobci 120 000 Kč se zákonným úrokem z prodlení od 2. března 2027 do zaplacení, a to do tří dnů od právní moci rozsudku.“' },
+      { t: 'warn', x: 'Přednáška počítá úrok už ode dne splatnosti. Dlužník má ještě celý tento den na zaplacení, do prodlení se zpravidla dostane až další den.' },
       { t: 'table', head: ['Druh žaloby', 'Obsah', 'Příklad'], rows: [
         ['<b>Na plnění</b>', 'splnění povinnosti ze zákona nebo právního vztahu: <b>dát</b> (dare), <b>konat</b> (facere), <b>zdržet se</b> (omittere), <b>strpět</b> (pati); rozsudek má reparační povahu a je <b>exekučním titulem</b>', 'žaloba na zaplacení 50 000 Kč; <b>reivindikační</b> žaloba na vydání věci'],
-        ['<b>Určovací</b>', 'vyslovuje existenci či neexistenci práva nebo právního vztahu; rozhodnutí <b>deklaratorní</b>', 'určení neplatnosti kupní smlouvy'],
+        ['<b>Určovací</b> (§ 80 OSŘ)', 'zda právo či právní vztah existuje. Žalobce musí mít <b>naléhavý právní zájem</b>', 'určení vlastnictví pozemku, pokud odstraní nejistotu při sporném zápisu v katastru'],
         ['<b>Negatorní</b>', 'zdržení se určité činnosti', 'rušení sousedských práv hlukem, popílkem nad míru přiměřenou poměrům'],
         ['<b>Statusová</b>', 'taxativně určené žaloby o osobním stavu', 'rozvod, neplatnost manželství, určení otcovství, zrušení partnerství'],
         ['<b>Právotvorná</b>', '<b>zakládá, mění nebo ruší</b> právní vztah', 'zrušení a vypořádání podílového spoluvlastnictví']
       ] },
       { t: 'warn', x: 'Slajdy řadí <b>negatorní žalobu</b> k určovacím; svým obsahem (zdržet se rušení) je to ale žaloba na <b>plnění</b> – soud žalovanému ukládá povinnost <i>omittere</i>. U žaloby na plnění slajd uvádí „deklaratorní účinek“ – rozsudek osvědčuje stav, ale hlavně ukládá vymahatelnou povinnost.' },
-      { t: 'versus', title: 'Procesní × hmotněprávní účinky podání žaloby', x: 'Podání žaloby má důsledky jak pro samotné řízení, tak pro hmotné právo. Procesně vzniká překážka věci zahájené: o téže věci mezi týmiž účastníky nelze zahájit druhé řízení. Hmotněprávně se zastaví běh lhůt, takže nárok během řízení nezanikne prekluzí ani se nepromlčí. Kdo žalobu podá den před koncem promlčecí lhůty, je v bezpečí, i když soud rozhodne až za dva roky.', cols: [
+      { t: 'versus', title: 'Procesní × hmotněprávní účinky podání žaloby', x: 'Jakmile žaloba dojde soudu, stejný spor už nemůže probíhat podruhé. Pro Pepu je důležité i to, zda se jeho nárok během sporu nepromlčí. Uplatní-li právo včas a v řízení řádně pokračuje, čas strávený u soudu se do promlčecí lhůty nepočítá (§ 648 občanského zákoníku).', cols: [
         { h: 'Procesní účinek', items: ['vzniká <b>litispendence</b> – překážka věci zahájené', 'v téže věci se stejnými účastníky nelze zahájit jiné řízení'] },
-        { h: 'Hmotněprávní účinek', items: ['nemůže dojít k <b>prekluzi</b> (zánik práva)', 'ani k <b>promlčení</b> (zánik vymahatelnosti)', 'běh lhůt se zastaví'] }
+        { h: 'Hmotněprávní účinek', items: ['při včasném uplatnění a řádném pokračování v řízení <b>promlčecí lhůta neběží</b>', 'obdobně u prekluze, kdy by uplynutím lhůty právo zaniklo (§ 654 odst. 2)'] }
       ] }
     ] },
     { title: 'Průběh řízení v prvním stupni a dokazování', blocks: [
@@ -285,10 +289,10 @@ registerTopic({
     { q: 'Vyjmenuj zásady sporného řízení.', a: 'Rovnost účastníků, dispoziční, projednací, volné hodnocení důkazů, veřejnost, ústnost a přímost, jednotnost řízení, rychlost a hospodárnost, formální (procesní) pravda.' },
     { q: 'Co je předběžné opatření?', a: 'Dočasná úprava poměrů nebo ochrana před ohrožením výkonu rozhodnutí. Podle OSŘ soud rozhoduje bezodkladně, nejpozději do 7 dnů. Při vážném ohrožení dítěte rozhoduje bezodkladně a překročení 24 hodin odůvodní. Pro jinou potřebnou zatímní úpravu poměrů dítěte slouží prozatímní rozhodnutí do tří měsíců.' },
     { q: 'Jaké druhy příslušnosti rozlišujeme?', a: 'Věcnou (stupeň soudu) a místní (který soud daného stupně). Místní může být obecná podle žalovaného, na výběr nebo výlučná, například podle polohy sporného pozemku. Rozvod rodičů společného nezletilého dítěte zpravidla řeší obecný soud dítěte.' },
-    { q: 'Jaké jsou podmínky řízení?', a: 'Pravomoc a příslušnost soudu, způsobilost být účastníkem (příp. zastoupení), aktivní a pasivní legitimace, podaná žaloba a zaplacený poplatek, neexistence překážky věci rozhodnuté (res iudicata) a věci zahájené (litispendence).' },
+    { q: 'Jaké jsou podmínky řízení?', a: 'Například pravomoc a příslušnost soudu, způsobilost účastníků a potřebné zastoupení, návrh tam, kde je nutný, a absence překážky věci zahájené či rozhodnuté. Chybějící věcná legitimace vede k zamítnutí žaloby.' },
     { q: 'Co musí obsahovat žaloba?', a: 'Obecné náležitosti podání (soud, kdo ji činí, věc, co sleduje, podpis, datum) a dále přesné označení účastníků, vylíčení rozhodných skutečností s označením důkazů a žalobní petit (§ 79 OSŘ).' },
-    { q: 'Jaké druhy žalob znáš?', a: 'Na plnění (dát, konat, zdržet se, strpět – např. zaplacení, vydání věci), určovací (existence práva či vztahu – např. neplatnost smlouvy), statusové (rozvod, určení otcovství) a právotvorné (zrušení podílového spoluvlastnictví). Negatorní žaloba směřuje ke zdržení se rušení.' },
-    { q: 'Jaké účinky má podání žaloby?', a: 'Procesní: vzniká litispendence – v téže věci mezi týmiž účastníky nelze zahájit další řízení. Hmotněprávní: zastaví se běh lhůt, nárok se nepromlčí ani nezanikne prekluzí.' },
+    { q: 'Jaké druhy žalob znáš?', a: 'Na plnění (dát, konat, zdržet se, strpět – např. zaplacení, vydání věci), určovací (existence práva či vztahu při naléhavém právním zájmu, např. určení vlastnictví), statusové (rozvod, určení otcovství) a právotvorné (zrušení podílového spoluvlastnictví). Negatorní žaloba směřuje ke zdržení se rušení.' },
+    { q: 'Jaké účinky má podání žaloby?', a: 'Vznikne překážka věci zahájené. Uplatní-li věřitel právo včas a řádně v řízení pokračuje, promlčecí lhůta neběží. Obdobně to platí pro prekluzi.' },
     { q: 'Co je koncentrace řízení?', a: 'Povinnost předložit všechny důkazy do skončení přípravného jednání, jinak do konce prvního jednání; výjimečně lze stanovit lhůtu nejvýše 30 dnů.' },
     { q: 'Jaké náležitosti má rozsudek?', a: 'Určení soudu, účastníků, označení věci (č. j., sp. zn.), výrok, odůvodnění, poučení o opravném prostředku a o možnosti výkonu rozhodnutí.' },
     { q: 'Jaké druhy rozsudků rozlišujeme podle vztahu k předmětu řízení?', a: 'Částečný (jen o části předmětu), mezitímní (jen o základu věci), pro uznání (žalovaný nárok uznal / nevyjádřil se na výzvu) a pro zmeškání (žalovaný se bez omluvy nedostavil k prvnímu jednání, žalobce přítomen a navrhl to).' },
