@@ -18,7 +18,7 @@ registerTopic({
     '<b>Příslušnost</b>: věcná (zpravidla okresní soud v 1. stupni) a místní – obecná (bydliště/sídlo žalovaného), na výběr, výlučná.',
     '<b>Žaloba</b>: obecné náležitosti (soud, kdo, věc, co sleduje, podpis, datum) + označení účastníků, vylíčení skutečností s důkazy, <b>petit</b>. Druhy: na plnění, určovací, právotvorná.',
     '<b>Rozhodnutí</b>: rozsudek (věc sama), usnesení (procesní otázky), rozhodnutí ve zkráceném řízení (<b>platební rozkaz</b> – odpor, u směnky či šeku námitky, obojí do 15 dnů).',
-    '<b>Odvolání do 15 dnů</b> od doručení (odkladný účinek); mimořádné: <b>dovolání</b> (2 měsíce, NS, advokát), <b>obnova řízení</b>, <b>žaloba pro zmatečnost</b>.',
+    'Přípustné <b>odvolání</b> se podává zpravidla do 15 dnů od doručení. Mimořádné prostředky zahrnují <b>dovolání</b> (2 měsíce), žalobu na obnovu řízení a žalobu pro zmatečnost.',
     '<b>Výkon rozhodnutí</b> jen na návrh oprávněného na základě exekučního titulu; od 2013 se upřednostňují <b>soudní exekutoři</b>.'
   ],
   sections: [
@@ -204,14 +204,15 @@ registerTopic({
       { t: 'p', x: 'Klíčovým okamžikem je právní moc. Do té doby rozhodnutí není konečné a účastník se může bránit řádným opravným prostředkem, typicky odvoláním. Po právní moci se na rozhodnutí musí dát spolehnout, takže ho lze zpochybnit jen výjimečně a z přísně vymezených důvodů. U každého prostředku se proto ptej na tři věci: proti čemu směřuje, v jaké lhůtě se podává a kdo o něm rozhoduje.' },
       { t: 'svg', title: 'Řádné × mimořádné opravné prostředky', x: ZPN.opravneCivil(), cap: 'Časová osa od doručení rozhodnutí: oranžový úsek je 15denní lhůta k odvolání, po ní nastává právní moc (červeně), růžový úsek je lhůta k plnění a po ní vykonatelnost. Dole: řádné prostředky míří proti nepravomocnému rozhodnutí, mimořádné proti pravomocnému.' },
       { t: 'table', head: ['Řádný prostředek', 'Proti čemu'], rows: [
-        ['<b>Odvolání</b>', 'proti rozsudku nebo usnesení'],
+        ['<b>Odvolání</b>', 'proti rozsudku nebo usnesení prvního stupně, pokud zákon odvolání nevylučuje'],
         ['<b>Odpor</b>', 'proti platebnímu rozkazu'],
-        ['<b>Námitky</b>', 'proti směnečnému (šekovému) platebnímu rozkazu'],
-        ['<b>Stížnost</b>', 'proti usnesení soudu']
+        ['<b>Námitky</b>', 'proti směnečnému (šekovému) platebnímu rozkazu']
       ] },
+      { t: 'warn', x: 'Přednáška uvádí proti usnesení stížnost. V civilním řízení podle OSŘ je obecným prostředkem odvolání.' },
       { t: 'def', term: 'Odvolání (§ 201–226 OSŘ)', x: 'Řádný opravný prostředek proti nepravomocnému rozhodnutí soudu prvního stupně.', items: [
         'lhůta <b>15 dnů od doručení</b> rozhodnutí (fikce doručení, datové schránky); lhůta je zachována i podáním na poštu v poslední den',
-        '<b>odkladný účinek</b> – rozhodnutí nenabude právní moci ani vykonatelnosti (výjimky z vykonatelnosti může v závažných případech stanovit soud)',
+        'proti rozsudku o peněžitém plnění do <b>10 000 Kč včetně</b> bez příslušenství zpravidla odvolání není přípustné. Výjimkou jsou rozsudky pro uznání a pro zmeškání (§ 202)',
+        '<b>odkladný účinek</b> – včasné přípustné odvolání oprávněné osoby zpravidla brání právní moci. Výživné i pracovní odměnu za poslední tři měsíce před vyhlášením rozsudku však lze vymáhat už před právní mocí (§ 162)',
         'podává se soudu druhého stupně <b>prostřednictvím soudu, který rozhodoval v prvním stupni</b>',
         'obsah: v jakém rozsahu se rozhodnutí napadá, v čem je nesprávné (<b>odvolací důvod</b>), čeho se odvolatel domáhá (petit) a jak rozhodnout o nákladech'
       ] },
@@ -220,9 +221,14 @@ registerTopic({
         'Proti rozhodnutí odvolacího soudu už odvolání podat nelze – soudnictví je <b>dvouinstanční</b>.'
       ] },
       { t: 'table', head: ['Mimořádný prostředek', 'Kdy a lhůta', 'Kdo rozhoduje'], rows: [
-        ['<b>Dovolání</b> (§ 236–243g)', 'proti rozhodnutí odvolacího soudu, které se odchýlilo od ustálené praxe nebo řeší dosud nevyřešenou otázku; <b>2 měsíce</b> od doručení; nutné <b>zastoupení advokátem</b>; nelze uplatnit nové skutečnosti; důvody: vada řízení, nesprávné právní posouzení, skutková zjištění bez opory v dokazování', '<b>Nejvyšší soud</b>; nemá vliv na právní moc a vykonatelnost'],
+        ['<b>Dovolání</b> (§ 236–243g)', 'do <b>2 měsíců</b> od doručení rozhodnutí odvolacího soudu. Namítá se nesprávné právní posouzení věci.', '<b>Nejvyšší soud</b> může odložit vykonatelnost či právní moc. Samotné podání je neodkládá.'],
         ['<b>Žaloba na obnovu řízení</b> (§ 228 an.)', 'nové skutečnosti, rozhodnutí či důkazy, které účastník bez své viny nemohl použít a které mohou přivodit příznivější rozhodnutí; <b>3 měsíce</b> od zjištění (subjektivní), objektivně zásadně <b>3 roky</b>', 'soud 1. stupně – nejprve povolí obnovu, pak věc znovu projedná'],
-        ['<b>Žaloba pro zmatečnost</b>', 'vady porušující základní principy (chybí pravomoc soudu či způsobilost být účastníkem, rozhodoval vyloučený soudce, účastníku bylo odňato právo jednat před soudem); <b>3 měsíce</b> od doručení', 'soud 1. stupně, usnesením']
+        ['<b>Žaloba pro zmatečnost</b>', 'závažná procesní vada, např. rozhodoval vyloučený soudce. Zpravidla <b>3 měsíce</b> od doručení, odchylky v § 234.', 'zpravidla soud prvního stupně, u § 229 odst. 3 a 4 zásadně soud, jehož rozhodnutí se napadá (výjimka v § 235a)']
+      ] },
+      { t: 'def', term: 'Přípustnost dovolání', x: 'Rozhodnutí, kterým odvolací řízení končí, musí záviset na právní otázce splňující § 237 OSŘ.', items: [
+        'Odvolací soud se odchýlil od ustálené praxe Nejvyššího soudu, nebo Nejvyšší soud otázku dosud neřešil, rozhoduje ji rozdílně či ji má posoudit jinak.',
+        'Dovolání nesmí vylučovat § 238. Samotný nesouhlas s hodnocením svědků nestačí.',
+        'Dovolatele zpravidla zastupuje advokát, v rozsahu svého oprávnění i notář. Výjimkou je například člověk s právnickým vzděláním (§ 241).'
       ] },
       { t: 'warn', x: 'Slajd o dovolání uvádí lhůtu „od doručení rozhodnutí odvolacího soudu prvního stupně“ – správně běží <b>2 měsíce od doručení rozhodnutí odvolacího soudu</b> (soudu druhého stupně).' }
     ] },
@@ -278,7 +284,7 @@ registerTopic({
     'Na odpor proti běžnému platebnímu rozkazu i na námitky proti směnečnému či šekovému rozkazu je <b>15 dnů od doručení</b>.',
     'Včasný přípustný odpor platební rozkaz <b>ruší</b>, námitky směnečný platební rozkaz <b>neruší</b>.',
     'Obecná místní příslušnost se řídí bydlištěm/sídlem <b>žalovaného</b>, ne žalobce.',
-    'Dovolání nemá odkladný účinek na právní moc a vykonatelnost a vyžaduje advokáta.',
+    'Dovolání samo neodkládá právní moc ani vykonatelnost. O odkladu může rozhodnout Nejvyšší soud.',
     'Rozhodčí smlouvu se spotřebitelem nelze od 1. 12. 2016 platně uzavřít.'
   ],
   qa: [
@@ -298,9 +304,9 @@ registerTopic({
     { q: 'Jaké náležitosti má rozsudek?', a: 'Určení soudu, účastníků, označení věci (č. j., sp. zn.), výrok, odůvodnění, poučení o opravném prostředku a o možnosti výkonu rozhodnutí.' },
     { q: 'Jaké druhy rozsudků rozlišujeme podle vztahu k předmětu řízení?', a: 'Částečný (jen o části předmětu), mezitímní (jen o základu věci), pro uznání (žalovaný nárok uznal / nevyjádřil se na výzvu) a pro zmeškání (žalovaný se bez omluvy nedostavil k prvnímu jednání, žalobce přítomen a navrhl to).' },
     { q: 'Jaký je rozdíl mezi platebním a směnečným platebním rozkazem?', a: 'V obou případech má žalovaný 15 dnů od doručení na zaplacení nebo obranu. Včasný přípustný odpor běžný rozkaz ruší. U směnky či šeku musejí námitky obsahovat celou obranu a rozkaz samy neruší. Náhradní doručení je zde vyloučeno, u běžného rozkazu má zákaz výjimku pro datovou schránku.' },
-    { q: 'Jaké jsou opravné prostředky v civilním řízení?', a: 'Řádné (proti nepravomocnému): odvolání, odpor, námitky, stížnost. Mimořádné (proti pravomocnému): dovolání, žaloba na obnovu řízení, žaloba pro zmatečnost.' },
-    { q: 'Jak se podává odvolání a jak může odvolací soud rozhodnout?', a: 'Do 15 dnů od doručení, prostřednictvím soudu 1. stupně; má odkladný účinek. Odvolací soud odvolání odmítne (opožděné), rozhodnutí potvrdí, změní, nebo zruší a vrátí soudu 1. stupně, který je vázán jeho názorem.' },
-    { q: 'Kdy lze podat dovolání?', a: 'Proti rozhodnutí odvolacího soudu, které se odchýlilo od ustálené praxe nebo řeší nevyřešenou otázku; do 2 měsíců od doručení, jen s advokátem, bez nových skutečností. Rozhoduje Nejvyšší soud; dovolání nemá vliv na právní moc a vykonatelnost.' },
+    { q: 'Jaké jsou opravné prostředky v civilním řízení?', a: 'Řádné (proti nepravomocnému): odvolání, odpor, námitky. Mimořádné (proti pravomocnému): dovolání, žaloba na obnovu řízení, žaloba pro zmatečnost.' },
+    { q: 'Jak se podává odvolání a jak může odvolací soud rozhodnout?', a: 'Zpravidla do 15 dnů od doručení, prostřednictvím soudu 1. stupně; včasné přípustné odvolání oprávněné osoby zpravidla brání právní moci. Odvolací soud odvolání odmítne (opožděné), rozhodnutí potvrdí, změní, nebo zruší a vrátí soudu 1. stupně, který je vázán jeho názorem.' },
+    { q: 'Kdy lze podat dovolání?', a: 'Zpravidla do dvou měsíců od doručení rozhodnutí odvolacího soudu. Musí záviset na právní otázce řešené odchylně od praxe Nejvyššího soudu, dosud neřešené, rozhodované rozdílně nebo vyžadující jiné posouzení. Platí výluky § 238 a zpravidla povinné zastoupení podle § 241.' },
     { q: 'Kdo dnes provádí výkon rozhodnutí?', a: 'Od 1. 1. 2013 přednostně soudní exekutoři, kteří exekuci sami nařizují. Soud nařizuje a provádí výkon jen ve věcech výchovy nezletilých, vyklizení bytu s bytovou náhradou, vykázání ze společného obydlí, zákazu kontaktu, u rozhodnutí orgánů EU a cizích rozhodnutí.' },
     { q: 'Jaké jsou výhody rozhodčího řízení?', a: 'Je neveřejné, rychlé, levnější, jednoinstanční a méně formální; rozhodčí nález je doručením pravomocný a vykonatelný; strany si vybírají rozhodce. Rozhodčí smlouva musí být písemná; se spotřebitelem ji od 1. 12. 2016 nelze platně uzavřít.' },
     { q: 'Kazuistika: Rozsudek byl Járovi doručen 1. března a ukládá zaplatit do 3 dnů od právní moci. Kdy nastane právní moc a vykonatelnost?', a: 'Lhůta k odvolání je 15 dnů od doručení – začíná běžet 2. března a končí 16. března. Neodvolá-li se nikdo, rozsudek nabude právní moci uplynutím této lhůty. Od právní moci běží 3denní lhůta k plnění; teprve když marně uplyne, je rozsudek vykonatelný a lze podat návrh na exekuci.' }
