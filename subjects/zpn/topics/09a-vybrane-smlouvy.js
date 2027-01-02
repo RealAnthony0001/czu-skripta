@@ -14,7 +14,7 @@ registerTopic({
   key: [
     '<b>Kupní smlouva</b> (§ 2079–2183): odevzdat věc a umožnit nabýt vlastnictví × převzít a zaplatit cenu; nebezpečí škody přechází <b>současně s nabytím vlastnictví</b>; u nemovitosti písemně + vklad do katastru.',
     '<b>Práva z vad</b>: podstatné porušení – výměna, oprava, sleva, odstoupení (výběr); nepodstatné – odstranění nebo sleva, později sleva či odstoupení. U spotřebního zboží 24 měsíců.',
-    '<b>Vedlejší ujednání</b> (§ 2132–2157): výhrada vlastnictví, zpětná koupě a zpětný prodej, předkupní právo, koupě na zkoušku, výhrada lepšího kupce, cenová doložka.',
+    '<b>Vedlejší ujednání</b> (§ 2132–2157) jsou dobrovolná: <b>prodávajícího</b> chrání výhrada vlastnictví, zpětná koupě a výhrada lepšího kupce, <b>kupujícího</b> zpětný prodej a koupě na zkoušku, <b>zájemce</b> předkupní právo; cenová doložka dělí riziko zdražení.',
     '<b>Smlouva o dílo</b> (§ 2586 an.): zhotovitel na svůj náklad a nebezpečí × objednatel převezme a zaplatí; dílo je provedeno, je-li <b>dokončeno a předáno</b>; skryté vady stavby 5 let.',
     '<b>Nájem</b> (§ 2201 an.): dočasné užívání za nájemné; výpověď nájmu na dobu neurčitou 1 měsíc (movitá) / 3 měsíce (nemovitá); <b>byt</b> § 2235–2301 (písemně, faktický nájem po 3 letech), <b>nebytový prostor</b> § 2302–2315.',
     '<b>Pacht</b> (§ 2332 an.): užívání i požívání věci; výpověď pachtu na dobu neurčitou 6 měsíců, konec pachtovního roku.',
@@ -45,8 +45,8 @@ registerTopic({
       { t: 'p', x: '<b>Koupě nemovité věci:</b> nemá-li pozemek výměru určenou ve smlouvě, má kupující právo na přiměřenou slevu (není-li výměra zapsána ve veřejném seznamu, jen bylo-li to ujednáno). Neoznámí-li kupující skrytou vadu stavby spojené se zemí pevným základem do <b>pěti let</b> od nabytí, soud mu právo z vad nepřizná, namítne-li to prodávající.' },
       { t: 'p', x: '<b>Prodej zboží v obchodě:</b> dodá-li prodávající věc na místo určené kupujícím, převezme ji kupující při dodání, jinak při prodeji; převzetím nabývá vlastnictví. Při samoobslužném prodeji nabývá vlastnictví <b>zaplacením</b>; do té doby může věc vrátit na místo.' }
     ] },
-    { title: 'Vady, záruka a vedlejší ujednání', blocks: [
-      { t: 'p', x: 'Pokud zakoupená věc neodpovídá smlouvě, nastupují práva z vadného plnění, případně sjednaná záruka za jakost. Kupní smlouvu lze navíc doplnit vedlejšími ujednáními, která upravují podmínky prodeje.' },
+    { title: 'Vady a záruka', blocks: [
+      { t: 'p', x: 'Pokud zakoupená věc neodpovídá smlouvě, nastupují práva z vadného plnění, případně sjednaná záruka za jakost.' },
       { t: 'ul', items: [
         '<b>Vada:</b> věc nemá vlastnosti stanovené v § 2095, 2096 (jakost, množství, provedení); vadou je i dodání jiné věci. Chybějící věci, o kterých plyne z prohlášení prodávajícího či dokladu o předání, že jich bylo dodáno méně, se vadou neřeší.',
         'Právo z vadného plnění zakládá vada, kterou má věc <b>při přechodu nebezpečí škody</b>, i když se projeví později. Projeví-li se vada do <b>6 měsíců</b>, má se za to, že existovala už při převzetí.',
@@ -59,16 +59,20 @@ registerTopic({
         { h: 'Nepodstatné porušení', items: ['odstranění vady nebo přiměřená sleva', 'když prodávající vadu včas neodstraní či odmítne: sleva nebo odstoupení', 'jednou provedenou volbu nelze bez souhlasu měnit', 'do odstranění vady nemusí kupující platit část ceny odpovídající odhadem slevě'] }
       ] },
       { t: 'p', x: '<b>Nároky u spotřebitele</b> (vady koupené věci): dodání nové věci bez vad, ledaže je to nepřiměřené; je-li to neúměrné, bezplatné odstranění vady. Právo na novou věc či výměnu součásti má kupující i při opakované vadě po opravě nebo při větším počtu vad, a může odstoupit. Přiměřenou slevu může požadovat, neodstoupí-li a neuplatní-li právo na novou věc, opravu apod., nebo když prodávající nápravu nezjedná v přiměřené době.' },
-      { t: 'warn', x: 'Slajdy uvádějí domněnku existence vady při převzetí <b>6 měsíců</b>. <b>(doplněno)</b> U spotřebního zboží se od roku 2023 uvádí prodloužení na 12 měsíců – ověř v § 2161 a v zákoně o ochraně spotřebitele, než se číslo naučíš.' },
-      { t: 'table', head: ['Vedlejší ujednání (§ 2132–2157)', 'Obsah'], rows: [
-        ['<b>Výhrada vlastnického práva</b> (§ 2132–2134)', 'kupující se stane vlastníkem až <b>úplným zaplacením ceny</b>; nebezpečí škody přechází už převzetím. Proti věřitelům kupujícího působí, jen je-li ujednání veřejnou listinou nebo je písemné s úředně ověřenými podpisy (od ověření); u věci ve veřejném seznamu jen po zápisu'],
-        ['<b>Zpětná koupě</b> (§ 2135–2138)', 'kupující je povinen věc na požádání za úplatu převést zpět, v nezhoršeném stavu; prodávající vrátí cenu. Není-li lhůta, platí u movité věci 3 roky, u nemovité 10 let; zavazuje dědice'],
-        ['<b>Zpětný prodej</b> (§ 2139)', 'obdobně podle zpětné koupě'],
-        ['<b>Předkupní právo</b> (§ 2140–2149)', 'chce-li dlužník věc prodat koupěchtivému, musí ji nabídnout předkupníkovi; předkupník zaplatí v ujednané lhůtě, jinak do 8 dnů (movitá) / 3 měsíců (nemovitá) po nabídce, jinak právo zaniká. Nabídka u nemovitosti písemně; zavazuje dědice; lze sjednat jako právo věcné'],
-        ['<b>Koupě na zkoušku</b> (§ 2150–2151)', 'kupuje se s podmínkou, že věc ve zkušební lhůtě kupující schválí; lhůta 3 dny (movitá) / 1 rok (nemovitá). Změny vyvolané zkoušením se nezohledňují'],
-        ['<b>Výhrada lepšího kupce</b> (§ 2152–2153)', 'prodávající může dát přednost lepšímu kupci, který se přihlásí v lhůtě 3 dny (movitá) / 1 rok (nemovitá); zda je lepší, rozhoduje prodávající (i při nižší ceně)'],
-        ['<b>Cenová doložka</b> (§ 2154–2156)', 'cena se určí dodatečně s přihlédnutím k výrobním nákladům; práva zaniknou, neuplatní-li je oprávněná strana bez zbytečného odkladu po dodání věci']
-      ] }
+      { t: 'warn', x: 'Slajdy uvádějí domněnku existence vady při převzetí <b>6 měsíců</b>. <b>(doplněno)</b> U spotřebního zboží se od roku 2023 uvádí prodloužení na 12 měsíců – ověř v § 2161 a v zákoně o ochraně spotřebitele, než se číslo naučíš.' }
+    ] },
+    { title: 'Vedlejší ujednání v kupní smlouvě', blocks: [
+      { t: 'p', x: 'Kupní smlouva platí i bez vedlejších ujednání. Strany je přidávají, když chtějí některé riziko přesunout na druhého nebo si nechat zadní vrátka. Prodejce na splátky se například bojí, že zákazník přestane platit, a proto si ponechá vlastnictví až do poslední splátky. Kdo prodává rodinný obraz jen z nouze, může chtít právo koupit ho zpět. Platí jen to, na čem se strany opravdu dohodly. Zákon (§ 2132–2157) pak doplňuje hlavně lhůty pro případ, že na ně zapomněly.' },
+      { t: 'table', head: ['Ujednání', 'K čemu je', 'Na co si dát pozor'], rows: [
+        ['<b>Výhrada vlastnického práva</b> (§ 2132–2134)', 'chrání prodávajícího. Televize na splátky patří prodejci, dokud nezaplatíš <b>celou cenu</b>', 'riziko, že se věc zničí, neseš už <b>od převzetí</b>. Proti tvým věřitelům výhrada platí, jen má-li formu veřejné listiny nebo písemnou s ověřenými podpisy; u věci ve veřejném seznamu musí být zapsaná'],
+        ['<b>Zpětná koupě</b> (§ 2135–2138)', 'chrání prodávajícího. Prodáš rodinný obraz, ale na požádání ti ho kupující musí za kupní cenu <b>vrátit</b>', 'bez ujednané lhůty 3 roky (movitá věc) / 10 let (nemovitá); zavazuje i dědice'],
+        ['<b>Zpětný prodej</b> (§ 2139)', 'chrání kupujícího. Knihkupec si ujedná, že dodavatel neprodané knihy <b>vezme zpět</b>', 'platí obdobně pravidla zpětné koupě'],
+        ['<b>Předkupní právo</b> (§ 2140–2149)', 'chrání toho, kdo má o věc zájem. Až soused najde kupce na pole, musí ho za stejných podmínek <b>nejdřív nabídnout tobě</b>', 'zaplatit musíš v ujednané lhůtě, jinak do 8 dnů (movitá) / 3 měsíců (nemovitá) od nabídky, jinak právo zanikne. Nabídka nemovitosti musí být písemná. Nového vlastníka právo váže, je-li sjednáno jako věcné'],
+        ['<b>Koupě na zkoušku</b> (§ 2150–2151)', 'chrání kupujícího. Matraci si vyzkoušíš a koupě platí, jen když ji <b>schválíš</b>', 'bez ujednání 3 dny (movitá) / 1 rok (nemovitá). Máš-li věc u sebe a včas ji neodmítneš, <b>je schválená</b>; nemáš-li ji, mlčení znamená opak'],
+        ['<b>Výhrada lepšího kupce</b> (§ 2152–2153)', 'chrání prodávajícího. Prodá ti auto, ale může dát přednost <b>výhodnějšímu zájemci</b>, který se přihlásí včas', '3 dny (movitá) / 1 rok (nemovitá) od uzavření smlouvy. Kdo je lepší, rozhoduje prodávající, klidně i při nižší ceně'],
+        ['<b>Cenová doložka</b> (§ 2154–2156)', 'dělí riziko zdražení. Cena stroje se <b>upraví</b>, když do dodání zdraží ocel', 'vychází se z výrobních nákladů; právo je nutné uplatnit bez zbytečného odkladu po dodání']
+      ] },
+      { t: 'tip', x: 'Zpětná koupě × předkupní právo: u zpětné koupě si o věc řekneš sám, kdy chceš. Předkupní právo čeká, až se vlastník rozhodne prodávat.' }
     ] },
     { title: 'Koupě nemovitosti: katastr a vklad', blocks: [
       { t: 'p', x: 'Při koupi nemovitosti evidované v katastru je důležité rozlišit podpis kupní smlouvy a vklad vlastnického práva. Smlouva zachycuje dohodu stran a slouží jako podklad pro zápis. V časovém přehledu proto sleduj zvlášť převod vlastnictví a okamžik uvolnění kupní ceny z úschovy.' },
@@ -230,8 +234,8 @@ registerTopic({
     { q: 'Jakou formu musí mít kupní smlouva k nemovitosti?', a: 'Písemnou, podpisy všech stran na téže listině; písemně i změna a zrušení. Pro vklad do katastru musí být podpisy úředně ověřené.' },
     { q: 'Jaká práva má kupující při vadě věci?', a: 'Při podstatném porušení výměnu, opravu, přiměřenou slevu nebo odstoupení (volbu nelze bez souhlasu měnit). Při nepodstatném nejprve odstranění vady nebo slevu; nezjedná-li prodávající nápravu, slevu nebo odstoupení.' },
     { q: 'Jak dlouho se uplatňují práva z vad u spotřebního zboží?', a: 'Vady, které se vyskytnou do 24 měsíců od převzetí. Je-li uvedena doba použitelnosti (na obalu, v reklamě), použijí se ustanovení o záruce za jakost. Projeví-li se vada do 6 měsíců, má se za to, že existovala při převzetí (viz upozornění o 12 měsících).' },
-    { q: 'Vyjmenujte vedlejší ujednání ke kupní smlouvě.', a: 'Výhrada vlastnického práva, zpětná koupě, zpětný prodej, předkupní právo, koupě na zkoušku, výhrada lepšího kupce, cenová doložka (§ 2132–2157).' },
-    { q: 'Jak funguje výhrada vlastnického práva?', a: 'Kupující se stane vlastníkem až úplným zaplacením ceny; nebezpečí škody přechází už převzetím. Proti věřitelům kupujícího působí při veřejné listině či ověřených podpisech; u věci ve veřejném seznamu po zápisu.' },
+    { q: 'Vyjmenujte vedlejší ujednání ke kupní smlouvě.', a: 'Výhrada vlastnického práva, zpětná koupě, zpětný prodej, předkupní právo, koupě na zkoušku, výhrada lepšího kupce a cenová doložka (§ 2132–2157). Kupní smlouva platí i bez nich; strany jimi přesouvají riziko, např. prodejce na splátky si vyhradí vlastnictví do zaplacení.' },
+    { q: 'Jak funguje výhrada vlastnického práva?', a: 'Kupující se stane vlastníkem až úplným zaplacením ceny; ztrátu či zničení věci nese už od převzetí. Proti věřitelům kupujícího působí při veřejné listině či ověřených podpisech; u věci ve veřejném seznamu po zápisu.' },
     { q: 'Jaké jsou lhůty u předkupního práva, koupě na zkoušku a výhrady lepšího kupce?', a: 'Předkupník platí do 8 dnů (movitá) / 3 měsíců (nemovitá) po nabídce. Zkušební lhůta i lhůta lepšího kupce: 3 dny (movitá) / 1 rok (nemovitá).' },
     { q: 'Čím se liší smlouva o dílo od kupní smlouvy?', a: 'Kupní: předmětem je věc a převod vlastnictví za cenu. Dílo: zhotovitel na svůj náklad a nebezpečí provede výsledek (zhotovení, oprava, úprava); vlastnictví a nebezpečí škody přecházejí převzetím díla.' },
     { q: 'Kdy je dílo provedeno a jak je to s vadami u stavby?', a: 'Dílo je provedeno, je-li dokončeno (předvedena způsobilost sloužit účelu) a předáno. Skryté vady stavby se uplatňují 5 let po převzetí; ojedinělé drobné vady nejsou důvodem odmítnout převzetí stavby.' },
