@@ -161,10 +161,11 @@ registerTopic({
         'výsledkem je <b>správní rozhodnutí</b> – individuální správní akt (pokuta, stavební povolení)',
         'vedou ho různé úřady: obecní, krajské, stavební, živnostenské, vodoprávní, katastrální, celní, policejní, finanční, i vysoké školy'
       ] },
-      { t: 'versus', title: 'Obecné × zvláštní správní řízení', x: 'Obecnou úpravu obsahuje správní řád (zákon č. 500/2004 Sb.), který je předpisem subsidiárním. Vedle něj existuje velké množství zvláštních zákonů, které často spolu s hmotnými pravidly upravují i vlastní postup – například zákony vodohospodářské nebo celní. Správní řád se pak použije na všechny otázky, které zvláštní předpis neupravuje. Působnost správního řádu je v něm vymezena pozitivně (co je správní řízení) i negativně – výčtem případů, na které se nevztahuje, například vyřizování stížností.', cols: [
-        { h: 'Obecné', items: ['správní řád – zákon č. <b>500/2004 Sb.</b>', 'subsidiární – na vše, co zvláštní předpis neupravuje'] },
+      { t: 'versus', title: 'Obecné × zvláštní správní řízení', x: 'Správní řád (zákon č. 500/2004 Sb.) stanoví obecný postup úřadů. Zvláštní zákon, například stavební, může pro určitou věc stanovit vlastní pravidla. Nejprve proto zkontroluj zvláštní úpravu. Kde mlčí, použije se zpravidla správní řád. Tomu se říká subsidiarita.', cols: [
+        { h: 'Obecné', items: ['správní řád – zákon č. <b>500/2004 Sb.</b>', 'subsidiární – zpravidla na to, co zvláštní předpis neupravuje'] },
         { h: 'Zvláštní', items: ['velký počet zvláštních předpisů', 'zpravidla upravují i hmotné vztahy (vodohospodářské, celní zákony)'] }
       ] },
+      { t: 'warn', x: 'Přednáška vyřizování stížností z působnosti správního řádu vylučuje. Jeho § 175 ale upravuje stížnost na nevhodné chování úředníka nebo postup úřadu, pokud zákon neposkytuje jiný prostředek ochrany.' },
       { t: 'ul', items: [
         '<b>Zákonnost</b> znamená, že úřad smí jednat jen v mezích zákona a k účelu, pro který dostal pravomoc.',
         '<b>Materiální pravda</b> vyžaduje zjistit stav věci bez důvodných pochybností v rozsahu potřebném pro rozhodnutí. Při <b>volném hodnocení důkazů</b> úřad zvažuje každý důkaz i souvislosti mezi nimi.',
@@ -232,8 +233,8 @@ registerTopic({
       { t: 'warn', x: 'Přednáška zužuje odpor na platební příkaz a mezi mimořádné opravné prostředky řadí i přezkumné řízení a soudní přezkum. První je dozor z moci úřední, druhý je samostatná soudní ochrana.' },
       { t: 'def', term: 'Autoremedura (§ 87 správního řádu)', x: 'Orgán, který rozhodnutí vydal, ho může sám změnit nebo zrušit, jestliže:', items: [
         'tím <b>plně vyhoví odvolání</b>',
-        'a nikomu z účastníků tím nevznikne újma (ledaže všichni vysloví souhlas)',
-        'proti novému rozhodnutí lze podat odvolání – autoremedura <b>není odvolací řízení</b>'
+        'a nikomu z účastníků tím nevznikne újma (ledaže souhlasí všichni, kterých se to týká)',
+        'proti novému rozhodnutí lze opět podat odvolání'
       ] }
     ] },
     { title: 'Správní exekuce', blocks: [
@@ -283,7 +284,7 @@ registerTopic({
     'Myslet si, že ve veřejné správě platí „co není zakázáno, je dovoleno“ – to je soukromá správa; veřejná je <b>podzákonná</b>.',
     'Zaměnit <b>opravné</b> prostředky (podává účastník) a <b>dozorčí</b> (orgán ex offo, účastník jen podnět).',
     '<b>Rozklad</b> je obdoba odvolání proti rozhodnutí <b>ústředního orgánu</b> v 1. stupni; rozhoduje o něm ministr (vedoucí úřadu).',
-    'Autoremedura není odvolací řízení – orgán jen <b>plně vyhoví</b> odvolání a proti novému rozhodnutí se lze znovu odvolat.',
+    'Při autoremeduře rozhodnutí napraví sám původní úřad. Odvolání musí vyhovět v plném rozsahu.',
     'Exekuci nelze vést, když rozhodnutí obsahuje <b>jen práva</b> (stavební povolení) nebo byla povinnost splněna.',
     'Rada obce se nevolí v obcích s méně než 15 zastupiteli; rada kraje má 9 nebo 11 členů podle počtu obyvatel (600 tis.).',
     'U výboru pro národnostní menšiny nestačí podíl občanů podle sčítání (obec 10 %, kraj 5 %). Nutná je i písemná žádost spolku zastupujícího menšinu.',
@@ -298,15 +299,17 @@ registerTopic({
     { q: 'Jaký je rozdíl mezi samostatnou a přenesenou působností obce?', a: 'Samostatná: vlastní záležitosti obce (hospodaření, rozpočet, vyhlášky, školy, požární ochrana, místní poplatky). Přenesená: výkon státní správy (živnostenská správa, matriky, evidence obyvatel, stavební řízení), v němž je obec podřízena a kontrolována státem.' },
     { q: 'Jaké orgány má obec?', a: 'Zastupitelstvo volí starostu a při alespoň 15 zastupitelích i radu (lichý počet 5–11, nejvýše třetina zastupitelů). Dalším orgánem je obecní úřad. Zastupitelstvo vždy zřizuje finanční a kontrolní výbor.' },
     { q: 'Jaké orgány má kraj?', a: 'Zastupitelstvo (max. 65 členů, 4 roky, vyhlášky), radu kraje (9 nebo 11 členů podle 600 tis. obyvatel; nařízení), hejtmana (zastupuje navenek), krajský úřad s ředitelem (jmenuje hejtman se souhlasem MV) a výbory (finanční, kontrolní, pro výchovu, vzdělávání a zaměstnanost).' },
+    { q: 'Kdy musí zastupitelstvo zřídit výbor pro národnostní menšiny?', a: 'Podle posledního sčítání se k jiné než české národnosti hlásí alespoň 10 % občanů obce nebo 5 % občanů kraje a spolek zastupující zájmy národnostní menšiny o výbor písemně požádá.' },
     { q: 'Kdy je vyhláška obce platná a účinná?', a: 'Platí vyhlášením ve Sbírce právních předpisů územních samosprávných celků a některých správních úřadů. Účinná je zpravidla od počátku 15. dne po vyhlášení. Na úřední desce obec o vyhlášení informuje.' },
     { q: 'Co jsou záruky zákonnosti ve veřejné správě?', a: 'Právní prostředky k zajištění dodržování práva: kontrola VS (soudy, NKÚ, správní orgány, podněty, stížnosti a petice občanů), zrušení, změna a sistace aktů, odpovědnost za porušení povinností a za škodu z nezákonného rozhodnutí, přímé donucení.' },
     { q: 'Jaké jsou znaky správního řízení?', a: 'Týká se konkrétní věci a individuálně určených osob, je upraveno správním řádem a zvláštními zákony a jeho výsledkem je správní rozhodnutí – individuální správní akt.' },
-    { q: 'Jaký je vztah správního řádu ke zvláštním předpisům?', a: 'Správní řád (500/2004 Sb.) je obecný a subsidiární: použije se na všechny otázky, které zvláštní předpisy (např. vodohospodářské, celní zákony) neupravují.' },
+    { q: 'Jaký je vztah správního řádu ke zvláštním předpisům?', a: 'Správní řád je obecný a subsidiární. Odlišná úprava ve zvláštním zákoně má přednost, jinak se zpravidla postupuje podle správního řádu.' },
     { q: 'Kdo je účastníkem správního řízení?', a: 'Žadatel a osoby se společnými právy či povinnostmi, na které se rozhodnutí musí vztahovat. Při zahájení z moci úřední ten, o jehož právech či povinnostech se rozhoduje. Dále osoby potenciálně přímo dotčené na právech či povinnostech a osoby podle zvláštního zákona. V pochybnostech stačí tvrzení o účastenství do prokázání opaku.' },
     { q: 'Jaká jsou stádia správního řízení?', a: '1. zahájení (na návrh / z moci úřední / oběma způsoby), 2. zjišťování podkladů a zajištění průběhu, 3. vydání rozhodnutí, 4. přezkoumání (opravné a dozorčí prostředky), 5. výkon rozhodnutí.' },
     { q: 'Co obsahuje správní rozhodnutí?', a: 'Formální náležitosti (orgán, datum, příslušnost), výrok, odůvodnění (lze vynechat, vyhovuje-li se plně všem účastníkům) a poučení o opravném prostředku – odvolání zpravidla do 15 dnů od oznámení.' },
     { q: 'Jaký je rozdíl mezi opravnými a dozorčími prostředky?', a: 'Opravné podává účastník (řádné proti nepravomocnému: odvolání, rozklad, odpor; mimořádné proti pravomocnému: obnova na návrh). Dozorčí uplatňuje orgán z moci úřední (přezkumné řízení, obnova z moci úřední); účastník dává jen podnět.' },
-    { q: 'Co je autoremedura?', a: 'Podle § 87 správního řádu může orgán, který rozhodnutí vydal, sám rozhodnutí změnit nebo zrušit, jestliže tím plně vyhoví odvolání a nikomu nevznikne újma (ledaže všichni souhlasí). Proti novému rozhodnutí lze podat odvolání.' },
+    { q: 'Jak se bránit proti písemnému příkazu podle § 150 správního řádu?', a: 'Do 8 dnů od oznámení podej odpor u úřadu, který příkaz vydal. Včasný přípustný odpor příkaz zruší a řízení pokračuje.' },
+    { q: 'Co je autoremedura?', a: 'Podle § 87 správního řádu může orgán, který rozhodnutí vydal, sám rozhodnutí změnit nebo zrušit, jestliže tím plně vyhoví odvolání a nikomu nevznikne újma (ledaže souhlasí všichni, kterých se to týká). Proti novému rozhodnutí lze podat odvolání.' },
     { q: 'Jak probíhá exekuce na nepeněžité plnění?', a: 'Na základě vykonatelného titulu úřad vydá exekuční příkaz. Předem může dát náhradní lhůtu, pokud vážně nehrozí zmaření účelu. Použije náhradní výkon nebo přímé vynucení, a pokud nejsou možné či účelné, donucovací pokuty. Od uplynutí lhůty k plnění má 5 let na nařízení a 10 let na provedení.' },
     { q: 'Kazuistika: Stavební úřad Pepovi nařídil odstranit plot, Pepa ve lhůtě nic neudělal. Co může úřad dělat?', a: 'Je-li rozhodnutí vykonatelné, úřad může nařídit exekuci i bez předchozí výzvy. Plot lze odstranit náhradním výkonem. Úřad tím pověří souhlasící třetí osobu, která práci provede na Pepův náklad a nebezpečí.' }
   ]
