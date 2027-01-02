@@ -370,44 +370,44 @@ const ZPN = (() => {
 
   // soustava soudů: budovy soudů po stupních, šipky = opravné prostředky
   const soustavaSoudu = () => {
-    const N = NET, court = (x, y, k, h, s) => N.court(x + 6, y, 44, k) + N.t(x + 68, y + 20, h, 'nv-lab') + N.t(x + 68, y + 37, s, 'nv-sub');
-    let o = N.t(190, 18, 'OBECNÉ SOUDY (civilní a trestní věci)', 'nv-tg c t-D') + N.t(620, 18, 'SPRÁVNÍ SOUDNICTVÍ', 'nv-tg c t-W') +
-      court(70, 32, 'A', 'Nejvyšší soud', 'Brno – dovolání') + court(70, 98, 'W', 'Vrchní soudy', 'Praha, Olomouc') +
-      court(70, 164, 'M', 'Krajské soudy', 'v Praze Městský soud') + court(70, 230, 'D', 'Okresní soudy', 'v Praze obvodní, v Brně Městský soud');
-    [98, 164, 230].forEach(y => { o += N.arrow(98, y - 1, 98, y - 17, 'M'); });
-    o += N.lines(380, 252, ['1. stupeň ve většině věcí', '(věcná příslušnost)'], 'nv-sub', 16) + N.lines(356, 176, ['1. stupeň jen ve věcech', '§ 9 odst. 2 OSŘ, jinak', 'odvolací soud'], 'nv-sub', 16) +
-      court(510, 32, 'A', 'Nejvyšší správní soud', 'Brno') + court(510, 164, 'M', 'Krajské soudy', 'správní úseky') +
-      N.arrow(538, 166, 538, 78, 'M') + N.t(550, 126, 'kasační stížnost', 'nv-sub') +
-      N.t(20, 300, 'Šipka = kam míří opravný prostředek proti rozhodnutí nižšího soudu. Ústavní soud stojí mimo soustavu obecných soudů.', 'nv-sub');
-    return N.svg(760, 310, o);
+    const N = NET, court = (x, y, k, h, s) => N.court(x, y, 44, k) + N.t(x + 58, y + 18, h, 'nv-lab') + N.t(x + 58, y + 35, s, 'nv-sub');
+    const up = (x, y1, y2, s) => N.arrow(x, y1, x, y2, 'M') + N.t(x + 10, (y1 + y2) / 2 + 4, s, 'nv-sub');
+    return wide(N.svg(760, 320,
+      N.t(130, 18, 'VĚTŠINA VĚCÍ', 'nv-lab c t-D') + N.t(380, 18, 'SLOŽITĚJŠÍ VĚCI', 'nv-lab c t-W') + N.t(635, 18, 'SPORY S ÚŘADY', 'nv-lab c t-E') +
+      `<path d="M510,8 V272" class="nv-ar s-M" style="stroke-width:1.2;stroke-dasharray:5 4"/>` +
+      court(134, 32, 'A', 'Nejvyšší soud', 'Brno') + court(545, 32, 'A', 'Nejvyšší správní soud', 'Brno') +
+      N.flow('M62,136 V56 H126', 'M') + N.t(72, 112, 'dovolání', 'nv-sub') + N.flow('M322,136 V56 H288', 'M') + N.t(332, 112, 'dovolání', 'nv-sub') +
+      court(40, 140, 'M', 'Krajský soud', 'rozhoduje o odvolání') + court(300, 140, 'W', 'Vrchní soud', 'rozhoduje o odvolání') +
+      up(62, 226, 194, 'odvolání') + up(322, 226, 194, 'odvolání') + up(567, 226, 86, 'kasační stížnost') +
+      court(40, 230, 'D', 'Okresní soud', '1. stupeň') + court(300, 230, 'M', 'Krajský soud', '1. stupeň (§ 9 odst. 2 OSŘ)') + court(545, 230, 'M', 'Krajský soud', 'žaloba proti úřadu') +
+      N.t(20, 308, 'Ústavní soud stojí mimo tuto soustavu.', 'nv-sub')));
   };
 
-  const druhyRizeni = () => svg(760, 262,
+  const druhyRizeni = () => svg(760, 288,
     box(250, 10, 260, 46, 'fD', 'Občanské soudní řízení', 'OSŘ 99/1963 Sb. + ZŘS 292/2013 Sb.') +
-    line(380, 56, 380, 70, 'ln') + line(130, 70, 630, 70, 'ln') +
-    line(130, 70, 130, 84, 'ln', 'end') + line(380, 70, 380, 84, 'ln', 'end') + line(630, 70, 630, 84, 'ln', 'end') +
-    box(30, 84, 200, 46, 'fD', 'A) Nalézací', 'co je právem → rozhodnutí') +
-    box(280, 84, 200, 46, 'fW', 'B) Zajišťovací', 'prozatímní ochrana') +
-    box(530, 84, 200, 46, 'fA', 'C) Vykonávací', 'vynucení → výkon / exekuce') +
-    line(80, 130, 80, 150, 'ln', 'end') + line(180, 130, 180, 150, 'ln', 'end') +
-    box(10, 150, 120, 50, 'b', 'Sporné', 'OSŘ') + box(140, 150, 120, 50, 'b', 'Nesporné', 'ZŘS') +
-    text(10, 218, 'žalobce × žalovaný; dispoziční,', 'sm') + text(10, 234, 'projednací, formální pravda', 'sm') +
-    text(10, 252, 'nesporné: oficialita, vyhledávací, materiální pravda', 'sm mu') +
-    text(290, 160, 'předběžné opatření, smírčí', 'sm') + text(290, 176, 'řízení, zajištění důkazů,', 'sm') + text(290, 192, 'soudcovské zástavní právo,', 'sm') + text(290, 208, 'ochrana pokojného stavu', 'sm') +
-    text(540, 160, 'jen na návrh oprávněného', 'sm') + text(540, 176, 'podklad = exekuční titul', 'sm') + text(540, 192, 'soud (část 6. OSŘ) nebo', 'sm') + text(540, 208, 'soudní exekutor (EŘ)', 'sm') +
-    text(540, 234, 'není další fází nalézacího', 'sm mu'));
+    line(380, 56, 380, 70, 'ln') + line(140, 70, 640, 70, 'ln') +
+    line(140, 70, 140, 88, 'ln', 'end') + line(400, 70, 400, 88, 'ln', 'end') + line(640, 70, 640, 88, 'ln', 'end') +
+    box(20, 90, 240, 46, 'fD', 'A) Nalézací', 'co je právem → rozhodnutí') +
+    box(295, 90, 210, 46, 'fW', 'B) Zajišťovací', 'prozatímní ochrana') +
+    box(540, 90, 200, 46, 'fA', 'C) Vykonávací', 'vynucení → výkon / exekuce') +
+    line(77, 136, 77, 156, 'ln', 'end') + line(203, 136, 203, 156, 'ln', 'end') +
+    box(20, 158, 114, 46, 'b', 'Sporné', 'OSŘ') + box(146, 158, 114, 46, 'b', 'Nesporné', 'ZŘS') +
+    rows(20, 224, ['spor dvou stran;', 'soud vychází', 'z jejich tvrzení']) + rows(146, 224, ['soud jedná i sám', 'a zjišťuje', 'skutečný stav']) +
+    rows(295, 160, ['předběžné opatření, smírčí', 'řízení, zajištění důkazů,', 'soudcovské zástavní právo,', 'ochrana pokojného stavu']) +
+    rows(540, 160, ['zpravidla na návrh oprávněného', 'podklad: exekuční titul', 'soud (část 6. OSŘ) nebo', 'soudní exekutor (EŘ)']) + text(540, 236, 'není další fází nalézacího', 'sm mu'));
 
-  const opravneCivil = () => svg(760, 250,
+  const opravneCivil = () => svg(760, 296,
     line(20, 80, 740, 80, 'ln', 'end') +
-    line(60, 68, 60, 92, 'lD') + text(60, 56, 'doručení rozhodnutí', 'c sm bd') +
-    rect(60, 74, 200, 12, 'fW') + text(160, 106, '15 dnů – odvolání (řádný)', 'c sm bd tW') +
-    line(260, 68, 260, 92, 'lA') + text(260, 56, 'PRÁVNÍ MOC', 'c sm bd tA') +
-    rect(260, 74, 220, 12, 'fE') + text(370, 106, 'lhůta k plnění', 'c sm') +
-    line(480, 68, 480, 92, 'lA') + text(480, 56, 'vykonatelnost', 'c sm bd') +
-    text(620, 56, 'výkon rozhodnutí / exekuce', 'c sm') +
-    box(20, 140, 230, 64, 'fW', 'ŘÁDNÉ – proti nepravomocnému', 'odvolání · odpor · námitky · stížnost') +
-    box(270, 140, 470, 64, 'fA', 'MIMOŘÁDNÉ – proti pravomocnému', 'dovolání (2 měsíce, NS, advokát) · obnova řízení (3 měs./3 roky) · zmatečnost (3 měs.)') +
-    text(20, 228, 'Odvolání má odkladný účinek (rozhodnutí nenabude právní moci). Dovolání na právní moc ani vykonatelnost nemá vliv.', 'sm mu'));
+    line(70, 64, 70, 96, 'lD') + text(70, 52, 'doručení rozsudku', 'c sm bd') +
+    rect(71, 73, 199, 14, 'fW') + text(170, 112, '15 dnů na odvolání', 'c sm bd tW') +
+    line(271, 64, 271, 96, 'lA') + text(271, 52, 'PRÁVNÍ MOC', 'c sm bd tA') +
+    rect(272, 73, 208, 14, 'fE') + text(376, 112, 'lhůta ke splnění', 'c sm') +
+    line(481, 64, 481, 96, 'lA') + text(481, 52, 'vykonatelnost', 'c sm bd') +
+    text(640, 52, 'výkon rozhodnutí, exekuce', 'c sm') +
+    line(170, 120, 170, 146, 'ln', 'end') + path('M271,98 V130 H540 V146', 'ln', 'end') +
+    card(20, 148, 300, 90, 'fW', 'ŘÁDNÉ – proti nepravomocnému', ['odvolání (proti rozsudku i usnesení)', 'odpor (platební rozkaz)', 'námitky (směnečný platební rozkaz)'], 'c sm') +
+    card(340, 148, 400, 90, 'fA', 'MIMOŘÁDNÉ – proti pravomocnému', ['dovolání: 2 měsíce od rozhodnutí odvolacího soudu', 'obnova řízení: 3 měsíce od zjištění, nejdéle 3 roky', 'žaloba pro zmatečnost: zpravidla 3 měsíce'], 'c sm') +
+    rows(20, 262, ['Včasné odvolání zpravidla brání právní moci. Samotné dovolání právní moc ani vykonatelnost neodkládá,', 'Nejvyšší soud je ale odložit může.'], 'sm mu'));
 
   // ---- Správní právo ----
   const verejnaSprava = () => svg(760, 266,

@@ -48,7 +48,7 @@ registerTopic({
     ] },
     { title: 'Soustava soudů', blocks: [
       { t: 'p', x: 'Soudů je víc stupňů proto, aby chybu jednoho mohl napravit jiný. Většina sporů začíná u okresního soudu, odvolání řeší soud krajský; složitější věci začínají rovnou u krajského a odvolání pak patří soudu vrchnímu. Nejvyšší soud už znovu nezjišťuje, co se stalo, ale dbá na to, aby soudy rozhodovaly jednotně. Spory s úřady mají vlastní větev, v jejímž čele stojí Nejvyšší správní soud.' },
-      { t: 'svg', title: 'Soustava soudů ČR', x: ZPN.soustavaSoudu(), cap: 'Vlevo obecné soudy od nejnižšího (okresní, modře) po Nejvyšší soud; vpravo správní soudnictví. Šipky ukazují, kam míří opravný prostředek proti rozhodnutí nižšího soudu. Text vedle krajských a okresních soudů říká, kdy rozhodují v 1. stupni.' },
+      { t: 'svg', title: 'Soustava soudů ČR', x: ZPN.soustavaSoudu(), cap: 'Každý sloupec je jedna cesta, čti ho zdola nahoru. Většina věcí začíná u okresního soudu a o odvolání rozhoduje krajský. Složitější věci začínají u krajského a odvolání řeší vrchní. Dovolání míří v obou případech k Nejvyššímu soudu, vrchní soud se tedy v první cestě vůbec neobjeví.' },
       { t: 'ul', items: [
         '<b>Nejvyšší soud</b> a <b>Nejvyšší správní soud</b> – oba v Brně.',
         '<b>Vrchní soudy</b> – v Praze a v Olomouci.',
@@ -59,7 +59,7 @@ registerTopic({
     ] },
     { title: 'Druhy řízení: nalézací, zajišťovací, vykonávací', blocks: [
       { t: 'p', x: 'Občanské soudní řízení neslouží jen k samotnému rozhodování sporů, ale pokrývá celý proces od zjištění práva přes jeho prozatímní ochranu až po nucený výkon rozhodnutí. Následující schéma rozděluje civilní proces na tři základní druhy řízení.' },
-      { t: 'svg', title: 'Druhy občanského soudního řízení', x: ZPN.druhyRizeni(), cap: 'Horní box je celé občanské soudní řízení (OSŘ + ZŘS). Dělí se na tři druhy: nalézací (modře, soud zjišťuje, co je právem), zajišťovací (oranžově, prozatímní ochrana) a vykonávací (červeně, vynucení). Nalézací se dál dělí na sporné a nesporné; pod boxy jsou jejich typické znaky.' },
+      { t: 'svg', title: 'Druhy občanského soudního řízení', x: ZPN.druhyRizeni(), cap: 'Čti shora dolů. Nalézací řízení (modře) zjišťuje, kdo má pravdu, zajišťovací (oranžově) chrání práva prozatím a vykonávací (červeně) vynucuje splnění. Jen nalézací se dál dělí na sporné a nesporné.' },
       { t: 'def', term: 'Řízení nalézací', x: 'Řízení, v němž soud zjišťuje (nalézá), co je právem nebo povinností, nebo co právo tvoří.', items: [
         'výsledkem je autoritativní rozhodnutí: <b>rozsudek</b>, <b>usnesení</b>, nebo rozhodnutí ve zkráceném řízení (<b>platební rozkaz</b>, směnečný a šekový platební rozkaz)'
       ] },
@@ -202,7 +202,7 @@ registerTopic({
     ] },
     { title: 'Opravné prostředky', blocks: [
       { t: 'p', x: 'Klíčovým okamžikem je právní moc. Do té doby rozhodnutí není konečné a účastník se může bránit řádným opravným prostředkem, typicky odvoláním. Po právní moci se na rozhodnutí musí dát spolehnout, takže ho lze zpochybnit jen výjimečně a z přísně vymezených důvodů. U každého prostředku se proto ptej na tři věci: proti čemu směřuje, v jaké lhůtě se podává a kdo o něm rozhoduje.' },
-      { t: 'svg', title: 'Řádné × mimořádné opravné prostředky', x: ZPN.opravneCivil(), cap: 'Časová osa od doručení rozhodnutí: oranžový úsek je 15denní lhůta k odvolání, po ní nastává právní moc (červeně), růžový úsek je lhůta k plnění a po ní vykonatelnost. Dole: řádné prostředky míří proti nepravomocnému rozhodnutí, mimořádné proti pravomocnému.' },
+      { t: 'svg', title: 'Řádné × mimořádné opravné prostředky', x: ZPN.opravneCivil(), cap: 'Osa začíná doručením rozsudku. V oranžovém úseku lze podat řádný prostředek. Nepodá-li ho nikdo, nastane právní moc (červeně) a potom zbývají jen mimořádné prostředky. Dva měsíce na dovolání běží až od doručení rozhodnutí odvolacího soudu.' },
       { t: 'table', head: ['Řádný prostředek', 'Proti čemu'], rows: [
         ['<b>Odvolání</b>', 'proti rozsudku nebo usnesení prvního stupně, pokud zákon odvolání nevylučuje'],
         ['<b>Odpor</b>', 'proti platebnímu rozkazu'],
