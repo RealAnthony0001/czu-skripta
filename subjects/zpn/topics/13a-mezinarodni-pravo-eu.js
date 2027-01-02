@@ -12,10 +12,9 @@ registerTopic({
     { w: 'SDEU', x: 'Soudní dvůr Evropské unie – zajišťuje jednotný výklad a platnost práva EU.' }
   ],
   key: [
-    '<b>MPV</b> = normy upravující vztahy mezi <b>státy</b> a dalšími subjekty mezinárodního práva; cíl: mírové soužití, spolupráce, lidská práva, řešení sporů.',
     '<b>Prameny MPV (čl. 38 Statutu MSD)</b>: mezinárodní smlouvy, mezinárodní obyčej (praxe + <i>opinio iuris</i>), obecné právní zásady; pomocné – soudní rozhodnutí a doktrína.',
     '<b>Jus cogens</b>: zákaz agrese, genocidy, otroctví, mučení. <b>Subjekty</b>: státy (plná subjektivita), mezinárodní organizace (odvozená), jednotlivci a PO (omezeně).',
-    'Porušení závazku → <b>odpovědnost státu</b>: ukončit protiprávní jednání + reparace (restituce, náhrada škody, satisfakce).',
+    'Porušení mezinárodního závazku jednáním přičitatelným státu → <b>odpovědnost státu</b>: ukončit protiprávní jednání + reparace (restituce, náhrada škody, satisfakce).',
     '<b>MPS</b> = soukromé vztahy s <b>cizím prvkem</b>; určuje příslušný soud, rozhodné právo, uznání a výkon cizích rozhodnutí. ČR: <b>zákon 91/2012 Sb.</b> + nařízení EU.',
     '<b>Brusel I bis (1215/2012)</b>: soud bydliště žalovaného; zvláštní ochrana spotřebitelů a zaměstnanců; rozsudky z jiného státu EU se uznávají <b>bez exequatur</b>.',
     '<b>Řím I (593/2008)</b> – smluvní závazky, přednost má <b>volba práva</b>; <b>Řím II (864/2007)</b> – mimosmluvní závazky, právo místa škody (<i>lex loci damni</i>).',
@@ -50,19 +49,13 @@ registerTopic({
         ['<b>Mezinárodní organizace</b>', '<b>odvozená</b> subjektivita (OSN, Rada Evropy, Evropská unie)'],
         ['<b>Jednotlivci a právnické osoby</b>', 'jen v <b>omezeném rozsahu</b> – mezinárodní trestní právo (válečné zločiny), ochrana lidských práv (stížnosti k mezinárodním orgánům)']
       ] },
-      { t: 'def', term: 'Odpovědnost státu', x: 'Porušení mezinárodního závazku zakládá odpovědnost státu za <b>protiprávní čin</b>.', items: [
+      { t: 'def', term: 'Odpovědnost státu', x: 'Stát odpovídá za jednání, které mu lze přičíst a které porušuje jeho mezinárodní závazek.', items: [
         'následek: <b>ukončení</b> protiprávního jednání',
         'a <b>reparace</b>: restituce, náhrada škody, satisfakce'
       ] },
-      { t: 'flow', title: 'Prosazování norem MPV (od mírných prostředků k nejpřísnějším)', steps: [
-        { h: 'Diplomatická jednání', x: 'přímá jednání států' },
-        { h: 'Mediace, smírčí řízení', x: 'zprostředkování třetí stranou' },
-        { h: 'Arbitráž', x: 'rozhodčí řízení (např. ICSID u investic)' },
-        { h: 'Mezinárodní soudní dvůr', x: 'soudní řízení mezi státy' },
-        { h: 'Sankce Rady bezpečnosti OSN', x: 'kolektivní donucení' },
-        { h: 'Protiopatření', x: 'krajní prostředek (countermeasures), jen v mezích mezinárodního práva' }
-      ] },
-      { t: 'ex', x: 'Stát jednostranně <b>znárodní majetek zahraničního investora bez náhrady</b>. Vzniká odpovědnost státu za protiprávní čin a investor může stát žalovat před rozhodčím soudem (např. <b>ICSID</b>).' }
+      { t: 'p', x: 'Způsoby řešení sporu nejsou povinné kroky v pevném pořadí. Státy mohou jednat přímo nebo přizvat prostředníka. Předložení sporu rozhodcům či Mezinárodnímu soudnímu dvoru vyžaduje souhlas stran, který mohly dát už dříve ve smlouvě. Sankce Rady bezpečnosti OSN a protiopatření jsou formy donucení.' },
+      { t: 'ex', x: 'Stát znárodní továrnu zahraničního investora bez náhrady. Nejprve ověř, zda tím porušil závazek třeba ze smlouvy o ochraně investic. Pak zvlášť zkoumej, kdo smí spor rozhodnout. Pro arbitráž u <b>ICSID</b> podle čl. 25 Washingtonské úmluvy musí jít o právní spor přímo z investice mezi smluvním státem a investorem jiného smluvního státu. Oba musí písemně souhlasit. Nabídku souhlasu může stát učinit už v investiční smlouvě mezi státy.' },
+      { t: 'warn', x: 'Přednáška ze znárodnění bez náhrady rovnou dovozuje odpovědnost i možnost arbitráže. Samotné znárodnění ani jednu z těchto otázek nerozhodne.' }
     ] },
     { title: 'Mezinárodní právo soukromé', blocks: [
       { t: 'p', x: 'Koupíš-li zboží v německém e-shopu a přijde vadné, vzniknou tři otázky: u kterého soudu se máš domáhat práva, podle jakého práva soud rozhodne a zda se rozsudek uzná i v druhém státě. Mezinárodní právo soukromé na ně odpovídá právě v tomto pořadí. Rozhodným právem může být i právo cizí, takže český soud někdy rozhoduje podle německého zákona. V Evropské unii tyto otázky z velké části sjednocují nařízení.' },
@@ -146,8 +139,8 @@ registerTopic({
     { q: 'Co je mezinárodní obyčej a jak se prokazuje opinio iuris?', a: 'Ustálená praxe států doprovázená přesvědčením, že jde o právní povinnost (opinio iuris). Nestačí, že státy něco dělají – musí to dělat proto, že se cítí právně vázány.' },
     { q: 'Co je jus cogens?', a: 'Kogentní, nepřekročitelné normy MPV, od nichž se nelze odchýlit – např. zákaz agrese, genocidy, otroctví a mučení.' },
     { q: 'Kdo jsou subjekty mezinárodního práva veřejného?', a: 'Státy (plná subjektivita), mezinárodní organizace (odvozená – OSN, Rada Evropy, EU) a jednotlivci a PO jen v omezeném rozsahu (mezinárodní trestní právo, ochrana lidských práv).' },
-    { q: 'Jaké následky má porušení mezinárodního závazku státem?', a: 'Odpovědnost státu za protiprávní čin: povinnost ukončit protiprávní jednání a reparace (restituce, náhrada škody, satisfakce). Prosazuje se jednáním, mediací, arbitráží, před MSD, sankcemi RB OSN a krajně protiopatřeními.' },
-    { q: 'Vysvětlete rozdíl mezi MPV a MPS na praktickém příkladu.', a: 'MPV upravuje vztahy států – např. odpovědnost státu, který bez náhrady znárodní majetek investora. MPS upravuje soukromé vztahy s cizím prvkem – např. který soud a podle jakého práva rozhodne spor českého spotřebitele s německým e-shopem.' },
+    { q: 'Jaké následky má porušení mezinárodního závazku státem?', a: 'Je-li jednání přičitatelné státu a porušuje jeho závazek, musí trvající porušování ukončit a napravit způsobenou újmu. Možnost arbitráže závisí na souhlasu stran.' },
+    { q: 'Vysvětlete rozdíl mezi MPV a MPS na praktickém příkladu.', a: 'MPV upravuje vztahy států – např. odpovědnost státu, který znárodněním porušil investiční smlouvu. MPS upravuje soukromé vztahy s cizím prvkem – např. který soud a podle jakého práva rozhodne spor českého spotřebitele s německým e-shopem.' },
     { q: 'Co určuje mezinárodní právo soukromé a kde je upraveno?', a: 'Mezinárodní příslušnost soudů, rozhodné právo a uznání a výkon cizích rozhodnutí. V ČR zákon č. 91/2012 Sb., o mezinárodním právu soukromém, doplněný nařízeními EU.' },
     { q: 'Jak se určuje mezinárodní příslušnost soudů v EU podle nařízení Brusel I bis?', a: 'Základně soud bydliště žalovaného; dále zvláštní příslušnosti (místo plnění smlouvy, místo škody), zvláštní ochrana spotřebitelů a zaměstnanců a možnost volby soudu prorogační doložkou. Rozsudky z jiného státu EU se uznávají a vykonávají bez exequatur.' },
     { q: 'Kdy se použije Řím I a kdy Řím II?', a: 'Řím I (593/2008) na smluvní závazky – rozhoduje zvolené právo, jinak právo obvyklého bydliště strany s charakteristickým plněním. Řím II (864/2007) na mimosmluvní závazky – zpravidla právo místa vzniku škody (lex loci damni).' },
