@@ -5,8 +5,8 @@ registerTopic({
     { w: 'Věřitel × dlužník', x: 'Věřitel má právo (pohledávku) žádat plnění; dlužník má povinnost (dluh) plnit.' },
     { w: 'Smlouva', x: 'Dohoda dvou či více stran, kterou vznikají práva a povinnosti (kupní, nájemní smlouva…).' },
     { w: 'Vlastnictví', x: 'Nejsilnější právo k věci: vlastník ji smí držet, užívat, nakládat s ní a vyloučit ostatní.' },
-    { w: 'Katastr nemovitostí', x: 'Veřejný seznam pozemků a staveb s údaji o vlastnících; vlastnictví nemovitosti se nabývá zápisem do něj.' },
-    { w: 'Veřejný rejstřík', x: 'Veřejně přístupný seznam firem, spolků a nadací (např. obchodní rejstřík); právnická osoba vzniká zápisem.' },
+    { w: 'Katastr nemovitostí', x: 'Veřejný seznam pozemků a staveb s údaji o vlastnících; vlastnictví převáděné smlouvou se nabývá až zápisem do něj.' },
+    { w: 'Veřejný rejstřík', x: 'Veřejně přístupný seznam firem, spolků a nadací (např. obchodní rejstřík); právnická osoba zpravidla vzniká zápisem do něj.' },
     { w: 'Zmocnitel × zmocněnec', x: 'Zmocnitel dává plnou moc; zmocněnec (zástupce) jedná jeho jménem.' },
     { w: 'Dobrá víra', x: 'Přesvědčení, že jednám správně a bez vědomí o vadě (zákonem je dobrá víra chráněna).' },
     { w: 'Třetí osoba', x: 'Ten, kdo není stranou právního vztahu nebo smlouvy, ale může se jí dotknout.' }
@@ -17,9 +17,9 @@ registerTopic({
     '<b>Právní osobnost</b> (§ 15) = od narození do smrti, nelze se jí vzdát. <b>Svéprávnost</b> = způsobilost právně jednat; plná od <b>18 let</b>, výjimečně i před 18. rokem: přizná-li ji soud, nebo uzavřením manželství. <b>Omezit</b> ji lze jen soudem, zpravidla nejdéle na 3 roky (nelze-li čekat zlepšení, až na 5 let); úplně zbavit nelze.',
     '<b>Škoda způsobená dítětem</b>: do 13 let odpovídá hlavně ten, kdo zanedbal dohled; od 13 let dítě samo, bylo-li schopné své jednání ovládnout a posoudit následky.',
     '<b>Nezvěstnost</b> (§ 66) a <b>prohlášení za mrtvého</b> (§ 71 an.): rozhoduje soud na návrh. Nejdříve 5 let od konce roku, kdy byl člověk prohlášen za nezvěstného, bez prohlášení 7 let a u hromadného neštěstí 3 roky od konce roku poslední zprávy.',
-    '<b>Právnická osoba</b> vzniká zápisem do veřejného rejstříku; typy: <b>korporace, fundace, ústavy</b>. Za PO jedná statutární orgán. Změnit se může <b>přeměnou</b>: fúzí, rozdělením nebo změnou právní formy; dluhy přitom nezaniknou.',
+    '<b>Právnická osoba</b> vzniká zpravidla zápisem do veřejného rejstříku (zřízená zákonem jeho účinností); typy: <b>korporace, fundace, ústavy</b>. Za PO jedná statutární orgán. Změnit se může <b>přeměnou</b>: fúzí, rozdělením nebo změnou právní formy; dluhy přitom nezaniknou.',
     '<b>Zastoupení:</b> smluvní (plná moc, <b>prokura</b> – jen podnikatel, nikdy PO), zákonné (rodiče, poručník) a opatrovnictví (jmenuje soud).',
-    '<b>Věc (§ 489)</b> = vše, co je rozdílné od osoby a slouží potřebě lidí. <b>Živé zvíře a lidské tělo nejsou věc.</b> Součást věci ≠ příslušenství.',
+    '<b>Věc (§ 489)</b> = vše, co je rozdílné od osoby a slouží potřebě lidí, i nehmotné (pohledávka). <b>Živé zvíře a lidské tělo nejsou věc.</b> Součást věci ≠ příslušenství.',
     'Obsah právního vztahu = práva a povinnosti (dát, konat, zdržet se, strpět); jsou vzájemně podmíněné.'
   ],
   sections: [
@@ -62,6 +62,7 @@ registerTopic({
           { h: 'Protiprávní stav', x: 'mimovolní, v rozporu s právem, často objektivní odpovědnost; živelní pohroma, nemoc, pracovní úraz, havárie vodovodu' }
         ] }
       ] } },
+      { t: 'def', term: 'Konstitutivní × deklaratorní rozhodnutí', x: 'Rozdíl je v tom, zda rozhodnutí něco nového vytváří, nebo jen potvrzuje, co už platilo.', items: ['<b>konstitutivní</b> tvoří: manželství trvá, dokud ho soud nerozvede, a teprve rozsudkem končí', '<b>deklaratorní</b> potvrzuje: soud určí, kdo je vlastníkem pozemku – vlastníkem byl už předtím, rozsudek jen odstranil spor'] },
       { t: 'ul', items: [
         '<b>Protiprávní jednání</b> může být konání i <b>opomenutí</b>; zaviněné (úmysl přímý/nepřímý, nedbalost) × nezaviněné.',
         'Právní události: <b>přirozené</b> (vichřice, narození) × <b>společenské</b> (hyperinflace); <b>předvídatelné</b> (zletilost) × <b>nepředvídatelné</b> (úder blesku). Zvláštní případy: <b>náhoda a vyšší moc</b>.',
@@ -141,12 +142,12 @@ registerTopic({
           { h: 'Nadace' }, { h: 'Nadační fondy' }
         ] },
         { h: 'Ústav (§ 402 an.)', x: 'osobní + majetková složka; bez členů, má zaměstnance; majetek méně chráněn než u fundace', kids: [
-          { h: 'Veřejnoprávní ústavy' }, { h: 'Dřívější o.p.s.' }
+          { h: 'Veřejnoprávní ústavy' }, { h: 'Soukromé ústavy', x: 'např. sociální a zdravotní služby' }
         ] }
       ] } },
       { t: 'tip', x: 'Korporace = lidé (corpus), fundace = peníze/majetek (fundus), ústav = oboje propojené, ale bez členů.' },
       { t: 'flow', title: 'Životní cyklus právnické osoby', steps: [
-        { h: 'Ustavení', x: 'zakladatelské jednání (písemně), zákon, rozhodnutí OVM' },
+        { h: 'Ustavení', x: 'zakladatelské jednání (písemně), zákon nebo rozhodnutí orgánu veřejné moci (OVM)' },
         { h: 'Vznik', x: 'zápis do veřejného rejstříku (některé ze zákona)' },
         { h: 'Činnost', x: 'jedná statutární orgán' },
         { h: 'Případná změna', x: 'přeměna: fúze, rozdělení, změna právní formy' },
@@ -155,9 +156,9 @@ registerTopic({
       ] },
       { t: 'ul', items: [
         '<b>Ustavení:</b> zakladatelským právním jednáním, zákonem, rozhodnutím orgánu veřejné moci nebo jiným způsobem podle zákona. Zakladatelské jednání (<b>písemná forma</b>) určí alespoň název, sídlo, předmět činnosti, statutární orgán a jeho první členy. Více zakladatelů: stanovy nebo smlouva.',
-        '<b>Vznik:</b> dnem <b>zápisu do veřejného rejstříku</b> (pojem veřejné rejstříky – § 120). Některé vznikají přímo ze zákona (obce, kraje, Česká televize).',
+        '<b>Vznik:</b> zpravidla dnem <b>zápisu do veřejného rejstříku</b> (§ 126 odst. 1). Osoba zřízená přímo zákonem, například Česká televize, vzniká dnem jeho účinnosti nebo pozdějším dnem, který zákon určí. Další výjimky stanoví jednotlivé zákony.', '<b>Obecně prospěšné společnosti</b> (o.p.s.) nové už zakládat nelze. Ty dosavadní fungují dál podle starého zákona a mohou, ale nemusejí změnit formu na ústav, nadaci nebo nadační fond (§ 3050).',
         '<b>Jednání před vznikem</b> jménem PO: jednající je zavázán a oprávněn sám (více osob společně a nerozdílně); PO může účinky do <b>3 měsíců od vzniku</b> převzít.',
-        '<b>Jednání:</b> statutární orgán má veškerou působnost, kterou nesvěří jinému orgánu (§ 163); člen může zastupovat PO ve všech záležitostech (§ 164). Kolektivní orgán – neurčí-li zakladatelské jednání jinak, zastupuje <b>každý člen samostatně</b>. Podpis: k názvu PO se připojí podpis a funkce.',
+        '<b>Jednání:</b> statutární orgán má veškerou působnost, kterou nesvěří jinému orgánu (§ 163); člen může zastupovat PO ve všech záležitostech (§ 164). Kolektivní orgán – neurčí-li zakladatelské jednání jinak, zastupuje <b>každý člen samostatně</b>. Podpis: kdo za PO podepisuje, připojí k jejímu názvu svůj podpis, případně i údaj o funkci (§ 161).',
         '<b>Ochrana třetích osob</b> (§ 166): rozhoduje, jak se věc jeví veřejnosti; omezení vnitřním předpisem působí vůči třetí osobě jen tehdy, musela-li o něm vědět.',
         '<b>Zrušení:</b> právním jednáním, uplynutím doby, rozhodnutím orgánu veřejné moci, dosažením účelu, ze zákonných důvodů. Zpravidla následuje <b>likvidace</b> (ledaže celé jmění přechází na právního nástupce); neplyne-li z rozhodnutí, jak se ruší, platí, že <b>s likvidací</b>. Zánik vymazáním z rejstříku.'
       ] }
@@ -183,7 +184,7 @@ registerTopic({
     ] },
     { title: 'Zastoupení a opatrovnictví', blocks: [
       { t: 'p', x: 'Ne všechno můžeme nebo chceme vyřídit sami. Zástupce jedná místo zastoupeného a následky jeho jednání dopadají přímo na zastoupeného, jako by jednal sám. Proto je důležité, odkud oprávnění pochází a jak daleko sahá: může ho dát zastoupený sám plnou mocí, zákon (rodiče za dítě), nebo soud. Kdo se zástupcem jedná, měl by si rozsah oprávnění ověřit, protože jeho překročení vyvolává otázku, kdo je vlastně vázán.' },
-      { t: 'def', term: 'Zastoupení', x: 'Kdo je oprávněn právně jednat jménem jiného, je jeho zástupcem.', items: ['práva a povinnosti z jednání vznikají <b>přímo zastoupenému</b>', 'zastoupit nemůže ten, jehož zájmy jsou v rozporu se zájmy zastoupeného', 'u smluvního zastoupení jen pokud zastoupený o rozporu věděl či musel vědět'] },
+      { t: 'def', term: 'Zastoupení', x: 'Kdo je oprávněn právně jednat jménem jiného, je jeho zástupcem.', items: ['práva a povinnosti z jednání vznikají <b>přímo zastoupenému</b>', 'kdo má zájmy v rozporu se zájmy zastoupeného, zastupovat ho nesmí', 'výjimka: u smluvního zastoupení to jde, pokud zastoupený o rozporu věděl nebo musel vědět (§ 437)'] },
       { t: 'icons', title: 'Druhy zastoupení', items: [
         { i: '📝', h: 'Smluvní (plná moc)', x: 'strany se ujednají; zmocnitel vymezí rozsah' },
         { i: '🏢', h: 'Prokura', x: 'zvláštní smluvní zmocnění podnikatele' },
@@ -191,30 +192,31 @@ registerTopic({
         { i: '⚖️', h: 'Opatrovnictví', x: 'opatrovníka jmenuje soud' }
       ] },
       { t: 'versus', title: 'Plná moc × prokura', x: 'Obojí je smluvní zastoupení, liší se rozsahem a tím, kdo ho může udělit. Plnou moc může udělit kterákoli osoba a sama v ní vymezí, k čemu zástupce zmocňuje – třeba jen k podpisu jedné smlouvy. Prokuru smí udělit jen podnikatel zapsaný v obchodním rejstříku a jen fyzické osobě; její rozsah stanoví zákon a je velmi široký – prokurista smí činit všechna jednání při provozu závodu, jen nemovitost smí zcizit nebo zatížit, pokud je to výslovně uvedeno. Plná moc se tedy šije na míru, prokura je obecné zmocnění pro běžný chod firmy.', cols: [
-        { h: 'Plná moc (smluvní)', items: ['uděluje zmocnitel; rozsah vymezí v plné moci', 'netýká-li se jen určitého jednání – písemně', 'zmocnitel se nemůže vzdát práva odvolat', 'zanikne vykonáním jednání, odvoláním, výpovědí, smrtí (zánikem) zmocnitele či zmocněnce, ledaže ujednáno jinak', 'zmocnění PO – působnost statutárního orgánu'] },
+        { h: 'Plná moc (smluvní)', items: ['uděluje zmocnitel; rozsah vymezí v plné moci', 'písemně, má-li platit pro víc než jedno určité jednání; i u jediného jednání musí mít stejnou zvláštní formu jako toto jednání (§ 441)', 'zmocnitel se nemůže vzdát práva odvolat', 'zanikne vykonáním jednání, odvoláním, výpovědí, smrtí (zánikem) zmocnitele či zmocněnce, ledaže ujednáno jinak', 'zmocnění PO – působnost statutárního orgánu'] },
         { h: 'Prokura (§ 450 an.)', items: ['uděluje podnikatel zapsaný v obchodním rejstříku prokuristovi', 'jednání při provozu závodu či pobočky (i ta, pro něž se jinak žádá zvláštní plná moc)', 'musí být výslovně označena jako prokura; nelze ji udělit právnické osobě, přenést ani udělit další prokuru', 'zcizit či zatížit nemovitost jen výslovně', 'podpis: firma + podpis + dodatek „prokura“; zaniká převodem či pachtem závodu, smrtí podnikatele nezaniká'] }
       ] },
       { t: 'ul', items: [
         '<b>Zákonné zastoupení:</b> rodiče, poručník, opatrovník. Zástupce nemůže jednat o vzniku a zániku manželství, výkonu rodičovských práv, pořízení pro případ smrti a vydědění. Při <b>střetu zájmů</b> jmenuje soud <b>kolizního opatrovníka</b>. Běžná správa jmění náleží zástupci, ostatní záležitosti schvaluje soud. Odměnu za zastoupení nelze požadovat (za správu jmění ji soud může přiznat).',
         '<b>Opatrovnictví:</b> opatrovníka jmenuje <b>soud</b> a vymezí jeho práva (omezený ve svéprávnosti, nezvěstný, neznámý účastník jednání, osoba s obtížemi při správě jmění). Soud jmenuje osobu navrženou opatrovancem, jinak příbuzného/blízkého, jinak jinou vhodnou osobu či veřejného opatrovníka. Opatrovník dbá o zdraví, názory a přání opatrovance. Opatrovnictví PO – soud jmenuje, má-li PO obtíže (obnova činnosti statutárního orgánu).'
       ] },
-      { t: 'flow', title: 'Překročení zástupčího oprávnění', steps: [
-        { h: 'Zástupce jedná nad rámec', x: 'bez oprávnění nebo za jeho hranicí' },
-        { h: 'Schválení bez zbytečného odkladu?', x: 'rozhoduje zastoupený' },
-        { h: 'ANO: zavazuje zastoupeného', x: 'jednání se považuje za platné' },
-        { h: 'NE: zavázán sám zástupce', x: 'třetí osoba v dobré víře: splnění nebo náhrada škody' }
+      { t: 'p', x: '<b>Formu plné moci</b> si pamatuj takhle: na vyzvednutí jednoho balíku stačí ústní dohoda, trvalé zastupování ve více věcech už musí být písemně. Vyžaduje-li zákon pro samotné jednání zvláštní formu, musí ji mít i plná moc: kdo za tebe podepisuje kupní smlouvu na byt, potřebuje plnou moc písemnou. Je-li pro jednání nutný notářský zápis (veřejná listina), stačí písemná plná moc s úředně ověřeným podpisem.' },
+      { t: 'p', x: '<b>Co když zástupce udělá něco, k čemu oprávnění nemá?</b> Rozliš dvě situace, protože mlčení zastoupeného v nich znamená opak. Buď dotyčný plnou moc <b>nikdy nedostal</b>, nebo ji má, ale <b>překročil</b> ji. V prvním případě nemá zastoupený s jednáním nic společného, dokud ho sám neschválí. Ve druhém si zástupce vybral sám, a proto se musí ozvat, když s překročením nesouhlasí.' },
+      { t: 'versus', title: 'Jednání bez oprávnění × překročení plné moci', x: 'Rozhoduje, zda zastoupený zástupce vůbec zmocnil. Nezmocněný člověk ho svým jednáním nezaváže a zastoupený nemusí nic dělat. Kdo však dal plnou moc a dozví se, že ji zmocněnec překročil, nesmí vyčkávat: neohlásí-li bez zbytečného odkladu druhé straně nesouhlas, platí, že jednání schválil. Chrání se tím protistrana, která viděla skutečnou plnou moc. Ochrana jí nenáleží, mohla-li bez pochybností poznat, že zmocněnec své oprávnění zjevně překračuje.', cols: [
+        { h: 'Bez oprávnění (§ 440)', items: ['Plná moc: nikdy nebyla udělena', 'Mlčení zastoupeného: jednání ho nezavazuje', 'Aby ho zavázalo: musí ho bez zbytečného odkladu schválit', 'Neschválí-li: zavázán je ten, kdo jednal; protistrana v dobré víře může chtít splnění nebo náhradu škody'] },
+        { h: 'Překročení plné moci (§ 446)', items: ['Plná moc: existuje, ale zástupce šel za její hranici', 'Mlčení zastoupeného: platí, že překročení schválil', 'Aby ho nezavázalo: musí druhé straně bez zbytečného odkladu oznámit nesouhlas', 'Ohlásí-li nesouhlas: zavázán je zástupce; zjevné překročení zastoupeného nezaváže ani mlčením'] }
       ] },
+      { t: 'ex', x: 'Novák dá Pepovi plnou moc ke koupi auta do 200 000 Kč a Pepa podepíše koupi za 220 000 Kč.', items: ['Novák se o tom dozví a <b>mlčí</b>: platí, že koupi schválil, a musí zaplatit 220 000 Kč.', 'Novák prodejci <b>hned napíše</b>, že nesouhlasí: smlouva ho nezavazuje a prodejce se může obrátit na Pepu.', 'Byla-li hranice 200 000 Kč napsaná v plné moci, kterou prodejce četl, věděl, že ji Pepa překračuje, a Nováka smlouva bez schválení nezavazuje.'] },
       { t: 'ul', items: [
         'Více zástupců pro tutéž věc: má se za to, že každý jedná samostatně. Dalšího zástupce lze pověřit jen ujednáním nebo při nutné potřebě (odpovědnost za výběr).',
-        'Kdo vlastní vinou vyvolá u třetí osoby domněnku o udělení plné moci, nemůže se dovolat nedostatku zmocnění (ochrana dobré víry).'
+        'Kdo vlastní vinou vyvolá u třetí osoby domněnku o udělení plné moci, nemůže se dovolat nedostatku zmocnění, pokud byla třetí osoba v dobré víře a mohla rozumně předpokládat, že zmocnění existuje (§ 444).'
       ] }
     ] },
     { title: 'Objekt právního vztahu – věci', blocks: [
       { t: 'p', x: 'Každý právní vztah směřuje k určitému předmětu – k tomu, čeho se práva a povinnosti stran týkají. V majetkových vztazích je nejčastějším objektem věc, kterou občanský zákoník vymezuje podstatně šířeji než běžná řeč.' },
       { t: 'def', term: 'Věc v právním smyslu (§ 489)', x: 'Vše, co je rozdílné od osoby a slouží potřebě lidí.' },
-      { t: 'versus', title: 'Věc × není věc', x: 'Občanský zákoník chápe věc velmi široce: věcí je vše, co je odlišné od člověka a slouží potřebě lidí – nejen hmotné předměty, ale i práva. Aby byla něco věcí, musí to být užitečné, ovladatelné a existovat samostatně ve vnějším světě. Zákon však výslovně vyjímá lidské tělo a jeho části a živé zvíře, které je smysly nadanou živou bytostí. Na zvířata se pravidla o věcech použijí jen obdobně a jen tehdy, pokud to jejich povaha připouští – psa tedy koupit lze, ale zacházet s ním jako s předmětem ne.', cols: [
-        { h: 'Věc – znaky', items: ['odlišnost od osoby', 'užitečnost', 'ovladatelnost', 'autonomní existence ve vnějším světě'] },
-        { h: 'Věcí není', items: ['<b>lidské tělo a jeho části</b> (ani po oddělení, § 493)', '<b>živé zvíře</b> (§ 494) – smysly nadaná živá bytost; ustanovení o věcech se užijí obdobně, připouští-li to povaha', 'objektem vztahu mohou být i práva, vynálezy, ochrana osobnosti, nehmotné statky'] }
+      { t: 'versus', title: 'Věc × není věc', x: 'Občanský zákoník chápe věc velmi široce: věcí je vše, co je odlišné od člověka a slouží potřebě lidí – nejen hmotné předměty, ale i práva. Hmotná věc musí být navíc ovladatelná a samostatná: židle ano, mrak nebo Měsíc ne. Nehmotnou věcí jsou práva, jejichž povaha to připouští, například pohledávka, kterou lze prodat. Zákon však výslovně vyjímá lidské tělo a jeho části a živé zvíře, které je smysly nadanou živou bytostí. Na zvířata se pravidla o věcech použijí jen obdobně a jen tehdy, pokud to jejich povaha připouští – psa tedy koupit lze, ale zacházet s ním jako s předmětem ne.', cols: [
+        { h: 'Věc – znaky', items: ['odlišnost od osoby', 'užitečnost', 'ovladatelnost a samostatnost (jen u věci hmotné, § 496)'] },
+        { h: 'Věcí není', items: ['<b>lidské tělo a jeho části</b>, ani po oddělení (§ 493); výjimka: na vlasy a podobné části, které dorůstají a lze je odejmout bezbolestně, se hledí jako na movitou věc (§ 112)', '<b>živé zvíře</b> (§ 494) – smysly nadaná živá bytost; ustanovení o věcech se užijí obdobně, připouští-li to povaha', 'objektem právního vztahu přesto může být i to, co věcí není, např. čest a soukromí'] }
       ] },
       { t: 'tree', title: 'Členění věcí', root: { h: 'Věci', kids: [
         { h: 'Hmotné × nehmotné', kids: [
@@ -222,11 +224,11 @@ registerTopic({
           { h: 'Nehmotná', x: 'práva (věcná i obligační), zaknihované cenné papíry, investiční nástroje, obchodní tajemství' }
         ] },
         { h: 'Nemovité (§ 498)', kids: [
-          { h: 'Pozemky' }, { h: 'Podzemní stavby se samostatným účelovým určením', x: 'tubus metra, vinný sklep, hrobka' }, { h: 'Věcná práva k nim', x: 'věcné břemeno, zástavní právo' }, { h: 'Práva prohlášená zákonem za nemovitá', x: 'právo stavby, jednotka' }
+          { h: 'Pozemky' }, { h: 'Podzemní stavby se samostatným účelovým určením', x: 'tubus metra, vinný sklep, hrobka' }, { h: 'Věcná práva k nim', x: 'věcné břemeno, zástavní právo' }, { h: 'Co za nemovité prohlásí zákon', x: 'právo stavby (§ 1242), jednotka = byt spojený s podílem na společných částech domu (§ 1159)' }
         ] },
         { h: 'Movité', x: 'všechno ostatní' }
       ] } },
-      { t: 'p', x: 'Nemovité jsou dále věci, které podle jiného zákona nejsou součástí pozemku, a stavby, které se zatím součástí pozemku nestaly (přechodná ustanovení).' },
+      { t: 'p', x: 'Některé věci zákon ze součástí pozemku vyjímá, například vodovod vedoucí přes desítky pozemků. Taková věc je sama nemovitá jen tehdy, <b>nelze-li ji přenést bez porušení její podstaty</b> (§ 498 odst. 1). Nemovité zůstávají i starší stavby, které mají jiného vlastníka než pozemek: z doby před rokem 2014 takových zbylo dost a součástí pozemku se stanou, až budou obojí patřit téže osobě.' },
       { t: 'versus', title: 'Součást věci × příslušenství', x: 'Obojí souvisí s hlavní věcí, ale jinak pevně. Součást k věci patří natolik, že ji nelze oddělit, aniž by se věc znehodnotila – jako okno domu. Sama o sobě věcí není, nelze s ní samostatně nakládat a vždy sdílí osud celku. Příslušenství je samostatná věc, kterou vlastník určil k tomu, aby se s věcí hlavní trvale užívala – ovladač k televizi nebo technický průkaz k autu. Zákon předpokládá, že při prodeji hlavní věci jde příslušenství s ní, ale jde jen o vyvratitelnou domněnku, takže se strany mohou dohodnout jinak.', cols: [
         { h: 'Součást věci (§ 505)', items: ['vše, co k věci podle povahy náleží a nelze oddělit bez hospodářského, estetického či jiného znehodnocení', 'není samostatnou věcí', 'nelze s ní samostatně nakládat', 'příklad: okno domu'] },
         { h: 'Příslušenství (§ 510)', items: ['samostatná vedlejší věc vlastníka u věci hlavní, užívaná trvale společně s ní (funkční vazba + vůle vlastníka)', 'vyvratitelná domněnka, že sdílí právní osud věci hlavní', 'dočasné odnětí povahu neruší', 'příklad: ovladač k televizi, technický průkaz'] }
@@ -237,7 +239,7 @@ registerTopic({
       ] },
       { t: 'p', x: 'Vlastník plodonosné věci je zpravidla vlastníkem plodů.' },
       { t: 'law', ref: 'Součást pozemku (§ 506–509)', x: 'Součástí pozemku je prostor nad i pod povrchem, stavba zřízená na pozemku (obnovena zásada <b>superficies solo cedit</b> – „stavba následuje pozemek“), rostlinstvo, objekty zapuštěné do pozemku. <b>Výjimky:</b> dočasná stavba (§ 506 odst. 1), stroj podle výhrady vlastnictví zapsané v katastru (§ 508), inženýrské sítě (§ 509).' },
-      { t: 'warn', x: 'Podle OZ je <b>stavba zpravidla součástí pozemku</b> a není samostatnou nemovitostí (na rozdíl od staré úpravy). Samostatná nemovitost je až právo stavby nebo jednotka.' }
+      { t: 'warn', x: 'Podle OZ je <b>stavba zpravidla součástí pozemku</b> a není samostatnou nemovitostí (na rozdíl od staré úpravy). Samostatnou nemovitou věcí je například právo stavby, jednotka, podzemní stavba se samostatným účelem nebo starší stavba na cizím pozemku.' }
     ] }
   ],
   mistakes: [
@@ -246,10 +248,10 @@ registerTopic({
     'Tvrdit, že 15 let je deliktní způsobilost podle občanského práva – 15 let je věková hranice trestní odpovědnosti; v občanském právu rozhoduje od 13 let schopnost ovládnout se a posoudit následky, u mladších dětí nejdřív dohled.',
     'Zaměnit <b>protiprávní jednání</b> (projev vůle) a <b>protiprávní stav</b> (živelní pohroma, pracovní úraz – bez vůle).',
     'Tvrdit, že prokuru lze udělit právnické osobě – <b>nelze</b>; uděluje ji jen podnikatel zapsaný v obchodním rejstříku a musí být výslovně označena.',
-    'Považovat zvíře za věc – živé zvíře věcí <b>není</b> (§ 494), jen se na ně obdobně užijí ustanovení o věcech; lidské tělo a jeho části také ne.',
+    'Považovat zvíře za věc – živé zvíře věcí <b>není</b> (§ 494), jen se na ně obdobně užijí ustanovení o věcech; lidské tělo a jeho části také ne (výjimka: odstřižené vlasy a podobné dorůstající části).',
     'Zaměnit <b>součást věci</b> (není samostatná věc, nelze s ní nakládat zvlášť) a <b>příslušenství</b> (samostatná věc, sdílí osud věci hlavní jen jako domněnka).',
     'Zaměnit korporaci a fundaci: korporace = členové (spolek, s.r.o.), fundace = majetek (nadace).',
-    'Zapomenout, že PO vzniká až <b>zápisem do veřejného rejstříku</b> (ne podpisem zakladatelské listiny); jednající před vznikem odpovídá sám.'
+    'Považovat za vznik PO už podpis zakladatelské listiny – zapisovaná osoba vzniká až <b>zápisem do veřejného rejstříku</b> a kdo za ni jednal předtím, je zavázán sám. Výjimkou jsou hlavně osoby zřízené zákonem.'
   ],
   qa: [
     { q: 'Co je právní vztah a jaké jsou jeho předpoklady a prvky?', a: 'Společenský vztah upravený právní normou. Předpoklady: <b>právní norma</b> a <b>právní skutečnost</b>, s níž se spojuje vznik, změna nebo zánik vztahu. Prvky: <b>subjekt</b> (osoby), <b>objekt</b> (věci, práva…), <b>obsah</b> (práva a povinnosti – dát, konat, zdržet se, strpět).' },
@@ -259,15 +261,16 @@ registerTopic({
     { q: 'Kazuistika: Šestiletý Tomáš rozbije sousedovi okno. Kdo nahradí škodu?', a: 'Nejdřív se zkoumá dohled: škodu nahradí ten, kdo nad Tomášem <b>zanedbal náležitý dohled</b> (§ 2920 odst. 3 OZ), ať je to rodič, babička, nebo učitel. Nebyl-li dohled zanedbán, hradí Tomáš jen při činu povahy úmyslného trestného činu nebo je-li to spravedlivé podle majetku jeho a poškozeného. Není-li povinen, může za stejné podmínky spravedlnosti platit rodič s plnou rodičovskou odpovědností (§ 2921 odst. 2).' },
     { q: 'Kazuistika: Čtrnáctiletá Ema úmyslně poškrábe cizí auto. Platí ona, nebo rodiče?', a: 'Ema už dovršila 13 let, proto se zkoumá, zda dokázala své jednání ovládnout a posoudit následky. U takového jednání zpravidla ano, škodu tedy hradí <b>sama</b>. Zanedbal-li někdo nad ní dohled, hradí ji s ní společně a nerozdílně (§ 2921 odst. 1 OZ).' },
     { q: 'Kdy lze prohlásit člověka za mrtvého?', a: 'Soud na návrh osoby s právním zájmem a určí den smrti. Po prohlášení za nezvěstného nejdříve po <b>5 letech</b> od konce roku prohlášení; bez prohlášení za nezvěstného nejdříve po <b>7 letech</b> od konce roku poslední zprávy o životě; u hromadného neštěstí po <b>3 letech</b> od konce roku poslední zprávy; u osoby nezvěstné před 18. rokem ne před koncem roku, v němž by dovršila 25 let.' },
-    { q: 'Jak vzniká právnická osoba a kdo za ni jedná?', a: 'Ustavením zakladatelským právním jednáním (písemně), zákonem nebo rozhodnutím orgánu veřejné moci; vzniká dnem <b>zápisu do veřejného rejstříku</b> (některé přímo ze zákona). Jedná <b>statutární orgán</b>; u kolektivního orgánu každý člen samostatně, neurčí-li zakladatelské jednání jinak. Při podpisu se k názvu PO připojí podpis a funkce.' },
+    { q: 'Jak vzniká právnická osoba a kdo za ni jedná?', a: 'Ustavením zakladatelským právním jednáním (písemně), zákonem nebo rozhodnutím orgánu veřejné moci; vzniká zpravidla dnem <b>zápisu do veřejného rejstříku</b>, osoba zřízená zákonem dnem jeho účinnosti, není-li určen den pozdější. Jedná <b>statutární orgán</b>; u kolektivního orgánu každý člen samostatně, neurčí-li zakladatelské jednání jinak. Při podpisu se k názvu PO připojí podpis, popřípadě i údaj o funkci.' },
     { q: 'Jak se může změnit fyzická a právnická osoba?', a: '<b>Člověk</b> je od narození do smrti stále tatáž osoba; mění se jeho svéprávnost (zletilost, přiznání nebo omezení soudem), osobní stav, jméno nebo bydliště. <b>Právnická osoba</b> se mění přeměnou (§ 174 OZ): <b>fúzí</b> (sloučení, splynutí), <b>rozdělením</b> (rozštěpení, odštěpení) nebo <b>změnou právní formy</b>, při které osoba nezaniká. Práva a dluhy přecházejí na nástupce, nebo zůstávají téže osobě.' },
     { q: 'Kazuistika: Firma A dluží peníze firmě B a pak se sloučí s firmou C, která jako jediná zůstane. Zanikl dluh?', a: 'Ne. Při sloučení zaniká firma A, ale její práva a povinnosti přecházejí na nástupnickou firmu C (§ 178 odst. 2 OZ). Firma B proto požaduje zaplacení po firmě C.' },
     { q: 'Rozlište korporaci, fundaci a ústav.', a: '<b>Korporace</b> – základem členové (spolek, obchodní společnost, družstvo). <b>Fundace</b> – základem majetek určený k účelu (nadace, nadační fond). <b>Ústav</b> – spojení osobní a majetkové složky, nemá členy, ale zaměstnance.' },
     { q: 'Co je prokura a komu ji lze udělit?', a: 'Zvláštní druh zmocnění: <b>podnikatel zapsaný v obchodním rejstříku</b> zmocní prokuristu k jednáním při provozu závodu či pobočky (i k těm, pro něž je jinak třeba zvláštní plná moc). Musí být výslovně označena jako prokura; nelze ji udělit právnické osobě, přenést ani substituovat; zcizení či zatížení nemovitosti jen je-li výslovně uvedeno.' },
-    { q: 'Pepa, zástupce bez plné moci pro koupi auta, koupil auto za firmu Novák. Zavazuje to Nováka?', a: 'Pepa překročil (resp. neměl) zástupčí oprávnění. Zastoupeného jednání zavazuje, jen pokud je <b>bez zbytečného odkladu schválí</b>. Jinak je zavázán sám Pepa; třetí osoba v dobré víře může požadovat splnění či náhradu škody. Pozor také na domněnku zmocnění, vyvolal-li Novák vlastní vinou u třetí osoby dojem, že Pepu zmocnil.' },
-    { q: 'Co je věc v právním smyslu a co věcí není?', a: 'Vše, co je rozdílné od osoby a slouží potřebě lidí (§ 489). Věcí není <b>lidské tělo a jeho části</b> (§ 493) ani <b>živé zvíře</b> (§ 494 – obdobně se použijí ustanovení o věcech, připouští-li to povaha).' },
+    { q: 'Pepa, zástupce bez plné moci pro koupi auta, koupil auto za firmu Novák. Zavazuje to Nováka?', a: 'Ne, pokud Novák jednání <b>bez zbytečného odkladu neschválí</b> (§ 440 OZ). Jinak je zavázán sám Pepa a prodejce v dobré víře po něm může chtít splnění nebo náhradu škody. Výjimka: vyvolal-li Novák vlastní vinou dojem, že Pepu zmocnil, a prodejce tomu rozumně věřil, nemůže se bránit tím, že plná moc neexistuje (§ 444).' },
+    { q: 'Jak by se odpověď změnila, kdyby Pepa plnou moc měl, ale překročil ji?', a: 'Novák pak nesmí mlčet. Neoznámí-li prodejci bez zbytečného odkladu nesouhlas, platí, že překročení <b>schválil</b>, a smlouva ho zavazuje (§ 446 OZ). Neplatí to, jen když prodejce mohl bez pochybností poznat, že Pepa oprávnění zjevně překračuje.' },
+    { q: 'Co je věc v právním smyslu a co věcí není?', a: 'Vše, co je rozdílné od osoby a slouží potřebě lidí (§ 489), hmotné i nehmotné. Věcí není <b>lidské tělo a jeho části</b> (§ 493; na vlasy a podobné dorůstající části se ale hledí jako na movitou věc, § 112) ani <b>živé zvíře</b> (§ 494 – obdobně se použijí ustanovení o věcech, připouští-li to povaha).' },
     { q: 'Rozlište součást věci a příslušenství. Uveďte příklady.', a: '<b>Součást</b> (§ 505): vše, co k věci patří a nelze to oddělit bez znehodnocení – <b>není samostatnou věcí</b> (okno domu). <b>Příslušenství</b> (§ 510): samostatná vedlejší věc, kterou vlastník trvale užívá společně s hlavní věcí (ovladač k televizi, technický průkaz); vyvratitelná domněnka, že sdílí osud věci hlavní; dočasné odnětí povahu neruší.' },
-    { q: 'Jaké věci jsou podle OZ nemovité? Je stavba samostatnou nemovitostí?', a: 'Pozemky, podzemní stavby se samostatným účelovým určením, věcná práva k nim, práva prohlášená zákonem za nemovitá (právo stavby, jednotka) a výjimečně věci, které nejsou součástí pozemku. Obecně je <b>stavba součástí pozemku</b> (superficies solo cedit), výjimky: dočasné stavby, inženýrské sítě, stroje s výhradou vlastnictví zapsané v katastru.' },
+    { q: 'Jaké věci jsou podle OZ nemovité? Je stavba samostatnou nemovitostí?', a: 'Pozemky, podzemní stavby se samostatným účelovým určením, věcná práva k nim, právo stavby, jednotka (byt s podílem na společných částech) a věci, které zákon ze součástí pozemku vyjímá, pokud je nelze přenést bez porušení podstaty. Obecně je <b>stavba součástí pozemku</b> (superficies solo cedit), výjimky: dočasné stavby, inženýrské sítě, stroje s výhradou vlastnictví zapsané v katastru.' },
     { q: 'Pepa vyfotil na ulici Aničku a fotku zveřejnil na webu bez jejího souhlasu. Je to v pořádku?', a: 'Ne. Zachytit podobu člověka tak, že je možné určit totožnost, i ji rozšiřovat, lze jen s jeho <b>svolením</b> (ochrana osobnosti, podoby a soukromí). Anička se může domáhat upuštění od zásahu a odstranění následků, případně zadostiučinění (omluva, popř. peněžité). Výjimkou je zákonný důvod nebo výkon a ochrana jiných práv.' }
   ]
 });
