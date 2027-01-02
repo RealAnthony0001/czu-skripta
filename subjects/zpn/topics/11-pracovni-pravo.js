@@ -15,8 +15,8 @@ registerTopic({
     '<b>Pracovní právo</b>: soubor právních norem upravujících vztahy vznikající nebo související s výkonem <b>závislé práce</b>; samostatné odvětví řazené k „sociálním právům“ – individuální, kolektivní pracovní právo a úprava zaměstnanosti.',
     '<b>Funkce</b>: <b>ochranná</b> (nejdůležitější), organizační, výchovná. <b>Prameny</b>: Ústava a LZPS, mezinárodní smlouvy, zákony (ZP 262/2006 Sb.), vyhlášky a nařízení, <b>kolektivní smlouvy</b>, právo EU. Občanský zákoník se použije až <b>podpůrně</b> (§ 4 ZP).',
     '<b>Zaměstnavatel</b> = FO nebo PO; <b>zaměstnanec</b> = jen FO. ZP se nevztahuje na OSVČ, výkon veřejné funkce ani „práci na IČO“.',
-    '<b>Závislá práce</b> (§ 2): nadřízenost a podřízenost, výlučně osobně jménem zaměstnavatele, podle pokynů; za mzdu, na náklady a odpovědnost zaměstnavatele, v pracovní době, na pracovišti.',
-    '<b>Základní pracovněprávní vztahy</b> (§ 3): <b>pracovní poměr</b> a <b>dohody</b> o pracích mimo PP (DPP, DPČ). PP vzniká <b>pracovní smlouvou</b> nebo <b>jmenováním</b> (§ 33).',
+    '<b>Závislá práce</b> (§ 2): čtyři znaky – nadřízenost a podřízenost, jménem zaměstnavatele, podle jeho pokynů, osobně. Podmínky: za mzdu, na náklady a odpovědnost zaměstnavatele, v pracovní době, na pracovišti.',
+    '<b>Základní pracovněprávní vztahy</b> (§ 3): <b>pracovní poměr</b> a <b>dohody</b> o pracích mimo pracovní poměr (DPP, DPČ). Pracovní poměr vzniká <b>pracovní smlouvou</b> nebo <b>jmenováním</b> (§ 33).',
     '<b>Pracovní smlouva</b> (§ 34): povinně <b>druh práce, místo výkonu práce, den nástupu</b>. Bez sjednané doby = <b>doba neurčitá</b> (§ 39). Chybějící údaje sdělí zaměstnavatel písemně do <b>7 dnů</b>.',
     '<b>Zkušební doba</b>: písemně, nejvýše <b>4 měsíce</b> (vedoucí <b>8</b>) a nejvýše polovina doby určité. Přednáška uvádí starší 3 a 6 měsíců.',
     '<b>Skončení</b>: dohoda, výpověď (zaměstnavatel jen z důvodů § 52; zpravidla 2 měsíce od doručení), okamžité zrušení, zrušení ve zkušební době, uplynutí doby, smrt. V ochranné době zaměstnavatel výpověď zpravidla dát nesmí.'
@@ -43,13 +43,14 @@ registerTopic({
       ] }
     ] },
     { title: 'Pracovněprávní vztahy a závislá práce', blocks: [
-      { t: 'p', x: '<b>Pracovněprávní vztahy</b> (§ 1 ZP) vznikají při výkonu závislé práce mezi <b>zaměstnanci</b> (fyzickými osobami) a <b>zaměstnavateli</b> (fyzickými nebo právnickými osobami). Zákoník práce se <b>nevztahuje</b> na vztahy při výkonu jiné než závislé práce – např. vztahy OSVČ nebo výkon veřejné funkce.' },
+      { t: 'p', x: 'Zákoník práce chrání toho, kdo pracuje pod cizím vedením. Proto je nejdůležitější otázkou, zda jde o <b>závislou práci</b>. Pokud ano, vzniká <b>pracovněprávní vztah</b> mezi zaměstnancem a zaměstnavatelem a zákoník platí celý, ať smlouvu strany nazvou jakkoli. Pokud ne, například když si firma objedná malíře, který pracuje po svém a pro řadu dalších zákazníků, řídí se vztah občanským zákoníkem.' },
+      { t: 'def', term: 'Závislá práce (§ 2)', x: 'Práce, která má současně čtyři znaky:', items: ['zaměstnavatel je <b>nadřízený</b> a zaměstnanec podřízený', 'koná se <b>jménem zaměstnavatele</b>', 'koná se <b>podle jeho pokynů</b>', 'zaměstnanec ji koná <b>osobně</b>, nemůže za sebe poslat někoho jiného', 'z toho plynou podmínky: za mzdu, plat nebo odměnu, na náklady a odpovědnost zaměstnavatele, v pracovní době a na pracovišti'] },
       { t: 'versus', title: 'Zaměstnavatel × zaměstnanec', x: 'Subjekty individuálních pracovněprávních vztahů jsou osoby fyzické a právnické, ale ne v obou rolích stejně. Zaměstnavatelem může být firma (s.r.o., a.s.) i člověk, například živnostník, který si najme pomocníka. Zaměstnancem může být jen fyzická osoba, protože závislou práci vykonává výlučně osobně – firma nemůže být „zaměstnancem“ jiné firmy; když spolu firmy spolupracují, jde o obchodní vztah mezi podnikateli, ne o pracovní poměr.', cols: [
         { h: 'Zaměstnavatel', items: ['právnická osoba', 'fyzická osoba', 'zaměstnává FO v pracovněprávním vztahu'] },
         { h: 'Zaměstnanec', items: ['<b>pouze fyzická osoba</b>', 'vykonává závislou práci osobně'] }
       ] },
       { t: 'svg', title: 'Znaky a podmínky závislé práce', x: ZPN.zavislaPrace(), cap: 'Uprostřed pojem závislé práce. Vlevo modře tři znaky podle § 2 odst. 1, vpravo oranžově čtyři podmínky výkonu podle § 2 odst. 2; teprve všechny dohromady tvoří závislou práci. Dole: závislou práci lze konat jen v základním pracovněprávním vztahu.' },
-      { t: 'warn', x: '<b>Jiné způsoby výkonu práce</b> – tzv. <b>práce na IČO (švarcsystém)</b> a výkon práce na základě vztahu mezi podnikateli (FO nebo PO) – <b>nespadají pod zákoník práce</b>, nejde o pracovněprávní vztah. Závislou práci lze konat <b>výlučně v základním pracovněprávním vztahu</b>, není-li upravena zvláštními předpisy (§ 3 ZP).' },
+      { t: 'warn', x: '<b>Švarcsystém</b>: kurýr má živnostenský list a vystavuje faktury, ale jezdí v určené směny, podle pokynů a pod značkou firmy. Ve skutečnosti koná závislou práci a tu lze konat jen v základním pracovněprávním vztahu (§ 3). „Práce na IČO“ je pak nelegální. Skutečný podnikatel, který pracuje samostatně a vlastním jménem, pod zákoník práce nespadá.' },
       { t: 'svg', title: 'Základní pracovněprávní vztahy', x: ZPN.pracVztahy(), cap: 'Strom § 3 ZP: základní pracovněprávní vztahy jsou pracovní poměr (vzniká pracovní smlouvou nebo jmenováním, § 33) a právní vztahy z dohod o pracích konaných mimo pracovní poměr – dohoda o provedení práce (DPP) a dohoda o pracovní činnosti (DPČ).' }
     ] },
     { title: 'Vznik pracovního poměru a pracovní smlouva', blocks: [
@@ -87,7 +88,7 @@ registerTopic({
         ['<b>Okamžité zrušení zaměstnavatelem</b> (§ 55)', 'jen pro zvlášť hrubé porušení povinností nebo odsouzení k vězení za úmyslný trestný čin', 'do <b>3 měsíců</b> od zjištění důvodu, nejpozději do <b>15 měsíců</b> od jeho vzniku (§ 58)'],
         ['<b>Okamžité zrušení zaměstnancem</b> (§ 56)', 'nevyplacená mzda 15 dnů po splatnosti, nebo práce vážně ohrožuje jeho zdraví a jinou nedostal', 'do <b>2 měsíců</b> od zjištění, nejpozději do <b>1 roku</b> (§ 59)'],
         ['<b>Zrušení ve zkušební době</b> (§ 66)', 'obě strany, písemně, bez důvodu', 'končí dnem doručení; zaměstnavatel nesmí zrušit poměr v prvních <b>14 dnech</b> pracovní neschopnosti'],
-        ['<b>Uplynutí doby</b>', 'PP na dobu určitou', 'pracuje-li zaměstnanec s vědomím zaměstnavatele dál, mění se na dobu neurčitou'],
+        ['<b>Uplynutí doby</b>', 'u poměru na dobu určitou', 'pracuje-li zaměstnanec s vědomím zaměstnavatele dál, mění se na dobu neurčitou'],
         ['<b>Smrt zaměstnance</b> (§ 328)', 'zaniká přímo ze zákona', 'nevyplacená mzda do trojnásobku průměrného výdělku připadne postupně manželovi nebo partnerovi, dětem a rodičům ze společné domácnosti; zbytek se dědí']
       ] },
       { t: 'def', term: 'Výpovědní důvody zaměstnavatele (§ 52)', x: 'Jiný důvod použít nelze. Ve výpovědi musí být popsán tak, aby nešel zaměnit, a později se nesmí měnit.', items: ['<b>organizační</b> (a–c): zaměstnavatel nebo jeho část se ruší, stěhuje, nebo je zaměstnanec nadbytečný', '<b>zdravotní</b> (d, e): podle posudku nesmí dlouhodobě dělat svou práci, nebo dosáhl nejvyšší přípustné dávky škodlivin', '<b>nesplňování předpokladů nebo požadavků</b> (f): u špatných výsledků jen po písemné výzvě v posledních 12 měsících', '<b>porušení povinností</b> (g): závažné; méně závažné jen soustavné a po písemném upozornění v posledních 6 měsících', '<b>hrubé porušení režimu na nemocenské</b> (h)'] },
@@ -106,47 +107,46 @@ registerTopic({
       { t: 'warn', x: 'Neplatná výpověď nezmizí sama. Zaměstnanec má písemně oznámit, že trvá na dalším zaměstnávání, a do <b>2 měsíců</b> ode dne, kdy měl poměr skončit, podat <b>žalobu</b> (§ 69, 72). Když to neudělá, pracovní poměr skončí.' }
     ] },
     { title: 'Pracovní doba, odpočinek, dovolená, mzda (doplněno)', blocks: [
-      { t: 'p', x: 'Zákoník práce chrání zdraví zaměstnance přesnými limity pracovní doby, přesčasů a povinného odpočinku a zakotvuje nárok na placenou dovolenou. Odměňování se zároveň liší podle toho, zda jde o soukromou sféru (mzda), nebo veřejnou sféru (plat).' },
+      { t: 'p', x: 'Unavený člověk dělá chyby a ničí si zdraví. Zákoník práce proto určuje, kolik hodin se smí pracovat, kdy musí přijít odpočinek a kolik dovolené dostane každý. Kdo pracuje přesčas, v noci nebo ve svátek, má za to dostat něco navíc. Odměna se jmenuje mzda u soukromých firem a plat u státu a obcí, a nejde jen o jiné slovo: plat určuje hlavně zákon a tabulky, mzdu dohoda.' },
       { t: 'table', head: ['Téma', 'Pravidlo'], rows: [
-        ['<b>Stanovená týdenní pracovní doba</b> (§ 79)', 'max. <b>40 hodin týdně</b>; při třísměnném provozu 38,75, nepřetržitém 37,5 hodiny'],
-        ['<b>Maximální týdenní</b> doba vč. přesčasu', 'průměrně max. <b>48 hodin</b> týdně vč. přesčasu za 26 týdnů (v kolektivní smlouvě až 52 týdnů)'],
-        ['<b>Přesčas</b> (§ 93)', 'nařízený max. <b>150 hodin ročně</b>; celkem (i dohodnutý) průměrně max. <b>8 h týdně</b> za 26 týdnů (416 h); příplatek min. <b>25 %</b> průměrného výdělku nebo náhradní volno'],
-        ['<b>Noční práce</b>', '22:00–6:00; příplatek min. 10 % průměrného výdělku; zdravotní prohlídky'],
+        ['<b>Stanovená týdenní pracovní doba</b> (§ 79)', '<b>40 hodin</b>; ve dvousměnném provozu 38,75, v třísměnném a nepřetržitém 37,5 hodiny. Kratší úvazek lze písemně sjednat'],
+        ['<b>Přesčas</b> (§ 93)', '<b>nařízený</b>: nejvýše 8 hodin týdně a 150 hodin ročně; víc jen po dohodě. <b>Celkem</b> průměrně nejvýše 8 hodin týdně, tj. 208 hodin za 26 týdnů (v kolektivní smlouvě 416 hodin za 52 týdnů). Přesčas vybraný jako náhradní volno se do limitu nepočítá. Příplatek ke mzdě nejméně <b>25 %</b>, nebo náhradní volno'],
+        ['<b>Noční práce</b>', '22:00–6:00; příplatek ke mzdě 10 %, lze sjednat i jinak; k platu 20 %'],
         ['<b>Doba odpočinku</b>', 'mezi směnami min. <b>11 hodin</b> (§ 90); týdenní nepřetržitý odpočinek min. <b>35 hodin</b> (§ 92); přestávka na jídlo a oddech <b>30 min</b> po max. 6 hodinách (§ 88)'],
-        ['<b>Práce ve svátek</b>', 'příplatek min. 100 % průměrného výdělku (nebo náhradní volno)'],
-        ['<b>Dovolená</b> (§ 211 an.)', 'min. <b>4 týdny</b>; 5 týdnů u zaměstnavatelů ve <b>veřejné sféře</b>; pedagogové až 8 týdnů; poměrně podle odpracované doby; <b>proplácení</b> dovolené jen při skončení PP'],
+        ['<b>Práce ve svátek</b>', 'mzda a k ní <b>placené náhradní volno</b>; místo volna lze dohodnout příplatek nejméně 100 % průměrného výdělku'],
+        ['<b>Dovolená</b> (§ 211 an.)', 'nejméně <b>4 týdny</b>; zaměstnanci, kteří dostávají plat (stát, obce), <b>5 týdnů</b>; pedagogičtí a akademičtí pracovníci <b>8 týdnů</b>. Nevybraná se <b>proplácí</b> jen při skončení pracovního poměru'],
         ['Pracovní volno', 'překážky v práci (návštěva lékaře, svatba, pohřeb, očekávaný porod)'],
-        ['<b>Práce z domova</b>', '§ 317 ZP – dohodou nebo na pokyn zaměstnavatele; náhrada nákladů dle dohody']
+        ['<b>Práce na dálku</b> (§ 317)', 'jen na základě <b>písemné dohody</b>; nařídit ji lze pouze tehdy, stanoví-li to opatření úřadu (např. při epidemii). Dohodu lze vypovědět s 15denní dobou, není-li sjednáno jinak. Náklady se hradí podle skutečnosti nebo paušálem, dohoda může náhradu předem vyloučit']
       ] },
       { t: 'table', head: ['', 'Mzda (soukromá sféra)', 'Plat (veřejná sféra)'], rows: [
         ['Zdroj', 'sjednaná ve smlouvě / výměr mzdy / mzdový předpis', 'stanoví zákon (platové tarify) – stát, kraje, obce, příspěvkové org.'],
         ['Zaměstnavatel', 'podnikatelé, soukromé PO, veřejné vysoké školy a další', 'stát, územní samosprávné celky, příspěvkové a rozpočtové organizace'],
-        ['Splatnost', 'nejpozději do konce kalendářního měsíce následujícího po vzniku nároku', 'po vykonání práce, v pravidelném výplatním termínu'],
-        ['Dolní hranice', 'minimální mzda (nařízení vlády 567/2006 Sb., každoročně valorizovaná)', 'platové tarify a tabulky; zaručený plat']
+        ['Splatnost', 'do konce měsíce následujícího po měsíci, za který náleží (§ 141)', 'stejně'],
+        ['Dolní hranice', 'minimální mzda', 'platové tarify, zaručený plat']
       ] },
-      { t: 'p', x: '<b>Minimální mzda</b>: stanovena nařízením vlády a každoročně upravována (aktuální výši si ověř). <b>Splatnost mzdy</b>: nejpozději do konce kalendářního měsíce následujícího po měsíci, ve kterém vznikl nárok. Srážky ze mzdy: přednostní (daň, pojištění), nepřednostní (exekuce) – zákon chrání <b>nezabavitelnou částku</b>.' },
-      { t: 'tip', x: 'Přesčasová práce = práce nad stanovenou týdenní dobu nařízená / dohodnutá; příplatek 25 % nebo volno. Rozdíl od <b>práce přes čas</b> (u zaměstnanců s pružným rozvržením).' }
+      { t: 'p', x: '<b>Minimální mzda</b> je pro rok 2027 při 40 hodinách týdně <b>24 900 Kč</b> měsíčně, nebo 148,30 Kč za hodinu. Každý rok ji vyhlašuje ministerstvo práce (sdělení č. 171/2026 Sb.). <b>Srážky ze mzdy</b> smí zaměstnavatel sám provést jen v zákonných případech, hlavně na daň a pojistné. Náhradu škody si strhnout nesmí, pokud s tím zaměstnanec v dohodě nesouhlasil. Při exekuci musí zaměstnanci zbýt <b>nezabavitelná částka</b>.' },
+      { t: 'tip', x: 'Práce přesčas je jen ta, kterou zaměstnavatel <b>nařídí</b> nebo s ní <b>souhlasí</b>. Zůstaneš-li déle, protože sis při pružné době přišel později, přesčas to není.' }
     ] },
     { title: 'Odpovědnost za škodu v pracovním právu (doplněno)', blocks: [
-      { t: 'p', x: 'Odpovědnostní vztahy upravuje ZP (§ 248 an.), NOZ jen subsidiárně. <b>Předpoklady</b> odpovědnosti (stejně jako v občanském právu): porušení povinnosti, škoda, příčinná souvislost, zavinění (zaměstnanec); u zaměstnavatele i bez zavinění.' },
+      { t: 'p', x: 'Kdo pracuje s drahými stroji, může jedinou chybou způsobit škodu, kterou by splácel celý život. Zákoník práce proto zaměstnance chrání: za běžnou nedbalost platí jen do určité hranice a zavinění mu musí prokázat zaměstnavatel. Zaměstnavatel naopak odpovídá přísněji, často i bez zavinění, protože práci organizuje a má z ní zisk. Podmínky náhrady jsou jinak stejné jako v občanském právu: porušení povinnosti, škoda a příčinná souvislost.' },
       { t: 'table', head: ['', 'Zaměstnanec', 'Zaměstnavatel'], rows: [
         ['<b>Obecná odpovědnost</b>', 'za <b>zaviněné porušení povinností</b> při plnění pracovních úkolů nebo v přímé souvislosti (§ 250)', '<b>objektivní</b> – za škodu při plnění pracovních úkolů nebo v přímé souvislosti (§ 265)'],
-        ['Rozsah (limit)', 'u nedbalosti max. <b>4,5násobek průměrného měsíčního výdělku</b> před porušením; při <b>úmyslu</b> nebo pod vlivem alkoholu / návykové látky <b>bez omezení</b>', 'plná náhrada skutečné škody (+ ušlý zisk)'],
+        ['Rozsah (limit)', 'u nedbalosti max. <b>4,5násobek průměrného měsíčního výdělku</b> před porušením; při <b>úmyslu</b>, v opilosti nebo po návykových látkách <b>bez omezení</b>, při úmyslu i ušlý zisk (§ 257)', 'plná náhrada skutečné škody; <b>ušlý zisk</b> jen při úmyslu (§ 268)'],
         ['Zavinění', 'nedbalost se <b>nepředpokládá</b> – zaměstnavatel musí prokázat', 'neprokazuje se (objektivní)'],
-        ['Zproštění', 'neodpovídá při krajní nouzi nebo při plnění pokynu, kterému se nemohl vyhnout; zaměstnavatel musí prokázat zavinění a příčinnou souvislost', 'liberace jen v případech stanovených zákonem (např. úmysl zaměstnance při pracovním úrazu)'],
+        ['Zproštění', 'nehradí škodu, kterou přiměřeně způsobil při odvracení větší škody nebo nebezpečí (§ 251)', 'u pracovního úrazu zcela, jen když prokáže, že jedinou příčinou bylo zaviněné porušení bezpečnostních předpisů zaměstnancem, nebo jeho opilost; byla-li to jen jedna z příčin, zčásti (§ 270)'],
         ['Spoluzavinění', 'poškozený se podílí → poměrné snížení náhrady', 'obdobně'],
-        ['Zvláštní případy', '<b>schodek</b> na svěřených hodnotách (hmotná odpovědnost – dohoda o hmotné odpovědnosti, od 18 let, prodavači, pokladníci): <b>plná</b> odpovědnost, zprostí se jen prokáže-li, že škoda nastala bez zavinění; <b>ztráta svěřených předmětů</b> (stvrzenka, nářadí, klíče): odpovědnost bez ohledu na limit 4,5násobku', 'za <b>pracovní úraz a nemoc z povolání</b> odpovídá objektivně (odškodnění, bolestné, ztížení společenského uplatnění, ztráta výdělku); za <b>škodu na odložených věcech</b> zaměstnance']
+        ['Zvláštní případy', '<b>schodek</b> na svěřených penězích nebo zboží (prodavač, pokladník): celý, má-li od 18 let písemnou dohodu o odpovědnosti (§ 252); <b>ztráta svěřených věcí</b> (notebook, nářadí): celá, převzal-li je na písemné potvrzení, věc nad 50 000 Kč jen s dohodou (§ 255). V obou případech se zprostí, prokáže-li, že nic nezavinil', 'za <b>pracovní úraz a nemoc z povolání</b> odpovídá objektivně (odškodnění, bolestné, ztížení společenského uplatnění, ztráta výdělku); za <b>škodu na odložených věcech</b> zaměstnance']
       ] },
-      { t: 'warn', x: 'Limit 4,5násobku platí <b>jen</b> pro obecnou odpovědnost z nedbalosti. Neplatí při úmyslu, pod vlivem alkoholu, u hmotné odpovědnosti (schodek) a u ztráty svěřených předmětů. Škodu uhradí zaměstnanec buď dohodou o náhradě, nebo ji zaměstnavatel vymáhá žalobou; zaměstnanec škodu <b>nesmí uhrazovat srážkou ze mzdy bez souhlasu</b>.' },
+      { t: 'warn', x: 'Limit 4,5násobku platí <b>jen</b> pro obecnou odpovědnost z nedbalosti. Neplatí při úmyslu, v opilosti, u schodku a u ztráty svěřených věcí. Nedohodnou-li se na náhradě, musí zaměstnavatel podat žalobu. <b>Strhnout škodu ze mzdy bez dohody nesmí.</b>' },
       { t: 'ex', x: 'Prodavačka v obchodě, která podepsala dohodu o hmotné odpovědnosti, má při inventuře schodek 40 000 Kč. Hradí celý schodek (schodek na svěřených hodnotách, plná odpovědnost), limit 4,5násobku neplatí; zprostí se jen důkazem, že schodek vznikl bez jejího zavinění. Skladník, který z nedbalosti rozbije vysokozdvižný vozík za 500 000 Kč, platí nejvýše 4,5násobek svého průměrného výdělku (např. 4,5 × 30 000 = 135 000 Kč).' },
       { t: 'table', head: ['Škoda zaměstnance', 'Řešení'], rows: [
         ['Pracovní úraz, nemoc z povolání', 'odškodnění (bolestné, ztížení společenského uplatnění, ztráta na výdělku) hradí zaměstnavatel'],
-        ['Zničená / poškozená věc zaměstnance', 'zaměstnavatel hradí škodu na věcech, které se obvykle nosí do práce; ostatní jen při dohodě'],
+        ['Ztráta nebo poškození odložených věcí', 'věci, které se do práce běžně nosí (bunda, telefon): celá škoda, byly-li na obvyklém místě (§ 267). Ostatní (drahý šperk): do <b>10 000 Kč</b>; celá, převzal-li je zaměstnavatel do úschovy nebo škodu způsobil jiný zaměstnanec (§ 268). Škodu je nutné ohlásit do <b>15 dnů</b>'],
         ['Regres po zaměstnanci', 'zaměstnavatel, který nahradil škodu třetí osobě, ji může po zaměstnanci vymáhat jen v rámci limitu']
       ] }
     ] },
     { title: 'BOZP, diskriminace, věk, ochrana zvláštních skupin (doplněno)', blocks: [
-      { t: 'p', x: '<b>BOZP</b> (§ 101 an. ZP a zák. 309/2006 Sb.): zaměstnavatel je povinen zajistit bezpečné pracoviště, školení, vyhodnocovat rizika, poskytovat OOPP (ochranné pomůcky), pracovní lékařské prohlídky, evidovat pracovní úrazy; zaměstnanec dodržovat předpisy a spolupracovat. Inspekce: Státní úřad inspekce práce (SÚIP), oblastní inspektoráty.' },
+      { t: 'p', x: '<b>BOZP</b> je zkratka pro bezpečnost a ochranu zdraví při práci (§ 101 an. ZP a zák. č. 309/2006 Sb.). Hlavní odpovědnost nese zaměstnavatel, protože pracoviště zařizuje a práci řídí. Musí vyhledávat rizika, školit, zajistit pracovnělékařské prohlídky, bezplatně dát osobní ochranné pracovní prostředky (<b>OOPP</b>, např. přilbu) a evidovat úrazy. Zaměstnanec musí předpisy dodržovat a ochranné prostředky používat. Dodržování kontrolují oblastní inspektoráty práce, které řídí Státní úřad inspekce práce.' },
       { t: 'table', head: ['Diskriminace (zák. 198/2009 Sb., § 16 ZP)', 'Popis'], rows: [
         ['<b>Přímá</b>', 'méně příznivé zacházení z důvodu pohlaví, rasy, věku, zdravotního postižení, náboženství, sexuální orientace apod.'],
         ['<b>Nepřímá</b>', 'zdánlivě neutrální pravidlo, které znevýhodňuje určitou skupinu'],
@@ -155,13 +155,14 @@ registerTopic({
         ['Právní následky', 'žaloba na zdržení se jednání, odstranění následků, zadostiučinění, <b>peněžitá náhrada nemajetkové újmy</b>; důkazní břemeno přechází na žalovaného (zaměstnavatele)']
       ] },
       { t: 'table', head: ['Skupina', 'Ochrana'], rows: [
-        ['Mladiství (15–18 let)', 'omezení prací, zákaz nočních, kratší pracovní doba (max. 8 hodin/den, 40/týden), přestávky; zdravotní prohlídky'],
-        ['Děti (do 15 let / před ukončením povinné školní docházky)', 'zásadně zakázáno zaměstnávat; výjimka: umělecká, kulturní, sportovní, reklamní činnost se souhlasem úřadu práce'],
-        ['Těhotné ženy, matky, rodiče', 'zákaz prací poškozujících zdraví, přeložení, ochranná doba; mateřská a rodičovská dovolená; nárok na návrat na původní práci'],
+        ['Mladiství (do 18 let)', 'žádné <b>přesčasy</b> ani <b>noční práce</b> (výjimka: nejvýše 1 hodina při přípravě na povolání od 16 let); nejvýše 8 hodin denně a 40 týdně za všechny práce dohromady; přestávka po 4,5 hodinách; odpočinek 12 hodin denně a 48 hodin týdně'],
+        ['Mladší 15 let nebo bez ukončené povinné školní docházky', 'od <b>14 let</b> jen <b>lehké práce o hlavních prázdninách</b> s písemným souhlasem zákonného zástupce, nejvýše 7 hodin denně a 35 týdně, odpočinek 14 hodin denně (§ 244a)'],
+        ['Děti', 'jinak pracovat nesmějí; výjimkou je umělecká, kulturní, sportovní a reklamní činnost s povolením úřadu práce'],
+        ['Těhotné ženy, matky, rodiče', 'zákaz prací poškozujících zdraví, přeložení, ochranná doba; mateřská a rodičovská dovolená. Na <b>původní práci a pracoviště</b> se vrací po mateřské a po rodičovské ukončené dřív, než dítě dosáhne 2 let; později nebo při zrušení místa práce podle smlouvy (§ 47)'],
         ['Zdravotně postižení', 'zvýšená ochrana, kvóta zaměstnávání, rehabilitace'],
         ['Cizinci', 'povolení k zaměstnání / zaměstnanecká karta, evidence; zaměstnavatel odpovídá za nelegální práci']
       ] },
-      { t: 'tip', x: 'Věk: pracovní poměr lze uzavřít <b>od 15 let</b>, ale až po splnění povinné školní docházky (9 let). Mladší 15 let: výjimky jen pro uměleckou, kulturní, sportovní a reklamní činnost.' }
+      { t: 'tip', x: 'Smlouvu lze uzavřít <b>od 15 let</b>, nastoupit ale až po ukončení povinné školní docházky. Od června 2025 přibyla výjimka: letní brigáda už od <b>14 let</b>.' }
     ] }
   ],
   mistakes: [
@@ -169,14 +170,14 @@ registerTopic({
     'DPP: <b>300 hodin ročně</b> u jednoho zaměstnavatele; DPČ: v průměru polovina týdenní doby. U <b>obou</b> dnes vzniká dovolená a platí 15denní výpověď.',
     'Zaměstnancem může být <b>jen fyzická osoba</b>; zaměstnavatelem FO i PO.',
     'Práce „na IČO“ (švarcsystém) <b>není pracovněprávní vztah</b> – závislou práci lze konat jen v základním pracovněprávním vztahu (§ 3).',
-    'Není-li ve smlouvě sjednána doba trvání, je PP na <b>dobu neurčitou</b> (§ 39).',
+    'Není-li ve smlouvě sjednána doba trvání, je pracovní poměr na <b>dobu neurčitou</b> (§ 39).',
     'Výpovědní doba běží ode <b>dne doručení</b>, ne od prvního dne dalšího měsíce. Nejméně 2 měsíce; u důvodů na straně zaměstnance jen 1 měsíc.',
     'Pracovní smlouva: povinně druh práce, místo výkonu, den nástupu (mzda nemusí být v pracovní smlouvě; zkušební doba nepovinná).',
     'Zkušební dobu nelze sjednat ústně ani dodatečně; nejvýše 4 měsíce (vedoucí 8), ne 3 a 6 podle přednášky.',
     'Lhůty pro okamžité zrušení se liší: zaměstnavatel 3 měsíce od zjištění a 15 měsíců od vzniku důvodu, zaměstnanec 2 měsíce a 1 rok.',
     '<b>Nadbytečnost</b> není výjimkou z ochranné doby. Tou je zrušení zaměstnavatele nebo jeho části.',
-    'Mzda × plat: mzda v soukromé sféře, plat ve veřejné. Dovolená se proplácí jen při skončení PP.',
-    'Zaměstnavatel odpovídá objektivně za pracovní úraz; zaměstnanec subjektivně (zavinění se neprezumuje).'
+    'Mzda × plat: mzda v soukromé sféře, plat ve veřejné. Dovolená se proplácí jen při skončení pracovního poměru.',
+    'Zaměstnavatel odpovídá za pracovní úraz i bez zavinění. U zaměstnance musí zavinění <b>prokázat zaměstnavatel</b>, jen u schodku a ztráty svěřených věcí je to obráceně.'
   ],
   qa: [
     { q: 'Co je pracovní právo a jaké oblasti upravuje?', a: 'Soubor právních norem upravujících vztahy vznikající nebo související s výkonem závislé práce; samostatné odvětví řazené k sociálním právům. Oblasti: individuální pracovní právo, kolektivní pracovní právo a právní úprava zaměstnanosti.' },
@@ -194,11 +195,11 @@ registerTopic({
     { q: 'Jaká je výpovědní doba a kdy začíná? (doplněno)', a: 'Nejméně 2 měsíce, při výpovědi kvůli nesplňování požadavků nebo porušení povinností nejméně 1 měsíc. Běží ode dne doručení a končí dnem se stejným číslem: výpověď doručená 10. března končí 10. května.' },
     { q: 'Kdy má zaměstnanec nárok na odstupné a v jaké výši?', a: 'Při výpovědi nebo dohodě z organizačních důvodů: poměr kratší než 1 rok 1násobek průměrného výdělku, od 1 roku do 2 let 2násobek, od 2 let 3násobek. Při dosažení nejvyšší přípustné dávky škodlivin 12násobek. Po pracovním úrazu nebo nemoci z povolání náleží 12násobek jako jednorázová náhrada, ne odstupné.' },
     { q: 'Kdy nelze dát zaměstnanci výpověď?', a: 'V ochranné době: pracovní neschopnost, těhotenství, mateřská, otcovská a rodičovská dovolená, vojenské cvičení aj. (§ 53). Hlavní výjimkou je zrušení zaměstnavatele nebo jeho části (§ 54); nadbytečnost výjimkou není.' },
-    { q: 'Jaká je maximální pracovní doba a doba odpočinku?', a: 'Stanovená týdenní doba max. 40 h; průměrně max. 48 h vč. přesčasu; mezi směnami min. 11 h odpočinku, týdenní 35 h, přestávka 30 min po 6 hodinách.' },
-    { q: 'Jak dlouhá je dovolená?', a: 'Minimálně 4 týdny za kalendářní rok; 5 týdnů ve veřejné sféře, pedagogové až 8 týdnů. Dovolená se nahrazuje penězi jen při skončení pracovního poměru.' },
-    { q: 'Jak odpovídá zaměstnanec za škodu zaměstnavateli?', a: 'Za zaviněné porušení povinnosti: z nedbalosti max. 4,5násobek průměrného měsíčního výdělku; z úmyslu nebo pod vlivem alkoholu bez omezení. Za schodek na svěřených hodnotách (dohoda o hmotné odpovědnosti) plně; za ztrátu svěřených předmětů podle zákona.' },
+    { q: 'Jaká je maximální pracovní doba a doba odpočinku?', a: 'Stanovená týdenní doba 40 h (dvousměnný provoz 38,75, třísměnný a nepřetržitý 37,5); přesčas průměrně nejvýše 8 h týdně, nařízený 150 h ročně; mezi směnami min. 11 h odpočinku, týdenní 35 h, přestávka 30 min po 6 hodinách.' },
+    { q: 'Jak dlouhá je dovolená?', a: 'Nejméně 4 týdny za kalendářní rok; 5 týdnů u zaměstnanců, kteří dostávají plat; 8 týdnů u pedagogických a akademických pracovníků. Dovolená se nahrazuje penězi jen při skončení pracovního poměru.' },
+    { q: 'Jak odpovídá zaměstnanec za škodu zaměstnavateli?', a: 'Za zaviněné porušení povinnosti: z nedbalosti max. 4,5násobek průměrného měsíčního výdělku; z úmyslu nebo v opilosti bez omezení. Za schodek (písemná dohoda) a ztrátu věcí svěřených na písemné potvrzení hradí celou škodu, neprokáže-li, že ji nezavinil.' },
     { q: 'Pepa, skladník, nedopatřením (nedbalostí) rozbil techniku za 800 000 Kč. Jeho průměrný výdělek je 30 000 Kč. Kolik zaplatí?', a: 'Obecná odpovědnost z nedbalosti: max. 4,5 × 30 000 = 135 000 Kč. Pokud by jednal úmyslně nebo pod vlivem alkoholu, platil by celou škodu.' },
     { q: 'Marie je těhotná; zaměstnavatel jí dal výpověď kvůli nadbytečnosti. Je výpověď platná?', a: 'Ne – těhotná žena je v ochranné době. Nadbytečnost výjimkou není, tou by bylo <b>zrušení zaměstnavatele nebo jeho části</b>. Marie má zaměstnavateli písemně oznámit, že trvá na dalším zaměstnávání, a neplatnost uplatnit žalobou do 2 měsíců ode dne, kdy měl poměr skončit.' },
-    { q: 'Od kolika let lze uzavřít pracovní poměr?', a: 'Od 15 let po ukončení povinné školní docházky. Děti do 15 let mohou vykonávat jen uměleckou, kulturní, sportovní nebo reklamní činnost se souhlasem úřadu práce.' }
+    { q: 'Od kolika let lze pracovat?', a: 'Smlouvu lze uzavřít od 15 let, den nástupu nesmí předcházet ukončení povinné školní docházky. Od 14 let jsou o hlavních prázdninách možné lehké práce se souhlasem zákonného zástupce. Mladší děti jen umělecká, kulturní, sportovní nebo reklamní činnost s povolením úřadu práce.' }
   ]
 });
