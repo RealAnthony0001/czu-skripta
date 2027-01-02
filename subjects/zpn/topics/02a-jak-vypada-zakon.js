@@ -18,7 +18,7 @@ registerTopic({
   ],
   sections: [
     { title: 'Zákon od hlavičky po podpisy (doplněno)', blocks: [
-      { t: 'p', x: 'Každý zákon se vyhlásí ve Sbírce zákonů a vypadá stejně: nahoře označení, pak text rozdělený do paragrafů, dole závěrečná ustanovení. Jako vzor slouží <b>občanský zákoník</b> (zák. č. 89/2012 Sb.) a jeho § 605–607 o počítání lhůt, (podrobně v tématu Čas, lhůty, promlčení a prekluze).' },
+      { t: 'p', x: 'Každý zákon se vyhlásí ve Sbírce zákonů a vypadá stejně: nahoře označení, pak text rozdělený do paragrafů, dole závěrečná ustanovení. Jako vzor slouží <b>občanský zákoník</b> (zák. č. 89/2012 Sb.) a jeho § 605–607 o počítání lhůt (podrobně v tématu Čas, lhůty, promlčení a prekluze).' },
       { t: 'svg', title: 'Stránka zákona s popisky', x: ZPN.lawPage(), cap: 'Vlevo zjednodušená podoba občanského zákoníku (názvy částí a hlav jsou nahrazeny zástupným [názvem], zvýrazněn je § 605–608), vpravo co která část znamená. Čti shora dolů: označení → úvodní věta → členění → paragrafy → účinnost → podpisy.' },
       { t: 'ul', items: [
         '<b>Označení</b> = číslo / rok + Sb. + název. Číslo je pořadí předpisu v daném roce, proto se při citaci uvádí vždy i rok.',
