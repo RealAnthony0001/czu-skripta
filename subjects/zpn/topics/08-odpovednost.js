@@ -139,6 +139,19 @@ registerTopic({
         { h: 'Bezdůvodné obohacení', items: ['Měřítko: prospěch obohaceného', 'Protiprávnost: není nutná', 'Zavinění: nezkoumá se'] }
       ] }
     ] },
+    { title: 'Promlčení náhrady škody a bezdůvodného obohacení', blocks: [
+      { t: 'p', x: 'Ani oprávněný nárok nečeká věčně. Kdo ho včas neuplatní u soudu, riskuje, že škůdce namítne <b>promlčení</b> a nezaplatí. Dluh tím nezmizí, ale vynutit ho už nejde. U náhrady škody běží dvě lhůty vedle sebe a rozhoduje ta, která skončí dřív.' },
+      { t: 'def', term: 'Lhůty u náhrady škody (§ 620, 629 a 636)', x: 'Subjektivní lhůta závisí na tom, co poškozený ví, objektivní jen na tom, kdy škoda vznikla.', items: [
+        '<b>subjektivní 3 roky</b>: od chvíle, kdy se poškozený dozvěděl o škodě i o tom, kdo ji má nahradit, nebo se to dozvědět měl a mohl',
+        '<b>objektivní 10 let</b>: od vzniku škody, i když o ní poškozený nemá tušení',
+        '<b>objektivní 15 let</b>: byla-li škoda způsobena <b>úmyslně</b> nebo úplatkářstvím'
+      ] },
+      { t: 'ex', x: 'Řemeslník 1. 6. 2018 z nedbalosti poškodil izolaci a voda hned začala ničit zeď. Majitel zjistil škodu i viníka 1. 10. 2026. Tříletá lhůta by skončila 1. 10. 2029, desetiletá ale končí už <b>1. 6. 2028</b>. Do tohoto dne musí podat žalobu. Kdyby řemeslník izolaci prořízl schválně, objektivní lhůta by trvala do 1. 6. 2033 a rozhodla by dřívější lhůta tříletá.' },
+      { t: 'def', term: 'Újma na životě, zdraví a svobodě (§ 636 odst. 3)', x: 'Desetiletá ani patnáctiletá nejzazší lhůta se <b>nepoužije</b>.', items: ['zůstává jen tříletá lhůta od zjištění újmy a škůdce', 'u újmy na zdraví nezletilého začne běžet nejdřív, až se stane plně svéprávným (§ 622)', 'lhůtu nelze zkrátit ani smlouvou (§ 630)'] },
+      { t: 'p', x: 'Důvod je prostý: následky na zdraví se mohou projevit až po desítkách let. Zapomene-li chirurg v těle pacienta nástroj v roce 2015 a pacient to zjistí až v roce 2026, deset let už uplynulo. Přesto má od zjištění ještě tři roky na to, aby náhradu žádal.' },
+      { t: 'p', x: 'U <b>bezdůvodného obohacení</b> je to podobné (§ 621 a § 638). Tři roky běží od chvíle, kdy se ochuzený dozvěděl, že k obohacení došlo a kdo se obohatil, nebo se to dozvědět měl a mohl. Nejzazší lhůta je 10 let od obohacení, při úmyslném obohacení 15 let.' },
+      { t: 'warn', x: 'Přednáška uvádí jen lhůty 3 a 10 let. Patnáct let u úmyslu a výjimka u zdraví plynou ze zákona.' }
+    ] },
     { title: 'Náhrada škody ve veřejném právu: odpovědnost státu (doplněno)', blocks: [
       { t: 'p', x: 'Škodu může způsobit i stát, když úřad či soud rozhodne nezákonně nebo postupuje nesprávně. Občan si přitom úřad nevybral a nemůže od něj odejít jako od špatného obchodníka. Zákon č. 82/1998 Sb. proto ukládá státu újmu nahradit, a to <b>bez ohledu na zavinění</b> úředníka. Stejně odpovídají obce a kraje za to, co rozhodují samy v samostatné působnosti.' },
       { t: 'def', term: 'Kdy stát odpovídá (§ 5 zák. č. 82/1998 Sb.)', x: 'Zákon zná dva důvody.', items: ['<b>nezákonné rozhodnutí</b>: bylo pravomocné a později zrušeno nebo změněno pro nezákonnost; poškozený se proti němu zpravidla musel sám bránit opravnými prostředky', '<b>nesprávný úřední postup</b>: hlavně průtahy a nedodržené lhůty'] },
