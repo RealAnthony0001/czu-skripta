@@ -76,7 +76,7 @@ registerTopic({
         ['<b>Není ofertou</b> (§ 1733)', 'projev nevyhovující § 1732, veřejný příslib (jen jednání o uzavření), výzva k podání nabídek, jednání, z něhož nelze určit, komu je určeno'],
         ['<b>Akceptace</b> (§ 1734–1735)', 'ústní ofertu je nutné přijmout hned; písemnou nabídku nepřítomnému v uvedené lhůtě, jinak v době přiměřené povaze smlouvy'],
         ['Zánik oferty (§ 1739)', 'odmítnutím oferta zaniká'],
-        ['Přijetí s <b>odchylkou</b> (§ 1740)', 'dodatky, výhrady, omezení a změny = odmítnutí a nová nabídka; <b>nepodstatná odchylka</b> je přijetím, pokud ji navrhovatel nevyloučil předem ani ji bez zbytečného odkladu neodmítne (§ 1740)'],
+        ['Přijetí s <b>odchylkou</b> (§ 1740)', 'dodatky, výhrady, omezení a změny = odmítnutí a nová nabídka; <b>nepodstatná odchylka</b> je přijetím, pokud ji navrhovatel nevyloučil předem ani ji bez zbytečného odkladu neodmítne'],
         ['<b>Konkludentně</b> (§ 1744, § 546)', 'adresát nabídku přijme také tak, že se podle ní zachová – s přihlédnutím k obsahu nabídky, zavedené praxi mezi stranami a obvyklosti'],
         ['Písemné potvrzení (§ 1757)', 'dohodnou se ústně <b>podnikatelé</b> a jeden druhému pošle písemné potvrzení: platí obsah potvrzení i s drobnou odchylkou, pokud ho odesílatel poctivě pokládá za přesné, odchylku by schválil rozumný podnikatel a druhá strana ji neodmítne. Potvrdí-li smlouvu podnikateli nepodnikatel, platí totéž'],
         ['Mlčení (§ 1740)', 'samo o sobě není přijetím nabídky']
