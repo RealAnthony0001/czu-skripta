@@ -253,32 +253,30 @@ const ZPN = (() => {
 
   // ---- Dědictví ----
   const predpokladyDedeni = () => {
-    const st = [['b', '1 Smrt zůstavitele', 'či prohlášení za mrtvého'], ['b', '2 Pozůstalost', 'aktiva i pasiva'], ['b', '3 Způsobilý dědic', 'FO, PO, stát (odúmrť)'], ['b', '4 Dědický titul', 'smlouva · závěť · zákon']];
-    let o = '';
-    st.forEach(([c, h, s], i) => { const x = 10 + i * 149; o += box(x, 30, 140, 56, c, h, s); o += line(x + 140, 58, x + 149, 58, 'ln', 'end'); });
-    o += box(606, 30, 144, 56, 'fD', 'Dědic dědí', 'od smrti zůstavitele');
-    o += text(380, 18, 'VŠECHNY ČTYŘI PŘEDPOKLADY MUSÍ BÝT SPLNĚNY ZÁROVEŇ', 'c sm mu');
-    o += box(160, 112, 300, 50, 'fA', 'Dědická nezpůsobilost', 'úmyslný TČ proti zůstaviteli · čin proti poslední vůli') + line(310, 112, 310, 88, 'lA', 'end') + text(320, 104, 'vylučuje', 'sm tA');
-    o += box(480, 112, 265, 50, 'fW', 'Dědic může dědictví odmítnout', 'do 1 měsíce od vyrozumění soudem');
-    return svg(760, 176, o);
+    const st = [['b', '1 Smrt', ['úmrtí, nebo prohlá-', 'šení za mrtvého']], ['b', '2 Pozůstalost', ['zůstal majetek', 'nebo dluhy']], ['b', '3 Způsobilý dědic', ['člověk, právnická', 'osoba nebo stát']], ['b', '4 Dědický titul', ['smlouva, závěť', 'nebo zákon']], ['fD', 'Dědic dědí', ['od okamžiku smrti', 'zůstavitele']]];
+    let o = text(300, 18, 'VŠECHNY ČTYŘI PŘEDPOKLADY MUSÍ BÝT SPLNĚNY ZÁROVEŇ', 'c sm mu');
+    st.forEach(([c, h, s], i) => { const x = 10 + i * 152; o += card(x, 30, 130, 66, c, h, s); if (i < 4) o += line(x + 130, 63, x + 150, 63, 'ln', 'end'); });
+    o += card(110, 134, 330, 74, 'fA', 'Dědická nezpůsobilost (§ 1481)', ['úmyslný trestný čin proti zůstaviteli a jeho blízkým', 'nebo zavrženíhodný čin proti jeho závěti;', 'neplatí, když mu to zůstavitel prominul']) + line(379, 134, 379, 98, 'lA', 'end') + text(369, 120, 'vylučuje', 'e sm tA');
+    o += card(470, 134, 278, 74, 'fW', 'Dědictví lze odmítnout', ['do 1 měsíce od poučení soudem,', 'jen celé a bez podmínek']) + line(683, 96, 683, 132, 'ln', 'end') + text(673, 118, 'nechce-li', 'e sm mu');
+    return svg(760, 218, o);
   };
   const dedickeTridy = () => {
     const R = [
       ['1.', '§ 1635', 'děti + manžel', 'každý stejným dílem; za nedědící dítě jeho děti'],
       ['2.', '§ 1636', 'manžel, rodiče, spolužijící*', 'stejným dílem, manžel vždy nejméně ½'],
-      ['3.', '§ 1637', 'sourozenci, spolužijící*', 'stejným dílem; za nedědícího sourozence jeho děti'],
+      ['3.', '§ 1637', 'sourozenci, spolužijící*', 'stejným dílem; za sourozence jeho děti'],
       ['4.', '§ 1638', 'prarodiče', 'stejným dílem'],
       ['5.', '§ 1639', 'prarodiče rodičů', 'otcova strana ½, matčina strana ½'],
-      ['6.', '§ 1640', 'děti dětí sourozenců, děti prarodičů', 'každý stejným dílem; za nedědící dítě prarodičů jeho děti']
+      ['6.', '§ 1640', 'děti dětí sourozenců, děti prarodičů', 'stejným dílem; za strýce a tetu jejich děti']
     ];
-    let o = text(20, 22, 'TŘÍDA', 'sm bd mu') + text(125, 22, 'KDO DĚDÍ', 'sm bd mu') + text(400, 22, 'JAK SE DĚLÍ', 'sm bd mu');
+    let o = text(20, 22, 'TŘÍDA', 'sm bd mu') + text(125, 22, 'KDO DĚDÍ', 'sm bd mu') + text(410, 22, 'JAK SE DĚLÍ', 'sm bd mu');
     R.forEach(([n, p, who, how], i) => {
       const y = 32 + i * 44;
-      o += box(20, y, 90, 34, i === 0 ? 'fD' : i === 1 ? 'fW' : 'b', n + ' třída', p) + box(120, y, 270, 34, 'b', who) + text(400, y + 22, how, 'sm');
+      o += box(20, y, 90, 34, i === 0 ? 'fD' : i === 1 ? 'fW' : 'b', n + ' třída', p) + box(120, y, 280, 34, 'b', who) + text(410, y + 22, how, 'sm');
     });
-    o += text(20, 314, 'Nedědí-li nikdo ze třídy, nastupuje další – bližší třída vylučuje vzdálenější. Nedědí-li nikdo, připadne pozůstalost státu (odúmrť).', 'sm bd');
-    o += text(20, 334, '* spolužijící = žil se zůstavitelem nejméně 1 rok před smrtí ve společné domácnosti a pečoval o ni nebo byl odkázán výživou na zůstavitele', 'sm mu');
-    return svg(760, 346, o);
+    o += rows(20, 316, ['Bližší třída vylučuje vzdálenější. Nedědí-li nikdo ze tříd, stanou se dědici odkazovníci; nejsou-li ani ti,', 'připadne pozůstalost státu (odúmrť).'], 'sm bd');
+    o += rows(20, 356, ['* spolužijící: žil se zůstavitelem ve společné domácnosti nejméně rok před smrtí a pečoval o ni, nebo byl', 'na zůstavitele odkázán výživou'], 'sm mu');
+    return svg(760, 382, o);
   };
   // pruhový graf podílů: parts = [[popisek, čitatel, jmenovatel, třída], …]
   const podily = (title, parts) => {
@@ -486,11 +484,13 @@ const ZPN = (() => {
 
   // ---- Dědictví: pořadí titulů v řízení o pozůstalosti ----
   const poradiTitulu = () => {
-    const S = [['1 Odkaz', 'odkázal něco?', 'b'], ['2 Dědická smlouva', 'nejsilnější titul', 'fD'], ['3 Závěť', 'poslední vůle', 'fD'], ['4 Zákon', 'jen když nic z toho', 'fW']];
-    let o = text(380, 18, 'CO SOUD V ŘÍZENÍ O POZŮSTALOSTI ZJIŠŤUJE POSTUPNĚ (ZŘS, hlava III)', 'c sm mu');
-    S.forEach(([h, s, c], i) => { const x = 10 + i * 188; o += box(x, 30, 176, 54, c, h, s); if (i < 3) o += line(x + 176, 57, x + 188, 57, 'ln', 'end'); });
-    o += text(10, 108, 'Dědická smlouva: veřejná listina, ¼ pozůstalosti zůstává volná.', 'sm') + text(10, 126, 'Odkazovník není dědic – dostane věc od dědice a za dluhy neodpovídá.', 'sm');
-    return svg(760, 138, o);
+    const S = [['1 Dědická smlouva', ['nejsilnější titul'], 'fD'], ['2 Závěť', ['co nepokrývá smlouva'], 'fE'], ['3 Zákon', ['zbytek, podle dědických tříd'], 'fW']];
+    let o = '';
+    S.forEach(([h, s, c], i) => { const x = 20 + i * 255; o += card(x, 12, 210, 50, c, h, s); if (i < 2) o += line(x + 210, 37, x + 253, 37, 'ln', 'end'); });
+    o += text(20, 92, 'Tituly se mohou doplňovat. Příklad jedné pozůstalosti:', 'sm bd') +
+      rect(20, 102, 360, 40, 'fD') + text(200, 127, '½ podle dědické smlouvy', 'c sm bd') + rect(380, 102, 180, 40, 'fE') + text(470, 127, '¼ podle závěti', 'c sm bd') + rect(560, 102, 180, 40, 'fW') + text(650, 127, '¼ ze zákona', 'c sm bd') +
+      card(20, 162, 720, 52, 'pd', 'Odkaz není dědický titul', ['odkazovník jen žádá od dědice určitou věc nebo právo a za dluhy zůstavitele neodpovídá']);
+    return svg(760, 224, o);
   };
 
   return { soustavaSoudu, druhyRizeni, opravneCivil, verejnaSprava, obecKraj, spravniStadia, prezkumSpravni, mpvMps, pravoEU, zalobyEU, poradiTitulu, predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
