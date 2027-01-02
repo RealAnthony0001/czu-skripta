@@ -38,6 +38,8 @@ const LBL = { tip: 'Zapamatuj si', warn: 'Pozor', ex: 'Příklad' };
 // nebo některá hodnota začíná nulou (desítková čísla 10, 100 tak zůstanou čísly), případně má stejnou hlavičku jako binární sloupec. Má-li tabulka záporná čísla, první bit je znaménko → zvýraznění.
 const isBin = c => /^[01]{2,}( [01]+)*$/.test(c);
 const bits = (c, sg) => `<span class="bits">${[...c].map((d, i) => d === ' ' ? '<i class="gap"></i>' : `<i${sg && !i ? ' class="s"' : ''}>${d}</i>`).join('')}</span>`;
+// strojové písmo jen ve sloupci, kde většinu buněk tvoří kódy: bity, hex, adresy, operátory (ne věty ani běžná čísla)
+const isCode = c => /^(?:0x[\dA-F]+|#[\dA-F]{3,8}|[01]{2,}(?:[ .,][01]+)*|(?=.*\d)(?=.*[A-F])[\dA-F]{2,}|\d{1,3}(?:\.\d{1,3}){3}(?:\/\d+)?|[-+*/=<>!&|^~%]{1,3})$/.test(c.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'));
 function grid(b) {
   const v = c => String(c ?? '').trim();
   const cols = b.t === 'table' ? [] : b.head.map((h, j) => {
@@ -48,7 +50,8 @@ function grid(b) {
   const bin = cols.map((c, j) => c.all && (c.hint || cols.some((d, k) => d.all && d.hint && b.head[k] === b.head[j])));
   const sg = b.rows.some(r => r.some(c => /^[−-]\s?\d/.test(v(c))));
   const cell = (c, j) => !bin[j] ? c : isBin(v(c)) ? bits(v(c), sg) : String(c ?? '').replace(/\b[01]{4,}\b/g, m => bits(m, sg));
-  return `<div class="tbl${bin.some(Boolean) ? ' bin' : ''}"><table><thead><tr>${b.head.map(h => `<th scope="col">${/^[a-z]$/.test(h) ? `<span class="variable">${h}</span>` : h}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map((c, j) => `<td>${cell(c, j)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const mono = b.head.map((h, j) => { const cs = b.rows.map(r => v(r[j])).filter(c => c && !/^[—–-]$/.test(c)); return !bin[j] && cs.length && cs.filter(isCode).length >= cs.length * 0.6; });
+  return `<div class="tbl${bin.some(Boolean) ? ' bin' : ''}"><table><thead><tr>${b.head.map(h => `<th scope="col">${/^[a-z]$/.test(h) ? `<span class="variable">${h}</span>` : h}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map((c, j) => `<td${mono[j] ? ' class="mo"' : ''}>${cell(c, j)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 // srovnání A × B jako „zrcadlo“: dva sloupce proti sobě kolem středového pruhu.
 // Stejný počet bodů → páry po řádcích; začínají-li oba body stejným „Hledisko:“, jde hledisko doprostřed.

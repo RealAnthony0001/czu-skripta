@@ -170,20 +170,17 @@ article b{font-weight:600}
 .tbl :is(th,td){padding:4px 10px;vertical-align:middle;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2)}
 .tbl tr>:last-child{border-right:0}
 .tbl tbody tr:last-child td{border-bottom:0}
-.tbl th{background:var(--def-s);color:var(--def);border-bottom:2px solid var(--def);font:600 11px/1.4 var(--mono);letter-spacing:.055em;text-transform:uppercase;white-space:normal}
-.tbl th :is(.variable,.mx,code,sub,sup){text-transform:none;letter-spacing:normal}
+.tbl th{background:var(--def-s);color:var(--def);border-bottom:2px solid var(--def);font:600 13px/1.4 var(--sans);white-space:normal}
 .tbl tbody tr:nth-child(even){background:var(--panel2)}
 .tbl td:first-child,.tbl :is(th,td:first-child) b{color:var(--def)}
-.tbl td:nth-child(2){font:12.5px/1.45 var(--mono)}
+.tbl td.mo{font:13px/1.45 var(--mono)}
 @media(hover:hover){
   .tbl tbody tr:hover{background:var(--def-s)}
   .tbl td:hover{outline:1px solid var(--def);outline-offset:-1px}
 }
 @media(max-width:540px){
   .tbl :is(th,td){padding:4px 5px}
-  .tbl th{font-size:10px;letter-spacing:0}
-  .tbl td{font-size:12px}
-  .tbl td:nth-child(2){font-size:11.5px}
+  .tbl :is(th,td){font-size:13px}
 }
 table{border-collapse:collapse;width:100%;font:14px/1.45 var(--sans);font-variant-numeric:tabular-nums}
 th,td{padding:7px 14px 7px 0;text-align:left;vertical-align:top}
