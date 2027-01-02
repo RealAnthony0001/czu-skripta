@@ -7,7 +7,7 @@ registerTopic({
     { w: 'Podzákonný', x: 'Vykonávaný na základě a v mezích zákona; veřejná správa nesmí jít nad rámec zákona.' },
     { w: 'Subsidiární předpis', x: 'Obecný předpis (správní řád), který se použije jen tam, kde zvláštní zákon nemá vlastní úpravu.' },
     { w: 'Ex offo', x: 'Z moci úřední – orgán jedná sám, bez návrhu účastníka.' },
-    { w: 'Úřední deska', x: 'Veřejně přístupná deska (i elektronická), kde obec a úřady vyvěšují vyhlášky a oznámení.' },
+    { w: 'Úřední deska', x: 'Veřejně přístupná deska (i elektronická), kde obec zveřejňuje například oznámení o vyhlášení vyhlášky.' },
     { w: 'Exekuce', x: 'Nucené vymožení povinnosti, kterou povinný nesplnil dobrovolně.' },
     { w: 'Sistace', x: 'Pozastavení výkonu správního aktu.' }
   ],
@@ -16,7 +16,7 @@ registerTopic({
     '<b>Správní právo</b> = odvětví <b>veřejného práva</b> upravující vztahy vznikající při výkonu veřejné správy. Znaky: ochrana veřejného zájmu, <b>nerovné postavení</b> subjektů, správní donucení, obsah určen úřední mocí.',
     'Samospráva: <b>územní</b> (obce, kraje), <b>zájmová</b> (svazy, společenstva), <b>profesní</b> (komory). Obec a kraj mají působnost <b>samostatnou</b> a <b>přenesenou</b> (výkon státní správy).',
     '<b>Obec</b> (128/2000 Sb.): zastupitelstvo, rada (lichý počet 5–11), starosta; <b>kraj</b> (129/2000 Sb.): zastupitelstvo (max. 65), rada (9 / 11), hejtman, krajský úřad. ČR má <b>13 krajů + hl. m. Praha</b>.',
-    'Vyhlášky obce: vyvěšení na úřední desce na <b>15 dnů</b>; platnost vyvěšením, účinnost zpravidla <b>15. dnem</b> po vyhlášení.',
+    'Obecní vyhláška platí vyhlášením ve <b>Sbírce právních předpisů územních samosprávných celků a některých správních úřadů</b>. Účinná je zpravidla <b>15. den po vyhlášení</b>.',
     '<b>Správní řád – zákon č. 500/2004 Sb.</b> je obecný a <b>subsidiární</b> předpis. Stádia: zahájení → podklady → rozhodnutí → přezkoumání → výkon.',
     'Rozhodnutí: výrok, odůvodnění (nemusí být, vyhoví-li se všem), poučení – <b>odvolání do 15 dnů</b>. <b>Autoremedura</b> (§ 87): orgán sám plně vyhoví odvolání.',
     '<b>Opravné prostředky</b> podává účastník (řádné: odvolání, rozklad, odpor; mimořádné: obnova na návrh); <b>dozorčí</b> uplatňuje orgán ex offo (přezkumné řízení, obnova z moci úřední).',
@@ -100,9 +100,9 @@ registerTopic({
       { t: 'svg', title: 'Orgány obce a kraje', x: ZPN.obecKraj(), cap: 'Vlevo obec, vpravo kraj. V každém sloupci shora: volené zastupitelstvo, výkonná rada a monokratický představitel (starosta, hejtman s krajským úřadem). Šipky ukazují, kdo koho volí. Dole povinné výbory a hranice pro výbor pro národnostní menšiny.' },
       { t: 'table', head: ['Orgán obce', 'Postavení'], rows: [
         ['<b>Zastupitelstvo</b> (volené)', 'počet členů podle počtu obyvatel a velikosti obvodu; schvaluje program rozvoje, územní plán, rozpočet; zřizuje fondy, příspěvkové organizace a obecní policii; vydává obecně závazné vyhlášky; volí starostu, místostarostu a radu'],
-        ['<b>Rada obce</b> (výkonná)', 'lichý počet, <b>min. 5, max. 11</b> členů – starosta, místostarosta, členové rady; <b>nevolí se</b>, má-li zastupitelstvo méně než 15 členů'],
+        ['<b>Rada obce</b> (výkonná)', 'starosta, místostarosta a další radní. Volí se lichý počet 5–11 členů, nejvýše třetina zastupitelstva. Při <b>méně než 15</b> zastupitelích se rada nevolí, při 15 má právě 5 členů.'],
         ['<b>Starosta</b>', 'zastupuje obec navenek; volen s místostarostou z řad zastupitelstva'],
-        ['<b>Výbory</b> (poradní a kontrolní)', '<b>finanční</b> a <b>kontrolní</b> se zřizují vždy (nejméně tříčlenné); pro národnostní menšiny, hlásí-li se aspoň <b>10 %</b> obyvatel k jiné než české národnosti']
+        ['<b>Výbory</b> (poradní a kontrolní)', '<b>finanční</b> a <b>kontrolní</b> se zřizují vždy (nejméně tříčlenné)']
       ] },
       { t: 'p', x: '<b>Majetek obcí</b>: nemovitosti (pozemky, budovy, komunikace), movité věci, majetková práva a pohledávky, peněžní prostředky, cenné papíry, nehmotná aktiva.' },
       { t: 'def', term: 'Kraj', x: 'Územní společenství občanů s právem na samosprávu – <b>veřejnoprávní korporace</b> (PO veřejného práva).', items: [
@@ -113,20 +113,25 @@ registerTopic({
       { t: 'table', head: ['Orgán kraje', 'Postavení'], rows: [
         ['<b>Zastupitelstvo</b>', 'rozhoduje v klíčových samosprávných otázkách (v přenesené působnosti jen dle zvláštního zákona); vydává obecně závazné vyhlášky; volební období 4 roky; <b>max. 65 členů</b>, schází se aspoň 1× za 3 měsíce, schvaluje nadpoloviční většinou'],
         ['<b>Rada kraje</b>', 'výkonný orgán v samostatné působnosti; hejtman, náměstci a další členové; <b>9 členů</b> v krajích do 600 tis. obyvatel, <b>11</b> nad 600 tis.; vydává nařízení; může zřídit komise (žádné nejsou povinné)'],
-        ['<b>Hejtman</b>', 'monokratický představitel, zastupuje kraj navenek; volen zastupitelstvem z jeho členů a odpovědný mu; občan ČR; předseda bezpečnostní rady kraje'],
+        ['<b>Hejtman</b>', 'monokratický představitel (funkci vykonává jeden člověk), zastupuje kraj navenek; volen zastupitelstvem z jeho členů a odpovědný mu; občan ČR; předseda bezpečnostní rady kraje'],
         ['<b>Krajský úřad</b>', 'orgán úředního typu – úřední agenda v samostatné a hlavně přenesené působnosti; člení se na odbory a oddělení'],
         ['<b>Ředitel krajského úřadu</b>', 'zaměstnanec kraje, jmenuje ho hejtman po souhlasu ministerstva vnitra'],
-        ['<b>Výbory</b>', 'vždy finanční, kontrolní a pro výchovu, vzdělávání a zaměstnanost; pro národnostní menšiny při aspoň <b>5 %</b> občanů jiné národnosti']
+        ['<b>Výbory</b>', 'vždy finanční, kontrolní a pro výchovu, vzdělávání a zaměstnanost']
       ] },
+      { t: 'def', term: 'Výbor pro národnostní menšiny', x: 'Zastupitelstvo jej musí zřídit při splnění obou podmínek (§ 117 zákona o obcích a § 78 zákona o krajích).', items: [
+        'Podle posledního sčítání se k jiné než české národnosti hlásí alespoň <b>10 % občanů obce</b> nebo <b>5 % občanů kraje</b>.',
+        'O zřízení písemně požádá spolek zastupující zájmy národnostní menšiny.'
+      ] },
+      { t: 'warn', x: 'Přednáška uvádí jen procentní hranice. Samy o sobě povinnost zřídit výbor nezakládají.' },
       { t: 'warn', x: 'Slajd o hejtmanovi uvádí, že úkony vyžadující schválení zastupitelstvem či radou „může <b>starosta</b> provést jen po předchozím schválení“ – jde o přepis z úpravy obce; u kraje platí totéž pro <b>hejtmana</b>. Bez schválení jsou takové úkony od počátku neplatné.' }
     ] },
     { title: 'Prameny a normy správního práva', blocks: [
-      { t: 'p', x: 'Správní právo <b>nelze kodifikovat</b> (je příliš rozsáhlé a rozmanité). Prameny jsou obecně závazné normativní akty včetně aktů nižší právní síly – <b>nařízení vlády</b>, vyhlášky správních orgánů, obcí a krajů. Předpisy se vyhlašují ve <b>Sbírce zákonů</b>, kromě vyhlášek a nařízení obcí a krajů.' },
+      { t: 'p', x: 'Správní právo je rozptýlené v mnoha předpisech. Zákony, nařízení vlády a ministerské vyhlášky najdeš ve Sbírce zákonů a mezinárodních smluv. Pro vyhlášky a nařízení obcí a krajů slouží od 1. 1. 2022 <b>Sbírka právních předpisů územních samosprávných celků a některých správních úřadů</b> (sbirkapp.gov.cz). Náhradní postup při překážce zveřejnění upravuje § 2 odst. 4 zákona č. 35/2021 Sb.' },
       { t: 'nums', title: 'Vyhlášky a nařízení obce', items: [
-        { n: '15', u: 'dnů', x: 'vyvěšení na úřední desce' },
-        { n: 'vyvěšení', u: '', x: '= platnost' },
+        { n: 'Vyhlášení', u: '', x: 'zveřejněním ve Sbírce předpis nabývá platnosti' },
         { n: '15.', u: 'den', x: 'po vyhlášení zpravidla nastává účinnost' }
       ] },
+      { t: 'warn', x: 'Přednáška popisuje dřívější vyhlašování vyvěšením na úřední desce. Dnes tam obec běžně vyvěšuje jen <b>oznámení</b> o vyhlášení, a to alespoň na 15 dnů ode dne, kdy se o vyhlášení dozvěděla z vyrozumění.' },
       { t: 'ul', items: [
         'Normy SP podle povahy: <b>zavazující</b> (přikazující a zakazující) a <b>zmocňující</b>; podle obsahu: kompetenční, organizačněprávní, hmotněprávní, procesněprávní.',
         '<b>Působnost norem</b>: <b>místní</b> (celý stát, okres, obec), <b>časová</b> (od účinnosti do zrušení), <b>osobní</b> (všichni občané, jen někteří – např. služba v ozbrojených silách, všechny osoby na území – přestupky), <b>věcná</b> (školství, zemědělství, vnitro…).'
@@ -266,9 +271,9 @@ registerTopic({
     '<b>Rozklad</b> je obdoba odvolání proti rozhodnutí <b>ústředního orgánu</b> v 1. stupni; rozhoduje o něm ministr (vedoucí úřadu).',
     'Autoremedura není odvolací řízení – orgán jen <b>plně vyhoví</b> odvolání a proti novému rozhodnutí se lze znovu odvolat.',
     'Exekuci nelze vést, když rozhodnutí obsahuje <b>jen práva</b> (stavební povolení) nebo byla povinnost splněna.',
-    'Rada obce se nevolí v obcích se zastupitelstvem do 15 členů; rada kraje má 9 nebo 11 členů podle počtu obyvatel (600 tis.).',
-    'Výbor pro národnostní menšiny: obec od <b>10 %</b>, kraj od <b>5 %</b> obyvatel jiné národnosti.',
-    'Vyhláška obce je <b>platná vyvěšením</b>, účinná zpravidla <b>15. dnem</b> po vyhlášení – ne ve Sbírce zákonů.'
+    'Rada obce se nevolí v obcích s méně než 15 zastupiteli; rada kraje má 9 nebo 11 členů podle počtu obyvatel (600 tis.).',
+    'U výboru pro národnostní menšiny nestačí podíl občanů podle sčítání (obec 10 %, kraj 5 %). Nutná je i písemná žádost spolku zastupujícího menšinu.',
+    'Neodvozuj platnost obecní vyhlášky od data oznámení na úřední desce. Rozhoduje vyhlášení ve Sbírce.'
   ],
   qa: [
     { q: 'Co je veřejná správa a z čeho se skládá?', a: 'Správa veřejných záležitostí ve veřejném zájmu jako součást výkonné moci; vykonává ji stát a subjekty zmocněné zákonem. Tvoří ji státní správa a samospráva (územní, zájmová, profesní).' },
@@ -277,9 +282,9 @@ registerTopic({
     { q: 'Co je administrativněprávní metoda regulace?', a: 'Obsah správněprávních vztahů určuje převážně jednostranně orgán veřejné správy jako nositel veřejné moci – např. stavební úřad vůči stavebníkovi, obec vůči podnikateli při ukládání pokuty.' },
     { q: 'Jak se člení systém správního práva?', a: 'Organizační (organizace VS – zákony o obcích a krajích), hmotné (práva a povinnosti adresátů – těžiště), procesní (správní řád) a trestní (správní delikty – zákon o přestupcích).' },
     { q: 'Jaký je rozdíl mezi samostatnou a přenesenou působností obce?', a: 'Samostatná: vlastní záležitosti obce (hospodaření, rozpočet, vyhlášky, školy, požární ochrana, místní poplatky). Přenesená: výkon státní správy (živnostenská správa, matriky, evidence obyvatel, stavební řízení), v němž je obec podřízena a kontrolována státem.' },
-    { q: 'Jaké orgány má obec?', a: 'Zastupitelstvo (volené; rozpočet, územní plán, vyhlášky, volí starostu a radu), radu obce (lichý počet 5–11, nevolí se při zastupitelstvu pod 15 členů), starostu (zastupuje navenek) a výbory – finanční a kontrolní vždy, pro národnostní menšiny při ≥ 10 %.' },
+    { q: 'Jaké orgány má obec?', a: 'Zastupitelstvo volí starostu a při alespoň 15 zastupitelích i radu (lichý počet 5–11, nejvýše třetina zastupitelů). Dalším orgánem je obecní úřad. Zastupitelstvo vždy zřizuje finanční a kontrolní výbor.' },
     { q: 'Jaké orgány má kraj?', a: 'Zastupitelstvo (max. 65 členů, 4 roky, vyhlášky), radu kraje (9 nebo 11 členů podle 600 tis. obyvatel; nařízení), hejtmana (zastupuje navenek), krajský úřad s ředitelem (jmenuje hejtman se souhlasem MV) a výbory (finanční, kontrolní, pro výchovu, vzdělávání a zaměstnanost).' },
-    { q: 'Kdy je vyhláška obce platná a účinná?', a: 'Obec ji vyvěšuje na úřední desce po dobu 15 dnů; platnosti nabývá vyvěšením, účinnosti zpravidla 15. dnem po vyhlášení. Ve Sbírce zákonů se nevyhlašuje.' },
+    { q: 'Kdy je vyhláška obce platná a účinná?', a: 'Platí vyhlášením ve Sbírce právních předpisů územních samosprávných celků a některých správních úřadů. Účinná je zpravidla od počátku 15. dne po vyhlášení. Na úřední desce obec o vyhlášení informuje.' },
     { q: 'Co jsou záruky zákonnosti ve veřejné správě?', a: 'Právní prostředky k zajištění dodržování práva: kontrola VS (soudy, NKÚ, správní orgány, podněty, stížnosti a petice občanů), zrušení, změna a sistace aktů, odpovědnost za porušení povinností a za škodu z nezákonného rozhodnutí, přímé donucení.' },
     { q: 'Jaké jsou znaky správního řízení?', a: 'Týká se konkrétní věci a individuálně určených osob, je upraveno správním řádem a zvláštními zákony a jeho výsledkem je správní rozhodnutí – individuální správní akt.' },
     { q: 'Jaký je vztah správního řádu ke zvláštním předpisům?', a: 'Správní řád (500/2004 Sb.) je obecný a subsidiární: použije se na všechny otázky, které zvláštní předpisy (např. vodohospodářské, celní zákony) neupravují.' },
