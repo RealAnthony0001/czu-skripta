@@ -1,228 +1,195 @@
 registerTopic({
   id: 'odpovednost', order: 9, icon: '⚖️', title: 'Odpovědnost za újmu a bezdůvodné obohacení', src: 'podklady', lec: [5], where: 'Přednáška 5 (30. 10. 2024) – Odpovědnost v občanském právu: škoda, nemajetková újma, bezdůvodné obohacení (§ 2894–3005)',
-  summary: 'Soukromoprávní odpovědnost za újmu dle NOZ (předpoklady, škoda × nemajetková újma, liberace, odpovědnost za jiného, zvláštní případy), bezdůvodné obohacení a základy veřejnoprávní odpovědnosti (přestupky, správní delikty, odpovědnost státu).',
+  summary: 'Kdy a kdo platí za způsobenou újmu: předpoklady odpovědnosti, nutná obrana a krajní nouze, škoda a nemajetková újma, liberace, zvláštní případy (dítě, zvíře, doprava, hotel), bezdůvodné obohacení, promlčení, odpovědnost státu a přestupky.',
   vocab: [
     {w:'Škůdce × poškozený',x:'Škůdce je ten, kdo újmu způsobil, poškozený ten, kdo ji utrpěl a má nárok na náhradu.'},
-    {w:'FO a PO',x:'Fyzická osoba je člověk, právnická osoba je firma či jiná organizace s vlastní právní osobností.'},
-    {w:'Presumpce (domněnka)',x:'Zákon něco považuje za dané, dokud se neprokáže opak; např. nedbalost škůdce se předpokládá.'},
+    {w:'Absolutní právo',x:'Právo, které musí respektovat každý: vlastnictví, život, zdraví, čest.'},
+    {w:'Presumpce (domněnka)',x:'Zákon bere něco za dané, dokud se neprokáže opak; u porušení zákona například nedbalost škůdce.'},
     {w:'Důkazní břemeno',x:'Povinnost tvrzenou skutečnost prokázat; kdo ji neunese, spor prohrává.'},
-    {w:'Promlčení',x:'Po uplynutí lhůty nelze právo u soudu vynutit, pokud se dlužník promlčení dovolá; právo samotné nezaniká.'},
-    {w:'Regres',x:'Právo toho, kdo za jiného zaplatil, žádat zaplacené zpět po osobě, která měla platit nebo škodu způsobila.'},
-    {w:'Solidární závazek',x:'Více dlužníků ručí společně a nerozdílně: věřitel může chtít celý dluh po kterémkoli z nich.'},
+    {w:'Promlčení',x:'Po uplynutí promlčecí lhůty může dlužník odmítnout plnit; soud k tomu přihlédne jen na jeho námitku a právo samo nezaniká.'},
+    {w:'Regres (postih)',x:'Právo toho, kdo zaplatil za jiného, žádat zaplacené zpět po skutečném viníkovi.'},
+    {w:'Společně a nerozdílně (solidárně)',x:'Poškozený může chtít celou částku po kterémkoli z více odpovědných; ti se pak vypořádají mezi sebou.'},
     {w:'Sankce',x:'Nepříznivý následek porušení povinnosti (náhrada škody, pokuta, trest).'}
   ],
   key: [
-    '<b>Čtyři předpoklady</b> odpovědnosti za škodu: <b>protiprávní jednání (porušení povinnosti)</b>, <b>škoda/újma</b>, <b>příčinná souvislost</b>, <b>zavinění</b> (u subjektivní odpovědnosti).',
-    '<b>Subjektivní</b> odpovědnost = za zavinění (obecné pravidlo; nedbalost se presumuje); <b>objektivní</b> = bez ohledu na zavinění (zvláštní případy – provoz, vada výrobku, zvíře…), zprostit se lze jen <b>liberací</b>.',
-    '<b>Škoda</b> = majetková újma (skutečná škoda + ušlý zisk); <b>nemajetková újma</b> = zásah do osobnostních práv, bolest, ztížení společenského uplatnění.',
-    '<b>Způsob náhrady</b>: primárně <b>naturální</b> (uvedení do předešlého stavu), jinak <b>v penězích</b> (§ 2951).',
-    'Odpovědnost <b>smluvní</b> (porušení závazku ze smlouvy) × <b>mimosmluvní</b> (porušení obecné povinnosti, absolutního práva, dobrých mravů).',
-    '<b>Bezdůvodné obohacení</b> (§ 2991 an.): kdo se na úkor jiného obohatí bez právního důvodu, musí obohacení <b>vydat</b>; nejde o náhradu škody, nepotřebuje zavinění.',
-    '<b>Veřejnoprávní odpovědnost</b>: přestupky, jiné správní delikty, trestné činy – ukládá orgán veřejné moci (sankce), × odpovědnost státu za újmu při výkonu veřejné moci (zák. 82/1998 Sb., objektivní).',
-    'Nezletilý a osoba stižená duševní poruchou odpovídají, jen pokud byli <b>způsobilí ovládnout své jednání a posoudit následky</b>; společně a nerozdílně s nimi odpovídá ten, kdo nad nimi zanedbal dohled.'
+    '<b>Předpoklady odpovědnosti:</b> porušení povinnosti, újma, příčinná souvislost a u subjektivní odpovědnosti i <b>zavinění</b>. Při porušení zákona se nedbalost <b>předpokládá</b> (§ 2911).',
+    '<b>Subjektivní</b> odpovědnost = platí, kdo škodu zavinil. <b>Objektivní</b> = platí se bez ohledu na zavinění, jen kde to zákon stanoví (doprava, zvíře, vada výrobku, porušení smlouvy); zprostit se lze jen zákonným důvodem (<b>liberace</b>).',
+    '<b>Škoda</b> = majetková újma: skutečná škoda + ušlý zisk. <b>Nemajetková újma</b> (bolest, zásah do cti) se hradí, jen když to stanoví zákon nebo si to strany ujednaly.',
+    '<b>Způsob náhrady:</b> uvedení do předešlého stavu; v penězích, není-li to dobře možné nebo žádá-li to poškozený (§ 2951).',
+    '<b>Dítě do 13 let:</b> platí především ten, kdo zanedbal dohled. Od 13 let platí samo, bylo-li schopné posoudit následky, a společně s ním ten, kdo dohled zanedbal (§ 2920–2921).',
+    '<b>Bezdůvodné obohacení</b> (§ 2991 an.): kdo získal prospěch na úkor jiného bez spravedlivého důvodu, musí ho vydat. Nezkoumá se zavinění.',
+    '<b>Promlčení náhrady škody:</b> 3 roky od zjištění škody a škůdce, nejdéle 10 let od vzniku škody, při úmyslu 15 let. U újmy na životě, zdraví a svobodě se nejzazší lhůta nepoužije (§ 636).',
+    '<b>Veřejné právo:</b> stát nahradí újmu z nezákonného rozhodnutí nebo nesprávného úředního postupu i bez zavinění (zák. 82/1998 Sb.). Přestupky a trestné činy naproti tomu <b>trestají</b> pachatele.'
   ],
   sections: [
     { title: 'Pojem a druhy odpovědnosti', blocks: [
-      { t: 'p', x: 'Odpovědnost odpovídá na otázku, co se stane, když někdo poruší svou povinnost. Cíl může být dvojí. Soukromé právo chce napravit následek: poškozený má být na tom tak, jako by ke škodě nedošlo. Veřejné právo chce potrestat a odradit. Jeden čin proto může mít více následků najednou – řidič, který zavinil nehodu, dostane pokutu nebo trest a kromě toho musí zaplatit opravu cizího auta.' },
+      { t: 'p', x: 'Odpovědnost odpovídá na otázku, co se stane, když někdo poruší svou povinnost. Cíl může být dvojí. Soukromé právo chce napravit následek: poškozený má být na tom tak, jako by ke škodě nedošlo. Veřejné právo chce potrestat a odradit. Jeden čin proto může mít více následků najednou – řidič, který zavinil nehodu, dostane pokutu nebo trest a kromě toho je potřeba zaplatit opravu cizího auta.' },
       { t: 'def', term: 'Právní odpovědnost', x: 'Povinnost strpět <b>nepříznivý následek (sankci)</b> za porušení právní povinnosti.', items: ['<b>reparační</b> podoba: náhrada, napravení stavu (soukromé právo)', '<b>represivní</b> podoba: trest, pokuta (veřejné právo)'] },
-      { t: 'table', head: ['Hledisko', 'Soukromoprávní', 'Veřejnoprávní'], rows: [
-        ['Hlavní předpis', 'občanský zákoník 89/2012 Sb. (§ 2894 an.), zákoník práce', 'přestupkový zákon 250/2016 Sb., trestní zákoník 40/2009 Sb., zvláštní zákony (správní delikty)'],
-        ['Účel', 'reparace – odčinění újmy poškozeného', 'represe a prevence – trest za porušení veřejného pořádku'],
-        ['Kdo uplatňuje', 'poškozený (žaloba u soudu, na návrh)', 'stát – správní orgán / soud z moci úřední'],
-        ['Postavení stran', 'rovnost (škůdce × poškozený)', 'nadřízenost (orgán × pachatel)'],
-        ['Výsledek', 'náhrada škody / vydání obohacení', 'pokuta, zákaz činnosti, trest, napomenutí'],
-        ['Zavinění', 'obecně ano (presumované), někdy objektivní', 'u přestupků FO ano; u PO u přestupků zásadně objektivní s liberací']
+      { t: 'versus', title: 'Soukromoprávní × veřejnoprávní', x: 'Představ si, že někdo sprejem počmárá cizí fasádu. Majitel domu chce peníze na nový nátěr. O ty si musí říct sám, a když je nedostane, podá žalobu. Jestli ho to nestojí za námahu, nikdo za něj jednat nebude. Obec nebo policie řeší něco jiného: zda jde o přestupek nebo trestný čin a jakou pokutu či trest sprejer dostane. To se děje i proti vůli majitele a pokuta nejde jemu, ale do veřejného rozpočtu.', cols: [
+        { h: 'Soukromoprávní', items: ['Cíl: nahradit újmu poškozenému', 'Kdo začne: poškozený, případně žalobou', 'Výsledek: náhrada škody, vydání obohacení', 'Předpis: občanský zákoník, zákoník práce'] },
+        { h: 'Veřejnoprávní', items: ['Cíl: potrestat a odradit', 'Kdo začne: úřad nebo státní zástupce z úřední povinnosti', 'Výsledek: pokuta, zákaz činnosti, trest', 'Předpis: zákon o přestupcích, trestní zákoník'] }
       ] },
-      { t: 'table', head: ['Dělení', 'Varianty'], rows: [
-        ['Podle zdroje povinnosti', '<b>smluvní</b> (porušení smlouvy) × <b>mimosmluvní / deliktní</b> (porušení zákona, absolutního práva, dobrých mravů)'],
-        ['Podle zavinění', '<b>subjektivní</b> (za zavinění) × <b>objektivní</b> (za výsledek, bez ohledu na zavinění)'],
-        ['Podle počtu odpovědných', 'samostatná × <b>solidární</b> (společná a nerozdílná) × dílčí'],
-        ['Podle osoby', 'za <b>vlastní</b> jednání × za <b>jiného</b> (pomocník, dohled nad nezletilým, zaměstnavatel)']
-      ] },
-      { t: 'tip', x: 'Reparační = „vrať to, co jsi způsobil“ (soukromé právo). Represivní = „zaplať státu / buď potrestán“ (veřejné právo). Oboje se může sejít u téhož skutku (řidič způsobí nehodu: přestupek/trestný čin + náhrada škody).' }
+      { t: 'p', x: 'V soukromém právu se pak ptáme na tři věci. <b>Odkud povinnost pochází?</b> Ze smlouvy (řemeslník nedodržel termín), nebo ze zákona (cyklista srazil chodce). <b>Záleží na zavinění?</b> U subjektivní odpovědnosti ano, u objektivní ne. <b>Kdo platí?</b> Obvykle ten, kdo škodu způsobil, někdy ale i za jiného: firma za zaměstnance, dohlížející za dítě. Je-li odpovědných víc, platí zpravidla společně a nerozdílně.' }
     ] },
     { title: 'Předpoklady vzniku povinnosti k náhradě škody', blocks: [
-      { t: 'p', x: 'Aby někomu vznikla povinnost nahradit škodu, nestačí samotná skutečnost, že došlo k újmě – musí být současně splněny zákonné předpoklady. Zatímco první tři (protiprávní jednání, újma a příčinná souvislost) se zkoumají vždy, čtvrtý předpoklad – zavinění – rozhoduje u subjektivní odpovědnosti.' },
-      { t: 'table', head: ['Předpoklad', 'Obsah', 'Poznámka'], rows: [
-        ['1. Protiprávní jednání', 'jednání (konání i opomenutí), které porušuje právní povinnost – zákonnou, smluvní, obecnou prevenční, nebo dobré mravy', 'obecně: § 2910; úmyslné jednání proti dobrým mravům: § 2909'],
-        ['2. Škoda / újma', 'skutečná majetková nebo nemajetková újma', 'bez újmy není co nahrazovat'],
-        ['3. Příčinná souvislost (kauzální nexus)', 'újma je <b>následkem</b> protiprávního jednání', 'test „conditio sine qua non“ (bez jednání by škoda nevznikla)'],
-        ['4. Zavinění', 'psychický vztah škůdce k jednání a následku – <b>úmysl</b> (přímý/nepřímý) nebo <b>nedbalost</b> (vědomá/nevědomá)', 'u objektivní odpovědnosti se nezkoumá']
+      { t: 'p', x: 'To, že se někomu stala škoda, ještě neznamená, že ji musí někdo jiný zaplatit. Strom, který spadne při vichřici na auto, je prostě smůla. Náhradu lze chtít teprve tehdy, když jsou splněny zákonné předpoklady. Při řešení příkladu je procházej jeden po druhém; chybí-li jediný, povinnost nevznikne.' },
+      { t: 'def', term: 'Předpoklady odpovědnosti za škodu (§ 2910)', x: 'Obecně musí být splněny čtyři podmínky zároveň.', items: [
+        '<b>protiprávnost</b> – škůdce porušil zákon, smlouvu nebo úmyslně dobré mravy, a to konáním i opomenutím',
+        '<b>újma</b> – poškozený o něco přišel; bez újmy není co nahrazovat',
+        '<b>příčinná souvislost</b> – bez škůdcova jednání by újma nevznikla',
+        '<b>zavinění</b> – škůdce jednal úmyslně nebo z nedbalosti (při porušení smlouvy a u dalších objektivních případů se nezkoumá)'
       ] },
-      { t: 'p', x: '<b>Obecná prevenční povinnost</b> (§ 2900): vyžadují-li to okolnosti nebo poměry, je každý povinen počínat si tak, aby nedocházelo ke škodě na svobodě, životě, zdraví, majetku a přírodě. Kdo ji poruší, je odpovědný, i když nejde o porušení konkrétní smlouvy.' },
-      { t: 'p', x: '<b>Zavinění</b>: u subjektivní odpovědnosti se <b>nedbalost předpokládá</b> (presumpce) – škůdce se musí sám zprostit důkazem, že jednal s potřebnou péčí. Úmysl se však musí prokázat. Míra péče se posuzuje podle <b>průměrného rozumného člověka</b>, u odborníků podle odborné péče.' },
-      { t: 'table', head: ['Forma zavinění', 'Vědomost', 'Volní složka'], rows: [
-        ['Přímý úmysl', 'ví, že způsobí újmu', 'chce ji způsobit'],
-        ['Nepřímý úmysl (eventuální)', 'ví, že újmu může způsobit', 'je s tím srozuměn'],
+      { t: 'ex', x: 'Pepa si napouštěl vanu, usnul a vytopil sousedku. Porušil povinnost chovat se tak, aby jiným neškodil. Sousedce se zničila podlaha. Bez Pepovy vody by zůstala v pořádku. A Pepa mohl a měl vodu hlídat, jednal tedy z nedbalosti. Všechny čtyři podmínky jsou splněny a Pepa škodu nahradí. Má-li pojištění odpovědnosti, může ji zaplatit pojišťovna; pojištění samotné domácnosti k tomu stačit nemusí.' },
+      { t: 'p', x: '<b>Příčinná souvislost</b> se ověřuje jednoduchou otázkou: stala by se škoda i bez škůdce? Kdyby podlahu den předtím zničila prasklá stoupačka, Pepa za ni neplatí. Přispěl-li ke škodě i poškozený, náhrada se poměrně sníží (§ 2918). Kdo nechal kolo odemčené před obchodem, může dostat méně.' },
+      { t: 'p', x: '<b>Zavinění</b> je vnitřní vztah škůdce k tomu, co udělal. Rozhoduje, co věděl a co chtěl. Hranice mezi nepřímým úmyslem a vědomou nedbalostí vede tudy: v prvním případě je škůdci jedno, že se něco stane, ve druhém spoléhá, že to dobře dopadne, ale nemá k tomu rozumný důvod.' },
+      { t: 'table', head: ['Forma zavinění', 'Co škůdce ví', 'Co škůdce chce'], rows: [
+        ['Přímý úmysl', 'ví, že újmu způsobí nebo může způsobit', 'chce ji způsobit'],
+        ['Nepřímý úmysl', 'ví, že újmu může způsobit', 'je s tím srozuměn'],
         ['Vědomá nedbalost', 'ví, že újmu může způsobit', 'bez přiměřených důvodů spoléhá, že nenastane'],
-        ['Nevědomá nedbalost', 'neví, ač vědět měl a mohl', 'nechtěl, nebyl srozuměn']
+        ['Nevědomá nedbalost', 'neví, ač vědět měl a mohl', 'nechce ji']
       ] },
-      { t: 'warn', x: 'Příčinná souvislost musí být <b>přímá a adekvátní</b>. Stav, kdy by škoda vznikla i bez jednání škůdce, příčinnou souvislost nezakládá. Zaviní-li škodu <b>částečně i poškozený</b>, nese ji poměrně (podíl se krátí).' },
-      { t: 'p', x: 'Splnění předpokladů 1–3 (protiprávnost, újma, příčinná souvislost) = <b>objektivní odpovědnost</b>; splnění všech čtyř (včetně zavinění) = <b>subjektivní odpovědnost</b>. Situace, která povinnost nahradit újmu vylučuje, je <b>okolnost vylučující protiprávnost</b>.' },
-      { t: 'p', x: '<b>Protiprávnost</b> je jednání škůdce v rozporu se zákonem (<b>deliktní</b> odpovědnost), se smlouvou (<b>kontraktní</b>) nebo s předpokladem uvedeným v zákoně, se kterým je spojena povinnost nahradit újmu, aniž došlo k porušení povinnosti (<b>mimoodpovědnostní</b> náhrada škody).' },
-      { t: 'ex', x: 'Pepa nechal puštěnou vodu v bytě a vytopil souseda. Protiprávní jednání (porušení prevenční povinnosti), škoda (zničená podlaha), příčinná souvislost (voda z jeho bytu), nedbalost (zapomněl) → odpovídá. Pojistka domácnosti kryje jeho odpovědnost.' }
+      { t: 'p', x: 'Dokázat někomu, co si myslel, je těžké. Způsobí-li proto škůdce škodu <b>porušením zákona</b>, má se za to, že jednal z <b>nedbalosti</b> (§ 2911). Poškozený dokazuje škodu, porušení povinnosti a souvislost, škůdce se musí vyvinit sám. Úmysl se naopak nepředpokládá, ten musí prokázat poškozený. Měřítkem péče je průměrný rozumný člověk, u odborníka odborná péče (§ 2912).' },
+      { t: 'p', x: 'Výjimečně zákon ukládá nahradit škodu i tomu, kdo <b>nic neporušil</b>, jen nastala situace, se kterou to zákon spojuje. Přednáška tomu říká <b>mimoodpovědnostní</b> náhrada škody. Příklad: vlastník psa platí za pokousání, i když ho hlídal dobře. Tam, kde zákon zavinění nevyžaduje, mluvíme o <b>objektivní</b> odpovědnosti; jsou-li nutné všechny čtyři podmínky, jde o odpovědnost <b>subjektivní</b>.' }
     ] },
     { title: 'Okolnosti vylučující protiprávnost a prevence', blocks: [
-      { t: 'p', x: 'Někdy osoba škodu prokazatelně způsobí, ale po ní by bylo nevhodné náhradu požadovat. Jde o <b>okolnosti vylučující protiprávnost</b>.' },
-      { t: 'table', head: ['Okolnost', 'Podmínky a příklad'], rows: [
-        ['<b>Nutná obrana</b> (§ 2905)', 'odvracení protiprávního trvajícího útoku (aktivní konání fyzické osoby); obrana nesmí být zcela zjevně nepřiměřená. Příklad: napadený v přiměřené obraně rozbije útočníkovi hodinky – útočník nemá právo na náhradu'],
-        ['<b>Krajní nouze</b>', 'stav hrozícího nebezpečí, které ohrožená osoba sama nevyvolala; způsobený následek není shodné intenzity ani vážnější než hrozící. Příklad: při hašení požáru v bytě je vytopen soused – zpravidla se nehradí'],
-        ['Vyloučení krajní nouze', 'osoba nebezpečí sama vyvolala, šlo ho odvrátit jinak, nebo je způsobený následek vážnější či stejně závažný než hrozící']
-      ] },
-      { t: 'warn', x: 'Slajd uvádí u nutné obrany i podmínku „újma poškozeného je nepatrná“ – bez vysvětlení to nedává smysl. Ověř přesné znění podmínek v § 2905 OZ; pro zkoušku si pamatuj: útok musí být protiprávní a obrana nesmí být zcela zjevně nepřiměřená.' },
-      { t: 'def', term: 'Prevenční povinnost', x: 'Každý je povinen počínat si při svém jednání tak, aby nedocházelo k nedůvodným újmám.', items: ['základ deliktní odpovědnosti i bez porušení konkrétního zákazu', 'viz též obecná prevenční povinnost v předpokladech odpovědnosti'] }
+      { t: 'p', x: 'Někdy člověk škodu prokazatelně způsobí, a přesto by bylo nespravedlivé chtít po něm peníze. Napadená žena při obraně rozbije útočníkovi brýle, hasič vyrazí dveře hořícího bytu. Takovým situacím se říká <b>okolnosti vylučující protiprávnost</b>. Jednání, které by jinak bylo protiprávní, je díky nim dovolené.' },
+      { t: 'def', term: 'Nutná obrana (§ 2905)', x: 'Odvracení bezprostředně hrozícího nebo trvajícího <b>protiprávního útoku</b> na sebe nebo na jiného.', items: ['obrana smí být i silnější než útok, jen ne <b>zcela zjevně nepřiměřená</b>', 'neuplatní se, je-li zjevné, že napadenému hrozí jen <b>nepatrná</b> újma'] },
+      { t: 'def', term: 'Krajní nouze (§ 2906)', x: 'Odvracení <b>přímo hrozícího nebezpečí</b>, které nemusí pocházet od člověka (požár, povodeň, splašené zvíře).', items: ['nebezpečí nešlo za daných okolností odvrátit jinak', 'následek nesmí být zjevně stejně závažný nebo závažnější než újma, která hrozila', 'nesmí se jí dovolat ten, kdo nebezpečí sám zavinil'] },
+      { t: 'p', x: 'Rozdíl v přísnosti má jednoduchý důvod. Při nutné obraně odnáší škodu útočník, který si o ni řekl, a proto zákon obránci hodně toleruje. Při krajní nouzi ji odnese někdo nevinný: při hašení svého bytu vytopíš souseda pod sebou. Proto musí být způsobená škoda menší než ta, která hrozila. V obou případech soud přihlédne i k tomu, že člověk jednal v omluvitelném rozrušení (§ 2907).' },
+      { t: 'ex', items: ['<b>Nutná obrana:</b> lupič na tebe zaútočí a ty mu při obraně zlomíš ruku a rozbiješ hodinky. Nic neplatíš.', '<b>Už ne nutná obrana:</b> srazíš ze schodů dítě, které ti chtělo vzít bonbon. Hrozila ti jen nepatrná újma, škodu nahradíš.', '<b>Krajní nouze:</b> vyrazíš sousedovi dveře, protože z bytu uniká plyn.', '<b>Už ne krajní nouze:</b> požár jsi sám založil neopatrným grilováním na balkoně.'], x: 'Kde vede hranice:' },
+      { t: 'p', x: 'Zákon a praxe znají i další důvody <i>(doplněno)</i>. <b>Svépomoc</b> (§ 14): vytrhneš zloději svou tašku, protože pomoc policie by přišla pozdě. <b>Svolení poškozeného</b>: kadeřník ti ostříhá vlasy, protože s tím souhlasíš. <b>Výkon práva nebo povinnosti</b>: exekutor ti odveze auto, ale jedná podle zákona.' },
+      { t: 'warn', x: 'Přednáška má u nutné obrany heslo „újma poškozeného je nepatrná“. Myslí se tím újma, která hrozí <b>napadenému</b>, a je to důvod, proč se obrana <b>neuzná</b>.' },
+      { t: 'def', term: 'Prevenční povinnost (§ 2900–2901)', x: 'Vyžadují-li to okolnosti nebo zvyklosti soukromého života, musí se každý chovat tak, aby nedošlo k nedůvodné újmě na svobodě, životě, zdraví nebo vlastnictví jiného.', items: ['zakročit musí ten, kdo nebezpečí vytvořil nebo ho má pod kontrolou', 'a také ten, kdo může hrozící vážnou újmu snadno odvrátit'] },
+      { t: 'p', x: 'Prevenční povinnost je záchytná síť pro situace, na které žádný konkrétní zákaz nepamatuje. Kdo vykope na chodníku jámu, musí ji ohradit, i kdyby to žádná vyhláška výslovně neukládala. Když to neudělá a někdo si zlomí nohu, porušil zákon a újmu nahradí. I ohrožený má ale co dělat: nezakročí-li přiměřeně na svou ochranu, nese ze svého to, čemu mohl zabránit (§ 2903).' }
     ] },
     { title: 'Škoda, újma a způsob náhrady', blocks: [
-      { t: 'p', x: 'Újma je každá ztráta, kterou člověk utrpí, škoda jen ta část, která se dá vyjádřit v penězích. Rozbité auto je škoda, bolest nebo ztráta blízkého je nemajetková újma. Rozlišení je důležité, protože škoda se nahrazuje vždy, když jsou splněny podmínky, nemajetková újma jen tehdy, když to stanoví zákon nebo si to strany ujednaly. Do škody patří i to, co poškozený nevydělal, ačkoli by jinak vydělal.' },
-      { t: 'table', head: ['Pojem', 'Význam', 'Příklad'], rows: [
-        ['Újma (obecně)', 'zastřešující pojem – majetková i nemajetková', '–'],
-        ['Škoda (majetková újma)', 'újma objektivně vyčíslitelná v penězích', 'rozbité auto, ztráta příjmu'],
-        ['Skutečná škoda', 'zmenšení majetku poškozeného', 'náklady na opravu, hodnota zničené věci'],
-        ['Ušlý zisk (§ 2952)', 'to, oč se majetek nezvětšil, ač by se při obvyklém běhu věcí zvětšil', 'nevyrobená produkce, ušlá tržba'],
-        ['Nemajetková újma', 'zásah do přirozeného práva člověka (život, zdraví, důstojnost, soukromí, čest)', 'bolest, ztížení společenského uplatnění, zásah do cti'],
-        ['Škoda na zdraví (§ 2958)', 'náhrada <b>bolestného</b> a <b>ztížení společenského uplatnění</b>, náklady léčení, ztráta na výdělku', 'úraz po srážce'],
-        ['Smrt (§ 2959)', 'pozůstalí – <b>osoby blízké</b> dostanou peněžitou náhradu duševních útrap', 'úmrtí rodiče či dítěte']
-      ] },
-      { t: 'table', head: ['Způsob náhrady', 'Pravidlo', 'Poznámka'], rows: [
-        ['Naturální (restituce)', 'uvedení do předešlého stavu (oprava, výměna, dodání jiné věci stejného druhu)', 'primární způsob (§ 2951)'],
-        ['Peněžitá', 'je-li uvedení do původního stavu nemožné/neúčelné, nebo si to poškozený přeje', 'v penězích se platí i nemajetková újma (zadostiučinění) – může být i omluva'],
-        ['Rozsah', 'plná náhrada: skutečná škoda + ušlý zisk', 'moderační právo soudu – snížení náhrady (u škodníka z nedbalosti, s ohledem na majetkové poměry)']
-      ] },
-      { t: 'tip', x: 'Mnemotechnika: <b>škoda = skutečná škoda + ušlý zisk</b>. Nemajetková újma se nahrazuje <b>jen v případech stanovených zákonem</b> (zásah do přirozených práv – § 2956), vždy v přiměřené výši.' },
-      { t: 'warn', x: 'Škoda <b>musí být prokázána a vyčíslena</b> poškozeným (ten nese důkazní břemeno). Hypotetická, zcela nejistá ztráta (např. ušlý zisk bez dokladů) nestačí. <b>Promlčení</b> práva na náhradu: obecně 3 roky od vědomosti o škodě a škůdci, nejdéle 10 let od vzniku (u úmyslně způsobené škody 15 let).' }
+      { t: 'p', x: 'Újma je každá ztráta, kterou člověk utrpí, škoda jen ta část, která se dá vyjádřit v penězích. Rozbité auto je škoda, bolest nebo ztráta blízkého je nemajetková újma. Rozlišení je důležité, protože škoda se nahrazuje vždy, když jsou splněny podmínky, nemajetková újma jen tehdy, když to stanoví zákon nebo si to strany ujednaly (§ 2894).' },
+      { t: 'def', term: 'Škoda (majetková újma, § 2952)', x: 'Újma na jmění, kterou lze vyčíslit v penězích. Má dvě složky.', items: ['<b>skutečná škoda</b> – o kolik se majetek zmenšil (oprava, cena zničené věci)', '<b>ušlý zisk</b> – o kolik se majetek nezvětšil, ačkoli by se jinak zvětšil; odečítají se ušetřené náklady'] },
+      { t: 'ex', x: 'Někdo naboural taxikáři auto. Oprava stojí 30 000 Kč, to je skutečná škoda. Deset dnů nemohl jezdit. Denně utrží 3 000 Kč, ale 1 000 Kč by dal za palivo, které teď ušetřil. Ušlý zisk je proto 10 × 2 000 = 20 000 Kč, ne 30 000 Kč. Celkem dostane 50 000 Kč.' },
+      { t: 'def', term: 'Nemajetková újma', x: 'Zásah, který se neprojeví přímo na majetku: bolest, strach, poškozená čest nebo soukromí.', items: ['odčiňuje se <b>přiměřeným zadostiučiněním</b>', 'v penězích, pokud jiný způsob, například omluva, nestačí'] },
+      { t: 'p', x: 'Škoda se má nahradit především <b>uvedením do předešlého stavu</b>: škůdce věc opraví nebo obstará stejnou. V praxi se ale většinou platí. Stačí, že to poškozený chce, nebo že oprava není dobře možná (§ 2951). Cena věci se počítá podle toho, kolik obvykle stála v době poškození, ne kolik za ni kdysi majitel dal (§ 2969).' },
+      { t: 'p', x: 'Poškozený má dostat plnou náhradu. Musí ale <b>prokázat</b>, že mu škoda vznikla. Jistota o každé koruně nutná není: nedá-li se výše přesně určit, odhadne ji spravedlivě soud (§ 2955). Ze zvlášť závažných důvodů může soud náhradu <b>snížit</b>, třeba když by nešťastná chvilka nepozornosti škůdce zruinovala (§ 2953). Nikdy to neudělá u toho, kdo škodil úmyslně, ani u odborníka, který porušil odbornou péči.' }
     ] },
     { title: 'Náhrada při újmě na zdraví, usmrcení a peněžité dávky', blocks: [
-      { t: 'p', x: 'Zdraví ani život nejde vrátit, náhrada je proto vždy jen přibližná. Zákon se snaží pokrýt všechny stránky: bolest, trvalé následky, náklady léčby i ušlý výdělek. Při usmrcení myslí také na blízké osoby, které přišly o člena rodiny a často i o zdroj obživy. Pevné tabulky nejsou rozhodující, výše se určuje podle okolností konkrétního případu a podle zásad slušnosti.' },
-      { t: 'ul', items: [
-        '<b>Újma na přirozených právech člověka:</b> vznikne-li povinnost nahradit újmu na přirozených právech (ochrana osobnosti), nahradí škůdce škodu i nemajetkovou újmu, kterou tím způsobil.',
-        '<b>Ublížení na zdraví</b> (zlomenina, amputace, ochrnutí…): škůdce odčiní újmu peněžitou náhradou, která plně vyvažuje vytrpěné bolesti a další nemajetkové újmy; je-li překážkou lepší budoucnosti, nahradí i <b>ztížení společenského uplatnění</b>.',
-        '<b>Usmrcení nebo zvlášť závažné ublížení na zdraví:</b> škůdce odčiní duševní útrapy manželu, rodiči, dítěti nebo jiné osobě blízké peněžitou náhradou vyvažující plně jejich utrpení; nelze-li výši určit, stanoví se podle zásad slušnosti. Zákon umožňuje přizpůsobit výši okolnostem (talentovaný sportovec × vědec; manželé, kteří spolu patnáct let nežili × blízký celoživotní vztah).',
-        '<b>Náklady:</b> škůdce hradí účelně vynaložené náklady spojené s péčí o zdraví poškozeného, jeho osobu nebo domácnost tomu, kdo je vynaložil; přiměřené náklady <b>pohřbu</b>, pokud je nehradí veřejná dávka.'
-      ] },
-      { t: 'table', head: ['Peněžitá dávka', 'Obsah'], rows: [
-        ['Ztráta na výdělku po dobu pracovní neschopnosti', 'peněžitý důchod ve výši rozdílu mezi průměrným výdělkem před újmou a tím, co poškozený dostal podle jiného předpisu při nemoci či úrazu'],
-        ['Po skončení neschopnosti, příp. při invaliditě', 'náhrada za ztrátu na výdělku, později na důchodu'],
-        ['Žák nebo student', 'náhrada ztráty na výdělku ode dne, kdy měla skončit povinná školní docházka, studium či příprava na povolání, po dobu, o niž se prodloužily následkem újmy na zdraví, nebo po dobu zdravotního postižení, které brání (úplně či zčásti) zapojení do výdělečné činnosti']
-      ] }
+      { t: 'p', x: 'Zdraví ani život nejde vrátit, náhrada je proto vždy jen přibližná. Zákon se snaží pokrýt všechny stránky: bolest, trvalé následky, náklady léčby i ušlý výdělek. Zasáhne-li škůdce do přirozených práv člověka, tedy života, zdraví, cti nebo soukromí, nahradí škodu i nemajetkovou újmu (§ 2956). Závazné tabulky neexistují. Částka závisí na okolnostech, a nelze-li ji určit jinak, rozhodnou zásady slušnosti.' },
+      { t: 'def', term: 'Náhrada při ublížení na zdraví (§ 2958 a § 2960)', x: 'Poškozený dostane peníze za několik různých věcí zároveň.', items: ['<b>bolestné</b> za vytrpěnou bolest', '<b>ztížení společenského uplatnění</b>, zůstanou-li trvalé následky, které mu berou lepší budoucnost', '<b>náklady léčení</b> a péče o něj a jeho domácnost; dostane je ten, kdo je vynaložil'] },
+      { t: 'p', x: 'Stejné zranění nemusí znamenat stejnou částku. Ztráta nohy zasáhne nadějného sportovce jinak než vědce, který pracuje u stolu. Podobně je to při <b>usmrcení</b> nebo zvlášť závažném ublížení na zdraví. Manžel, rodič, dítě a další osoby blízké mají právo na peněžité odčinění duševních útrap (§ 2959), soud ale rozliší manžele, kteří spolu patnáct let nežili, od páru s blízkým celoživotním vztahem. Škůdce hradí i přiměřené náklady <b>pohřbu</b>, které nepokryla veřejná dávka, a výživu těm, koho zemřelý živil (§ 2961 a § 2966).' },
+      { t: 'p', x: 'Zraněný často nemůže pracovat. Škůdce mu proto platí <b>peněžitý důchod</b>, tedy pravidelnou částku, která dorovnává jeho příjem. Během pracovní neschopnosti je to rozdíl mezi dosavadním průměrným výdělkem a nemocenskou. Po jejím skončení, nebo při invaliditě, rozdíl mezi dřívějším výdělkem a tím, co vydělá teď, spolu s invalidním důchodem. Kvůli nižším příjmům může mít jednou i nižší starobní důchod, také ten se dorovnává.' },
+      { t: 'ex', x: 'Jana vydělávala v průměru 40 000 Kč měsíčně. Po srážce je tři měsíce v pracovní neschopnosti a dostává 28 000 Kč. Škůdce jí za každý měsíc doplatí 12 000 Kč, celkem 36 000 Kč. K tomu bolestné a léčebné výdaje. Kdyby byla studentka a kvůli úrazu dokončila školu o rok později, náležela by jí náhrada výdělku za ten ztracený rok (§ 2962).' }
     ] },
     { title: 'Objektivní × subjektivní odpovědnost, liberace, odpovědnost za jiného', blocks: [
-      { t: 'p', x: 'Soukromé právo rozlišuje dva základní režimy odpovědnosti podle toho, zda se u škůdce zkoumá zavinění. Pro praxi je zásadní rozdíl v tom, jak se může odpovědná osoba povinnosti k náhradě zprostit.' },
-      { t: 'table', head: ['', 'Subjektivní', 'Objektivní'], rows: [
-        ['Podmínka', 'zavinění (úmysl nebo nedbalost)', 'výsledek – vznik škody; zavinění se nezkoumá'],
-        ['Zproštění', 'škůdce prokáže, že jednal s péčí (nezavinil)', 'jen <b>liberací</b> – zákonné důvody (např. vyšší moc, jednání poškozeného)'],
-        ['Kdy', 'obecné pravidlo (§ 2910 an.)', 'jen tam, kde to zákon stanoví'],
-        ['Příklady', 'špatný šachový tah, dopravní nehoda z nepozornosti', 'zvlášť nebezpečný provoz, vada výrobku, zvíře, vada věci při úplatném plnění']
+      { t: 'p', x: 'Většinou platí ten, kdo škodu zavinil. Některé činnosti jsou ale rizikové, i když se při nich nikdo ničeho špatného nedopustí. Kdo z nich má užitek, má nést i jejich následky. Proto zákon v určených případech zavinění vůbec nezkoumá.' },
+      { t: 'versus', title: 'Subjektivní × objektivní odpovědnost', x: 'Cyklista se zakouká a srazí chodce. Platí, protože nedával pozor; kdyby dokázal, že jel opatrně a chodec mu skočil pod kolo, neplatil by nic. U auta je to jinak. Praskne-li za jízdy pneumatika a auto poškodí plot, provozovatel zaplatí, i když měl vůz po technické prohlídce a jel předpisově. Věta „já za to nemohl“ mu nepomůže, protože příčina vznikla v provozu auta.', cols: [
+        { h: 'Subjektivní', items: ['Podmínka: zavinění, tedy úmysl nebo nedbalost', 'Kdy: obecné pravidlo (§ 2910)', 'Obrana: škůdce prokáže, že jednal s potřebnou péčí', 'Příklad: soused zapomene zavřít vodu'] },
+        { h: 'Objektivní', items: ['Podmínka: stačí zákonem popsaná událost a škoda', 'Kdy: jen v případech stanovených zákonem (§ 2895)', 'Obrana: jen zákonný liberační důvod, pokud nějaký existuje', 'Příklad: doprava, zvíře, vada výrobku, porušení smlouvy'] }
       ] },
-      { t: 'def', term: 'Liberace (zproštění odpovědnosti)', x: 'Možnost odpovědné osoby <b>zprostit se</b> povinnosti k náhradě prokázáním zákonných okolností.', items: ['<b>liberační důvody</b> se liší podle skutkové podstaty', 'u smluvní odpovědnosti (§ 2913) zprostí škůdce <b>mimořádná, nepředvídatelná a nepřekonatelná překážka vzniklá nezávisle na vůli</b>', 'příklad vyšší moci: povodeň, válka'] },
-      { t: 'table', head: ['Další případy (doplněno)', 'Odpovědná osoba', 'Typ / zproštění'], rows: [
-        ['<b>Vada výrobku</b>', 'výrobce (též dovozce a označený výrobce)', 'objektivní; zprostí se např. nedostatkem poznatků v době uvedení do oběhu'],
-        ['<b>Pomocník</b> při plnění závazku', 'dlužník – odpovídá, jako by plnil sám', 'jinak by se věřitel nemohl domoci náhrady'],
-        ['<b>Zaměstnanec</b> při výkonu práce', 'zaměstnavatel (zákoník práce)', 'objektivní; regres po zaměstnanci omezen']
-      ] },
-      { t: 'p', x: 'Zvláštní případy odpovědnosti (škoda způsobená tím, kdo nemůže posoudit následky, osobou nebezpečných vlastností, z provozní činnosti, provozem zvlášť nebezpečným, dopravou, zvířetem, na vnesené věci) jsou samostatně v další sekci.' },
-      { t: 'warn', x: '<b>Nezletilý a nesvéprávný</b>: odpovídá jen tehdy, je-li schopen ovládat své jednání a posoudit jeho následky. Bylo-li dítě zjevně nevyspělé, odpovídá dohlížející osoba; pokud dohled neselhal (osoba prokáže, že dohlížela s péčí), může se zprostit. Rodiče neručí za své děti automaticky.' },
-      { t: 'ex', x: 'Šestiletý Tomáš rozbije míčem sousedovo okno. Nese odpovědnost sám? Nejspíš ne (není způsobilý posoudit následky). Škodu hradí ten, kdo nad ním zanedbal dohled, tedy rodiče, jestliže neprokáží řádný dohled. Rodiče pak mohou použít pojištění odpovědnosti.' },
-      { t: 'p', x: '<b>Solidarita</b>: způsobí-li škodu více osob společně, odpovídají společně a nerozdílně; poškozenému stačí žalovat kteréhokoli, ten se pak domáhá <b>regresu</b> (vyrovnání) po ostatních.' }
+      { t: 'def', term: 'Liberace (zproštění odpovědnosti)', x: 'Možnost objektivně odpovědné osoby zbavit se povinnosti k náhradě, když prokáže důvod uvedený v zákoně.', items: ['důvody se u jednotlivých případů liší', 'typickým je <b>vyšší moc</b> – mimořádná událost zvenčí, například povodeň', 'někdy zákon žádný důvod nepřipouští'] },
+      { t: 'p', x: 'Objektivní odpovědnost tedy neznamená „vždycky zaplatí“. Znamená jen, že se nediskutuje o zavinění a že důkazní břemeno o liberačním důvodu nese ten, kdo má platit.' },
+      { t: 'p', x: '<b>Odpovědnost za jiného:</b> kdo při své činnosti použije zaměstnance nebo jiného pomocníka, nahradí škodu, jako by ji způsobil sám (§ 2914). Zákazník, kterému montér poškrábe auto, se proto obrací na firmu. Ta si může část škody vzít od zaměstnance, zákoník práce ale tento postih omezuje. Samostatná firma, kterou si objednáš, tvým pomocníkem není. Vybral-li jsi ji však <b>nepečlivě</b> nebo na ni nedostatečně dohlížel, ručíš za to, že škodu nahradí.' },
+      { t: 'p', x: '<b>Vadný výrobek</b> (§ 2939) <i>(doplněno)</i>: vybuchne-li nabíječka a zapálí byt, odpovídá výrobce, dovozce i ten, kdo výrobek označil svou značkou, a to společně a nerozdílně. Zprostí se například důkazem, že vadu při uvedení na trh nebylo podle tehdejší vědy možné zjistit. Škoda na věcech se takto hradí jen v části nad 500 eur a režim nekryje samotný vadný výrobek ani věci převážně podnikatelské; na ně se použijí obecná pravidla.' },
+      { t: 'p', x: '<b>Více škůdců:</b> rozbijí-li výlohu dva lidé společně, majitel může chtít celou částku po kterémkoli z nich (§ 2915). Kdo zaplatil, vypořádá se s druhým podle toho, jak se kdo podílel. Poškozený tak nenese riziko, že jeden ze škůdců nemá peníze.' }
     ] },
     { title: 'Zvláštní případy odpovědnosti za škodu', blocks: [
-      { t: 'p', x: 'Zvláštní případy jsou skutkově užší okruhy (podle toho, <b>kým</b> nebo <b>čím</b> byla škoda způsobena, popř. <b>na čem</b>). Zákon je upravil proto, že se v praxi vyskytují nejčastěji (doprava), nebo vzbuzují aplikační potíže (škoda způsobená několika osobami).' },
-      { t: 'table', head: ['Případ', 'Pravidlo', 'Zproštění'], rows: [
-        ['<b>Škoda způsobená tím, kdo nemůže posoudit následky</b> (nezletilý, duševní porucha)', 'nahradí ji, byl-li způsobilý ovládnout jednání a posoudit následky; jinak má poškozený právo na náhradu, je-li to spravedlivé s ohledem na majetkové poměry. Společně a nerozdílně nahradí ten, kdo nad ním zanedbal dohled (je-li škůdce zproštěn, hradí jen dohlížející). Kdo se sám uvede do takového stavu, škodu nahradí', '–'],
-        ['<b>Osoba s nebezpečnými vlastnostmi</b>', 'kdo se jí vědomě ujme (poskytne útulek nebo svěří činnost bez nutné potřeby), nahradí škodu společně a nerozdílně s ní', '–'],
-        ['<b>Provozní činnost</b>', 'provozovatel závodu či zařízení sloužícího k výdělečné činnosti hradí škodu z provozu (vlastní činností, věcí, vlivem na okolí)', 'prokáže, že vynaložil veškerou péči, kterou lze rozumně požadovat'],
-        ['<b>Provoz zvlášť nebezpečný</b>', 'provoz, u něhož nelze předem rozumně vyloučit možnost závažné škody ani při řádné péči (zpravidla továrním způsobem, s výbušnou či obdobně nebezpečnou látkou); zdroj zvýšeného nebezpečí', 'vyšší moc, vlastní jednání poškozeného nebo neodvratitelné jednání třetí osoby'],
-        ['<b>Provoz dopravních prostředků</b>', 'kdo provozuje dopravu, hradí škodu z její zvláštní povahy; i provozovatel vozidla, plavidla, letadla (ne poháněných lidskou silou). Kdo dopravní prostředek použije bez vědomí či proti vůli provozovatele, hradí místo něj; provozovatel společně s ním, umožnil-li užití z nedbalosti', 'nezprostí se u škody z okolností, které mají původ v provozu; jinak když prokáže, že škodě nemohl zabránit ani při veškerém úsilí'],
-        ['<b>Škoda způsobená zvířetem</b>', 'nahradí ji vlastník (i když zvíře bylo pod dohledem jiného, zatoulalo se nebo uprchlo); společně a nerozdílně s ním ten, komu bylo svěřeno nebo kdo je chová či používá', 'jen u zvířete sloužícího k povolání, výdělku, obživě nebo jako pomocník osoby se zdravotním postižením: prokáže potřebnou pečlivost při dozoru'],
-        ['<b>Škoda na vnesené věci</b>', 'ubytovatel nahradí škodu na věci, kterou ubytovaný vnesl do prostor vyhrazených k ubytování či uložení; hradí se do výše <b>stonásobku ceny ubytování za den</b>; bez omezení při převzetí do úschovy, nezákonném odmítnutí úschovy nebo zavinění ubytovatelem či pracovníkem', 'prokáže, že by škoda vznikla i jinak, nebo ji způsobil ubytovaný či osoba, která ho z jeho vůle provází']
-      ] },
-      { t: 'ex', x: 'Pepa se ubytuje v hotelu za 2 000 Kč na noc a z pokoje mu zmizí fotoaparát za 50 000 Kč. Hotel hradí škodu jen do <b>200 000 Kč</b> (stonásobek 2 000 Kč) – to pokryje celou škodu. Při škodě 300 000 Kč by hradil max. 200 000 Kč, ledaže Pepa věc dal do úschovy nebo škodu zavinil hotel či jeho pracovník.' }
-    ] },
-    { title: 'Smluvní × mimosmluvní odpovědnost, předpisy', blocks: [
-      { t: 'p', x: 'Povinnost můžeš porušit dvěma způsoby: nedodržet to, co jsi slíbil ve smlouvě, nebo porušit zákon vůči někomu, s kým žádnou smlouvu nemáš. U smlouvy si strany riziko předem zvolily, a kdo slib nesplní, odpovídá v zásadě bez ohledu na zavinění. U cizích osob se naopak zavinění zpravidla vyžaduje. Při řešení příkladu proto začni otázkou, zda mezi škůdcem a poškozeným byla smlouva.' },
-      { t: 'table', head: ['', 'Smluvní', 'Mimosmluvní (deliktní)'], rows: [
-        ['Povinnost', 'vzniklá ze smlouvy', 'vyplývá ze zákona, z absolutního práva, z prevence nebo dobrých mravů'],
-        ['Vztah', 'strany se znají (věřitel × dlužník)', 'cizí osoby (poškozený × škůdce)'],
-        ['Hlavní ustanovení', '§ 2913 an. (povinnost nahradit škodu z porušení smlouvy)', '§ 2910 (porušení zákonné povinnosti), § 2909 (dobré mravy)'],
-        ['Zproštění', 'vyšší moc (§ 2913 odst. 2) či ujednání (dohodnout odpovědnost lze, ale ne vyloučit úmysl/hrubou nedbalost)', 'liberační důvody u konkrétních skutkových podstat'],
-        ['Rozsah', 'škoda, kterou strana při uzavření smlouvy mohla předvídat jako možný následek porušení (§ 2913 odst. 2 – předvídatelnost)', 'plná náhrada skutečné škody a ušlého zisku']
-      ] },
-      { t: 'warn', x: '<b>Vyloučení odpovědnosti předem</b> je možné jen v omezené míře: nelze vyloučit odpovědnost za újmu <b>úmyslnou nebo z hrubé nedbalosti</b>, ani za újmu na přirozených právech člověka (život, zdraví). Takové ujednání je neplatné.' },
-      { t: 'table', head: ['Přehled předpisů', 'Obsah'], rows: [
-        ['NOZ 89/2012 Sb.', 'obecná občanskoprávní odpovědnost (§ 2894–2971), bezdůvodné obohacení (§ 2991–3005), jednatelství bez příkazu'],
-        ['Zákoník práce 262/2006 Sb.', 'odpovědnost zaměstnavatele a zaměstnance za škodu (§ 248 an.)'],
-        ['Zákon 82/1998 Sb.', 'odpovědnost státu za újmu při výkonu veřejné moci'],
-        ['Zákon 250/2016 Sb.', 'přestupky a řízení o nich'],
-        ['Trestní zákoník 40/2009 Sb.', 'trestní odpovědnost (fyzické i právnické osoby – zák. 418/2011 Sb.)']
+      { t: 'p', x: 'Zákon vybral situace, které jsou časté nebo by se podle obecných pravidel řešily nespravedlivě, a určil pro ně vlastní pravidla podle toho, <b>kdo</b>, <b>čím</b> nebo <b>na čem</b> škodu způsobil. Kdo provozuje auta, chová psa nebo vede továrnu, má z rizika užitek, a proto nese i jeho následky. U každého případu si polož tři otázky: kdo platí, musel něco pokazit a čím se může zprostit?' },
+      { t: 'p', x: '<b>Dítě a člověk s duševní poruchou</b> (§ 2920–2922). Rozhoduje hranice 13 let. Za dítě <b>mladší 13 let</b> platí ten, kdo nad ním zanedbal náležitý dohled, ať je to rodič, babička, nebo škola. Nikdo dohled nezanedbal? Pak může platit samo dítě, ale jen když šlo o čin povahy úmyslného trestného činu nebo je to spravedlivé podle majetku obou stran. Nezletilý <b>od 13 let</b> nebo člověk s duševní poruchou platí sám, byl-li schopen své jednání ovládnout a posoudit následky. Jinak jen tehdy, je-li to spravedlivé podle majetkových poměrů. Kdo nad ním zanedbal dohled, platí společně a nerozdílně s ním, a není-li škůdce povinen, platí sám.' },
+      { t: 'ex', x: 'Šestiletý Tomáš rozbije míčem sousedovo okno. Ptáme se nejdřív, kdo ho měl hlídat. Nechal-li ho táta hrát kopanou hned u oken a díval se do mobilu, dohled zanedbal a okno zaplatí. Hlídala-li Tomáše v tu chvíli babička, posuzuje se její dohled. Byl-li dohled v pořádku, rodiče neplatí automaticky. Soud jim náhradu může uložit, jen mají-li plnou rodičovskou odpovědnost a je-li to spravedlivé podle majetku jejich i souseda (§ 2921 odst. 2).' },
+      { t: 'warn', x: 'Přednáška vykládá starší pravidlo, podle kterého se u každého nezletilého zkoumá jen schopnost posoudit následky. Hranice <b>13 let</b> platí od 1. 7. 2021. Kdo se sám opije a v tom stavu škodí, platí vždy (§ 2922).' },
+      { t: 'p', x: '<b>Zvíře</b> (§ 2933–2934). Pes uteče ze zahrady a pokouše pošťáka. Platí vlastník, i když branku nechal otevřenou někdo jiný. Kdo měl psa svěřeného, platí společně s ním. Mírnější je zákon u zvířete, které slouží k práci, obživě nebo jako pomocník člověku s postižením, třeba u ovčáckého nebo vodicího psa.' },
+      { t: 'p', x: '<b>Provoz dopravních prostředků</b> (§ 2927–2930). Platí provozovatel, tedy ten, kdo vozidlo dlouhodobě používá a stará se o něj; nelze-li ho určit, vlastník. Na kolo a koloběžku bez motoru se pravidlo nevztahuje. Vezme-li si auto zloděj, odpovídá místo provozovatele. Nechal-li však provozovatel klíčky v zapalování, platí oba společně.' },
+      { t: 'p', x: '<b>Provozní činnost a zvlášť nebezpečný provoz</b> (§ 2924–2925). Prach z pily zničí sousedům prádlo: provozovatel závodu odpovídá za vliv své činnosti na okolí. Skladuje-li někdo výbušniny nebo provozuje chemičku, kde závažnou škodu nejde vyloučit ani při řádné péči, jde o provoz zvlášť nebezpečný. Tam už nepomůže tvrdit, že byl dokonale pečlivý.' },
+      { t: 'p', x: '<b>Osoba s nebezpečnými vlastnostmi</b> (§ 2923). Kdo vědomě zaměstná nebo ubytuje člověka, o němž ví, že bývá agresivní, ač ten jeho pomoc nutně nepotřebuje, platí společně s ním škodu, kterou tam způsobí jiným.' },
+      { t: 'p', x: '<b>Vnesené věci</b> (§ 2946–2949). Hotel odpovídá za věci, které si host přinesl do pokoje. Platí ale nejvýš <b>stonásobek denní ceny ubytování</b>. Strop se nepoužije, převzal-li věc do úschovy, neoprávněně ji do úschovy odmítl nebo škodu způsobil on či jeho pracovník. Host musí škodu uplatnit bez zbytečného odkladu, nejpozději do <b>15 dnů</b>, jinak může hotel namítnout opožděnost. Auta, věci v autě a zvířata jsou kryty, jen když je hotel převzal do úschovy.' },
+      { t: 'ex', x: 'Pepa platí za hotel 2 000 Kč na noc a z pokoje mu zmizí fotoaparát za 50 000 Kč. Strop je 100 × 2 000 = 200 000 Kč, dostane tedy celých 50 000 Kč, pokud škodu ohlásí včas. U šperků za 300 000 Kč by dostal nejvýš 200 000 Kč. Kdyby je ale vzal pokojský, platil by hotel všechno.' },
+      { t: 'table', head: ['Kdo platí', 'Kdy neplatí'], rows: [
+        ['Vlastník zvířete', 'u běžného zvířete se pečlivostí nezprostí; u pracovního či asistenčního prokáže řádný dozor, nebo že by škoda vznikla i při něm'],
+        ['Provozovatel dopravy', 'měla-li škoda původ v provozu, nikdy; jinak když prokáže, že jí nemohl zabránit ani při veškerém úsilí'],
+        ['Provozovatel závodu', 'prokáže veškerou péči, kterou lze rozumně požadovat'],
+        ['Provozovatel zvlášť nebezpečného provozu', 'vyšší moc zvenčí, jednání poškozeného, neodvratitelné jednání třetí osoby'],
+        ['Hotel', 'škoda by vznikla i jinak, nebo ji způsobil host či jeho doprovod']
       ] }
     ] },
-    { title: 'Bezdůvodné obohacení (§ 2991 an.)', blocks: [
-      { t: 'p', x: 'Někdy člověk získá majetkový prospěch na úkor druhého, aniž by k tomu měl platný právní důvod – třeba když mu někdo omylem pošle peníze na špatný účet nebo plní podle neplatné smlouvy. Takovou nerovnováhu napravuje institut bezdůvodného obohacení.' },
-      { t: 'def', term: 'Bezdůvodné obohacení', x: 'Kdo se <b>obohatí</b> majetkovým prospěchem <b>na úkor jiného</b> bez spravedlivého důvodu, musí obohacení vydat (§ 2991 odst. 1).', items: ['věřitelem je ochuzený', 'dlužníkem je obohacený'] },
-      { t: 'p', x: 'Podle přednášky jde o: plnění bez právního důvodu, plnění z právního důvodu, který odpadl, protiprávní užití cizí hodnoty, plnění za někoho, kdo měl plnit sám, a plnění jiného bez platného závazku. Obohacení nemusí vzniknout protiprávním jednáním (na rozdíl od odpovědnosti za škodu). Které případy vydání nepodléhají, stanoví § 2992. Promlčení: subjektivní 3letá a objektivní 10letá lhůta. Další typy <i>(doplněno)</i>:' },
-      { t: 'table', head: ['Případ', 'Význam', 'Příklad'], rows: [
-        ['Plnění <b>bez právního důvodu</b>', 'plnil bez dluhu', 'zaplatil fakturu dvakrát; omylem poslal peníze na jiný účet'],
-        ['Za něho bylo plněno, co měl plnit sám', 'třetí osoba splnila cizí dluh bez pověření', 'cizí plátce uhradí dluh jiného, který tím je obohacen'],
-        ['Plnění jiného bez platného závazku', 'plnění bez závazku, který by k tomu zavazoval', 'zaplacení dluhu, který neexistuje'],
-        ['<i>(doplněno)</i> Z <b>neplatného právního jednání</b>', 'smlouva byla neplatná (od počátku)', 'platba kupní ceny z neplatné kupní smlouvy → vrací se vzájemně'],
-        ['Z právního důvodu, který <b>odpadl</b>', 'smlouva zanikla (např. odstoupením)', 'po odstoupení od smlouvy se vrací zaplacená cena'],
-        ['<i>(doplněno)</i> Z <b>nedosažení účelu</b>', 'plnění za účelem, který se nedostavil', 'záloha na plánovanou koupi, která se nekonala'],
-        ['<b>Protiprávní užití cizí hodnoty</b>', 'bez právního důvodu (zneužití cizí věci)', 'neoprávněný odběr elektřiny, vody; užívání cizího bytu bez nájemní smlouvy'],
-        ['<i>(doplněno)</i> Z <b>nepoctivých zdrojů</b>', 'zisk z protiprávního jednání nebo ze zakázané činnosti', 'zisk z prodeje cizí věci']
+    { title: 'Smluvní × mimosmluvní odpovědnost, předpisy', blocks: [
+      { t: 'p', x: 'Povinnost můžeš porušit dvěma způsoby: nedodržet to, co jsi slíbil ve smlouvě, nebo porušit zákon vůči někomu, s kým žádnou smlouvu nemáš. U smlouvy si strany riziko předem zvolily, a kdo slib nesplní, odpovídá bez ohledu na zavinění. U cizích osob se naopak zavinění zpravidla vyžaduje. Při řešení příkladu proto začni otázkou, zda mezi škůdcem a poškozeným byla smlouva.' },
+      { t: 'versus', title: 'Smluvní × mimosmluvní', x: 'Stavební firma slíbí dokončit provozovnu do 1. května, nestihne to a majitel kavárny přijde o tržby. Porušila smlouvu a škodu nahradí, i když se opravdu snažila. Kdyby táž firma při práci rozbila okno sousednímu domu, žádnou smlouvu s jeho majitelem nemá. Ten se opře o zákon: firma porušila povinnost neškodit cizímu vlastnictví. Nedbalost se u ní předpokládá, ale může dokázat opak.', cols: [
+        { h: 'Smluvní (§ 2913)', items: ['Povinnost: ze smlouvy', 'Zavinění: nezkoumá se', 'Zproštění: mimořádná, nepředvídatelná a nepřekonatelná překážka nezávislá na vůli'] },
+        { h: 'Mimosmluvní (§ 2909–2910)', items: ['Povinnost: ze zákona nebo dobrých mravů', 'Zavinění: zpravidla ano, nedbalost se předpokládá; při porušení dobrých mravů je nutný úmysl', 'Zproštění: škůdce prokáže, že škodu nezavinil'] }
       ] },
-      { t: 'table', head: ['Hledisko', 'Poctivý (dobrá víra)', 'Nepoctivý'], rows: [
-        ['Vydání', 'jen to, co ještě má / o co je obohacen', 'vše + užitky a vynaložené náklady; vrací, co by mohl získat'],
-        ['Úrok z obohacení', 'zpravidla ne', 'ano, od okamžiku obohacení'],
-        ['Obohacení již nemá', 'nemusí vydat (už není obohacen)', 'musí poskytnout peněžitou náhradu (hodnotu)']
-      ] },
-      { t: 'warn', x: 'Bezdůvodné obohacení × náhrada škody: u obohacení se zkoumá <b>zisk obohaceného</b> (nikoli újma poškozeného) a <b>nepotřebuje se zavinění</b>. Vydat se má plnění „v naturální podobě“, nelze-li, v penězích. Nevrací se plnění poskytnuté <b>vědomě</b> na cizí/neexistující dluh nebo na dluh promlčený.' },
-      { t: 'ex', x: 'Anna zaplatí kupní cenu za auto, avšak smlouva se ukáže jako neplatná pro nedostatek formy. Nárok na vrácení: ze smlouvy žádný (smlouva neplatná), ale z bezdůvodného obohacení ano; kupující vrací auto, prodávající peníze. Pozor – obecná promlčecí lhůta běží i pro nárok z obohacení.' }
+      { t: 'p', x: 'Smluvní strana se zprostí, jen když jí ve splnění zabránila překážka, se kterou nikdo nemohl počítat ani ji překonat, třeba povodeň. Nepomůže jí, že má málo lidí nebo že onemocněla (osobní poměry), ani překážka, která přišla až v době, kdy už byla v prodlení. Hradí skutečnou škodu i ušlý zisk, a to nejen druhé straně, ale i tomu, komu mělo plnění zjevně sloužit.' },
+      { t: 'def', term: 'Kdy nelze náhradu předem vyloučit (§ 2898)', x: 'K ujednání, které povinnost k náhradě předem vylučuje nebo omezuje, se v těchto případech <b>nepřihlíží</b>.', items: ['újma na přirozených právech člověka (život, zdraví, čest)', 'újma způsobená úmyslně nebo z hrubé nedbalosti', 'jakákoli újma slabší strany, například spotřebitele'] },
+      { t: 'ex', x: 'Cedule „za úrazy neodpovídáme“ v půjčovně lyží půjčovnu náhrady nezbaví. Může ale posloužit jako varování před nebezpečím (§ 2896).' },
+      { t: 'p', x: '<b>Kde pravidla najdeš:</b> obecná úprava je v občanském zákoníku (§ 2894–2971), bezdůvodné obohacení hned za ní (§ 2991–3005). Škodu mezi zaměstnancem a zaměstnavatelem řeší zákoník práce (§ 248 an.), odpovědnost státu zákon č. 82/1998 Sb., přestupky zákon č. 250/2016 Sb. a trestné činy trestní zákoník č. 40/2009 Sb.' }
     ] },
-    { title: 'Veřejnoprávní odpovědnost (doplněno)', blocks: [
-      { t: 'p', x: 'Vedle soukromoprávní náhrady škody existuje veřejnoprávní odpovědnost, při které porušení zákona trestá orgán veřejné moci uložením sankce. Jediný skutek může založit obě odpovědnosti současně; zvláštním případem je pak objektivní odpovědnost státu za újmu způsobenou při výkonu veřejné moci.' },
-      { t: 'table', head: ['Druh', 'Kdo odpovídá', 'Základ', 'Sankce'], rows: [
-        ['<b>Trestný čin</b>', 'FO od 15 let; PO (zák. 418/2011 Sb.)', 'trestní zákoník 40/2009 Sb.', 'odnětí svobody, peněžitý trest, zákaz činnosti, propadnutí věci, zrušení PO'],
-        ['<b>Přestupek</b>', 'FO od 15 let; PO; podnikající FO', 'zák. 250/2016 Sb. + zvláštní zákony', 'napomenutí, pokuta, zákaz činnosti, propadnutí věci, zveřejnění rozhodnutí'],
-        ['<b>Jiný správní delikt</b>', 'PO a podnikající FO', 'zvláštní zákony (např. stavební, o ochraně ŽP, finanční trhy)', 'pokuta (vysoká), zákaz činnosti'],
-        ['<b>Disciplinární / kárný delikt</b>', 'členové profesí (komory), soudci, studenti VŠ', 'profesní/vnitřní předpisy', 'důtka, pokuta, vyloučení, vyškrtnutí'],
-        ['<b>Odpovědnost státu</b> (82/1998 Sb.)', 'stát, územní samospráva', 'výkon veřejné moci', 'náhrada škody a nemajetkové újmy poškozenému (objektivní)']
+    { title: 'Bezdůvodné obohacení (§ 2991 an.)', blocks: [
+      { t: 'p', x: 'Někdy člověk získá majetkový prospěch na úkor druhého, aniž by k tomu měl platný právní důvod – třeba když mu někdo omylem pošle peníze na špatný účet. Nikdo přitom nemusel nic porušit, stačí omyl. Cílem není trestat ani hradit škodu, ale vrátit majetek tam, kam patří.' },
+      { t: 'def', term: 'Bezdůvodné obohacení', x: 'Kdo se <b>na úkor jiného</b> bez spravedlivého důvodu obohatí, musí vydat, oč se obohatil (§ 2991 odst. 1).', items: [
+        '<b>plnění bez právního důvodu</b>: fakturu zaplatíš dvakrát nebo pošleš peníze na cizí účet',
+        '<b>důvod odpadl</b>: zaplatíš za zájezd, od smlouvy odstoupíš a cestovka má peníze vrátit',
+        '<b>protiprávní užití cizí hodnoty</b>: někdo bez smlouvy odebírá proud nebo bydlí v cizím bytě',
+        '<b>plnění za jiného</b>: zaplatíš nájem, který měl platit spolubydlící'
       ] },
-      { t: 'def', term: 'Přestupek', x: '<b>Společensky škodlivý protiprávní čin</b>, který je v zákoně výslovně označen za přestupek a který vykazuje znaky stanovené zákonem (zák. 250/2016 Sb.).', items: ['projednává ho zpravidla <b>správní orgán</b> (obec, úřad), nikoli soud', 'trestný čin by projednával soud'] },
-      { t: 'table', head: ['Hledisko', 'Trestný čin', 'Přestupek'], rows: [
-        ['Společenská škodlivost', 'vyšší (musí jít o čin „společensky škodlivý“ + subsidiarita trestní represe)', 'nižší'],
-        ['Orgán', 'policie – státní zástupce – soud', 'správní orgán (obecní úřad, policie – blokově)'],
-        ['Rejstřík', 'rejstřík trestů', 'evidence přestupků'],
-        ['Věk odpovědnosti', '15 let', '15 let'],
-        ['Zánik', 'promlčení, amnestie, rehabilitace', 'promlčení (obecně 1 rok, u přestupků s vyšší sazbou 3 roky), zánik deliktní způsobilosti']
+      { t: 'p', x: 'Typickým případem je i <b>neplatná smlouva</b>: co si strany daly, to si vrátí (§ 2993). Kdo splnil za jiného jeho povinnost, může chtít peníze po něm, i když věděl, že platí cizí dluh.' },
+      { t: 'ex', x: 'Anna koupila auto a prodávající jí zalhal, že nebylo bourané. Anna včas namítla neplatnost pro omyl. Smlouva je tím neplatná od začátku a ani jeden nemá důvod nechat si, co dostal. Anna vrátí auto a prodávající kupní cenu.' },
+      { t: 'p', x: 'Ne každé obohacení se vrací (§ 2992 a § 2997). Zpět nedostane peníze ten, kdo zaplatil <b>promlčený dluh</b>, kdo někoho obdaroval nebo kdo platil, ačkoli věděl, že nic nedluží. Totéž platí pro toho, kdo splnil dluh neplatný jen kvůli chybějící formě.' },
+      { t: 'versus', title: 'Poctivý × nepoctivý příjemce', x: 'Zákon rozlišuje, zda příjemce věděl, že mu prospěch nepatří. Poctivý nemá na vrácení tratit: najde-li na účtu peníze, které považuje za výplatu, a část z nich bez náhrady ztratí, vrací zásadně jen to, co z obohacení ještě má. Nepoctivý ví, že má cizí, a proto vrací všechno včetně výnosů. Nelze-li věc vrátit, nahradí se v penězích její obvyklá cena. Kdo věc vrací, může naopak chtít náhradu nutných nákladů, které na ni vynaložil.', cols: [
+        { h: 'Poctivý', items: ['Rozsah: nejvýš to, co z obohacení trvá (§ 3000)', 'Výnosy: nevydává'] },
+        { h: 'Nepoctivý', items: ['Rozsah: vše, co obohacením nabyl (§ 3003–3004)', 'Výnosy: vydá plody a užitky a nahradí i ty, které by získal ochuzený'] }
       ] },
-      { t: 'p', x: '<b>Odpovědnost státu za újmu (82/1998 Sb.)</b>: stát odpovídá <b>objektivně</b> (bez zavinění úředníka) za újmu způsobenou (a) <b>nezákonným rozhodnutím</b> (zrušeným pro nezákonnost) nebo (b) <b>nesprávným úředním postupem</b> (typicky průtahy v řízení, nedodržení lhůt). Nárok se musí <b>předběžně uplatnit</b> u příslušného ministerstva/ústředního úřadu; teprve po uplynutí lhůty (6 měsíců) lze žalovat u soudu. Stát má právo na regres po úředníkovi jen zřídka (úmysl).' },
-      { t: 'warn', x: 'Nezaměňuj <b>správní delikt</b> (trestání porušení povinností ve správním právu) a <b>správní žalobu</b> (soudní kontrola správního rozhodnutí). A také: odpovědnost státu za újmu nespadá do trestního práva – je to <b>soukromoprávní nárok z veřejnoprávní činnosti</b>.' },
-      { t: 'ex', x: 'Radek jel autem 20 km/h nad povolenou rychlost. Řidič spáchal přestupek (pokuta). Zároveň se srazil s jiným autem a způsobil škodu 100 000 Kč – tady odpovídá civilně (NOZ), škodu hradí z povinného ručení. Tentýž skutek: dvě odpovědnosti, nevylučují se.' }
+      { t: 'versus', title: 'Náhrada škody × bezdůvodné obohacení', x: 'Dívají se na tutéž událost z opačných stran. Náhrada škody se ptá, kolik <b>ztratil poškozený</b>, obohacení, kolik <b>získal obohacený</b>. Někdo si rok bez dovolení parkuje v tvé prázdné garáži, kterou bys stejně nepronajal. Škoda ti nevznikla, majetek se ti nezmenšil a o žádný zisk jsi nepřišel. On ale ušetřil nájemné, řekněme 12 000 Kč, a o tuto částku se na tvůj úkor obohatil. Musí ji vydat. Naopak vandal, který ti rozbije okno, nic nezískal: obohacení nevzniklo, škodu však nahradí.', cols: [
+        { h: 'Náhrada škody', items: ['Měřítko: ztráta poškozeného', 'Protiprávnost: zpravidla nutná', 'Zavinění: zpravidla nutné'] },
+        { h: 'Bezdůvodné obohacení', items: ['Měřítko: prospěch obohaceného', 'Protiprávnost: není nutná', 'Zavinění: nezkoumá se'] }
+      ] }
+    ] },
+    { title: 'Náhrada škody ve veřejném právu: odpovědnost státu (doplněno)', blocks: [
+      { t: 'p', x: 'Škodu může způsobit i stát, když úřad či soud rozhodne nezákonně nebo postupuje nesprávně. Občan si přitom úřad nevybral a nemůže od něj odejít jako od špatného obchodníka. Zákon č. 82/1998 Sb. proto ukládá státu újmu nahradit, a to <b>bez ohledu na zavinění</b> úředníka. Stejně odpovídají obce a kraje za to, co rozhodují samy v samostatné působnosti.' },
+      { t: 'def', term: 'Kdy stát odpovídá (§ 5 zák. č. 82/1998 Sb.)', x: 'Zákon zná dva důvody.', items: ['<b>nezákonné rozhodnutí</b>: bylo pravomocné a později zrušeno nebo změněno pro nezákonnost; poškozený se proti němu zpravidla musel sám bránit opravnými prostředky', '<b>nesprávný úřední postup</b>: hlavně průtahy a nedodržené lhůty'] },
+      { t: 'flow', title: 'Jak náhradu získat', steps: [
+        { h: 'Žádost u úřadu', x: 'u příslušného ministerstva nebo jiného ústředního úřadu; bez ní soud žalobu neprojedná' },
+        { h: '6 měsíců', x: 'na vyřízení a zaplacení' },
+        { h: 'Žaloba', x: 'na to, co stát nezaplatil' }
+      ] },
+      { t: 'ex', x: 'Hygiena zavřela restauraci na měsíc. Majitel se bránil odvoláním i žalobou a soud rozhodnutí později zrušil jako nezákonné. Restaurace kvůli zavření nevydělala 90 000 Kč. Majitel požádá o náhradu ušlého zisku ministerstvo zdravotnictví. Dostane-li do šesti měsíců jen 50 000 Kč, může zbylých 40 000 Kč žalovat.' },
+      { t: 'p', x: 'Nahrazuje se škoda i nemajetková újma, například úzkost z řízení, které se táhlo deset let. Stát pak může chtít peníze po úředníkovi (<b>regres</b>), musí mu ale prokázat zavinění; stačí i nedbalost (§ 18). U soudců a státních zástupců jsou podmínky ještě přísnější. Také zde se nárok promlčuje: náhrada škody zpravidla za tři roky, nemajetková újma už za <b>šest měsíců</b> od chvíle, kdy se o ní poškozený dozvěděl (§ 32).' }
+    ] },
+    { title: 'Trestání ve veřejném právu: přestupky a delikty (doplněno)', blocks: [
+      { t: 'p', x: 'Tady nejde o náhradu škody, ale o trest. Porušíš-li pravidlo, které chrání celou společnost, potrestá tě stát, i když se nikomu konkrétnímu nic nestalo. Za jízdu na červenou dostaneš pokutu i na prázdné křižovatce. Podle závažnosti jde o přestupek, nebo o trestný čin.' },
+      { t: 'def', term: 'Přestupek (§ 5 zák. č. 250/2016 Sb.)', x: '<b>Společensky škodlivý protiprávní čin</b>, který zákon výslovně označuje za přestupek a který vykazuje znaky stanovené zákonem, nejde-li o trestný čin.', items: ['člověk za něj odpovídá od 15 let, trestány jsou i firmy', 'projednává ho správní orgán, drobné věci vyřeší policista na místě příkazem', 'správní tresty: napomenutí, pokuta, zákaz činnosti, propadnutí věci, zveřejnění rozhodnutí'] },
+      { t: 'versus', title: 'Přestupek × trestný čin', x: 'Rozdíl je hlavně v závažnosti. Kdo ukradne v obchodě čokoládu, spáchá přestupek a dostane pokutu od úřadu. Kdo ukradne notebook za 50 000 Kč, spáchá trestný čin: vyšetřuje ho policie, obžalobu podává státní zástupce a rozhoduje soud, který může uložit i vězení. Jeden skutek nemůže být zároveň přestupkem i trestným činem. Podrobně je trestní právo v samostatném tématu.', cols: [
+        { h: 'Přestupek', items: ['Závažnost: nižší', 'Rozhoduje: správní orgán', 'Následek: správní trest, nejčastěji pokuta'] },
+        { h: 'Trestný čin', items: ['Závažnost: vyšší', 'Rozhoduje: soud', 'Následek: trest včetně odnětí svobody'] }
+      ] },
+      { t: 'p', x: 'Odpovědnost za přestupek zaniká promlčením, smrtí pachatele, zánikem firmy bez nástupce nebo amnestií (§ 29). Promlčecí doba je <b>1 rok</b>, u přestupků s horní hranicí pokuty alespoň 100 000 Kč <b>3 roky</b>. Zahájením řízení se přeruší a běží znovu, celkem však nejdéle 3, respektive 5 let od spáchání.' },
+      { t: 'p', x: 'Starší texty znají ještě „jiné správní delikty“ firem. Od 1. 7. 2017 jsou z nich také přestupky. Zvláštní skupinou zůstávají <b>disciplinární (kárné) delikty</b>: soudce, advokát nebo student za ně odpovídá své profesi či škole, která může uložit důtku, pokutu nebo vyloučení.' },
+      { t: 'ex', x: 'Radek jel o 20 km/h rychleji, než směl, a naboural cizí auto. Za rychlost dostane pokutu, to je přestupek. Škodu 100 000 Kč na cizím autě hradí jeho pojišťovna z povinného ručení, to je náhrada škody podle občanského zákoníku. Obě odpovědnosti stojí vedle sebe a pokuta škodu nesnižuje.' }
     ] }
   ],
   mistakes: [
-    'Zaměňování pojmů <b>škoda</b> (majetková) × <b>újma</b> (zastřešující, i nemajetková).',
-    'Zapomenutí, že <b>nedbalost se presumuje</b> – škůdce se musí sám vyvinit; poškozený prokazuje škodu, protiprávnost a příčinnou souvislost, ne nedbalost.',
-    'Mylné tvrzení, že objektivní odpovědnost = „vždy zaplatí“. Liberace existuje (vyšší moc, jednání poškozeného, nedostatek poznatků u výrobku…).',
-    'Míchání <b>bezdůvodného obohacení</b> a <b>náhrady škody</b>: u BO se nehledí na újmu ani zavinění, ale na to, o kolik se obohacený obohatil.',
-    'Domněnka, že rodiče vždy odpovídají za škodu dětí – odpovídá nejprve dítě s rozumovou a volní vyspělostí, rodiče jen za chybný dohled.',
-    'Zaměňování <b>smluvní</b> a <b>mimosmluvní</b> odpovědnosti – u smlouvy se řeší porušení závazku, nikoli „obecný delikt“.',
-    'Tvrzení, že přestupek je projednáván soudem (obecně ho řeší správní orgán; soud jen v přezkumu).',
-    'Zapomínání na promlčení: 3 roky subjektivní / 10 let objektivní.'
+    'Zaměnit <b>škodu</b> (jen majetková) a <b>újmu</b> (zastřešující pojem, i nemajetková).',
+    'Zapomenout, že při porušení zákona se <b>nedbalost předpokládá</b>: škůdce se musí vyvinit sám. Úmysl se ale nepředpokládá.',
+    'Myslet si, že objektivní odpovědnost znamená „vždy zaplatí“. Zákon často připouští zproštění, jen ne argument „nezavinil jsem to“.',
+    'Tvrdit, že rodiče za škodu dětí odpovídají vždy. Platí ten, kdo <b>zanedbal dohled</b>; rodič bez zanedbání jen výjimečně, je-li to spravedlivé podle majetku.',
+    'Zkoumat u šestiletého dítěte rozumovou vyspělost. Ta rozhoduje až <b>od 13 let</b>.',
+    'Míchat <b>bezdůvodné obohacení</b> a <b>náhradu škody</b>: u obohacení se měří prospěch obohaceného, ne ztráta poškozeného, a zavinění se nezkoumá.',
+    'Zaměnit nutnou obranu (proti útoku člověka, smí být silnější) a krajní nouzi (proti jakémukoli nebezpečí, škoda musí být menší než hrozící).',
+    'Použít u újmy na zdraví desetiletou objektivní lhůtu. Tam platí jen 3 roky od zjištění újmy a škůdce.',
+    'Počítat do ušlého zisku celou tržbu. Odečtou se náklady, které poškozený ušetřil.'
   ],
   qa: [
-    { q: 'Jaké jsou předpoklady vzniku odpovědnosti za škodu podle NOZ?', a: 'Čtyři: (1) <b>protiprávní jednání</b> (porušení povinnosti), (2) <b>škoda/újma</b>, (3) <b>příčinná souvislost</b>, (4) <b>zavinění</b> (u subjektivní odpovědnosti; nedbalost se presumuje). U objektivní odpovědnosti zavinění odpadá.' },
-    { q: 'Rozlište skutečnou škodu a ušlý zisk.', a: '<b>Skutečná škoda</b> = zmenšení majetku poškozeného (oprava, ztráta věci). <b>Ušlý zisk</b> = to, oč se majetek neprávem nezvětšil, ač by se při obvyklém běhu věcí zvětšil (např. ušlá tržba). Nahrazují se obojí (§ 2952).' },
-    { q: 'Co je nemajetková újma a kdy se hradí?', a: 'Zásah do přirozených práv člověka (život, zdraví, důstojnost, čest, soukromí) – hradí se v případech stanovených zákonem, v přiměřené výši. U zdraví bolestné a ztížení společenského uplatnění (§ 2958), u smrti peněžitá náhrada osobám blízkým (§ 2959).' },
-    { q: 'Jaký je způsob náhrady škody?', a: 'Primárně <b>naturální</b> (uvedení do předešlého stavu), jinak <b>peněžitá</b>; v penězích také na žádost poškozeného (§ 2951). Nemajetková újma zpravidla v penězích či jiným způsobem (omluva).' },
-    { q: 'Co je liberace a kdy se uplatní?', a: 'Možnost <b>zprostit se odpovědnosti</b> prokázáním zákonných důvodů. Při objektivní odpovědnosti jedině tímto způsobem, např. vyšší moc či zavinění poškozeného. Ve smluvní odpovědnosti: mimořádná, nepředvídatelná a nepřekonatelná překážka (§ 2913 odst. 2).' },
-    { q: 'Čím se liší objektivní a subjektivní odpovědnost? Uveď příklady.', a: 'Subjektivní = zavinění je podmínkou (obecné pravidlo, nedbalost se předpokládá). Objektivní = zavinění se neposuzuje, jen výsledek; zákonné případy: zvlášť nebezpečný provoz, vada výrobku, zvíře, vada věci při úplatném plnění, odpovědnost zaměstnavatele.' },
-    { q: 'Šestiletý Tomáš rozbil míčem okno sousedovi. Kdo odpovídá?', a: 'Škůdce sám jen tehdy, byl-li způsobilý ovládnout své jednání a posoudit následky; šestileté dítě zpravidla nikoli. Společně a nerozdílně s ním (nebo místo něj, není-li povinen) hradí škodu <b>ten, kdo nad ním zanedbal dohled</b> (rodiče, škola). Nebyl-li schopen, může soud přiznat náhradu, je-li to spravedlivé s ohledem na majetkové poměry.' },
-    { q: 'Co je obecná prevenční povinnost?', a: '§ 2900: povinnost počínat si tak, aby nedocházelo ke škodě na svobodě, životě, zdraví, majetku a přírodě, vyžadují-li to okolnosti nebo poměry. Slouží jako základ deliktní odpovědnosti i bez konkrétního zákazu.' },
-    { q: 'Smluvní × mimosmluvní odpovědnost – rozdíl a příklad.', a: 'Smluvní: porušení smluvní povinnosti (zhotovitel dodá vadné dílo). Mimosmluvní: porušení zákonné povinnosti nebo absolutního práva, kde mezi stranami smlouva není (nehoda dvou řidičů). Liší se i zproštěním a předvídatelností škody.' },
-    { q: 'Co je bezdůvodné obohacení a jaké jsou jeho typy?', a: 'Majetkový prospěch získaný <b>na úkor jiného bez právního důvodu</b>; vydání obohacení (§ 2991). Typy: plnění <b>bez právního důvodu</b>, z <b>neplatného úkonu</b>, z právního důvodu, který <b>odpadl</b>, z <b>nedosažení účelu</b>, z <b>protiprávního odběru</b>, z nepoctivých zdrojů.' },
-    { q: 'Eva omylem poslala 20 000 Kč Honzovi, kterého si spletla s jiným příjemcem. Co může dělat?', a: 'Honza se bezdůvodně obohatil (plnění bez právního důvodu); Eva má nárok na <b>vydání obohacení</b>, tj. 20 000 Kč zpět. Honza je poctivý (nevěděl), proto vrací, o co je obohacen; po výzvě se z něj stává nepoctivý a platí i úrok. Nárok se promlčuje v obecné lhůtě 3 let.' },
-    { q: 'Rozdíl mezi přestupkem a trestným činem.', a: 'Trestný čin je společensky škodlivější, projednává ho soud (po přípravném řízení policie a státního zástupce) a ukládá se trest; přestupek řeší správní orgán a ukládá správní sankci (pokuta, zákaz činnosti…). Odpovědnost od 15 let u obou.' },
-    { q: 'Jak odpovídá stát za újmu způsobenou při výkonu veřejné moci?', a: 'Dle zák. 82/1998 Sb. <b>objektivně</b>: za nezákonné rozhodnutí (zrušené pro nezákonnost) a nesprávný úřední postup (např. průtahy). Nárok se nejdříve uplatní u příslušného úřadu (předběžné projednání); soud po 6 měsících.' },
-    { q: 'Pepa najal firmu na obklad koupelny, firma obkládala špatně a vytopila sousedy. Kdo odpovídá?', a: 'Sousedům odpovídá primárně <b>firma jako škůdce</b> (mimosmluvní odpovědnost, ona porušila povinnost; za své zaměstnance odpovídá objektivně). Pepa odpovídá jen tehdy, porušil-li sám prevenční povinnost (samotná volba firmy zpravidla nestačí). Vůči firmě má Pepa nároky z vadného plnění díla (smluvní odpovědnost).' }
+    { q: 'Jaké jsou předpoklady vzniku odpovědnosti za škodu podle OZ?', a: '(1) <b>Protiprávnost</b> – porušení zákona, smlouvy nebo úmyslné porušení dobrých mravů, (2) <b>újma</b>, (3) <b>příčinná souvislost</b>, (4) <b>zavinění</b> u subjektivní odpovědnosti. Při porušení zákona se nedbalost předpokládá (§ 2911). U objektivní odpovědnosti se zavinění nezkoumá a někdy stačí, že nastala zákonem popsaná událost, třeba škoda způsobená zvířetem.' },
+    { q: 'Rozlište skutečnou škodu a ušlý zisk.', a: '<b>Skutečná škoda</b> = zmenšení majetku poškozeného (oprava, cena zničené věci). <b>Ušlý zisk</b> = o co se majetek nezvětšil, ač by se při běžném chodu věcí zvětšil, po odečtení ušetřených nákladů. Hradí se obojí (§ 2952).' },
+    { q: 'Co je nemajetková újma a kdy se hradí?', a: 'Zásah, který se neprojeví přímo na majetku: bolest, zásah do cti nebo soukromí. Hradí se, stanoví-li to zákon nebo bylo-li to ujednáno (§ 2894). U zdraví jde o bolestné a ztížení společenského uplatnění (§ 2958), při usmrcení o peněžitou náhradu duševních útrap osobám blízkým (§ 2959).' },
+    { q: 'Jaký je způsob a rozsah náhrady škody?', a: 'Uvedení do předešlého stavu; v penězích, není-li to dobře možné nebo žádá-li to poškozený (§ 2951). Hradí se skutečná škoda i ušlý zisk. Nelze-li výši přesně určit, určí ji soud spravedlivým uvážením. Náhradu může výjimečně snížit, ne však při úmyslu nebo porušení odborné péče (§ 2953). Nemajetková újma se odčiní přiměřeným zadostiučiněním, omluvou nebo penězi.' },
+    { q: 'Porovnejte nutnou obranu a krajní nouzi.', a: 'Nutná obrana (§ 2905) odvrací hrozící nebo trvající protiprávní útok; nesmí být zcela zjevně nepřiměřená a neuplatní se, hrozí-li napadenému zjevně jen nepatrná újma. Krajní nouze (§ 2906) odvrací jakékoli přímo hrozící nebezpečí; nesmí jít odvrátit jinak, následek nesmí být zjevně stejně závažný nebo závažnější než hrozící újma a jednající nebezpečí nesmí sám zavinit.' },
+    { q: 'Co je liberace a kdy se uplatní?', a: 'Zproštění objektivní odpovědnosti prokázáním důvodu, který zákon uvádí. Důvody se liší: u zvlášť nebezpečného provozu vyšší moc, jednání poškozeného nebo neodvratitelné jednání třetí osoby; u smlouvy mimořádná, nepředvídatelná a nepřekonatelná překážka nezávislá na vůli (§ 2913 odst. 2).' },
+    { q: 'Čím se liší objektivní a subjektivní odpovědnost? Uveď příklady.', a: 'Subjektivní vyžaduje zavinění (cyklista z nepozornosti srazí chodce). Objektivní zavinění nezkoumá a platí jen v případech stanovených zákonem: provoz dopravních prostředků, zvíře, zvlášť nebezpečný provoz, vada výrobku, porušení smlouvy.' },
+    { q: 'Šestiletý Tomáš rozbil míčem okno sousedovi. Kdo odpovídá?', a: 'Dítěti je méně než 13 let, proto škodu hradí ten, kdo nad ním <b>zanedbal náležitý dohled</b> – rodič, ale třeba i babička nebo škola (§ 2920 odst. 3). Nebyl-li dohled zanedbán, hradí dítě jen při činu povahy úmyslného trestného činu nebo je-li to spravedlivé podle majetkových poměrů. Není-li povinno ani ono, může za stejné podmínky spravedlnosti hradit ten, kdo má a plně vykonává rodičovskou odpovědnost (§ 2921 odst. 2).' },
+    { q: 'Které zvláštní případy odpovědnosti za škodu znáte a co mají společného?', a: 'Škoda způsobená dítětem nebo osobou s duševní poruchou, osobou nebezpečných vlastností, provozní činností, zvlášť nebezpečným provozem, dopravními prostředky, zvířetem a škoda na vnesených věcech. Zákon v nich určuje, kdo platí a čím se může zprostit; u provozu, dopravy, zvířat a hotelu se zavinění nezkoumá, protože riziko nese ten, kdo z činnosti má užitek.' },
+    { q: 'Co je obecná prevenční povinnost?', a: '§ 2900: vyžadují-li to okolnosti nebo zvyklosti soukromého života, je každý povinen počínat si tak, aby nedošlo k nedůvodné újmě na svobodě, životě, zdraví nebo vlastnictví jiného. Povinnost zakročit má ten, kdo nebezpečí vytvořil nebo ho má pod kontrolou, a ten, kdo může vážnou újmu snadno odvrátit (§ 2901).' },
+    { q: 'Smluvní × mimosmluvní odpovědnost – rozdíl a příklad.', a: 'Smluvní (§ 2913): porušení smlouvy, například opožděné dodání díla; zavinění se nezkoumá a zprostí jen mimořádná nepředvídatelná a nepřekonatelná překážka. Mimosmluvní (§ 2910): zaviněné porušení zákona vůči komukoli, například cyklista srazí chodce; nedbalost se předpokládá a škůdce se může vyvinit.' },
+    { q: 'Co je bezdůvodné obohacení a jaké jsou jeho typy?', a: 'Majetkový prospěch získaný na úkor jiného bez spravedlivého důvodu, který je nutné vydat (§ 2991). Typy: plnění bez právního důvodu, plnění z důvodu, který odpadl, protiprávní užití cizí hodnoty a případ, kdy za někoho bylo plněno to, co měl plnit sám. Nevrací se například zaplacený promlčený dluh.' },
+    { q: 'Eva omylem poslala 20 000 Kč Honzovi, kterého si spletla s jiným příjemcem. Co může dělat?', a: 'Honza se bezdůvodně obohatil (plnění bez právního důvodu) a má peníze vydat. Jako poctivý příjemce vrací to, co z obohacení ještě má, zde tedy 20 000 Kč. Nezaplatí-li po Evině výzvě, dostane se do prodlení a Eva může chtít i úrok z prodlení. Její právo se promlčí za 3 roky od zjištění, nejpozději za 10 let.' },
+    { q: 'Kdy se promlčí právo na náhradu škody?', a: 'Za 3 roky od chvíle, kdy se poškozený dozvěděl nebo dozvědět měl a mohl o škodě a o tom, kdo ji má nahradit; nejpozději za 10 let od vzniku škody, při úmyslném způsobení nebo úplatkářství za 15 let. U újmy na svobodě, životě a zdraví se lhůty 10 a 15 let nepoužijí (§ 636 odst. 3). Soud k promlčení přihlédne jen na námitku.' },
+    { q: 'Jak odpovídá stát za újmu způsobenou při výkonu veřejné moci?', a: 'Podle zák. č. 82/1998 Sb. bez ohledu na zavinění: za nezákonné rozhodnutí, které bylo pro nezákonnost zrušeno nebo změněno, a za nesprávný úřední postup (průtahy). Nárok se nejdřív uplatní u příslušného úřadu; není-li do 6 měsíců plně uspokojen, lze žalovat. Regres po úředníkovi vyžaduje prokázané zavinění, stačí nedbalost.' },
+    { q: 'Rozdíl mezi přestupkem a trestným činem.', a: 'Přestupek je méně závažný čin, který zákon výslovně označuje za přestupek a který není trestným činem; projednává ho správní orgán a ukládá správní trest, nejčastěji pokutu. Trestný čin je závažnější, rozhoduje o něm soud a hrozí i odnětí svobody. Člověk odpovídá za obojí od 15 let.' },
+    { q: 'Pepa najal firmu na obklad koupelny, firma obkládala špatně a vytopila sousedy. Kdo odpovídá?', a: 'Sousedům hradí škodu <b>firma</b>, a to i za své zaměstnance (§ 2914). Pracuje samostatně, není tedy Pepovým pomocníkem. Vybral-li ji však Pepa nepečlivě nebo na ni nedostatečně dohlížel, <b>ručí</b> za to, že škodu nahradí. Sám Pepa má vůči firmě práva ze smlouvy o dílo.' }
   ]
 });
