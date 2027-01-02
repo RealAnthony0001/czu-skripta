@@ -48,7 +48,10 @@
       theme.setAttribute('aria-label', theme.title);
     }
     theme.onclick = () => {
+      root.classList.add('theme-switching');
       root.dataset.theme = themes[(themes.indexOf(root.dataset.theme) + 1) % themes.length];
+      void root.offsetWidth;
+      root.classList.remove('theme-switching');
       save('theme', root.dataset.theme);
       showTheme();
     };
