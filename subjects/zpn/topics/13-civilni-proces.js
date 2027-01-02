@@ -17,7 +17,7 @@ registerTopic({
     '<b>Sporné</b>: zásada dispoziční, projednací, formální pravdy; zahajuje se vždy návrhem. <b>Nesporné</b>: oficialita, vyhledávací zásada, materiální pravda; lze zahájit i bez návrhu.',
     '<b>Příslušnost</b>: věcná (zpravidla okresní soud v 1. stupni) a místní – obecná (bydliště/sídlo žalovaného), na výběr, výlučná.',
     '<b>Žaloba</b>: obecné náležitosti (soud, kdo, věc, co sleduje, podpis, datum) + označení účastníků, vylíčení skutečností s důkazy, <b>petit</b>. Druhy: na plnění, určovací, právotvorná.',
-    '<b>Rozhodnutí</b>: rozsudek (věc sama), usnesení (procesní otázky), rozhodnutí ve zkráceném řízení (<b>platební rozkaz</b> – odpor do 15 dnů).',
+    '<b>Rozhodnutí</b>: rozsudek (věc sama), usnesení (procesní otázky), rozhodnutí ve zkráceném řízení (<b>platební rozkaz</b> – odpor, u směnky či šeku námitky, obojí do 15 dnů).',
     '<b>Odvolání do 15 dnů</b> od doručení (odkladný účinek); mimořádné: <b>dovolání</b> (2 měsíce, NS, advokát), <b>obnova řízení</b>, <b>žaloba pro zmatečnost</b>.',
     '<b>Výkon rozhodnutí</b> jen na návrh oprávněného na základě exekučního titulu; od 2013 se upřednostňují <b>soudní exekutoři</b>.'
   ],
@@ -192,12 +192,13 @@ registerTopic({
         ['<b>Podle vztahu k žalobě</b>', 'na plnění; určovací; o osobním stavu; na založení, změnu nebo zrušení právního vztahu'],
         ['<b>Podle vztahu k předmětu řízení</b>', '<b>částečný</b> (jen o části předmětu); <b>mezitímní</b> (jen o základu věci – např. zda škoda vznikla); <b>pro uznání</b> (žalovaný nárok uznal, nebo se bez vážného důvodu nevyjádřil na písemnou výzvu soudu ve lhůtě); <b>pro zmeškání</b> (kontumační)']
       ] },
-      { t: 'p', x: '<b>Rozsudek pro zmeškání</b> lze vydat jen při splnění všech podmínek současně: návrh žalobce, řádné předvolání žalovaného s poučením o tomto následku, jeho bezdůvodné a neomluvené nedostavení se k <b>prvnímu jednání</b> a účast žalobce. Nelze jej vydat ve věcech, kde nelze uzavřít smír.' },
+      { t: 'p', x: '<b>Rozsudek pro zmeškání</b> (§ 153b) může soud vydat na návrh přítomného žalobce, pokud žalovaný bez včasné a důvodné omluvy zmešká první jednání. Žalobu i předvolání s poučením o následcích musí dostat do vlastních rukou nejméně deset dnů předem. Tento postup je vyloučen tam, kde nelze schválit smír, kde by rozsudek založil, změnil či zrušil právní poměr nebo kde byl žalovaný při zahájení či vstupu do řízení nezletilý bez plné svéprávnosti.' },
       { t: 'p', x: '<b>Usnesením</b> soud rozhoduje tam, kde nerozhoduje rozsudkem – hlavně v procesních otázkách (zahájení řízení, podmínky řízení, odmítnutí, změna nebo zpětvzetí návrhu, přerušení a zastavení řízení, náklady řízení). Usnesením se také schvaluje soudní smír nebo nařizuje exekuce.' },
-      { t: 'versus', title: 'Platební rozkaz × směnečný (šekový) platební rozkaz', x: 'Obojí jsou rozhodnutí ve zkráceném řízení – soud je vydá bez jednání a bez slyšení žalovaného, jen na základě žaloby. Běžný platební rozkaz soud vydat může, ale nemusí, a když se žalovaný do 15 dnů ozve odporem, rozkaz padá a koná se normální jednání. U směnky je postavení věřitele silnější: soud rozkaz vydat musí, žalovaný má na námitky jen 3 dny a podáním námitek se rozkaz neruší – soud o nich jen nařídí jednání. Kdo dluží z faktury, zruší platební rozkaz jediným odporem; kdo podepsal směnku, musí námitky věcně obhájit.', cols: [
-        { h: 'Platební rozkaz', items: ['žaloba na <b>peněžité plnění</b> se všemi náležitostmi a doložením', 'vydání je na úvaze soudu', 'doručuje se do vlastních rukou', '<b>odpor do 15 dnů</b> → rozkaz se ruší, soud nařídí jednání'] },
-        { h: 'Směnečný a šekový', items: ['k žalobě se připojí <b>originál směnky</b> (šeku)', 'soud ho <b>vydat musí</b>', '<b>námitky do 3 dnů</b> (náhradní doručení se nevylučuje)', 'námitkami se rozkaz <b>neruší</b> – soud o nich jedná'] }
-      ] }
+      { t: 'versus', title: 'Platební rozkaz × směnečný (šekový) platební rozkaz', x: 'Soud může o peněžitém nároku rozhodnout i bez jednání. U obou rozkazů má žalovaný od doručení 15 dnů na zaplacení nebo obranu. Proti běžnému rozkazu třeba za nezaplacenou fakturu stačí podat odpor bez odůvodnění. U směnky musí žalovaný ve lhůtě uvést všechny důvody obrany, například že už zaplatil.', cols: [
+        { h: 'Platební rozkaz', items: ['Soud jej může vydat i bez výslovného návrhu, plyne-li nárok z tvrzení v žalobě.', 'Doručuje se do vlastních rukou. Zákaz náhradního doručení má výjimku pro datovou schránku.', 'Včasný přípustný <b>odpor</b> rozkaz ruší a soud nařídí jednání.'] },
+        { h: 'Směnečný a šekový', items: ['Soud jej vydá na návrh po předložení prvopisu směnky či šeku bez důvodných pochybností o pravosti a dalších potřebných listin.', 'Doručuje se do vlastních rukou bez náhradního doručení.', '<b>Námitky</b> rozkaz samy neruší. Soud rozhodne, zda a v jakém rozsahu jej ponechá v platnosti.'] }
+      ] },
+      { t: 'warn', x: 'Přednáška uvádí u směnky tři dny a připouští náhradní doručení. Podle § 175 OSŘ je lhůta 15 dnů a náhradní doručení je vyloučeno.' }
     ] },
     { title: 'Opravné prostředky', blocks: [
       { t: 'p', x: 'Klíčovým okamžikem je právní moc. Do té doby rozhodnutí není konečné a účastník se může bránit řádným opravným prostředkem, typicky odvoláním. Po právní moci se na rozhodnutí musí dát spolehnout, takže ho lze zpochybnit jen výjimečně a z přísně vymezených důvodů. U každého prostředku se proto ptej na tři věci: proti čemu směřuje, v jaké lhůtě se podává a kdo o něm rozhoduje.' },
@@ -274,8 +275,8 @@ registerTopic({
     'Myslet si, že vykonávací řízení je pokračováním nalézacího – je to <b>samostatné</b> řízení a zahajuje se jen na návrh oprávněného.',
     'Zaměnit <b>právní moc</b> (nelze podat odvolání) a <b>vykonatelnost</b> (marně uplynula lhůta k plnění).',
     'Odvolání se nepodává přímo odvolacímu soudu, ale <b>prostřednictvím soudu prvního stupně</b>.',
-    'Lhůty: odvolání a odpor <b>15 dnů</b>, námitky proti směnečnému platebnímu rozkazu <b>3 dny</b>, dovolání <b>2 měsíce</b>, obnova a zmatečnost <b>3 měsíce</b>.',
-    'Odpor platební rozkaz <b>ruší</b>, námitky směnečný platební rozkaz <b>neruší</b>.',
+    'Na odpor proti běžnému platebnímu rozkazu i na námitky proti směnečnému či šekovému rozkazu je <b>15 dnů od doručení</b>.',
+    'Včasný přípustný odpor platební rozkaz <b>ruší</b>, námitky směnečný platební rozkaz <b>neruší</b>.',
     'Obecná místní příslušnost se řídí bydlištěm/sídlem <b>žalovaného</b>, ne žalobce.',
     'Dovolání nemá odkladný účinek na právní moc a vykonatelnost a vyžaduje advokáta.',
     'Rozhodčí smlouvu se spotřebitelem nelze od 1. 12. 2016 platně uzavřít.'
@@ -296,7 +297,7 @@ registerTopic({
     { q: 'Co je koncentrace řízení?', a: 'Povinnost předložit všechny důkazy do skončení přípravného jednání, jinak do konce prvního jednání; výjimečně lze stanovit lhůtu nejvýše 30 dnů.' },
     { q: 'Jaké náležitosti má rozsudek?', a: 'Určení soudu, účastníků, označení věci (č. j., sp. zn.), výrok, odůvodnění, poučení o opravném prostředku a o možnosti výkonu rozhodnutí.' },
     { q: 'Jaké druhy rozsudků rozlišujeme podle vztahu k předmětu řízení?', a: 'Částečný (jen o části předmětu), mezitímní (jen o základu věci), pro uznání (žalovaný nárok uznal / nevyjádřil se na výzvu) a pro zmeškání (žalovaný se bez omluvy nedostavil k prvnímu jednání, žalobce přítomen a navrhl to).' },
-    { q: 'Jaký je rozdíl mezi platebním a směnečným platebním rozkazem?', a: 'Platební rozkaz soud vydat může; žalovaný podá odpor do 15 dnů a rozkaz se tím ruší. Směnečný (šekový) soud vydat musí (s originálem směnky); námitky do 3 dnů rozkaz neruší, soud o nich nařídí jednání.' },
+    { q: 'Jaký je rozdíl mezi platebním a směnečným platebním rozkazem?', a: 'V obou případech má žalovaný 15 dnů od doručení na zaplacení nebo obranu. Včasný přípustný odpor běžný rozkaz ruší. U směnky či šeku musejí námitky obsahovat celou obranu a rozkaz samy neruší. Náhradní doručení je zde vyloučeno, u běžného rozkazu má zákaz výjimku pro datovou schránku.' },
     { q: 'Jaké jsou opravné prostředky v civilním řízení?', a: 'Řádné (proti nepravomocnému): odvolání, odpor, námitky, stížnost. Mimořádné (proti pravomocnému): dovolání, žaloba na obnovu řízení, žaloba pro zmatečnost.' },
     { q: 'Jak se podává odvolání a jak může odvolací soud rozhodnout?', a: 'Do 15 dnů od doručení, prostřednictvím soudu 1. stupně; má odkladný účinek. Odvolací soud odvolání odmítne (opožděné), rozhodnutí potvrdí, změní, nebo zruší a vrátí soudu 1. stupně, který je vázán jeho názorem.' },
     { q: 'Kdy lze podat dovolání?', a: 'Proti rozhodnutí odvolacího soudu, které se odchýlilo od ustálené praxe nebo řeší nevyřešenou otázku; do 2 měsíců od doručení, jen s advokátem, bez nových skutečností. Rozhoduje Nejvyšší soud; dovolání nemá vliv na právní moc a vykonatelnost.' },
