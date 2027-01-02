@@ -101,6 +101,7 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 
 ## Changelog
 
+- 2027-01-02 – sjednocení lineárního sloupce: `.sem-exs` zarovnáno na 765 px, kompaktnější bitové buňky v binárních tabulkách (`.bits i` 17×22 px, mezera 1 px), aby se i 24bitová tabulka v UPP `ciselne-soustavy` vešla bez vodorovného posouvání.
 - 2027-01-02 – motiv Učebnice: původní tři motivy (grafit, světlý, sépie) nahrazeny dvěma skeumorfními motivy tištěné knihy na stole (`book-dark` středně tmavý, výchozí; `book-light` světlý) s lehkou SVG texturou papíru, hřbetem, vrstvenými listy, knižními komponentami a čistým `@media print`.
 - 2027-01-02 – lineární čtení: jeden sloupec uprostřed místo skládání bloků vedle sebe, volné okraje, slovníček jako tichá poznámka v textu.
 - 2027-01-02 – v4: sazba sekcí do řádků podle změřených výšek, rychlý přehled nahoře, srovnání jako tabulka zleva, barvy podle významu místo barev sekcí, tabulky bez plošného strojového písma, výklad 17 px.
