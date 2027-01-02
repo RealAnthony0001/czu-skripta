@@ -43,7 +43,7 @@ registerTopic({
     ] },
     { title: 'Struktura právní normy', blocks: [
       { t: 'p', x: 'Úplná právní norma odpovídá na tři otázky: <b>kdy</b> platí (hypotéza), <b>co</b> se má dělat (dispozice) a <b>co hrozí</b>, když se to neudělá (sankce). Například: kdo řídí auto (hypotéza), musí být připoutaný (dispozice), jinak dostane pokutu (sankce). Přednáška to zapisuje <i>jestliže p, pak q, není-li q, nastupuje r</i> a mluví o <b>trichotomické</b>, tedy trojčlenné struktuře. V jediné větě zákona najdeš všechny tři části jen výjimečně: sankce často stojí v jiném paragrafu nebo i v jiném předpisu a u norem, které jen něco dovolují, chybí úplně.' },
-      { t: 'svg', title: 'Hypotéza, dispozice a sankce na příkladu', x: ZPN.normDiagram(), cap: 'Sankce bývá v jiném ustanovení nebo předpisu – norma bez účinné sankce je lex imperfecta.' },
+      { t: 'svg', title: 'Hypotéza, dispozice a sankce na příkladu', x: ZPN.normDiagram(), cap: 'Čti jako větu: jestliže (modře), pak (růžově), a když to nálezce neudělá, nastoupí sankce (oranžově). Sankce často stojí v jiném paragrafu nebo předpisu než samotná povinnost. Norma, která účinnou sankci nemá vůbec, je <i>lex imperfecta</i>.' },
       { t: 'tree', title: 'Co obsahují jednotlivé části', root: { h: 'Právní norma', kids: [
         { h: 'Hypotéza', x: 'vymezuje okruh adresátů; typicky „kdo…“, „jestliže…“, „pokud…“', kids: [
           { h: 'personálně', x: 'povinná osoba' }, { h: 'lokálně', x: 'místo' }, { h: 'temporálně', x: 'čas' }, { h: 'modálně', x: 'způsob / okolnosti' }

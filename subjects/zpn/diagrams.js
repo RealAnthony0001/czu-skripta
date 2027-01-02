@@ -38,12 +38,14 @@ const ZPN = (() => {
   };
 
   // 3) struktura normy na příkladu nálezu
-  const normDiagram = () => svg(760, 235,
-    text(30, 30, 'JESTLIŽE', 'sm tD') + text(370, 30, 'PAK', 'sm tE') +
-    box(20, 38, 330, 56, 'fD', 'Kdo najde ztracenou věc,') + box(360, 38, 380, 56, 'fE', 'je povinen ji vydat vlastníkovi.') +
-    text(185, 118, 'HYPOTÉZA', 'c bd tD') + text(185, 136, 'adresát a podmínky: nálezce, nalezení věci', 'c sm mu') +
-    text(550, 118, 'DISPOZICE', 'c bd tE') + text(550, 136, 'pravidlo chování: příkaz vydat věc', 'c sm mu') +
-    text(210, 162, 'NEBUDE-LI', 'sm tW') + box(200, 170, 360, 52, 'pd', 'SANKCE – v ustanovení chybí', 'plyne z jiných norem: náhrada újmy, úrok z prodlení…'));
+  const normDiagram = () => svg(760, 244,
+    text(20, 30, 'JESTLIŽE', 'sm tD') + text(360, 30, 'PAK', 'sm tE') +
+    box(20, 38, 330, 52, 'fD', 'Kdo najde ztracenou věc,') + box(360, 38, 380, 52, 'fE', 'je povinen ji vydat vlastníkovi.') +
+    text(185, 112, 'HYPOTÉZA', 'c bd tD') + text(185, 130, 'adresát a podmínky: nálezce, nalezení věci', 'c sm mu') +
+    text(550, 112, 'DISPOZICE', 'c bd tE') + text(550, 130, 'pravidlo chování: příkaz vydat věc', 'c sm mu') +
+    line(550, 138, 550, 172, 'ln', 'end') + text(562, 160, 'neudělá-li to', 'sm tW') +
+    card(360, 174, 380, 62, 'fW', 'ztrácí nálezné i náhradu nákladů', ['věc nezíská a musí nahradit škodu (§ 1061 OZ)']) +
+    text(340, 200, 'SANKCE', 'e bd tW') + text(340, 218, 'následek porušení, tady v jiném paragrafu', 'e sm mu'));
 
   // 4) platnost × účinnost na časové ose
   const validityTimeline = () => svg(760, 262,
