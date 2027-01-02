@@ -1,6 +1,6 @@
 registerTopic({
   id: 'obcanske-pravo', order: 8, icon: '📕', title: 'Občanský zákoník: zásady a absolutní majetková práva', src: 'podklady', lec: [2,4], where: 'Přednáška 2 (úvod do NOZ) + Přednáška 4 (absolutní majetková práva, 23. 10. 2024)',
-  summary: 'Cíle, struktura a zásady nového občanského zákoníku (89/2012 Sb.), nové termíny, zrušené a nově přijaté předpisy; věcná práva: vlastnictví a jeho omezení, nabytí a zánik, držba, věcná práva k věci cizí a ochrana vlastnictví.',
+  summary: 'Cíle, struktura a zásady nového občanského zákoníku (89/2012 Sb.), nové termíny, zrušené a nově přijaté předpisy; věcná práva: vlastnictví a jeho omezení, spoluvlastnictví, nabytí a zánik, držba, věcná práva k věci cizí a ochrana vlastnictví.',
   vocab: [
     {w:'Sb.',x:'Sbírka zákonů – oficiální věstník, ve kterém se zákony vyhlašují; „89/2012 Sb.“ = zákon č. 89 z roku 2012.'},
     {w:'§ a odst.',x:'Paragraf (§) je základní jednotka zákona, odstavec (odst.) jeho část; „§ 1 odst. 2“ = druhý odstavec prvního paragrafu.'},
@@ -19,6 +19,7 @@ registerTopic({
     '<b>Zásady:</b> autonomie vůle (§ 1 odst. 2 – dispozitivnost), poctivost a dobrá víra (§ 6–7), zákaz zneužití práva (§ 8), ochrana slabší strany, právní jistota, ochrana osobnosti, pacta sunt servanda, zákaz těžit z vlastního bezpráví.',
     '<b>§ 4:</b> každý svéprávný má rozum <b>průměrného člověka</b> a schopnost jej užívat s běžnou péčí. <b>§ 5:</b> kdo se hlásí k odbornému výkonu, jedná s <b>odbornou péčí</b>.',
     '<b>Věcná práva</b> (§ 976 an.) působí proti všem (erga omnes) a jejich výčet určuje jen zákon. <b>Vlastnictví</b> (§ 1011) je nejsilnější z nich a nepromlčuje se; omezuje ho zákon (sousedská práva, imise, vyvlastnění za náhradu) – <b>vlastnictví zavazuje</b>.',
+    '<b>Spoluvlastnictví</b>: podíl určuje váhu hlasu. Běžná správa víc než polovina, významná záležitost aspoň dvě třetiny, zatížení věci všichni. Kdo chce odejít, může: dohodou, jinak soudem.',
     '<b>Nabytí</b>: originární × derivativní; <b>převod</b> (z vůle vlastníka) × <b>přechod</b> (dědění, rozhodnutí). Nemovitost se při převodu nabývá <b>vkladem</b> do katastru, jednotlivě určená movitá věc už účinností smlouvy. <b>Vydržení</b>: movitá 3 roky, nemovitá 10 let (mimořádné 6 / 20).',
     '<b>Věcná práva k věci cizí</b>: právo stavby, věcná břemena (služebnost × reálné břemeno), zástavní právo, zadržovací právo. <b>Držba</b> = výkon práva pro sebe (má se za to, že je řádná, poctivá a pravá).',
     '<b>Ochrana vlastnictví</b>: vlastnická (reivindikační) žaloba o vydání věci (§ 1040), zápůrčí o zdržení se rušení (§ 1042), publiciánská (§ 1044), určovací (§ 80 o. s. ř.).'
@@ -150,7 +151,7 @@ registerTopic({
       { t: 'def', term: 'Vlastnické právo (§ 1011)', x: 'Přímé a výlučné právní panství individuálně určené osoby nad konkrétní věcí – nejsilnější a nejrozsáhlejší věcné právo.', items: ['vlastnictvím osoby je vše, co jí patří – věci hmotné i nehmotné, pokud to jejich povaha připouští', 'vlastník může se svým vlastnictvím v mezích právního řádu libovolně nakládat a vyloučit jiné osoby', 'všichni ostatní jsou povinni vlastníka nerušit'] },
       { t: 'table', head: ['Druh', 'Obsah'], rows: [
         ['Výlučné', 'všechna práva vykonává jeden vlastník'],
-        ['Podílové spoluvlastnictví', 'více vlastníků, podíl se určuje zlomkem či procentem; správa společné věci se rozhoduje většinou podle velikosti podílů; zrušení dohodou nebo rozhodnutím soudu; předkupní právo mezi spoluvlastníky je značně omezeno; zvláštní úprava bytového spoluvlastnictví a společenství vlastníků jednotek'],
+        ['Podílové spoluvlastnictví', 'věc patří více lidem podle podílů; podrobně v sekci Spoluvlastnictví. Zvláštním druhem je bytové spoluvlastnictví: byt vlastníš sám, společné části domu se sousedy'],
         ['Společné jmění manželů', 'manželé v něm nemají předem dané podíly; vzniká zpravidla uzavřením manželství a končí jeho zánikem, smlouvou nebo rozhodnutím soudu ho lze upravit či zrušit i dřív (téma Rodinné právo)']
       ] },
       { t: 'tip', x: 'Vlastnictví = právo k věci (věc ti patří), absolutní. Pohledávka z kupní smlouvy je naopak relativní – působí jen vůči prodávajícímu. Proto se vlastnictví hájí vůči komukoli, pohledávka jen vůči dlužníkovi.' }
@@ -173,6 +174,29 @@ registerTopic({
         ['Rozhrady', 'ploty, zdi, meze apod. mezi sousedními pozemky se považují za společné; společnou zeď každý užívá na své straně do poloviny tloušťky a nesmí ji ohrozit'],
         ['Nezbytná cesta', 'nemá-li nemovitost dostatečné spojení s veřejnou cestou, může vlastník žádat, aby mu soused za náhradu povolil cestu přes svůj pozemek; soud ji povolí jen v potřebném rozsahu a s co nejmenší zátěží souseda, i jako služebnost. Pouhé pohodlí nestačí (§ 1032)']
       ] }
+    ] },
+    { title: 'Spoluvlastnictví (doplněno)', blocks: [
+      { t: 'p', x: 'Jedna věc může patřit víc lidem najednou: sourozenci zdědí chalupu, kamarádi si společně koupí loď. Každému pak nepatří určitý pokoj nebo kus paluby, ale <b>podíl</b> na celé věci vyjádřený zlomkem nebo procentem. Všichni smějí věc užívat, jen musí respektovat stejné právo ostatních. Zákon proto řeší tři otázky: kdo rozhoduje, co se děje při prodeji podílu a jak ze spoluvlastnictví odejít.' },
+      { t: 'def', term: 'Podílové spoluvlastnictví (§ 1115 an.)', x: 'Vlastnické právo k jedné věci, které náleží společně více osobám podle podílů.', items: ['podíl určuje <b>váhu hlasu</b> i účast na výnosech a nákladech', 'má se za to, že podíly jsou <b>stejné</b>, neplyne-li z kupní smlouvy nebo dědění něco jiného', 'navenek jsou spoluvlastníci zavázáni <b>společně a nerozdílně</b>: opravář může chtít celou cenu po kterémkoli z nich (§ 1127)'] },
+      { t: 'p', x: 'O společné věci se hlasuje a hlasy se počítají podle velikosti podílů, ne podle počtu lidí. Čím větší zásah, tím silnější souhlas je potřeba. O hlasování musejí všichni vědět předem, jinak rozhodnutí vůči všem nepůsobí; výjimkou je havárie, která nepočká.' },
+      { t: 'table', head: ['O čem se rozhoduje', 'Kolik hlasů'], rows: [
+        ['Běžná správa (§ 1128): drobná oprava, pojištění, volba správce', 'více než polovina'],
+        ['Významná záležitost (§ 1129): přestavba, změna účelu', 'alespoň dvě třetiny'],
+        ['Zatížení celé věci nebo omezení spoluvlastníků na víc než 10 let (§ 1132)', 'všichni'],
+        ['Zástava kvůli úvěru na zlepšení nebo obnovu společné věci (§ 1133)', 'alespoň dvě třetiny']
+      ] },
+      { t: 'ex', x: 'Anna má polovinu chalupy, Boris třetinu a Cyril šestinu. V šestinách mají 3, 2 a 1 hlas.', items: ['Anna sama (3/6) neprosadí ani opravu okapu. Má přesně polovinu, potřebuje víc.', 'Anna s Cyrilem (4/6) mají přesně dvě třetiny, takže schválí i přestavbu na penzion.', 'Anna s Borisem (5/6) nemohou zřídit sousedovi služebnost cesty přes zahradu. K tomu potřebují i Cyrila.', 'Z nájemného 60 000 Kč dostane Anna 30 000 Kč, Boris 20 000 Kč a Cyril 10 000 Kč.'] },
+      { t: 'p', x: 'Přehlasovaný není bez ochrany. U významné záležitosti, nebo když mu rozhodnutí hrozí těžkou újmou, se může obrátit na soud. Má na to jen <b>30 dnů</b> od přijetí rozhodnutí, potom jeho právo zaniká. Nevěděl-li o rozhodování, běží lhůta, až se o něm dozvěděl nebo dozvědět mohl. Soud rozhodne na návrh i tehdy, když se potřebná většina vůbec nenajde, třeba při patu dvou polovičních vlastníků (§ 1139).' },
+      { t: 'def', term: 'Prodej podílu a předkupní právo (§ 1123–1124)', x: 'Svůj podíl smí každý prodat nebo darovat bez souhlasu ostatních.', items: ['předkupní právo mají ostatní jen tehdy, když vznik spoluvlastnictví <b>nemohli ovlivnit</b>, typicky po zdědění', 'trvá <b>6 měsíců</b> od vzniku spoluvlastnictví a platí i pro darování; tehdy podíl vykoupí za obvyklou cenu', 'neplatí při převodu jinému spoluvlastníkovi, manželovi, sourozenci nebo příbuznému v řadě přímé'] },
+      { t: 'p', x: 'Kdo si loď společně koupil, předkupní právo tedy ze zákona nemá, spoluvlastníky si přece vybral. Dědicové si je nevybrali, a proto jim zákon dává půl roku na to, aby mezi sebe nemuseli pustit cizího člověka.' },
+      { t: 'p', x: 'Ve spoluvlastnictví nemusí nikdo zůstat proti své vůli (§ 1140). Jen nesmí žádat o zrušení v nevhodnou dobu nebo proto, aby ostatním uškodil. Nejjednodušší je <b>dohoda všech</b>: věc si rozdělí, prodají ji a rozdělí si peníze, nebo si ji jeden nechá a ostatní vyplatí. U nemovitosti musí být dohoda písemná. Když se nedohodnou, rozhodne na návrh kohokoli z nich soud a drží se pevného pořadí.' },
+      { t: 'flow', title: 'Jak soud spoluvlastnictví vypořádá', steps: [
+        { h: 'Rozdělení věci', x: 'jde-li to bez podstatného snížení hodnoty (louku ano, dům obvykle ne)' },
+        { h: 'Přikázání za náhradu', x: 'věc dostane jeden nebo více spoluvlastníků a ostatní vyplatí' },
+        { h: 'Dražba', x: 'nechce-li věc nikdo, prodá se a výtěžek se rozdělí' }
+      ] },
+      { t: 'ex', x: 'Chalupa Anny, Borise a Cyrila má cenu 1 200 000 Kč a rozdělit ji nejde. Nechá-li si ji Anna, vyplatí Borisovi za jeho třetinu 400 000 Kč a Cyrilovi za šestinu 200 000 Kč. Výlučnou vlastnicí se stane vkladem do katastru.' },
+      { t: 'warn', x: 'Přednáška zmiňuje jen rozhodování většinou podílů. Ta stačí pro běžnou správu, ne pro významné záležitosti a zatížení věci.' }
     ] },
     { title: 'Nabytí a zánik vlastnictví', blocks: [
       { t: 'p', x: 'Vlastnické právo k věci lze nabýt různými právními způsoby – klíčové je rozlišit, zda vzniká nově a nezávisle na komkoli dřívějším (originárně), nebo zda přechází od předchozího vlastníka (derivativně), a v jakém okamžiku k nabytí dochází.' },
@@ -299,6 +323,8 @@ registerTopic({
     { q: 'Jaký je rozdíl mezi závdavkem a zálohou?', a: 'Závdavek potvrzuje uzavření smlouvy a je jistotou, že závazek bude splněn. Nesplní-li ten, kdo ho dal, druhá strana si ho může ponechat; nesplní-li příjemce, lze po něm chtít dvojnásobek, nebo splnění dluhu, a není-li už možné, náhradu škody. Záloha je předem poskytnutá část plnění (ceny) – není to zajištění.' },
     { q: 'Vysvětlete pojmy beneficient a obmyšlený.', a: 'Svěřenský fond: majetek je vyčleněn k určitému účelu, i jen na omezenou dobu, a spravuje ho svěřenský správce. Beneficient je osoba, v jejíž prospěch je majetek spravován; obmyšlený je možný příjemce plnění z fondu.' },
     { q: 'Co je vlastnictví a jak se nabývá?', a: 'Vlastnictví (§ 1011) je přímé a výlučné právní panství nad věcí, nejsilnější věcné právo; vlastník s věcí v mezích práva libovolně nakládá a vylučuje ostatní. Nabytí <b>originární</b> (přivlastnění, nález, přírůstek, vydržení, nová věc) nebo <b>derivativní</b> (smlouva, dědění). Smlouvou se nemovitost nabývá vkladem do katastru, jednotlivě určená movitá věc už účinností smlouvy, neujednají-li si strany něco jiného.' },
+    { q: 'Jak se rozhoduje ve spoluvlastnictví a jak se ruší?', a: 'Hlasuje se podle velikosti podílů: běžná správa více než polovina, významná záležitost alespoň dvě třetiny, zatížení věci zásadně všichni. Nikdo nemůže být nucen ve spoluvlastnictví setrvat. Zrušit ho lze dohodou všech, jinak rozhodne soud v pořadí: rozdělení věci, přikázání za náhradu, dražba.' },
+    { q: 'Mají spoluvlastníci předkupní právo?', a: 'Jen výjimečně: nemohli-li vznik spoluvlastnictví ovlivnit (typicky dědění), a to 6 měsíců od jeho vzniku. Neplatí při převodu jinému spoluvlastníkovi, manželovi, sourozenci nebo příbuznému v řadě přímé (§ 1124).' },
     { q: 'Vyjmenujte věcná práva k věci cizí a stručně je charakterizujte.', a: 'Právo stavby (stavba na cizím pozemku, je nemovitost), věcná břemena (služebnost – vlastník trpí nebo se zdržuje; reálné břemeno – vlastník aktivně plní), zástavní právo (zajištění dluhu, uspokojení z výtěžku zástavy) a zadržovací právo (zadržení cizí movité věci k zajištění dluhu).' },
     { q: 'Čím se liší držba od vlastnictví a držitel od detentora?', a: 'Držba je faktický výkon práva pro sebe (faktická moc + vůle mít věc jako vlastní); vlastnictví je právo. Má se za to, že držba je řádná, poctivá a pravá. Detentor (nájemce, vypůjčitel) drží věc pro jiného, <i>(doplněno)</i> a proto nevydrží. Poctivá a pravá držba s právním důvodem vede po 3 / 10 letech k vydržení.' },
     { q: 'Pepovi někdo zadržuje jeho jízdní kolo a Pepovu sousedovi zasahuje do pozemku sousední stavba. Jakou žalobou se budou bránit?', a: 'Při neprávě zadržované věci vlastnickou (reivindikační) žalobou – o vydání kola. Při zásahu stavby, imisí a podobně zápůrčí (negatorní) žalobou – o zdržení se rušení a odstranění následků.' },
