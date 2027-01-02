@@ -410,47 +410,40 @@ const ZPN = (() => {
     text(20, 228, 'Odvolání má odkladný účinek (rozhodnutí nenabude právní moci). Dovolání na právní moc ani vykonatelnost nemá vliv.', 'sm mu'));
 
   // ---- Správní právo ----
-  const verejnaSprava = () => svg(760, 250,
+  const verejnaSprava = () => svg(760, 266,
     box(280, 10, 200, 46, 'fD', 'Veřejná správa', 'správa ve veřejném zájmu') +
-    line(380, 56, 380, 70, 'ln') + line(190, 70, 570, 70, 'ln') + line(190, 70, 190, 84, 'ln', 'end') + line(570, 70, 570, 84, 'ln', 'end') +
-    box(80, 84, 220, 46, 'fA', 'Státní správa', 'vykonává stát') + box(460, 84, 220, 46, 'fW', 'Samospráva', 'veřejnoprávní korporace') +
-    text(20, 154, '• vláda, ministerstva', 'sm') + text(20, 172, '• jiné ústřední správní úřady (ČSÚ, ČÚZK…)', 'sm') +
-    text(20, 190, '• úřady s celostátní působností (ČOI)', 'sm') + text(20, 208, '• územní úřady (finanční, úřady práce)', 'sm') +
-    line(500, 130, 420, 150, 'ln', 'end') + line(570, 130, 570, 150, 'ln', 'end') + line(640, 130, 715, 150, 'ln', 'end') +
-    box(360, 150, 120, 46, 'b', 'Územní', 'obce, kraje') + box(510, 150, 120, 46, 'b', 'Zájmová', 'svazy, společenstva') + box(650, 150, 100, 46, 'b', 'Profesní', 'komory') +
-    text(560, 222, 'obec / kraj: samostatná působnost (vlastní věci)', 'c sm') + text(560, 240, '+ přenesená působnost (státní správa)', 'c sm tA'));
+    line(380, 56, 380, 70, 'ln') + line(190, 70, 570, 70, 'ln') + line(190, 70, 190, 90, 'ln', 'end') + line(570, 70, 570, 90, 'ln', 'end') +
+    box(80, 92, 220, 46, 'fA', 'Státní správa', 'vykonává stát') + box(460, 92, 220, 46, 'fW', 'Samospráva', 'veřejnoprávní korporace') +
+    rows(20, 162, ['• vláda, ministerstva', '• jiné ústřední správní úřady (ČSÚ, ČÚZK…)', '• úřady s celostátní působností (ČOI)', '• územní úřady (finanční, úřady práce)'], 'sm', 18) +
+    line(510, 138, 430, 164, 'ln', 'end') + line(570, 138, 570, 164, 'ln', 'end') + line(630, 138, 700, 164, 'ln', 'end') +
+    box(360, 166, 120, 46, 'b', 'Územní', 'obce, kraje') + box(506, 166, 128, 46, 'b', 'Zájmová', 'svazy, společenstva') + box(650, 166, 100, 46, 'b', 'Profesní', 'komory') +
+    text(560, 238, 'obec / kraj: samostatná působnost (vlastní věci)', 'c sm') + text(560, 256, '+ přenesená působnost (státní správa)', 'c sm tA'));
 
-  const obecKraj = () => svg(760, 268,
-    text(190, 20, 'OBEC (zákon 128/2000 Sb.)', 'c bd tD') + text(570, 20, 'KRAJ (zákon 129/2000 Sb.)', 'c bd tW') + line(380, 10, 380, 260, 'ln ds') +
-    box(60, 32, 260, 46, 'fD', 'Zastupitelstvo', 'volený orgán; volí starostu a radu') +
-    box(60, 98, 260, 46, 'b', 'Rada obce', 'výkonný; lichý počet 5–11 členů') +
-    box(60, 164, 260, 46, 'b', 'Starosta', 'zastupuje obec navenek') +
-    text(190, 232, 'výbory: finanční a kontrolní vždy;', 'c sm') + text(190, 250, 'pro národnostní menšiny při ≥ 10 %', 'c sm') +
-    box(440, 32, 260, 46, 'fW', 'Zastupitelstvo', 'max. 65 členů; volí hejtmana a radu') +
-    box(440, 98, 260, 46, 'b', 'Rada kraje', '9 členů (≤ 600 tis. obyv.), jinak 11') +
-    box(440, 164, 260, 46, 'b', 'Hejtman + krajský úřad', 'navenek · úřední agenda') +
-    text(570, 232, 'výbory: finanční, kontrolní, pro výchovu,', 'c sm') + text(570, 250, 'vzdělávání a zaměstnanost; menšiny při ≥ 5 %', 'c sm') +
-    line(190, 78, 190, 98, 'ln', 'end') + line(190, 144, 190, 164, 'ln', 'end') + line(570, 78, 570, 98, 'ln', 'end') + line(570, 144, 570, 164, 'ln', 'end'));
-
-  const spravniStadia = () => {
-    const S = [['1 Zahájení', 'na návrh / z moci úřední', 'b'], ['2 Podklady', 'důkazy, jednání, spis', 'b'], ['3 Rozhodnutí', 'výrok, odůvodnění…', 'fD'], ['4 Přezkoumání', 'opravné / dozorčí', 'fW'], ['5 Výkon', 'správní exekuce', 'fA']];
-    let o = '';
-    S.forEach(([h, s, c], i) => { const x = 10 + i * 150; o += box(x, 30, 140, 56, c, h, s); if (i < 4) o += line(x + 140, 58, x + 150, 58, 'ln', 'end'); });
-    o += text(380, 18, 'STÁDIA SPRÁVNÍHO ŘÍZENÍ (správní řád 500/2004 Sb.)', 'c sm mu');
-    o += text(310, 110, 'odvolání do 15 dnů', 'sm tW') + text(460, 110, 'nemusí nastat:', 'sm tA') + text(460, 126, 'dobrovolné splnění,', 'sm') + text(460, 142, 'rozhodnutí jen o právech', 'sm');
-    o += text(10, 110, 'žádost: rozhoduje obsah,', 'sm') + text(10, 126, 'ne forma podání', 'sm');
-    return svg(760, 152, o);
+  const obecKraj = () => {
+    const half = (x, head, c, hc, z, a, b, extra) => text(x + 175, 20, head, 'c bd ' + hc) + box(x, 32, 350, 48, c, 'Zastupitelstvo', z) +
+      line(x + 85, 80, x + 85, 116, 'ln', 'end') + text(x + 95, 102, 'volí', 'sm mu') + line(x + 265, 80, x + 265, 116, 'ln', 'end') + text(x + 275, 102, 'volí', 'sm mu') +
+      card(x, 118, 170, 66, 'b', ...a) + card(x + 180, 118, 170, 66, 'b', ...b) + rows(x, 210, extra);
+    return svg(760, 284, line(380, 10, 380, 276, 'ln ds') +
+      half(10, 'OBEC (zákon 128/2000 Sb.)', 'fD', 'tD', 'volí ho občané obce', ['Rada obce', ['výkonný orgán', '5–11 členů, lichý počet']], ['Starosta', ['zastupuje obec', 'navenek']], ['Méně než 15 zastupitelů: rada se nevolí.', 'Výbory vždy: finanční a kontrolní.', 'Výbor pro národnostní menšiny: aspoň 10 %', 'občanů a písemná žádost spolku.']) +
+      half(400, 'KRAJ (zákon 129/2000 Sb.)', 'fW', 'tW', 'volí ho občané kraje, nejvýš 65 členů', ['Rada kraje', ['výkonný orgán', '9 nebo 11 členů']], ['Hejtman', ['zastupuje kraj', 'navenek']], ['Krajský úřad: ředitele jmenuje hejtman.', 'Výbory vždy: finanční, kontrolní a pro výchovu,', 'vzdělávání a zaměstnanost.', 'Menšiny: aspoň 5 % a písemná žádost spolku.']));
   };
 
-  const prezkumSpravni = () => svg(760, 230,
-    box(250, 10, 260, 46, 'fD', 'Přezkoumání správního aktu', 'vyšší orgán vůči nižšímu') +
-    line(380, 56, 380, 70, 'ln') + line(190, 70, 570, 70, 'ln') + line(190, 70, 190, 84, 'ln', 'end') + line(570, 70, 570, 84, 'ln', 'end') +
-    box(60, 84, 260, 46, 'fW', 'Opravné prostředky', 'podává účastník (dispoziční úkon)') +
-    box(440, 84, 260, 46, 'fA', 'Dozorčí prostředky', 'z moci úřední (ex offo); účastník jen podnět') +
-    text(60, 152, 'řádné (proti nepravomocnému):', 'sm bd') + text(60, 170, 'odvolání · rozklad · odpor', 'sm') +
-    text(60, 194, 'mimořádné (proti pravomocnému):', 'sm bd') + text(60, 212, 'obnova řízení na návrh účastníka', 'sm') +
-    text(440, 152, 'přezkumné řízení', 'sm') + text(440, 170, 'obnova řízení zahájená správním orgánem', 'sm') +
-    text(440, 200, 'autoremedura (§ 87): orgán I. stupně sám', 'sm mu') + text(440, 218, 'vyhoví odvolání, nikomu nevznikne újma', 'sm mu'));
+  const spravniStadia = () => {
+    const S = [['1 Zahájení', ['na žádost, nebo', 'z moci úřední'], 'b', ['rozhoduje obsah', 'podání, ne forma']], ['2 Podklady', ['důkazy, jednání,', 'spis'], 'b', ['účastník se k nim', 'může vyjádřit']], ['3 Rozhodnutí', ['výrok, odůvodnění,', 'poučení'], 'fD', ['odvolání zpravidla', 'do 15 dnů', 'od oznámení']], ['4 Přezkoumání', ['opravné a dozorčí', 'prostředky'], 'fW', ['nemusí nastat:', 'jen když se někdo', 'brání nebo zasáhne', 'dozorčí orgán']], ['5 Výkon', ['správní exekuce'], 'fA', ['nemusí nastat:', 'jen když povinnost', 'nikdo nesplnil', 'dobrovolně']]];
+    let o = '';
+    S.forEach(([h, s, c, n], i) => { const x = 10 + i * 153; o += card(x, 14, 128, 66, c, h, s); if (i < 4) o += line(x + 128, 47, x + 151, 47, 'ln', 'end'); o += rows(x + 64, 102, n, 'c sm'); });
+    return svg(760, 164, o);
+  };
+
+  const prezkumSpravni = () => svg(760, 292,
+    box(240, 10, 280, 46, 'fD', 'Přezkoumání správního rozhodnutí', 'zpravidla vyšší úřad vůči nižšímu') +
+    line(380, 56, 380, 70, 'ln') + line(190, 70, 570, 70, 'ln') + line(190, 70, 190, 88, 'ln', 'end') + line(570, 70, 570, 88, 'ln', 'end') +
+    box(20, 90, 340, 46, 'fW', 'Opravné prostředky', 'podává účastník') +
+    box(400, 90, 340, 46, 'fA', 'Dozorčí prostředky', 'z moci úřední, účastník dá jen podnět') +
+    text(20, 160, 'řádné (proti nepravomocnému):', 'sm bd') + text(20, 177, 'odvolání · rozklad · odpor', 'sm') +
+    text(400, 160, 'přezkumné řízení', 'sm') + text(400, 177, 'obnova řízení zahájená úřadem', 'sm') +
+    line(56, 186, 56, 208, 'ln', 'end') + card(20, 210, 340, 40, 'pd', 'Autoremedura (§ 87)', ['prvoinstanční úřad sám plně vyhoví odvolání']) +
+    text(20, 274, 'mimořádné (proti pravomocnému):', 'sm bd') + text(234, 274, 'obnova řízení na žádost', 'sm'));
 
   // ---- Mezinárodní právo a EU ----
   const mpvMps = () => svg(760, 236,

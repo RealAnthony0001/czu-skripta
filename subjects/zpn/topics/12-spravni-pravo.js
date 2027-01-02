@@ -96,7 +96,7 @@ registerTopic({
         { h: 'Samostatná', items: ['pravomoc vymezená zákonem – vlastní záležitosti', 'hospodaření s majetkem, rozpočet', 'správa školních zařízení, požární ochrana, místní poplatky', 'obecně závazné vyhlášky, zřizování PO'] },
         { h: 'Přenesená', items: ['výkon <b>státní správy</b> svěřený obci', 'orgány obce podřízeny a kontrolovány státní správou', 'živnostenská správa, evidence obyvatel, matriky', 'územní a stavební řízení'] }
       ] },
-      { t: 'svg', title: 'Orgány obce a kraje', x: ZPN.obecKraj(), cap: 'Vlevo obec, vpravo kraj. V každém sloupci shora: volené zastupitelstvo, výkonná rada a monokratický představitel (starosta, hejtman s krajským úřadem). Šipky ukazují, kdo koho volí. Dole povinné výbory a hranice pro výbor pro národnostní menšiny.' },
+      { t: 'svg', title: 'Orgány obce a kraje', x: ZPN.obecKraj(), cap: 'Vlevo obec, vpravo kraj. Obě šipky vedou ze zastupitelstva: volí radu i starostu, v kraji radu i hejtmana. Rada tedy starostu ani hejtmana nevolí. Pod boxy jsou povinné výbory a další pravidla.' },
       { t: 'table', head: ['Orgán obce', 'Postavení'], rows: [
         ['<b>Zastupitelstvo</b> (volené)', 'počet členů podle počtu obyvatel a velikosti obvodu; schvaluje program rozvoje, územní plán, rozpočet; zřizuje fondy, příspěvkové organizace a obecní policii; vydává obecně závazné vyhlášky; volí starostu, místostarostu a radu'],
         ['<b>Rada obce</b> (výkonná)', 'starosta, místostarosta a další radní. Volí se lichý počet 5–11 členů, nejvýše třetina zastupitelstva. Při <b>méně než 15</b> zastupitelích se rada nevolí, při 15 má právě 5 členů.'],
@@ -184,7 +184,7 @@ registerTopic({
     ] },
     { title: 'Stádia správního řízení', blocks: [
       { t: 'p', x: 'Řízení může začít žádostí nebo z moci úřední. Úřad pak shromáždí podklady a rozhodne. Přezkum ani nucený výkon nenásledují automaticky. Záleží na tom, zda se někdo brání, zda zasáhne dozorčí orgán a zda vůbec zbývá nějaká nesplněná povinnost.' },
-      { t: 'svg', title: 'Pět stádií správního řízení', x: ZPN.spravniStadia(), cap: 'Řízení postupuje zleva doprava: zahájení, zjišťování podkladů, vydání rozhodnutí (modře), přezkoumání opravnými či dozorčími prostředky (oranžově) a výkon rozhodnutí (červeně). Popisky pod boxy upozorňují na pravidla k jednotlivým stádiím; poslední dvě stádia nastat nemusí.' },
+      { t: 'svg', title: 'Pět stádií správního řízení', x: ZPN.spravniStadia(), cap: 'Čti zleva doprava. První tři stádia proběhnou v běžném řízení vždy, čtvrté a páté nastat nemusí. Pod každým boxem je, na co si v něm dát pozor.' },
       { t: 'ex', x: 'Jana chce před kavárnu na obecní chodník postavit několik stolků.', items: [
         '<b>Zahájení.</b> Řízení začíná dnem, kdy příslušný obecní úřad dostane její žádost o povolení zvláštního užívání místní komunikace.',
         '<b>Podklady.</b> Z žádosti není jasná šířka průchodu. Úřad vyzve Janu k doplnění a Jana dodá plánek.',
@@ -219,7 +219,7 @@ registerTopic({
     ] },
     { title: 'Přezkoumání: opravné a dozorčí prostředky', blocks: [
       { t: 'p', x: 'Správní rozhodnutí nemusí být konečné – správní řád dává možnost jeho zákonnost i správnost přezkoumat u nadřízeného orgánu. Podle toho, zda přezkum vyvolá sám účastník, nebo úřad z moci úřední, rozlišujeme prostředky <b>opravné</b> a <b>dozorčí</b>.' },
-      { t: 'svg', title: 'Opravné × dozorčí prostředky', x: ZPN.prezkumSpravni(), cap: 'Přezkoumání správního aktu vykonávají instančně vyšší orgány vůči nižším (víceinstanční princip). Vlevo opravné prostředky, které podává účastník, rozdělené na řádné a mimořádné; vpravo dozorčí prostředky, které orgán uplatňuje z moci úřední. Dole vpravo autoremedura.' },
+      { t: 'svg', title: 'Opravné × dozorčí prostředky', x: ZPN.prezkumSpravni(), cap: 'Rozhoduje, kdo přezkum spustí. Vlevo ho vyvolá účastník, vpravo úřad sám. Čárkovaně je výjimka u odvolání: úřad, který rozhodl, může odvolateli sám plně vyhovět, pokud tím nikomu jinému neublíží.' },
       { t: 'versus', title: 'Opravné × dozorčí prostředky', x: 'Rozdíl je v tom, kdo přezkum spustí. Opravný prostředek je dispoziční úkon účastníka – je na něm, zda ho podá, a směřuje ke zrušení nebo změně rozhodnutí. Dozorčí prostředek uplatňuje správní orgán z moci úřední; účastník může dát jen podnět, ale nárok na zahájení nemá. Když Pepa nesouhlasí s pokutou, podá odvolání (opravný prostředek); když nadřízený úřad sám zjistí, že pravomocné rozhodnutí je nezákonné, zahájí přezkumné řízení (dozorčí prostředek).', cols: [
         { h: 'Opravné prostředky', items: ['podání <b>účastníka</b> (dispoziční úkon)', '<b>řádné</b> – proti nepravomocnému: odvolání, rozklad, odpor', '<b>mimořádné</b> – proti pravomocnému: obnova řízení na návrh účastníka'] },
         { h: 'Dozorčí prostředky', items: ['úkon orgánu <b>ex offo</b>', 'účastník může podat jen <b>podnět</b>', 'přezkumné řízení, obnova řízení zahájená orgánem'] }
