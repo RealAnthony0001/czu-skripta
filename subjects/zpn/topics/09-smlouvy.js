@@ -83,6 +83,14 @@ registerTopic({
       { t: 'p', x: '<b>Zvláštní způsoby uzavření</b>: dražba (smlouva je uzavřena příklepem, § 1771), veřejná soutěž (vyhlašovatel vyzve neurčité osoby k podání nejvhodnější nabídky, § 1772), veřejná nabídka (nabídka neurčitým osobám, § 1780).' },
       { t: 'ex', x: 'Eshop vystaví notebook za 20 000 Kč. Zákazník napíše: „Beru ho, ale s dopravou zdarma.“ Jde o akceptaci s dodatkem, tedy o <b>novou nabídku</b> – smlouva zatím nevznikla. Teprve když prodejce souhlasí, je smlouva uzavřena.' }
     ] },
+    { title: 'Obsah a forma smlouvy', blocks: [
+      { t: 'p', x: 'Obsahem smlouvy jsou <b>práva a povinnosti stran</b>: kdo má co dát, udělat, strpět nebo čeho se zdržet. V mezích zákona si je strany určují samy. Nemusejí přitom napsat všechno. Musejí se dohodnout na tom nejdůležitějším a zbytek, který si neujednají, za ně doplní zákon. Když si například neřekneš, kdy má prodejce kolo předat, smlouva kvůli tomu neztroskotá, jen se použije zákonné pravidlo.' },
+      { t: 'def', term: 'Složky obsahu smlouvy (doplněno)', x: 'Ujednání se rozlišují podle toho, zda se bez nich smlouva obejde.', items: ['<b>podstatné</b>: bez nich smlouva daného typu nevznikne (u koupě věc a zaplacení ceny, u nájmu věc k užívání a nájemné)', '<b>pravidelné</b>: ve smlouvách obvykle bývají; když chybějí, platí pravidlo ze zákona (doba a místo plnění)', '<b>nahodilé</b>: platí, jen když si je strany výslovně ujednají (smluvní pokuta, výhrada vlastnictví)'] },
+      { t: 'p', x: 'Jednotlivé smlouvy se pak liší v několika ohledech. Plnění může být <b>úplatné</b> (prodej), nebo <b>bezúplatné</b> (dar) a může spočívat v konání (oprava auta) i v nekonání (slib, že nebudu konkurovat). Smlouva může být na <b>dobu určitou</b>, nebo <b>neurčitou</b>. <b>Pojmenovaná</b> (nominátní) smlouva má svůj typ v zákoně, třeba kupní nebo nájemní. <b>Nepojmenovaná</b> (inominátní) v zákoně není, uzavřít ji ale smíš také (§ 1746 odst. 2); příkladem je leasing.' },
+      { t: 'def', term: 'Forma smlouvy', x: 'Způsob, jakým strany svou vůli projeví: <b>písemně</b>, <b>ústně</b>, nebo <b>konkludentně</b> (chováním). Zásadně si ji volí samy (§ 559).', items: ['<b>písemnou</b> formu vyžaduje zákon tam, kde jde o hodně: převod nemovitosti (§ 560), nájem bytu (§ 2237), ručitelské prohlášení (§ 2018)', '<b>veřejná listina</b> (notářský zápis) je nejpřísnější, např. u dědické smlouvy nebo smlouvy o majetkovém režimu manželů', 'písemnou formu si mohou strany předepsat i samy'] },
+      { t: 'p', x: 'Co když předepsaná forma chybí? Smlouva je neplatná, ledaže strany vadu dodatečně napraví (§ 582), například ústní dohodu sepíšou. Mírnější je zákon tam, kde si formu předepsaly samy strany nebo ji vyžaduje část OZ o závazcích: po plnění už se na vadu formy nikdo odvolat nemůže. Stejná logika platí pro <b>změny smlouvy</b> (§ 564). Předepsal-li formu zákon, mění se smlouva ve stejné nebo přísnější formě. Zvolily-li si ji strany, lze smlouvu změnit i jinak, pokud to samy nevyloučily.' },
+      { t: 'ex', x: '<b>Rohlík</b>: stačí ho mlčky položit na pás a zaplatit, smlouva platí. <b>Kolo</b>: kupní smlouva, ve které chybí den předání, platí a den doplní zákon. <b>Byt</b>: ústní dohoda o koupi je neplatná, i kdyby ji slyšelo deset svědků.' }
+    ] },
     { title: 'Před uzavřením: jednání, neúplná smlouva, změna okolností', blocks: [
       { t: 'p', x: 'Smlouva nevzniká najednou, předchází jí jednání. I v této době platí pravidla: nikdo nemusí smlouvu uzavřít, ale nesmí jednání jen předstírat ani zamlčet důležité informace. Další instituty řeší, co dělat, když se strany na něčem nedohodly nebo když se po uzavření změnily poměry. Obecně platí, že smlouva trvá a riziko změny nese každý sám; zákon zasahuje jen u podstatných a nepředvídatelných změn.' },
       { t: 'table', head: ['Institut', 'Obsah'], rows: [
@@ -95,14 +103,7 @@ registerTopic({
         ['<b>Změna okolností</b> (§ 1764 an.)', 'podstatná změna založí hrubý nepoměr v právech a povinnostech nebo neúměrně zvýší náklady či sníží hodnotu plnění; nešlo ji předpokládat ani ovlivnit → právo domáhat se obnovení jednání o smlouvě. Lze se jí vyhnout doložkou o převzetí nebezpečí změny okolností (§ 1765 odst. 2)'],
         ['<b>Neúměrné zkrácení</b> (§ 1793)', 'zásada ekvivalence plnění: je-li plnění v hrubém nepoměru k protiplnění, může zkrácená strana žádat zrušení smlouvy a navrácení do původního stavu, ledaže druhá strana doplní, oč byla zkrácena (cena obvyklá v době a místě uzavření); neplatí, pokud druhá strana o nepoměru nevěděla ani vědět nemusela']
       ] },
-      { t: 'warn', x: 'Slajd 3. semináře uvádí § 1726 jako příklad <b>relativní neplatnosti</b>. Ve skutečnosti § 1726 řeší <b>neúplnou smlouvu</b> (viz tabulka). Příklady <b>absolutní neplatnosti</b> ze stejného slajdu jsou správné: nedodržení povinné (písemné) formy a nedostatek svéprávnosti.' },
-      { t: 'table', head: ['Hledisko', 'Varianta'], rows: [
-        ['Plnění', 'konání × nekonání; úplatné × bezúplatné'],
-        ['Doba trvání', 'na dobu určitou × neurčitou'],
-        ['Forma', 'písemná × ústní × konkludentní'],
-        ['Smluvní typ', 'pojmenovaná (nominátní) smlouva obsahuje podstatné náležitosti dané zákonem × nepojmenovaná (inominátní), např. leasing'],
-        ['Postavení stran', 'obecná smlouva × adhezní × spotřebitelská (podnikatel × spotřebitel)']
-      ] }
+      { t: 'warn', x: 'Slajd 3. semináře uvádí § 1726 jako příklad <b>relativní neplatnosti</b>. Ve skutečnosti § 1726 řeší <b>neúplnou smlouvu</b> (viz tabulka). Příklady <b>absolutní neplatnosti</b> ze stejného slajdu jsou správné: nedodržení povinné (písemné) formy a nedostatek svéprávnosti.' }
     ] },
     { title: 'Změny závazku', blocks: [
       { t: 'p', x: 'Závazek nemusí po vzniku zůstat beze změny. Smluvní strany si mohou změnu ujednat podle zásady autonomie vůle; dohodou lze změnit závazek ze smlouvy i z jiné skutečnosti (např. z deliktu).' },
@@ -154,7 +155,8 @@ registerTopic({
     'Míchání <b>zajištění</b> (náhradní zdroj uspokojení: zástava, ručení, jistota, závdavek) a <b>utvrzení</b> (smluvní pokuta, uznání dluhu, úrok z prodlení).',
     'Smluvní pokuta nenahrazuje splnění dluhu (kromě nepravé pokuty) a při jejím ujednání nelze požadovat navíc náhradu škody; soud může nepřiměřenou pokutu snížit.',
     'Započtení: nelze započíst nejisté či neurčité pohledávky ani výživné pro nezletilého; stačí, že dluh započítávajícího je <b>splnitelný</b> (nemusí být splatný).',
-    'Smlouva může být uzavřena i konkludentně (plněním); neplatí ale, že mlčení je souhlas.'
+    'Smlouva může být uzavřena i konkludentně (plněním); neplatí ale, že mlčení je souhlas.',
+    'Smlouva není neúplná jen proto, že v ní něco chybí. Bez <b>podstatných</b> složek nevznikne, ostatní doplní zákon.'
   ],
   qa: [
     { q: 'Rozdíl mezi absolutními a relativními majetkovými právy.', a: '<b>Absolutní</b> působí vůči všem (erga omnes) – vlastnictví a další věcná práva. <b>Relativní</b> působí jen mezi stranami závazku (inter partes) – pohledávka věřitele vůči dlužníkovi, vzniká ze smlouvy, deliktu a jiných skutečností.' },
@@ -165,6 +167,8 @@ registerTopic({
     { q: 'Kdy je projev vůle ofertou?', a: 'Obsahuje-li podstatné náležitosti smlouvy tak, aby šla přijmout jednoduše a nepodmíněně, a plyne-li z něj vůle navrhovatele být vázán (§ 1732). Reklama, katalog nebo vystavení zboží s cenou je nabídkou s výhradou zásob; veřejný příslib a výzva k podání nabídek ne.' },
     { q: 'Co je předsmluvní odpovědnost a kdy vznikne?', a: 'Odpovědnost za škodu z bezdůvodného ukončení jednání o smlouvě (§ 1729), pokud se uzavření jevilo jako vysoce pravděpodobné. Výše je omezena ztrátou z obdobných případů; patří sem náklady i ušlý zisk.' },
     { q: 'Co je neúplná smlouva?', a: 'Strany považují smlouvu za uzavřenou, ač neujednaly všechny náležitosti; hledí se na ni jako na uzavřenou, lze-li předpokládat, že by vznikla i bez nich (podle následného chování). Netýká se podstatných náležitostí (§ 1726).' },
+    { q: 'Co tvoří obsah smlouvy?', a: 'Práva a povinnosti stran. Složky jsou podstatné (bez nich smlouva daného typu nevznikne: u koupě věc a cena), pravidelné (když chybějí, doplní je zákon: doba a místo plnění) a nahodilé (platí jen při výslovném ujednání: smluvní pokuta).' },
+    { q: 'Jakou formu může mít smlouva a co se stane, když předepsaná forma chybí?', a: 'Písemnou, ústní nebo konkludentní; strany si ji zásadně volí. Písemnou vyžaduje zákon např. u převodu nemovitosti a nájmu bytu. Bez předepsané formy je smlouva neplatná, ledaže strany vadu zhojí (§ 582). U formy, kterou si strany zvolily nebo kterou vyžaduje čtvrtá část OZ, nelze neplatnost namítat, jakmile se plnilo.' },
     { q: 'Jak lze závazek změnit?', a: 'V subjektech: cese, postoupení smlouvy, převzetí dluhu, přistoupení k dluhu. V obsahu: novace (privativní i kumulativní) a narovnání.' },
     { q: 'Jak zanikne závazek?', a: 'Splněním, dohodou, započtením, zaplacením odstupného, splynutím, prominutím dluhu, výpovědí, odstoupením od smlouvy, následnou nemožností plnění; smrtí jen tam, kde plnění mělo být osobní.' },
     { q: 'Jaké podmínky musí splnit jednostranné započtení?', a: 'Započítávající má splatnou pohledávku vůči druhé straně a jeho dluh je splnitelný (nemusí být splatný). Nelze započítat pohledávky nejisté či neurčité (§ 1987) ani výživné pro nezletilého (§ 1988).' },
