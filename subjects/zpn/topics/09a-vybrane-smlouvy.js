@@ -17,11 +17,11 @@ registerTopic({
     '<b>Kupní smlouva</b> (§ 2079–2183): odevzdat věc a umožnit nabýt vlastnictví × převzít a zaplatit cenu; nebezpečí škody u movité věci přechází <b>převzetím</b>; u nemovitosti písemně + vklad do katastru.',
     '<b>Vady u spotřebitele</b>: vytknout lze vadu, která se projeví do <b>2 let</b>, do <b>1 roku</b> se má za to, že tu byla od začátku; po opravě 3 roky (smlouvy od 1. 1. 2027). Nejdřív oprava, nebo nová věc, teprve pak sleva či odstoupení. <b>Mimo spotřebitele</b> záleží na tom, zda jde o podstatné, nebo nepodstatné porušení.',
     '<b>Vedlejší ujednání</b> (§ 2132–2157) jsou dobrovolná: <b>prodávajícího</b> chrání výhrada vlastnictví, zpětná koupě a výhrada lepšího kupce, <b>kupujícího</b> zpětný prodej a koupě na zkoušku, <b>zájemce</b> předkupní právo; cenová doložka dělí riziko zdražení.',
-    '<b>Smlouva o dílo</b> (§ 2586 an.): zhotovitel na svůj náklad a nebezpečí × objednatel převezme a zaplatí; dílo je provedeno, je-li <b>dokončeno a předáno</b>; skryté vady stavby 5 let.',
+    '<b>Smlouva o dílo</b> (§ 2586 an.): zhotovitel na svůj náklad a nebezpečí × objednatel převezme a zaplatí; dílo je provedeno, je-li <b>dokončeno a předáno</b>; skryté vady stavby oznámit bez zbytečného odkladu, nejpozději do 5 let.',
     '<b>Nájem</b> (§ 2201 an.): dočasné užívání za nájemné; výpověď nájmu na dobu neurčitou 1 měsíc (movitá) / 3 měsíce (nemovitá); <b>byt</b> § 2235–2301 (písemně, faktický nájem po 3 letech), <b>nebytový prostor</b> § 2302–2315.',
     '<b>Pacht</b> (§ 2332 an.): užívání i požívání věci; výpověď pachtu na dobu neurčitou 6 měsíců, konec pachtovního roku.',
     '<b>Darování</b> (§ 2055 an.): bezúplatně; písemně u věcí zapsaných ve veřejném seznamu; odvolání pro hrubý nevděk (1 rok) a nezaviněnou nouzi dárce.',
-    '<b>Koupě nemovitosti</b>: prověřit list vlastnictví → písemná smlouva s ověřenými podpisy → úschova ceny → návrh na vklad (2 000 Kč) → vlastnictví zpětně ke dni podání návrhu.'
+    '<b>Koupě nemovitosti</b>: prověřit list vlastnictví → písemná smlouva s ověřenými podpisy → úschova ceny → návrh na vklad (2 000 Kč) → vlastnictví vkladem zpětně k doručení návrhu → uvolnění ceny z úschovy.'
   ],
   sections: [
     { title: 'Kupní smlouva: základ', blocks: [
@@ -77,19 +77,21 @@ registerTopic({
       { t: 'tip', x: 'Zpětná koupě × předkupní právo: u zpětné koupě si o věc řekneš sám, kdy chceš. Předkupní právo čeká, až se vlastník rozhodne prodávat.' }
     ] },
     { title: 'Koupě nemovitosti: katastr a vklad', blocks: [
-      { t: 'p', x: 'Při koupi nemovitosti evidované v katastru je důležité rozlišit podpis kupní smlouvy a vklad vlastnického práva. Smlouva zachycuje dohodu stran a slouží jako podklad pro zápis. V časovém přehledu proto sleduj zvlášť převod vlastnictví a okamžik uvolnění kupní ceny z úschovy.' },
+      { t: 'p', x: 'U koupě rohlíku se zaplacení a předání stane v jednu chvíli. U bytu ne: smlouvu podepíšeš v pondělí, ale vlastníkem jsi, až když vlastnictví zapíše katastrální úřad. Mezitím hrozí riziko oběma stranám. Kupující by mohl zaplatit a byt nezískat, prodávající by mohl převést byt a peníze nedostat. Proto cenu po tu dobu drží někdo třetí v úschově a uvolní ji až po zápisu.' },
       { t: 'svg', title: 'Koupě nemovitosti krok za krokem', x: ZPN.koupeNemovitosti(), cap: 'Šest kroků od prověření nemovitosti po vlastnictví kupujícího. Žlutě je smlouva, růžově úschova ceny, červeně řízení v katastru, modře výsledek. Peníze se uvolní až podle podmínek smlouvy – nikoli hned po podpisu.' },
       { t: 'def', term: 'Katastr nemovitostí', x: 'Veřejný seznam k evidenci nemovitých věcí na území ČR a právních vztahů k nim.', items: ['eviduje soupis, popis, geometrické zobrazení a polohu nemovitostí podle katastrálních území', 'vedou ho správní orgány: ČÚZK (ústřední správní úřad), zeměměřický úřad, zeměměřické a katastrální inspektoráty a katastrální úřady', 'zákon č. 256/2013 Sb. o katastru nemovitostí a prováděcí vyhlášky (357/2013, 358/2013; vzor formuláře návrhu: 359/2013 Sb.)'] },
       { t: 'table', head: ['Zásada katastru', 'Obsah'], rows: [
-        ['Materiální publicita', 'kdo je zapsán, je vlastník (dobrá víra); věcné právo k nemovitosti se musí zapsat; obrana: poznámka spornosti'],
-        ['Intabulační', 'právo vzniká až <b>vkladem</b> (zápisem); poplatek 2 000 Kč; záznamy jsou omezené'],
-        ['Priority', 'rozhoduje pořadí zápisů – právní účinky vkladu nastávají ke dni podání návrhu (nově se poznamenává hodina a minuta)'],
-        ['Dispoziční (návrhová)', 'řízení nelze zahájit bez návrhu; návrh lze podat i datovou schránkou'],
-        ['Legality', 'katastr neprošetřuje nad rámec katastrálního zákona'],
+        ['Materiální publicita', 'má se za to, že zápis odpovídá skutečnosti, ale opak lze prokázat (§ 980). Kdo koupí za úplatu a v dobré víře od zapsané osoby, je chráněn, i když zapsaný prodávající vlastníkem nebyl (§ 984). Skutečný vlastník se brání poznámkou spornosti'],
+        ['Intabulační', 'při převodu vzniká vlastnictví až <b>vkladem</b> do katastru, ne podpisem smlouvy'],
+        ['Priority', 'kdo dřív přijde: pořadí určuje okamžik doručení návrhu (den, hodina a minuta). K tomuto okamžiku také působí povolený vklad zpětně (§ 10)'],
+        ['Dispoziční (návrhová)', 'vkladové řízení se zahajuje na návrh, který lze podat i elektronicky; návrhem je i rozhodnutí, které úřadu pošle soud nebo exekutor'],
+        ['Legality', 'úřad zkoumá jen to, co mu ukládá katastrální zákon (§ 17), např. podpisy, určitost a oprávnění nakládat s věcí. Neřídí se tím, zda je cena výhodná'],
         ['Formální publicity', 'co je zapsáno, je veřejně přístupné (nově i ceny nemovitostí)']
       ] },
       { t: 'ul', items: [
-        '<b>Nabytí vlastnictví nemovitosti:</b> převod (kupní nebo darovací smlouva) = vklad, poplatek 2 000 Kč; přechod (dědění, příklep v dražbě, rozhodnutí orgánu) = záznam, zdarma.',
+        '<b>Převod</b> (koupě, dar) i <b>přechod</b> (dědění, dražba, rozhodnutí soudu) se dnes zapisují <b>vkladem</b> (§ 11). Rozdíl je v tom, že u převodu vlastnictví vkladem teprve vzniká, kdežto dědic je vlastníkem už smrtí zůstavitele a vklad to jen zachytí.',
+        '<b>Poplatek</b> za návrh na vklad je 2 000 Kč, při použití elektronického formuláře 1 600 Kč. Pošle-li listinu soud nebo exekutor, neplatí se.',
+        '<b>Průběh:</b> úřad vyznačí plombu, informuje vlastníka a vklad povolí nejdříve po 20 dnech. Ta doba chrání vlastníka před podvodným převodem. Podpisy na smlouvě mají být úředně ověřené; jinak se jejich pravost musí prokázat do 30 dnů od podání návrhu (§ 7).',
         '<b>Nezapisují se</b> např. podzemní a dočasné stavby (vinné sklepy); budova je nadzemní stavba prostorově soustředěná, navenek převážně uzavřená obvodovými stěnami a střešní konstrukcí.',
         'Zásada <b>superficies solo cedit</b> (§ 506): stavba je součástí pozemku, kromě dočasných staveb; stroj (montážní linka) není součástí pozemku.'
       ] },
@@ -112,13 +114,13 @@ registerTopic({
         ['IV. Listy formuláře', 'počet samostatných listů jednotlivých částí'],
         ['V. Přílohy', 'stručný název a počet příloh (smlouva, plná moc…)']
       ] },
-      { t: 'ex', src: 'Cvičení 3', x: '<b>Modelové řešení – koupě bytu za 6,5 mil. Kč</b> (zadání III. semináře): prodávající chce zaplatit hned na svůj účet, je ženatý, na LV je zástavní právo banky a byt užívá nájemce.', items: [
+      { t: 'ex', src: 'Cvičení 3', x: '<b>Modelové řešení – koupě bytu za 6,5 mil. Kč</b> (zadání III. semináře): prodávající chce peníze hned na svůj účet, žije v manželství, na LV je zástavní právo banky a byt užívá nájemce.', items: [
         '<b>Prověření:</b> list vlastnictví v nahlížení do katastru (vlastník, zástavy, plomby, věcná břemena). Zápis do katastru není „formalita“ – vlastníkem se kupující stane až vkladem.',
         '<b>Smlouva:</b> písemná, podpisy na téže listině, úředně ověřené pro katastr; nemovitost přesně označená podle katastru (parcela, LV, katastrální území).',
-        '<b>Cena:</b> neplatit předem na účet prodávajícího, ale do <b>úschovy</b> (advokátní, notářské, bankovní) s uvolněním podle podmínek smlouvy, tj. po podání návrhu a vkladu. Část ceny se použije na výmaz zástavy banky – vzor smlouvy dává kupujícímu právo odstoupit, pokud zástava není vymazána do 60 dnů.',
+        '<b>Cena:</b> neplatit předem na účet prodávajícího, ale do <b>úschovy</b> (advokátní, notářské, bankovní) s uvolněním <b>až po povolení vkladu</b>. Samotné podání návrhu nestačí, protože úřad ho může zamítnout. Část ceny se použije na výmaz zástavy banky – vzor smlouvy dává kupujícímu právo odstoupit, pokud zástava není vymazána do 60 dnů.',
         '<b>Rizika:</b> manželství prodávajícího (SJM – nutný souhlas manžela <b>(doplněno)</b>), zástavní právo banky (výmaz, přípis banky o zůstatku úvěru), nájem (při změně vlastníka přechází práva a povinnosti z nájmu na nového vlastníka; prohlášení o nájemních vztazích do smlouvy).',
-        '<b>Vklad:</b> návrh se podepisuje současně se smlouvou; poplatek 2 000 Kč; účinky zpětně ke dni podání.',
-        '<b>Závěr:</b> pokud prodávající odmítne úschovu a trvá na platbě před podáním návrhu, smlouvu <b>nepodepsat</b> – bezpečnější je úschova nebo platba po podání návrhu.'
+        '<b>Vklad:</b> návrh se podepisuje současně se smlouvou; poplatek 2 000 Kč (elektronický formulář 1 600 Kč); účinky zpětně k okamžiku doručení návrhu.',
+        '<b>Závěr:</b> pokud prodávající odmítne úschovu a trvá na platbě před podáním návrhu, smlouvu <b>nepodepsat</b>. Bezpečná je jen platba přes úschovu, uvolněná po vkladu.'
       ] },
       { t: 'ex', src: 'Cvičení 3', x: '<b>Navazující úkol – darování bytu rodičů dceři</b> s doživotním bydlením a ochranou před prodejem:', items: [
         'darovací smlouva písemně (věc zapsaná ve veřejném seznamu, § 2057), vklad do katastru',
@@ -131,19 +133,20 @@ registerTopic({
       { t: 'def', term: 'Smlouva o dílo (§ 2586)', x: '<b>Zhotovitel</b> provede na svůj náklad a nebezpečí pro objednatele dílo, <b>objednatel</b> dílo převezme a zaplatí cenu.', items: ['dílem je zhotovení určité věci (nespadá-li pod kupní smlouvu), údržba, oprava nebo úprava věci, nebo činnost s jiným výsledkem (§ 2587); vždy i zhotovení, údržba, oprava nebo úprava stavby', 'písemná forma se nevyžaduje', 'zhotovitel je nově oprávněn zhotovenou věc prodat, jestliže ji objednatel včas nepřevezme'] },
       { t: 'ul', items: [
         '<b>Podstatné náležitosti:</b> označení stran, vymezení díla, závazek provést dílo na vlastní náklad a nebezpečí, závazek objednatele dílo převzít a zaplatit cenu.',
-        '<b>Cena</b> se určí pevnou částkou, odkazem na rozpočet nebo odhadem (§ 2586 odst. 2). Při pevné ceně či rozpočtu nelze žádat změnu ceny proto, že dílo vyžádalo jiné úsilí nebo náklady (§ 2620 odst. 1). Nastane-li zcela mimořádná nepředvídatelná okolnost, která dokončení podstatně ztěžuje, může soud rozhodnout o spravedlivém zvýšení ceny nebo o zrušení smlouvy (§ 2620 odst. 2).',
-        'Požaduje-li zhotovitel zvýšení ceny o více než <b>10 %</b> oproti rozpočtu, může objednatel bez zbytečného odkladu odstoupit a nahradí zhotoviteli část ceny odpovídající částečnému provedení (§ 2622 odst. 3).'
-      ] },
+        '<b>Cena</b> se určí pevnou částkou, odkazem na rozpočet nebo odhadem. U pevné ceny a běžného rozpočtu platí: kolik se ujednalo, tolik se platí, i když práce stála zhotovitele víc (§ 2620). Jen zcela mimořádná nepředvídatelná okolnost dovolí soudu cenu spravedlivě zvýšit nebo smlouvu zrušit.',
+        '<b>Rozpočet s výhradou</b> (§ 2621–2622): jen když si zhotovitel vyhradil, že rozpočet není úplný nebo závazný, může chtít víc za práce, které nešlo předvídat, nebo za nutné a účelné náklady. Zvýšení musí oznámit bez zbytečného odkladu, jinak na něj nemá nárok. Jde-li o více než <b>10 %</b>, může objednatel odstoupit a zaplatí jen poměrnou část ceny.'
+        ] },
+        { t: 'ex', x: 'Oprava koupelny má rozpočet 100 000 Kč. Není-li v něm výhrada, řemeslník dostane 100 000 Kč, i kdyby ho práce stála víc. S výhradou může za skryté prasklé potrubí chtít třeba 9 000 Kč navíc a objednatel je zaplatí. Kdyby chtěl navíc 15 000 Kč, tedy přes 10 %, může objednatel od smlouvy odstoupit.' },
       { t: 'table', head: ['Téma', 'Pravidlo'], rows: [
         ['Provádění', 'zhotovitel příkazům objednatele nepodléhá, objednatel má právo <b>kontroly</b> provádění díla'],
         ['Provedení a převzetí', 'dílo je provedeno, je-li <b>dokončeno a předáno</b> (§ 2604); dokončeno je, je-li předvedena jeho způsobilost sloužit účelu. Objednatel převezme dokončené dílo s výhradami nebo bez (§ 2605) – musí je převzít'],
         ['Vlastnictví a nebezpečí', 'převzetím nabývá objednatel vlastnictví a přechází na něj nebezpečí škody, nestalo-li se tak dříve'],
         ['Vady díla', 'dílo má vadu, neodpovídá-li smlouvě (§ 2615); práva objednatele z vad se řídí obdobně kupní smlouvou, objednatel však nemůže žádat náhradní dílo, jestliže předmět nelze vrátit nebo předat'],
-        ['Stavba', 'objednatel nemůže odmítnout převzetí pro ojedinělé drobné vady, které nebrání užívání ani ho podstatně neomezují (§ 2628); skryté vady lze namítat <b>5 let</b> po převzetí stavby, stejně vady projektové dokumentace (§ 2629); zhotovitel se zprostí, způsobila-li vadu jen chyba v dokumentaci od osoby zvolené objednatelem (§ 2630 odst. 2)']
+        ['Stavba', 'objednatel nemůže odmítnout převzetí pro ojedinělé drobné vady, které nebrání užívání ani ho podstatně neomezují (§ 2628); skrytou vadu je třeba oznámit bez zbytečného odkladu po zjištění, nejpozději do <b>5 let</b> od převzetí (§ 2629); stejně vadu projektové dokumentace; zhotovitel se zprostí, způsobila-li vadu jen chyba v dokumentaci od osoby zvolené objednatelem (§ 2630 odst. 2)']
       ] },
       { t: 'table', head: ['Kupní smlouva', 'Smlouva o dílo'], rows: [
         ['předmět je věc (převod vlastnictví)', 'předmět je výsledek činnosti (zhotovení, oprava, úprava)'],
-        ['nebezpečí škody přechází s nabytím vlastnictví', 'nebezpečí škody přechází převzetím díla'],
+        ['nebezpečí škody u movité věci přechází převzetím, vlastnictví může přejít už dřív, smlouvou', 'nebezpečí škody i vlastnictví přecházejí zpravidla převzetím díla'],
         ['kupní cena', 'cena určená pevně, rozpočtem nebo odhadem'],
         ['spotřební zboží k sestavení se považuje za koupi', 'zhotovení věci, pokud nespadá pod kupní smlouvu']
       ] },
@@ -222,7 +225,8 @@ registerTopic({
   ],
   mistakes: [
     'Vlastnictví a nebezpečí škody nepřecházejí vždy současně: u movité věci přechází nebezpečí <b>převzetím</b>, a to i při výhradě vlastnictví, kdy se kupující stane vlastníkem až doplacením.',
-    'U nemovitosti nestačí podpis smlouvy – vlastnictví vzniká <b>vkladem</b> do katastru (účinky zpětně ke dni podání návrhu). Zápis je podle zákona konstitutivní, ne „formalita“.',
+    'U nemovitosti nestačí podpis smlouvy: vlastnictví vzniká <b>vkladem</b> do katastru, zpětně k okamžiku, kdy návrh úřadu došel.',
+    'Dědění a dražba se nezapisují záznamem, jak uvádí přednáška podle starší úpravy, ale také <b>vkladem</b>.',
     'Podpisy všech stran musí být u smlouvy o nemovitosti na téže listině; pro katastr jsou nutné úředně ověřené podpisy.',
     'Podstatné × nepodstatné porušení se použije <b>jen mimo spotřebitelskou koupi</b>. Spotřebitel má vlastní pravidla: nejdřív oprava nebo výměna, pak sleva či odstoupení.',
     'Zákonná práva z vad (2 roky) nejsou totéž co <b>záruka</b>. Ta je dobrovolná a jen přidává něco navíc.',
@@ -240,8 +244,8 @@ registerTopic({
     { q: 'Jak funguje výhrada vlastnického práva?', a: 'Kupující se stane vlastníkem až úplným zaplacením ceny; ztrátu či zničení věci nese už od převzetí. Proti věřitelům kupujícího působí při veřejné listině či ověřených podpisech; u věci ve veřejném seznamu po zápisu.' },
     { q: 'Jaké jsou lhůty u předkupního práva, koupě na zkoušku a výhrady lepšího kupce?', a: 'Předkupník platí do 8 dnů (movitá) / 3 měsíců (nemovitá) po nabídce. Zkušební lhůta i lhůta lepšího kupce: 3 dny (movitá) / 1 rok (nemovitá).' },
     { q: 'Čím se liší smlouva o dílo od kupní smlouvy?', a: 'Kupní: předmětem je věc a převod vlastnictví za cenu. Dílo: zhotovitel na svůj náklad a nebezpečí provede výsledek (zhotovení, oprava, úprava); vlastnictví a nebezpečí škody přecházejí převzetím díla.' },
-    { q: 'Kdy je dílo provedeno a jak je to s vadami u stavby?', a: 'Dílo je provedeno, je-li dokončeno (předvedena způsobilost sloužit účelu) a předáno. Skryté vady stavby se uplatňují 5 let po převzetí; ojedinělé drobné vady nejsou důvodem odmítnout převzetí stavby.' },
-    { q: 'Za jakých podmínek lze změnit cenu díla?', a: 'Při pevné ceně nebo rozpočtu nelze žádat změnu ceny proto, že dílo vyžádalo jiné úsilí; při zcela mimořádné nepředvídatelné okolnosti může soud cenu spravedlivě zvýšit či smlouvu zrušit. Při zvýšení o více než 10 % oproti rozpočtu může objednatel odstoupit.' },
+    { q: 'Kdy je dílo provedeno a jak je to s vadami u stavby?', a: 'Dílo je provedeno, je-li dokončeno (předvedena způsobilost sloužit účelu) a předáno. Skrytou vadu stavby je třeba oznámit bez zbytečného odkladu po zjištění, nejpozději do 5 let od převzetí; ojedinělé drobné vady nejsou důvodem odmítnout převzetí stavby.' },
+    { q: 'Za jakých podmínek lze změnit cenu díla?', a: 'Pevnou cenu a běžný rozpočet zvýšit nelze, jen soud ji může upravit při zcela mimořádné nepředvídatelné okolnosti (§ 2620). U rozpočtu s výhradou neúplnosti nebo nezávaznosti lze žádat víc za nepředvídatelné práce či nutné náklady, oznámí-li je zhotovitel bez zbytečného odkladu. Při zvýšení o více než 10 % může objednatel odstoupit (§ 2622).' },
     { q: 'Jaké jsou výpovědní doby u nájmu na dobu neurčitou?', a: 'U nájmu věci movité 1 měsíc, nemovité 3 měsíce; výpověď nemusí být odůvodněna. U bytu pronajímatel jen ze zákonných důvodů, písemně a s poučením o námitkách; u nebytového prostoru s uvedením důvodu.' },
     { q: 'Kdy může pronajímatel vypovědět nájem bytu bez výpovědní doby?', a: 'Při zvlášť závažném porušení, např. nezaplacení nájemného a služeb za alespoň 3 měsíce, závažné poškozování bytu nebo domu, závažné obtíže sousedům. Před výpovědí musí nájemce vyzvat k nápravě a ve výpovědi uvést důvod.' },
     { q: 'Je pro podnájem bytu potřeba souhlas pronajímatele?', a: 'Pokud v bytě nájemce sám trvale nebydlí, ano (písemně; mlčení do 1 měsíce = souhlas, § 2275). Bydlí-li tam sám trvale, souhlas není třeba (§ 2274).' },
@@ -249,6 +253,6 @@ registerTopic({
     { q: 'Rozdíl mezi nájmem a pachtem.', a: 'Nájemce věc jen užívá, pachtýř ji i požívá (bere výnosy, proto plodonosná věc); platí pachtovné nebo poměrnou část výnosu. Pacht na dobu neurčitou: 6 měsíců, konec pachtovního roku.' },
     { q: 'Kdy lze odvolat dar?', a: 'Pro hrubý nevděk (do 1 roku) a při nezaviněné nouzi dárce, který nemá na nutnou výživu. Ústní slib daru nelze vymáhat; darování nemovitosti vyžaduje písemnou smlouvu a vklad.' },
     { q: 'Rozdíl mezi úvěrem, zápůjčkou, výpůjčkou a výprosou.', a: 'Úvěr: peníze do určité částky, smlouva vzniká dohodou. Zápůjčka: zastupitelná věc se vrací stejného druhu. Výpůjčka: bezplatné užívání nezuživatelné věci. Výprosa: bezplatné užívání bez ujednané doby a účelu.' },
-    { q: 'Kupujete byt za 6,5 mil. Kč, prodávající chce platit hned na svůj účet. Co uděláte?', a: 'Neplatit předem: ověřit list vlastnictví (zástava, břemena, plomby), zajistit výmaz zástavy a souhlas manžela, ošetřit nájemce, cenu uložit do úschovy a podepsat smlouvu s ověřenými podpisy a návrh na vklad (2 000 Kč). Vlastníkem se stanu vkladem, účinky ke dni podání návrhu.' }
+    { q: 'Kupujete byt za 6,5 mil. Kč, prodávající chce platit hned na svůj účet. Co uděláte?', a: 'Neplatím předem na jeho účet. Ověřím list vlastnictví (zástava, břemena, plomby), zajistím výmaz zástavy, souhlas manžela a informace o nájemci. Cenu uložím do úschovy a podepíšu smlouvu s ověřenými podpisy i návrh na vklad. Peníze se uvolní až po povolení vkladu; vlastníkem jsem zpětně k okamžiku doručení návrhu.' }
   ]
 });
