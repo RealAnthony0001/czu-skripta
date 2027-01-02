@@ -97,7 +97,7 @@ registerTopic({
         { i: '🔄', h: '§ 564', x: 'zákonnou formu měnit ve stejné nebo <b>přísnější</b>; u ujednané formy i jinak, nevylučuje-li to ujednání' }
       ] },
       { t: 'ul', items: [
-        'Formy: <b>soukromé listiny</b>, <b>veřejné listiny</b> (osvědčují skutečnosti – rozhodnutí soudu), <b>notářský zápis</b> (povinný např. při rozdělení SJM za trvání manželství, založení s. r. o. nebo a. s.).'
+        'Formy: <b>soukromé listiny</b>, <b>veřejné listiny</b> (osvědčují skutečnosti – rozhodnutí soudu), <b>notářský zápis</b> (povinný např. u smlouvy manželů o jiném režimu SJM, při založení s. r. o. nebo a. s.).'
       ] },
       { t: 'warn', x: 'Přednáška říká, že běžný e-mail písemnou formu nesplní a je třeba <b>uznávaný elektronický podpis</b>. Ten se ale povinně používá hlavně vůči úřadům. Mezi soukromými osobami může stačit i prostý podpis, třeba jméno pod e-mailem, pokud je jasný obsah i odesílatel. Spor o to, kdo zprávu psal, se ale s uznávaným podpisem vyhrává mnohem snáz.' },
       { t: 'flow', title: 'Výklad právního jednání (§ 555 an.)', steps: [
