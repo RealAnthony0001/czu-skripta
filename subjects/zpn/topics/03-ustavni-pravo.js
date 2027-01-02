@@ -96,7 +96,7 @@ registerTopic({
         '<b>Imunita</b>: trestní stíhání poslance/senátora jen se souhlasem komory, jejímž je členem. Za hlasování ho nelze postihnout vůbec a za projev v komoře ho může potrestat jen komora.'
       ] },
       { t: 'tip', x: 'Hlavní úkol Parlamentu: projednávání a přijímání zákonů (legislativní činnost). Čísla: <b>200 / 4 / 21</b> (PS) × <b>81 / 6 / 40</b> (Senát); aktivní právo 18 let pro obě.' },
-      { t: 'svg', title: 'Od návrhu zákona po jeho život po vyhlášení (doplněno mimo slajdy)', x: ZPN.legislativeProcess(), cap: 'Postup podle čl. 41–52 Ústavy; platnost a účinnost viz téma Právní normy.' },
+      { t: 'svg', title: 'Od návrhu zákona po jeho život po vyhlášení (doplněno mimo slajdy)', x: ZPN.legislativeProcess(), cap: 'Čti shora dolů: vlevo jsou zastávky zákona, vpravo, co se na nich může stát. Hlasy navíc (101) potřebuje Sněmovna, až když trvá na svém proti Senátu nebo prezidentovi. Pod čárkovanou čarou je zákon už vyhlášený (čl. 41–52 Ústavy; platnost a účinnost viz téma Právní normy).' },
       { t: 'p', x: 'Obrázek platí pro běžný zákon. Sněmovna má v něm silnější slovo: nesouhlas Senátu i prezidenta umí přehlasovat, potřebuje k tomu ale <b>101 hlasů</b>, tedy nadpoloviční většinu všech poslanců. Běžně přitom stačí většina přítomných. Přehlasování má být těžší, aby se Sněmovna nad námitkami opravdu zamyslela.' },
       { t: 'ul', items: [
         '<b>Senát zákon zamítne</b>: Sněmovna hlasuje znovu a potřebuje 101 hlasů.',

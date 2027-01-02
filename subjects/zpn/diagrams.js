@@ -46,14 +46,15 @@ const ZPN = (() => {
     text(210, 162, 'NEBUDE-LI', 'sm tW') + box(200, 170, 360, 52, 'pd', 'SANKCE – v ustanovení chybí', 'plyne z jiných norem: náhrada újmy, úrok z prodlení…'));
 
   // 4) platnost × účinnost na časové ose
-  const validityTimeline = () => svg(760, 230,
+  const validityTimeline = () => svg(760, 262,
     line(30, 120, 735, 120, 'ln', 'end') +
     rect(80, 66, 570, 30, 'fD') + text(365, 86, 'PLATNOST – norma je součástí právního řádu', 'c bd') +
-    rect(380, 144, 270, 30, 'fA') + text(515, 164, 'ÚČINNOST – norma se uplatňuje', 'c bd') +
+    rect(380, 144, 270, 30, 'fA') + text(515, 164, 'ÚČINNOST – norma zavazuje', 'c bd') +
     line(80, 112, 80, 128, 'lD') + text(80, 46, 'vyhlášení ve Sbírce', 'c sm bd') +
-    line(380, 112, 380, 128, 'lA') + text(380, 198, 'den určený v předpisu,', 'c sm bd') + text(380, 214, 'jinak 15. den po vyhlášení', 'c sm mu') +
+    line(380, 112, 380, 128, 'lA') + text(380, 196, 'den určený v zákoně,', 'c sm bd') + text(380, 213, 'jinak nejbližší 1. leden nebo 1. červenec', 'c sm') +
     line(650, 112, 650, 128, 'ln') + text(650, 46, 'zrušení (derogace)', 'c sm bd') +
-    text(230, 140, 'už platí, ale ještě se jí není nutné řídit', 'c sm mu'));
+    text(230, 142, 'už platí, ale ještě se jí není nutné řídit', 'c sm mu') +
+    text(20, 250, 'Příklad: zákon bez určeného data, vyhlášený 1. března, platí od 1. března a účinný je od 1. července.', 'sm'));
 
   // 5) dělba státní moci a brzdy a protiváhy
   const powersDiagram = () => {
@@ -153,32 +154,32 @@ const ZPN = (() => {
 
   // 13) legislativní proces a život zákona po vyhlášení
   const legislativeProcess = () => {
-    const rows = [
-      ['fD', 'Iniciativa', 'čl. 41 Ústavy', ['poslanec, skupina poslanců, Senát, vláda, zastupitelstvo kraje', 'návrh se podává Poslanecké sněmovně']],
-      ['fD', 'Poslanecká sněmovna', 'tři čtení', ['schváleno většinou přítomných (ústavní zákon: 3/5 všech poslanců)', 'zamítnutý návrh = konec procesu']],
-      ['fD', 'Senát', '30 dnů', ['schválí, nebo se do 30 dnů neusnese → zákon je přijat', 'zamítne / vrátí s pozměňovacími návrhy → zpět do PS, ta může setrvat 101 hlasy']],
-      ['fW', 'Prezident', '15 dnů', ['podepíše, nebo zákon vrátí (veto; neplatí pro ústavní zákony)', 'PS veto přehlasuje většinou všech poslanců (101), jinak zákon neprojde']],
-      ['fA', 'Sbírka zákonů', 'vyhlášení', ['podepíše prezident, předseda PS a předseda vlády', 'zákon se vyhlásí uveřejněním ve Sbírce zákonů a mezinárodních smluv']],
+    const R = [
+      ['fD', 'Návrh zákona', 'čl. 41 Ústavy', ['poslanec, skupina poslanců, Senát, vláda nebo zastupitelstvo kraje', 'návrh se podává Poslanecké sněmovně']],
+      ['fD', 'Poslanecká sněmovna', 'tři čtení', ['schvaluje většina přítomných (ústavní zákon: 3/5 všech poslanců)', 'zamítnutý návrh = konec procesu']],
+      ['fD', 'Senát', '30 dnů', ['<b>schválí</b>, nebo se do 30 dnů nevyjádří → zákon je přijat', '<b>zamítne</b> → Sněmovna hlasuje znovu a potřebuje 101 hlasů', '<b>vrátí se změnami</b> → Sněmovna nejdřív hlasuje o znění Senátu, stačí', 'většina přítomných; když neprojde, hlasuje o svém znění (101 hlasů)', 'ústavní zákon: nutné 3/5 přítomných senátorů, přehlasovat je nelze']],
+      ['fW', 'Prezident', '15 dnů', ['nevrátí-li zákon, jde zákon k vyhlášení (ústavní zákon vrátit nesmí)', 'vrácený zákon potvrdí Sněmovna 101 hlasy, jinak přijat není']],
+      ['fA', 'Sbírka zákonů', 'vyhlášení', ['podepisuje prezident, předseda Sněmovny a předseda vlády', 'zveřejní se ve Sbírce zákonů a mezinárodních smluv']],
       ['b', 'Platnost', 'dnem vyhlášení', ['zákon je součástí právního řádu, ještě se jím není nutné řídit']],
-      ['b', 'Účinnost', 'den určený v zákoně', ['jinak 15. den po vyhlášení; od té chvíle se podle zákona musí postupovat']],
-      ['b', 'Uplatňování a změny', 'trvání zákona', ['úřady a soudy zákon aplikují; novela či nový zákon ho mění nebo ruší (derogace)', 'Ústavní soud ho může na návrh zrušit pro rozpor s ústavním pořádkem (nález)']]
+      ['b', 'Účinnost', 'den určený v zákoně', ['bez určeného data nejbližší 1. leden nebo 1. červenec;', 'od té chvíle zákon zavazuje']],
+      ['b', 'Uplatňování a změny', 'trvání zákona', ['úřady a soudy ho používají, novela nebo nový zákon ho mění či ruší', 'Ústavní soud ho může zrušit pro rozpor s ústavním pořádkem']]
     ];
-    let o = '', y = 20;
-    rows.forEach(([c, h, sub, notes], i) => {
-      if (i === 5) { o += line(20, y + 8, 740, y + 8, 'ln ds') + text(740, y + 4, 'PO VYHLÁŠENÍ', 'e sm mu'); y += 24; }
-      o += box(20, y, 210, 46, c, h, sub);
-      notes.forEach((n, k) => { o += text(250, y + (notes.length > 1 ? 19 + k * 17 : 27), n, k ? 'sm mu' : 'sm'); });
-      if (i < rows.length - 1) o += line(125, y + 46, 125, y + 60 + (i === 4 ? 24 : 0), 'ln', 'end');
-      y += 60;
+    let o = '', y = 12;
+    R.forEach(([c, h, sub, notes], i) => {
+      if (i === 5) { o += line(20, y + 6, 740, y + 6, 'ln ds') + text(740, y + 22, 'PO VYHLÁŠENÍ', 'e sm mu'); y += 30; }
+      const H = Math.max(48, notes.length * 17 + 8);
+      o += box(20, y, 220, H, c, h, sub) + rows(260, y + (H - notes.length * 17) / 2 + 13, notes.map(n => n.replace(/<b>(.*?)<\/b>/g, '<tspan font-weight="600">$1</tspan>')));
+      if (i < R.length - 1) o += line(130, y + H, 130, y + H + (i === 4 ? 52 : 22), 'ln', 'end');
+      y += H + 24;
     });
-    return svg(760, y - 6, o);
+    return svg(760, y - 16, o);
   };
 
   // 13) stránka zákona (občanský zákoník) s popisky
   const lawPage = () => {
     const N = NET, L = (y, s, c) => N.t(225, y, s, c);
     const tag = (y, h, x) => `<path d="M434,${y - 4} h28" class="nv-ar s-M" style="stroke-width:1.3"/>` + N.t(470, y, h, 'nv-lab') + N.t(470, y + 16, x, 'nv-sub');
-    return N.svg(760, 440,
+    return wide(N.svg(760, 440,
       `<path d="M20,10 h388 l22,22 v388 h-410 Z" class="nv-file"/><path d="M408,10 v22 h22" class="nv-fold"/>` + N.r(36, 214, 378, 104, 'f-W s-W', 3) +
       N.t(400, 44, 'č. 89/2012 Sb.', 'nv-sub e') + L(66, 'ZÁKON', 'nv-lab c') + L(86, 'ze dne 3. února 2012', 'nv-sub c') + L(108, 'občanský zákoník', 'nv-lab c') +
       L(132, 'Parlament se usnesl na tomto zákoně České republiky:', 'nv-sub c') +
@@ -188,7 +189,7 @@ const ZPN = (() => {
       tag(44, 'Číslo a rok ve Sbírce', '89/2012 Sb. – podle toho se cituje') + tag(92, 'Druh, datum a název', 'zákon ze dne …, název předpisu') +
       tag(132, 'Úvodní věta', 'kdo zákon přijal') + tag(172, 'Členění: část → hlava → díl', 'jen u rozsáhlých zákonů') +
       tag(226, 'Paragraf (§)', 'základní číslovaná jednotka') + tag(270, 'Odstavec (odst.)', 'číslo v závorce na začátku') +
-      tag(312, 'Průběžné číslování', '§ jdou dál napříč částmi, OZ až § 3081') + tag(366, 'Účinnost (v závěru)', 'jinak 15. den po vyhlášení') + tag(406, 'Podpisy', 'tři ústavní činitelé'));
+      tag(312, 'Průběžné číslování', '§ jdou dál napříč částmi, OZ až § 3081') + tag(366, 'Účinnost (v závěru)', 'chybí-li, nejbližší 1. leden nebo 1. červenec') + tag(406, 'Podpisy', 'tři ústavní činitelé')));
   };
 
   // 14) citace ustanovení
