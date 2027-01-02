@@ -124,8 +124,8 @@ registerTopic({
     { title: 'Trestní řízení a postavení stíhané osoby', blocks: [
       { t: 'p', x: 'Mezi oznámením trestného činu a rozsudkem leží řada kroků, které mají odhalit pachatele, ale také ochránit nevinného. Trestní řízení se totiž může vést i proti člověku, který nic nespáchal. Proto se postup drží trestního řádu a proto se mění i označení stíhané osoby: každý název říká, jak daleko se řízení dostalo.' },
       { t: 'flow', title: 'Průběh trestního řízení', steps: [
-        { h: 'Prověřování', x: 'Policejní orgán zjišťuje, zda se trestný čin stal a kdo ho mohl spáchat. Tím začíná <b>přípravné řízení</b>, nad kterým dozoruje státní zástupce.' },
-        { h: 'Zahájení trestního stíhání', x: 'Policejní orgán vydá <b>usnesení</b>, ve kterém popíše skutek, a doručí ho obviněnému. Následuje vyšetřování.' },
+        { h: 'Prověřování', x: 'Policejní orgán zjišťuje, zda se trestný čin stal a kdo ho mohl spáchat. Tím začíná přípravné řízení, nad kterým dozoruje státní zástupce.' },
+        { h: 'Zahájení trestního stíhání', x: 'Policejní orgán vydá usnesení, ve kterém popíše skutek, a doručí ho obviněnému. Následuje vyšetřování.' },
         { h: 'Obžaloba', x: 'Má-li státní zástupce dost důkazů, podá obžalobu k soudu. Jinak může stíhání zastavit nebo věc postoupit jinému orgánu.' },
         { h: 'Hlavní líčení', x: 'Soud provede důkazy a rozhodne o vině a trestu.' },
         { h: 'Opravné řízení', x: 'Proti rozsudku lze podat odvolání. Právní mocí trestní stíhání končí; skončit může i jiným pravomocným rozhodnutím, například zastavením.' },
@@ -212,11 +212,11 @@ registerTopic({
     { title: 'Trestní odpovědnost právnických osob (TOPO)', blocks: [
       { t: 'p', x: 'Firmu nelze zavřít do vězení, přesto může mít z trestného činu největší užitek. Kdyby byl potrestán jen jednatel, který uplatil úředníka, společnost by si zakázku v klidu nechala. Zákon č. 418/2011 Sb., účinný od roku 2012, proto umožňuje stíhat i samotnou právnickou osobu, tedy společnost, spolek nebo obec. Odpovědnost firmy a konkrétního člověka stojí vedle sebe: potrestání jednoho nezbavuje viny druhého a řízení se může vést proti oběma společně.' },
       { t: 'flow', title: 'Kdy právnická osoba trestně odpovídá', steps: [
-        { h: 'Jde o osobu, kterou lze stíhat?', x: 'Česká republika neodpovídá nikdy. Obec a kraj neodpovídají <b>při výkonu veřejné moci</b>; při běžném hospodaření ano.' },
+        { h: 'Jde o osobu, kterou lze stíhat?', x: 'Česká republika neodpovídá nikdy. Obec a kraj neodpovídají při výkonu veřejné moci; při běžném hospodaření ano.' },
         { h: 'Jde o trestný čin, který může spáchat?', x: 'Téměř všechny, kromě vyjmenovaných výjimek, například rvačky nebo dvojího manželství (§ 7).' },
         { h: 'Stal se v jejím zájmu nebo v rámci její činnosti?', x: 'Firma z činu měla mít prospěch, nebo k němu došlo při její činnosti.' },
-        { h: 'Lze jí ho přičítat?', x: 'U jednatele či jiného člena vedení stačí jeho vlastní jednání. U zaměstnance jen tehdy, když jednal na pokyn nebo se souhlasem vedení, nebo když vedení <b>zanedbalo potřebnou kontrolu</b> (§ 8).' },
-        { h: 'Udělala vše, aby činu zabránila?', x: 'Pokud vynaložila veškeré úsilí, které po ní lze spravedlivě požadovat, odpovědnosti se <b>zprostí</b>.' }
+        { h: 'Lze jí ho přičítat?', x: 'U jednatele či jiného člena vedení stačí jeho vlastní jednání. U zaměstnance jen tehdy, když jednal na pokyn nebo se souhlasem vedení, nebo když vedení zanedbalo potřebnou kontrolu (§ 8).' },
+        { h: 'Udělala vše, aby činu zabránila?', x: 'Pokud vynaložila veškeré úsilí, které po ní lze spravedlivě požadovat, odpovědnosti se zprostí.' }
       ] },
       { t: 'ex', x: 'Jednatel s.r.o. podplatí úředníka, aby firma získala zakázku. Jednatel odpovídá za podplacení. Firma také, protože čin se stal v jejím zájmu a spáchal ho člen jejího vedení. Kdyby úředníka podplatil řadový obchodní zástupce z vlastní hlavy a přes jasná pravidla, školení a skutečně prováděnou kontrolu, firma by se odpovědnosti mohla zprostit.' },
       { t: 'p', x: '<b>Tresty pro právnické osoby</b> míří na majetek, činnost a pověst: zrušení právnické osoby, propadnutí majetku nebo věci, peněžitý trest, zákaz činnosti, zákaz držení a chovu zvířat, zákaz plnění veřejných zakázek nebo účasti ve veřejné soutěži, zákaz přijímání dotací a subvencí a uveřejnění rozsudku (§ 15).' },
