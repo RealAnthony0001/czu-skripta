@@ -315,15 +315,15 @@ const ZPN = (() => {
     rows(630, 180, ['zúžení SJM,', 'nebo jeho zrušení;', 'potom mají oddělená jmění'], 'c sm'));
 
   // ---- Podnikání ----
-  const zivnostiStrom = () => svg(760, 236,
+  const zivnostiStrom = () => svg(760, 256,
     box(280, 12, 200, 46, 'fD', 'Živnosti', 'zákon č. 455/1991 Sb.') +
-    line(380, 58, 380, 74, 'ln') + line(200, 74, 610, 74, 'ln') + line(200, 74, 200, 90, 'ln', 'end') + line(610, 74, 610, 90, 'ln', 'end') +
-    box(80, 90, 240, 46, 'b', 'OHLAŠOVACÍ', 'vznik dnem ohlášení') + box(490, 90, 240, 46, 'fA', 'KONCESOVANÉ – příloha č. 3', 'vznik právní mocí koncese') +
-    line(200, 136, 200, 150, 'ln') + line(60, 150, 340, 150, 'ln') +
-    line(60, 150, 60, 164, 'ln', 'end') + line(200, 150, 200, 164, 'ln', 'end') + line(340, 150, 340, 164, 'ln', 'end') +
-    box(10, 164, 110, 46, 'fW', 'Řemeslné', 'příloha č. 1') + box(145, 164, 110, 46, 'fW', 'Vázané', 'příloha č. 2') + box(280, 164, 120, 46, 'fD', 'Volné', 'příloha č. 4') +
-    text(130, 228, 'odborná způsobilost ano', 'c sm tW') + text(340, 228, 'bez odborné způsobilosti', 'c sm tD') +
-    text(610, 158, 'odborná způsobilost + povolení', 'c sm') + text(610, 176, 'státu (stanovisko orgánu do 30 dnů)', 'c sm') + text(610, 200, 'např. taxislužba, zbraně, ostraha', 'c sm mu'));
+    line(380, 58, 380, 74, 'ln') + line(200, 74, 610, 74, 'ln') + line(200, 74, 200, 94, 'ln', 'end') + line(610, 74, 610, 94, 'ln', 'end') +
+    card(70, 96, 260, 62, 'b', 'OHLAŠOVACÍ', ['oprávnění vzniká dnem ohlášení,', 'nezapsané s.r.o. až zápisem do OR']) + card(480, 96, 260, 62, 'fA', 'KONCESOVANÉ', ['oprávnění vzniká až', 'právní mocí koncese']) +
+    line(200, 158, 200, 172, 'ln') + line(70, 172, 340, 172, 'ln') +
+    line(70, 172, 70, 190, 'ln', 'end') + line(200, 172, 200, 190, 'ln', 'end') + line(340, 172, 340, 190, 'ln', 'end') +
+    box(10, 192, 120, 40, 'fW', 'Řemeslné', 'příloha č. 1') + box(140, 192, 120, 40, 'fW', 'Vázané', 'příloha č. 2') + box(280, 192, 120, 40, 'fD', 'Volné', 'příloha č. 4') +
+    text(135, 249, 'je třeba odborná způsobilost', 'c sm tW') + text(340, 249, 'bez odborné způsobilosti', 'c sm tD') +
+    rows(610, 180, ['příloha č. 3', 'odborná způsobilost a povolení úřadu;', 'je-li třeba stanovisko jiného orgánu,', 'má na ně zpravidla 30 dnů'], 'c sm') + text(610, 249, 'např. taxislužba, zbraně, ostraha', 'c sm mu'));
   const zalozeniVznik = () => svg(760, 210,
     line(20, 80, 740, 80, 'ln', 'end') +
     line(80, 68, 80, 92, 'lD') + box(15, 14, 160, 46, 'fD', 'ZALOŽENÍ', 'společenská smlouva') +
@@ -332,15 +332,15 @@ const ZPN = (() => {
     text(80, 118, 'kapitálová společnost: veřejná listina', 'sm') + text(80, 136, '(notářský zápis); jeden zakladatel =', 'sm') + text(80, 154, 'zakladatelská listina', 'sm') +
     text(480, 118, 'společnost je PO od zápisu;', 'sm') + text(480, 136, 'do té doby jen smluvní vztah', 'sm') + text(480, 154, 'mezi zakladateli', 'sm') +
     text(20, 196, 'Návrh nepodán do 6 měsíců → stejné účinky jako odstoupení od smlouvy. Zánik: zrušení (s likvidací / bez) → výmaz z OR.', 'sm mu'));
-  const zivnostUrady = () => svg(760, 210,
-    box(10, 20, 260, 52, 'fA', 'Ministerstvo průmyslu a obchodu', 'působnost Živnostenského úřadu ČR') +
-    box(10, 90, 260, 52, 'fW', 'Krajský živnostenský úřad', 'řídí, koordinuje, kontroluje') +
-    box(10, 160, 260, 46, 'fD', 'Obecní živnostenský úřad', 'ohlášení, kontroly, CRM') +
-    line(130, 160, 130, 142, 'ln', 'end') + line(130, 90, 130, 72, 'ln', 'end') +
-    text(140, 154, 'odvolání', 'sm mu') + text(140, 84, 'odvolání', 'sm mu') +
-    text(288, 44, 'správce živnostenského rejstříku; koncepce; odvolání proti krajským ŽÚ', 'sm') +
-    text(288, 114, 'rozhoduje o odvolání proti obecním ŽÚ; může nařídit kontrolu', 'sm') +
-    text(288, 180, 'provozuje rejstřík; centrální registrační místo (daně, sociální', 'sm') + text(288, 198, 'a zdravotní pojištění, volná pracovní místa)', 'sm'));
+  const zivnostUrady = () => svg(760, 240,
+    box(10, 14, 260, 52, 'fA', 'Ministerstvo průmyslu a obchodu', 'působnost Živnostenského úřadu ČR') +
+    box(10, 98, 260, 52, 'fW', 'Krajský živnostenský úřad', 'řídí, koordinuje, kontroluje') +
+    box(10, 182, 260, 52, 'fD', 'Obecní živnostenský úřad', 'ohlášení, kontroly, registrace') +
+    line(130, 182, 130, 152, 'ln', 'end') + line(130, 98, 130, 68, 'ln', 'end') +
+    text(142, 171, 'odvolání', 'sm mu') + text(142, 87, 'odvolání', 'sm mu') +
+    rows(288, 36, ['spravuje živnostenský rejstřík, připravuje koncepci;', 'rozhoduje o odvolání proti krajským úřadům']) +
+    rows(288, 120, ['rozhoduje o odvolání proti obecním úřadům;', 'může nařídit kontrolu']) +
+    rows(288, 196, ['přijímá ohlášení a zapisuje do rejstříku; jako centrální', 'registrační místo přijímá i přihlášky k dani, sociálnímu', 'a zdravotnímu pojištění']));
   const formyPodnikani = () => {
     const R = [['OSVČ', 'ne', 'celým svým majetkem', '—'], ['v.o.s.', 'ano', 'všichni společníci neomezeně', 'není stanoven'], ['k.s.', 'ano', 'komplementáři neomezeně, komanditisté do nesplaceného vkladu', 'není stanoven'], ['s.r.o.', 'ano', 'společnost majetkem, společníci omezeně', 'vklad min. 1 Kč'], ['a.s.', 'ano', 'společnost svým majetkem', '2 000 000 Kč / 80 000 EUR'], ['družstvo', 'ano', 'družstvo svým majetkem', 'není stanoven']];
     let o = text(20, 20, 'FORMA', 'sm bd mu') + text(110, 20, 'PO', 'sm bd mu') + text(150, 20, 'RUČENÍ ZA DLUHY', 'sm bd mu') + text(560, 20, 'MIN. ZÁKLADNÍ KAPITÁL', 'sm bd mu');
