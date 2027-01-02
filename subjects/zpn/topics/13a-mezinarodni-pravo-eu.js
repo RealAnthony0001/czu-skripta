@@ -16,8 +16,8 @@ registerTopic({
     '<b>Jus cogens</b>: zákaz agrese, genocidy, otroctví, mučení. <b>Subjekty</b>: státy (plná subjektivita), mezinárodní organizace (odvozená), jednotlivci a PO (omezeně).',
     'Porušení mezinárodního závazku jednáním přičitatelným státu → <b>odpovědnost státu</b>: ukončit protiprávní jednání + reparace (restituce, náhrada škody, satisfakce).',
     '<b>MPS</b> = soukromé vztahy s <b>cizím prvkem</b>; určuje příslušný soud, rozhodné právo, uznání a výkon cizích rozhodnutí. ČR: <b>zákon 91/2012 Sb.</b> + nařízení EU.',
-    '<b>Brusel I bis (1215/2012)</b>: soud bydliště žalovaného; zvláštní ochrana spotřebitelů a zaměstnanců; rozsudky z jiného státu EU se uznávají <b>bez exequatur</b>.',
-    '<b>Řím I (593/2008)</b> – smluvní závazky, přednost má <b>volba práva</b>; <b>Řím II (864/2007)</b> – mimosmluvní závazky, právo místa škody (<i>lex loci damni</i>).',
+    '<b>Brusel I bis (1215/2012)</b> určuje příslušnost soudu, zpravidla podle bydliště žalovaného. Rozsudek se uznává bez zvláštního řízení, o výkon je třeba požádat.',
+    '<b>Řím I (593/2008)</b> – smluvní závazky, přednost má <b>volba práva</b>; <b>Řím II (864/2007)</b> – mimosmluvní závazky, zpravidla právo místa přímé škody (<i>lex loci damni</i>).',
     '<b>Právo EU</b>: primární (SEU, SFEU, Listina EU) a sekundární (nařízení, směrnice, rozhodnutí, doporučení, stanoviska). Zásady: <b>přednost</b>, <b>přímý účinek</b>, loajalita, ekvivalence, efektivita.',
     '<b>Soudní ochrana EU</b>: předběžná otázka (čl. 267), nesplnění povinnosti (258–260), neplatnost (263), nečinnost (265), odpovědnost EU (268/340); <b>Francovich</b> – stát nahradí škodu za porušení práva EU.'
   ],
@@ -69,13 +69,16 @@ registerTopic({
         'zvláštní příslušnosti – např. místo plnění smlouvy, místo vzniku škody',
         'zvláštní ochrana <b>spotřebitelů a zaměstnanců</b>',
         '<b>prorogační doložky</b> – smluvní volba soudu',
-        'rozsudky z jednoho státu EU se v jiném státě EU <b>uznávají a vykonávají automaticky</b>, bez zvláštního řízení (exequatur)'
+        'rozhodnutí v působnosti nařízení se v jiném členském státě <b>uznává bez zvláštního řízení</b>. Je-li vykonatelné ve státě původu, nepotřebuje další prohlášení vykonatelnosti (exequatur)',
+        'o výkon musí oprávněný požádat a předložit vyhotovení rozhodnutí a osvědčení soudu původu. Za podmínek nařízení lze uznání či výkon odepřít (čl. 36, 39, 42, 45–46 a 53)'
       ] },
-      { t: 'versus', title: 'Řím I × Řím II', x: 'Obě nařízení odpovídají na otázku, podle jakého práva se vztah posoudí, ale pro různé druhy závazků. Řím I se týká smluv: strany si mohou právo zvolit, a když to neudělají, použije se právo obvyklého bydliště strany, která poskytuje charakteristické plnění (např. prodávajícího). Řím II se týká závazků mimo smlouvu, typicky náhrady škody, a vychází z práva státu, kde škoda vznikla. Spor o zaplacení zboží z německého e-shopu se tak řídí Římem I, náhrada škody po dopravní nehodě v Rakousku Římem II, tedy zpravidla rakouským právem.', cols: [
-        { h: 'Řím I – (ES) č. 593/2008', items: ['<b>smluvní</b> závazky', 'přednost má <b>volba práva</b>', 'jinak právo obvyklého bydliště strany s <b>charakteristickým plněním</b>'] },
-        { h: 'Řím II – (ES) č. 864/2007', items: ['<b>mimosmluvní</b> závazky (např. škoda)', 'právo místa, kde vznikla škoda – <i>lex loci damni</i>', 's možností výjimek'] }
+      { t: 'warn', x: 'Přednáška označuje výkon za automatický. Odpadá jen další prohlášení vykonatelnosti. Také u smluv bez volby práva přednáška přeskakuje pravidla pro jednotlivé typy smluv.' },
+      { t: 'versus', title: 'Řím I × Řím II', x: 'Nejdřív se ptej, odkud povinnost pochází. Zaplacení zboží vyplývá ze smlouvy. Při běžné koupi mezi podnikateli bez volby práva se zpravidla použije právo obvyklého bydliště prodávajícího. Když někdo poškodí cizí zboží mimo smluvní vztah, bývá rozhodující místo přímé škody.', cols: [
+        { h: 'Řím I – (ES) č. 593/2008', items: ['<b>smluvní</b> závazky', 'při absenci volby práva nejdřív zvláštní pravidla a pravidla pro typ smlouvy (čl. 4–8)', 'u nezařazených nebo smíšených smluv zpravidla obvyklé bydliště strany poskytující <b>charakteristické plnění</b>'] },
+        { h: 'Řím II – (ES) č. 864/2007', items: ['<b>mimosmluvní</b> závazky', 'u škody zpravidla právo místa přímé škody (<i>lex loci damni</i>)', 'pozor na výjimky a přednost mezinárodních úmluv (čl. 4 a 28)'] }
       ] },
-      { t: 'ex', x: '<b>Český spotřebitel</b> uzavře smlouvu s <b>německým e-shopem</b>. Příslušnost podle <b>Brusel I bis</b> má soud v <b>ČR</b> (ochrana spotřebitele). Rozhodné právo podle <b>Řím I</b> může být <b>české</b>, pokud jde o ochranu spotřebitele.' }
+      { t: 'ex', x: 'Bydlíš a obvykle žiješ v ČR. Pro sebe si objednáš zboží z nabídky německého e-shopu cílené na český trh. Prodejce můžeš žalovat u soudu svého bydliště v ČR nebo v Německu (Brusel I bis, čl. 17–18). Bez volby práva platí české právo. Ani volba německého práva tě nepřipraví o českou ochranu, od které se nelze smluvně odchýlit (Řím I, čl. 6).' },
+      { t: 'ex', x: 'U silniční nehody v Rakousku český soud nejprve ověří, zda se použije Haagská úmluva (č. 130/1976 Sb.). V rozsahu své působnosti má před Římem II přednost. Obvykle rozhoduje místo nehody, v některých případech stát registrace vozidla.' }
     ] },
     { title: 'Právo Evropské unie', blocks: [
       { t: 'p', x: 'Aby na společném trhu platila stejná pravidla, nemohou si je státy měnit každý po svém. Právo EU proto má ve své oblasti přednost před právem členských států a části z něj se lze dovolat přímo před českým soudem. Základem jsou smlouvy, na kterých se státy dohodly, a z nich odvozené předpisy. U těch je důležité rozlišovat nařízení, které platí rovnou, a směrnici, která určí cíl a způsob provedení nechá na státech.' },
@@ -129,7 +132,7 @@ registerTopic({
     'Mezinárodní obyčej není jen praxe – musí ji provázet <b>opinio iuris</b> (přesvědčení o právní povinnosti).',
     'Mezinárodní organizace mají subjektivitu <b>odvozenou</b>, jednotlivci jen omezenou; plnou mají státy.',
     'Zaměnit Brusel I bis (<b>který soud</b>) a Řím I / II (<b>které právo</b>).',
-    'Řím I = <b>smluvní</b> závazky (volba práva), Řím II = <b>mimosmluvní</b> (místo škody).',
+    'Řím I = <b>smluvní</b> závazky (volba práva), Řím II = <b>mimosmluvní</b> (u škody zpravidla místo přímé škody).',
     'Nařízení platí <b>přímo</b>, směrnice se musí <b>transponovat</b>.',
     'Předběžnou otázku <b>musí</b> položit jen soud poslední instance; ostatní soudy mohou.',
     'Jednotlivec může podat žalobu na neplatnost jen při <b>přímém a osobním dotčení</b>.'
@@ -142,8 +145,8 @@ registerTopic({
     { q: 'Jaké následky má porušení mezinárodního závazku státem?', a: 'Je-li jednání přičitatelné státu a porušuje jeho závazek, musí trvající porušování ukončit a napravit způsobenou újmu. Možnost arbitráže závisí na souhlasu stran.' },
     { q: 'Vysvětlete rozdíl mezi MPV a MPS na praktickém příkladu.', a: 'MPV upravuje vztahy států – např. odpovědnost státu, který znárodněním porušil investiční smlouvu. MPS upravuje soukromé vztahy s cizím prvkem – např. který soud a podle jakého práva rozhodne spor českého spotřebitele s německým e-shopem.' },
     { q: 'Co určuje mezinárodní právo soukromé a kde je upraveno?', a: 'Mezinárodní příslušnost soudů, rozhodné právo a uznání a výkon cizích rozhodnutí. V ČR zákon č. 91/2012 Sb., o mezinárodním právu soukromém, doplněný nařízeními EU.' },
-    { q: 'Jak se určuje mezinárodní příslušnost soudů v EU podle nařízení Brusel I bis?', a: 'Základně soud bydliště žalovaného; dále zvláštní příslušnosti (místo plnění smlouvy, místo škody), zvláštní ochrana spotřebitelů a zaměstnanců a možnost volby soudu prorogační doložkou. Rozsudky z jiného státu EU se uznávají a vykonávají bez exequatur.' },
-    { q: 'Kdy se použije Řím I a kdy Řím II?', a: 'Řím I (593/2008) na smluvní závazky – rozhoduje zvolené právo, jinak právo obvyklého bydliště strany s charakteristickým plněním. Řím II (864/2007) na mimosmluvní závazky – zpravidla právo místa vzniku škody (lex loci damni).' },
+    { q: 'Jak se určuje mezinárodní příslušnost soudů v EU podle nařízení Brusel I bis?', a: 'Základním pravidlem je bydliště žalovaného. Existují zvláštní pravidla například pro spotřebitele a zaměstnance i možnost sjednat soud. Uznání nevyžaduje zvláštní řízení. O výkon rozhodnutí vykonatelného v zemi původu je třeba požádat a předložit rozhodnutí a osvědčení.' },
+    { q: 'Kdy se použije Řím I a kdy Řím II?', a: 'Řím I řeší smlouvy. Bez volby práva se zkoumají zvláštní pravidla a typ smlouvy, až poté charakteristické plnění. Řím II řeší mimosmluvní závazky, u škody zpravidla rozhoduje místo přímé škody. Přednost může mít mezinárodní úmluva.' },
     { q: 'Jaké jsou prameny práva EU?', a: 'Primární: SEU, SFEU, Listina základních práv EU, přístupové smlouvy. Sekundární: nařízení (přímo použitelná), směrnice (transpozice), rozhodnutí, doporučení a stanoviska.' },
     { q: 'Co znamená zásada přednosti a přímého účinku práva EU?', a: 'Přednost: unijní právo má přednost před rozporným vnitrostátním – obecní úřad aplikuje nařízení EU i proti českému zákonu. Přímý účinek: jednotlivec se může práva EU dovolat – např. spotřebitel jasného ustanovení směrnice vůči státu (vertikálně).' },
     { q: 'Jak funguje řízení o předběžné otázce podle čl. 267 SFEU?', a: 'Národní soud požádá SDEU o výklad nebo posouzení platnosti unijního aktu; soud poslední instance tak musí učinit. Odpověď SDEU je závazná a zajišťuje jednotný výklad.' },
