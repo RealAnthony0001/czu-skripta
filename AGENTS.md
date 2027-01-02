@@ -101,9 +101,9 @@ Texty jsou HTML (`<b>`, `<sub>`, `<sup>`, `<i>`). Bloky v `blocks` (`t` = typ):
 | `table` | `head`, `rows` | kompaktní pruhovaná tabulka 4A·1 bez automatického formátování bitů |
 | `grid` | `head`, `rows` | obyčejná tabulka (hodnoty, výsledky příkladů); sloupec s binárními čísly (hlavička „bin“/„kód“, hodnota začínající 0 nebo stejná hlavička jako jiný binární sloupec) se vykreslí jako bitové buňky, mezera v čísle = skupina; v tabulce se zápornými čísly je první bit zvýrazněný jako znaménko |
 | `flow` | `title`, `steps: [{h, x}]` | očíslovaný postup |
-| `tree` | `title`, `root: {h, x, kids: [...]}` | strom: kořen nahoře, větve 1. úrovně vedle sebe ve sloupcích (max 4), hlubší úrovně pod nimi |
+| `tree` | `title`, `root: {h, x, kids: [...]}` | strom: kořen nahoře, větve 1. úrovně vedle sebe ve sloupcích (na počítači 2), hlubší úrovně pod nimi |
 | `pyramid` | `title`, `levels: [{h, x}]` | hierarchie (nahoře nejvyšší) |
-| `timeline` | `title`, `items: [{when, h, x}]` | časová osa (vodorovně, zalamuje se) |
+| `timeline` | `title`, `items: [{when, h, x}]` | časová osa (svisle) |
 | `nums` | `title`, `items: [{n, u, x}]` | čísla k zapamatování |
 | `icons` | `title`, `items: [{i, h, x}]` | dlaždice s emoji |
 | `versus` | `title`, `cols: [{h, items}]`, `x` | srovnání sloupců (stejný počet bodů se páruje po řádcích, proto piš body ve stejném pořadí; začnou-li body v řádku stejným `Hledisko: …`, hledisko se ukáže v prvním sloupci); `x` = souvislé vysvětlení pod sloupci („Srozumitelně“) – u ZPN ho má každé porovnání |
@@ -149,7 +149,7 @@ V `subjects/<předmět>/diagrams.js` uvnitř `const XXX = (() => { const { svg, 
 
 ## Vzhled
 
-Vzhled („učebnice s okrajem“, převzatý z cvut-skripta) popisuje `DESIGN.md` – při změně `style.css` nebo vykreslování v `app.js` ho udržuj aktuální. Bloky piš v pořadí, v jakém se mají číst: na široké obrazovce je engine podle změřených výšek sám složí do jednoho nebo dvou sloupců, takže šířku ani umístění neřeš. `tip`, `warn` a hesla slovníčku smějí stát vedle textu, `svg` se vykreslí jako číslovaný obrázek s popiskem (`title` + `cap`).
+Vzhled (učebnice čtená jedním sloupcem shora dolů, převzatý z cvut-skripta) popisuje `DESIGN.md` – při změně `style.css` nebo vykreslování v `app.js` ho udržuj aktuální. Bloky piš v pořadí, v jakém se mají číst: stránka je řadí pod sebe do jednoho sloupce (heslo slovníčku stojí pod blokem, kde se pojem poprvé objeví). `svg` se vykreslí jako číslovaný obrázek s popiskem (`title` + `cap`).
 
 ## Ověření změn
 - `node tools/vyklad.js <předmět>` – žádná sekce bez souvislého výkladu.
