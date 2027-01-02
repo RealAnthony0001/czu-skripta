@@ -12,10 +12,10 @@ registerTopic({
     { w: 'Zastupitelstvo', x: 'Volený sbor zástupců obce nebo kraje, který o jejich záležitostech rozhoduje.' }
   ],
   key: [
-    '<b>Ústava ČR</b> = zákon č. 1/1993 Sb., účinná od 1. 1. 1993; preambule + <b>8 hlav, 113 článků</b>. <b>Listina</b> = ústavní zákon č. 2/1993 Sb. Ústavní pořádek tvoří Ústava, Listina, ústavní zákony (čl. 112) – tzv. polylegální ústava.',
+    '<b>Ústava ČR</b> = ústavní zákon č. 1/1993 Sb., účinná od 1. 1. 1993; preambule + <b>8 hlav</b>, končí čl. 113. <b>Listina</b> je samostatná součást ústavního pořádku, vyhlášená pod č. 2/1993 Sb. Ústavní pořádek tvoří Ústava, Listina, ústavní zákony (čl. 112) – tzv. polylegální ústava.',
     '<b>Ústavní zákon</b> přijímá Parlament: souhlas <b>3/5 všech poslanců a 3/5 přítomných senátorů</b> (čl. 39 odst. 4). Ústavu lze měnit jen ústavním zákonem (čl. 9).',
-    '<b>Poslanecká sněmovna</b>: 200 poslanců, 4 roky, poměrný systém, volit 18, být zvolen 21; lze rozpustit. <b>Senát</b>: 81 senátorů, 6 let, každé 2 roky obměna 1/3, většinový systém, volit 18, být zvolen 40; nelze rozpustit.',
-    '<b>Prezident</b>: přímá volba, 5 let, max. 2 období po sobě, od 40 let; z funkce není odpovědný, po dobu funkce nelze trestně stíhat – jen ústavní žaloba pro velezradu nebo hrubé porušení Ústavy.',
+    '<b>Poslanecká sněmovna</b>: 200 poslanců, 4 roky, poměrný systém, volit 18, být zvolen 21; prezident ji může rozpustit jen v případech podle čl. 35. <b>Senát</b>: 81 senátorů, 6 let, každé 2 roky obměna 1/3, většinový systém, volit 18, být zvolen 40; nelze rozpustit.',
+    '<b>Prezident</b>: přímá volba, 5 let, max. 2 období po sobě, od 40 let; z výkonu funkce není odpovědný; po dobu funkce ho nelze zadržet ani stíhat trestně či za přestupek, možná je jen ústavní žaloba pro velezradu nebo hrubé porušení ústavního pořádku.',
     '<b>Vláda</b>: předseda, místopředsedové, ministři; odpovídá Poslanecké sněmovně; předsedu a členy jmenuje prezident. <b>Ústavní soud</b>: Brno, 15 soudců na 10 let, není součástí soustavy obecných soudů.',
     '<b>Listina</b>: 6 hlav – obecná ustanovení, lidská práva a svobody (občanská a politická), práva menšin, hospodářská, sociální a kulturní práva, právo na soudní a jinou ochranu, společná ustanovení. Práva jsou nezadatelná, nezrušitelná, nepromlčitelná, nezcizitelná.',
     '<b>Zásady</b>: každý může činit, co není zákonem zakázáno (čl. 2 odst. 4 Ústavy; čl. 2 odst. 3 Listiny); státní moc jen v případech, mezích a způsoby stanovenými zákonem. ČR je svrchovaný, jednotný a demokratický právní stát.',
@@ -28,7 +28,7 @@ registerTopic({
       { t: 'nums', title: 'Ústava ČR v číslech', items: [
         { n: '1/1993', u: 'Sb.', x: 'Ústava ČR' },
         { n: '8', u: 'hlav', x: '+ preambule' },
-        { n: '113', u: 'článků', x: 'čl. 113: účinnost od 1. 1. 1993' },
+        { n: '113', u: 'číslo posledního článku', x: 'účinnost od 1. 1. 1993; vložené články mají písmeno, např. čl. 10a a 10b' },
         { n: '3/5', u: '+ 3/5', x: 'změna jen ústavním zákonem: 3/5 všech poslanců a 3/5 přítomných senátorů' }
       ] },
       { t: 'ul', items: [
@@ -52,7 +52,7 @@ registerTopic({
       ] } },
       { t: 'p', x: '<b>Základní ustanovení (hlava 1)</b>:' },
       { t: 'ul', items: [
-        'ČR je <b>svrchovaný, jednotný a demokratický právní stát</b> založený na úctě k právům a povinnostem člověka a občana (čl. 1).',
+        'ČR je <b>svrchovaný, jednotný a demokratický právní stát</b> založený na úctě k právům a svobodám člověka a občana (čl. 1).',
         'Státní moc vykonává <b>lid</b> prostřednictvím moci zákonodárné, výkonné a soudní (zastupitelská demokracie); přímá demokracie = referendum (v praxi jen ústavní zákon k jednotlivému referendu, např. o přistoupení k EU).',
         'Čl. 2 odst. 4: každý občan může činit, co není zákonem zakázáno; nikdo nesmí být nucen činit, co zákon neukládá.',
         'Čl. 3: součástí ústavního pořádku je Listina. Čl. 7: ochrana přírodního bohatství.',
@@ -72,9 +72,9 @@ registerTopic({
     ] },
     { title: 'Moc zákonodárná – Parlament', blocks: [
       { t: 'p', x: 'Orgánem moci zákonodárné je <b>Parlament ČR</b> o dvou komorách – Poslanecká sněmovna (PS) a Senát (čl. 15). Nikdo nemůže být současně členem obou komor.' },
-      { t: 'versus', title: 'Poslanecká sněmovna × Senát', x: 'Obě komory spolu tvoří Parlament, ale mají odlišnou roli. Poslanecká sněmovna má 200 poslanců volených na 4 roky poměrným systémem, takže zrcadlí rozložení sil politických stran; vláda odpovídá právě jí a Sněmovnu lze rozpustit. Senát má 81 senátorů volených na 6 let většinovým systémem v obvodech a každé 2 roky se obmění jen třetina z nich. Senát rozpustit nelze, a proto funguje i tehdy, když Sněmovna rozpuštěna je – v takové situaci může přijímat zákonná opatření. Vyšší věková hranice pro kandidaturu (40 let oproti 21) a postupná obměna mají přispívat ke stabilitě.', cols: [
-        { h: 'Poslanecká sněmovna', items: ['<b>200</b> poslanců', '<b>4 roky</b>', 'Poměrné zastoupení (hlasy stranám)', 'Aktivní právo <b>18 let</b> (nejpozději v den voleb)', 'Pasivní právo <b>21 let</b>', 'Lze rozpustit (právo prezidenta)'] },
-        { h: 'Senát', items: ['<b>81</b> senátorů', '<b>6 let</b>; každé 2 roky se volí 1/3', 'Většinový (zvolen kandidát s nadpoloviční většinou v obvodu, případně 2. kolo)', 'Aktivní právo <b>18 let</b>', 'Pasivní právo <b>40 let</b>', '<b>Nelze</b> rozpustit'] }
+      { t: 'versus', title: 'Poslanecká sněmovna × Senát', x: 'Obě komory spolu tvoří Parlament, ale mají odlišnou roli. Poslanecká sněmovna má 200 poslanců volených na 4 roky poměrným systémem, takže zrcadlí rozložení sil politických stran; vláda odpovídá právě jí a Sněmovnu lze rozpustit. Senát má 81 senátorů volených na 6 let většinovým systémem v obvodech a každé 2 roky se obmění jen třetina z nich. Senát rozpustit nelze, a proto funguje i tehdy, když Sněmovna rozpuštěna je – v takové situaci může na návrh vlády přijímat zákonná opatření v neodkladných věcech (čl. 33). Vyšší věková hranice pro kandidaturu (40 let oproti 21) a postupná obměna mají přispívat ke stabilitě.', cols: [
+        { h: 'Poslanecká sněmovna', items: ['<b>200</b> poslanců', '<b>4 roky</b>', 'Poměrné zastoupení (hlasy stranám)', 'Aktivní právo <b>18 let</b> (nejpozději druhý den voleb), jen občané ČR', 'Pasivní právo <b>21 let</b>', 'Lze rozpustit – prezident, jen v případech podle čl. 35'] },
+        { h: 'Senát', items: ['<b>81</b> senátorů', '<b>6 let</b>; každé 2 roky se volí 1/3', 'Většinový (zvolen kandidát s nadpoloviční většinou v obvodu, případně 2. kolo)', 'Aktivní právo <b>18 let</b> (pro 2. kolo stačí dosáhnout 18 let do jeho druhého dne)', 'Pasivní právo <b>40 let</b>', '<b>Nelze</b> rozpustit'] }
       ] },
       { t: 'p', x: 'Obě komory: tajné hlasování, všeobecné, rovné a přímé volební právo.' },
       { t: 'nums', title: 'Kvóra a většiny (čl. 39)', items: [
@@ -93,10 +93,18 @@ registerTopic({
       { t: 'ul', items: [
         'Schůze obou komor jsou <b>veřejné</b> (vyloučení veřejnosti za zákonných podmínek) – čl. 36.',
         '<b>Neslučitelnost funkcí</b> (čl. 21, 22): nelze být poslancem i senátorem; s mandátem je neslučitelný úřad prezidenta, funkce soudce a další funkce stanovené zákonem.',
-        '<b>Imunita</b>: trestní stíhání poslance/senátora jen se souhlasem komory, jejímž je členem.'
+        '<b>Imunita</b>: trestní stíhání poslance/senátora jen se souhlasem komory, jejímž je členem. Za hlasování ho nelze postihnout vůbec a za projev v komoře ho může potrestat jen komora.'
       ] },
       { t: 'tip', x: 'Hlavní úkol Parlamentu: projednávání a přijímání zákonů (legislativní činnost). Čísla: <b>200 / 4 / 21</b> (PS) × <b>81 / 6 / 40</b> (Senát); aktivní právo 18 let pro obě.' },
-      { t: 'svg', title: 'Od návrhu zákona po jeho život po vyhlášení (doplněno mimo slajdy)', x: ZPN.legislativeProcess(), cap: 'Postup podle čl. 41–52 Ústavy; platnost a účinnost viz téma Právní normy.' }
+      { t: 'svg', title: 'Od návrhu zákona po jeho život po vyhlášení (doplněno mimo slajdy)', x: ZPN.legislativeProcess(), cap: 'Postup podle čl. 41–52 Ústavy; platnost a účinnost viz téma Právní normy.' },
+      { t: 'p', x: 'Obrázek platí pro běžný zákon. Sněmovna má v něm silnější slovo: nesouhlas Senátu i prezidenta umí přehlasovat, potřebuje k tomu ale <b>101 hlasů</b>, tedy nadpoloviční většinu všech poslanců. Běžně přitom stačí většina přítomných. Přehlasování má být těžší, aby se Sněmovna nad námitkami opravdu zamyslela.' },
+      { t: 'ul', items: [
+        '<b>Senát zákon zamítne</b>: Sněmovna hlasuje znovu a potřebuje 101 hlasů.',
+        '<b>Senát vrátí zákon se změnami</b>: Sněmovna nejdřív hlasuje o znění Senátu, kde stačí většina přítomných. Když ho nepřijme, hlasuje o svém původním znění a na to už potřebuje 101 hlasů (čl. 47).',
+        '<b>Senát se do 30 dnů nevyjádří</b> nebo se zákonem odmítne zabývat: zákon je přijat.',
+        '<b>Prezident vrátí zákon</b> do 15 dnů: Sněmovna ho potvrdí 101 hlasy, jinak zákon přijat není (čl. 50).'
+      ] },
+      { t: 'def', term: 'Kdy Sněmovna Senát přehlasovat nemůže', x: 'U nejdůležitějších zákonů musí souhlasit obě komory.', items: ['<b>ústavní zákony</b> (3/5 všech poslanců a 3/5 přítomných senátorů); prezident je nemůže vrátit', '<b>zákony podle čl. 40</b>: volební zákon, zákon o jednání obou komor mezi sebou a navenek a zákon o jednacím řádu Senátu', 'opačný případ je <b>státní rozpočet</b>: navrhuje ho vláda a rozhoduje o něm jen Sněmovna (čl. 42)'] }
     ] },
     { title: 'Moc výkonná – prezident, vláda, státní zastupitelství', blocks: [
       { t: 'p', x: 'Výkonná moc uvádí zákony přijaté Parlamentem do praxe a zajišťuje každodenní správu státu. Podle Ústavy ČR ji tvoří prezident republiky jako hlava státu, vláda jako vrcholný orgán výkonné moci a soustava státního zastupitelství.' },
@@ -113,18 +121,19 @@ registerTopic({
       { t: 'icons', title: 'Pravomoci prezidenta (čl. 62, 63)', items: [
         { i: '🌐', h: 'Zastupuje stát navenek' },
         { i: '🧑‍💼', h: 'Jmenuje a odvolává vládu', x: 'předsedu a další členy' },
-        { i: '🚪', h: 'Svolává a rozpouští PS', x: 'svolává zasedání PS a může ji rozpustit' },
-        { i: '🖊️', h: 'Mezinárodní smlouvy', x: 'sjednává a ratifikuje (nepřenesl-li pravomoc na vládu)' },
+        { i: '🚪', h: 'Svolává a rozpouští PS', x: 'rozpustit ji může jen v případech podle čl. 35, např. když opakovaně nevysloví důvěru vládě; požádají-li o to 3/5 všech poslanců, rozpustit ji musí' },
+        { i: '🖊️', h: 'Mezinárodní smlouvy', x: 'sjednává je (to může přenést na vládu) a ratifikuje, tedy závazně potvrzuje (to dělá vždy sám)' },
         { i: '🎖️', h: 'Vrchní velitel', x: 'ozbrojených sil; jmenuje a povyšuje generály' },
         { i: '👨‍⚖️', h: 'Jmenuje soudce', x: 'soudce ÚS se souhlasem Senátu; členy Bankovní rady ČNB' },
         { i: '🕊️', h: 'Amnestie', x: 'hromadné prominutí trestu, částečné nebo úplné' }
       ] },
+      { t: 'p', x: 'Ne všechno může prezident rozhodnout sám. Pravomoci podle <b>čl. 62</b> vykonává samostatně, například jmenuje předsedu vlády, rozpouští Sněmovnu, vrací zákony nebo uděluje milost konkrétnímu člověku. Pravomoci podle <b>čl. 63</b> vyžadují <b>spolupodpis</b> předsedy vlády nebo pověřeného ministra a odpovídá za ně vláda. Patří sem ratifikace smluv, jmenování soudců obecných soudů, povyšování generálů i amnestie. Důvod je prostý: prezident se za svou funkci nikomu nezodpovídá, a tak za důležitá rozhodnutí nese odpovědnost někdo, koho může Sněmovna odvolat.' },
       { t: 'flow', title: 'Odpovědnost prezidenta (čl. 65)', steps: [
-        { h: 'Po dobu funkce', x: 'nelze trestně stíhat' },
-        { h: 'Senát se souhlasem PS', x: 'podá ústavní žalobu' },
-        { h: 'Ústavní soud', x: 'pro velezradu nebo hrubé porušení Ústavy či jiné součásti ústavního pořádku' }
+        { h: 'Po dobu funkce', x: 'nelze ho zadržet ani stíhat trestně či za přestupek; po skončení funkce tato ochrana zaniká' },
+        { h: 'Senát se souhlasem PS', x: 'podá ústavní žalobu: 3/5 přítomných senátorů a 3/5 všech poslanců; neodpoví-li PS do 3 měsíců, souhlas nedala' },
+        { h: 'Ústavní soud', x: 'rozhoduje o velezradě nebo hrubém porušení ústavního pořádku; může rozhodnout o ztrátě úřadu' }
       ] },
-      { t: 'warn', x: 'Slajd uvádí, že slib se skládá „do rukou předsedy PS“ – podle čl. 59 Ústavy jej prezident skládá do rukou <b>předsedy Senátu</b>. Dále: prezident není trestně stíhatelný pro běžné trestné činy po dobu funkce; velezradu řeší ústavní žaloba (ne běžné trestní stíhání).' },
+      { t: 'warn', x: 'Slajd uvádí, že slib se skládá „do rukou předsedy PS“ – podle čl. 59 Ústavy jej prezident skládá do rukou <b>předsedy Senátu</b>. Velezradou prezidenta se tu rozumí jednání proti svrchovanosti a celistvosti republiky a jejímu demokratickému řádu; řeší ji ústavní žaloba, ne běžný trestní soud.' },
       { t: 'ul', items: [
         '<b>Vláda</b> = vrcholný kolektivní orgán moci výkonné; řídí a kontroluje státní administrativní aparát.',
         'Složení (čl. 67 odst. 2): předseda vlády, místopředsedové, ministři.',
@@ -135,15 +144,16 @@ registerTopic({
         { h: 'Prezident', x: 'jmenuje předsedu vlády (premiéra)' },
         { h: 'Premiér', x: 'navrhuje ostatní členy' },
         { h: 'Prezident', x: 'jmenuje členy vlády na návrh premiéra' },
-        { h: 'Vláda', x: 'odpovídá Poslanecké sněmovně (čl. 68)' }
+        { h: 'Důvěra', x: 'vláda do 30 dnů po jmenování předstoupí před Poslaneckou sněmovnu a požádá o důvěru; té také odpovídá (čl. 68)' }
       ] },
       { t: 'p', x: '<b>Státní zastupitelství</b> (čl. 80, zákon č. 283/1993 Sb.): zejména zastupuje veřejnou žalobu v trestním řízení. Podle slajdů je řazeno k orgánům moci výkonné.' }
     ] },
     { title: 'Moc soudní a Ústavní soud', blocks: [
       { t: 'p', x: 'Soud rozhoduje spory a o vině, a proto na něj nikdo nesmí tlačit – ani vláda, ani parlament. Tomu slouží záruky nezávislosti: soudce je jmenován bez časového omezení, nelze ho kvůli rozhodnutí odvolat a nesmí zároveň zastávat jiné mocenské funkce. Ústavní soud stojí mimo soustavu obecných soudů. Nepřezkoumává, zda soudy správně použily běžný zákon, ale zda nebyla porušena ústava a základní práva.' },
       { t: 'ul', items: [
-        'Ústavou zaručena <b>nezávislost</b> výkonu soudcovské funkce (čl. 81); při rozhodování je soudce <b>vázán pouze zákonem</b>.',
-        '<b>Soudce</b>: bezúhonný občan, ukončené právnické vysokoškolské vzdělání, praxe justičního čekatele, odborná justiční zkouška, neslučitelnost funkcí. Jmenuje ho <b>prezident</b> bez časového omezení.'
+        'Ústavou zaručena <b>nezávislost</b> výkonu soudcovské funkce (čl. 81); při rozhodování je soudce vázán <b>zákonem a mezinárodní smlouvou</b>, která je součástí právního řádu (čl. 95). Narazí-li na zákon, který podle něj odporuje ústavnímu pořádku, předloží ho Ústavnímu soudu.',
+        '<b>Kdo může být soudcem</b> (§ 60 zákona č. 6/2002 Sb.): plně svéprávný a bezúhonný občan ČR, kterému je aspoň 30 let, má magisterské právnické vzdělání z české vysoké školy, složil justiční (nebo jinou uznanou, např. advokátní) zkoušku, uspěl ve výběrovém řízení a jeho zkušenosti a morální vlastnosti dávají záruku řádného výkonu funkce.',
+        'Soudce jmenuje <b>prezident</b> bez časového omezení. Nesmí být zároveň poslancem ani senátorem.'
       ] },
       { t: 'nums', title: 'Soudy a Ústavní soud v číslech', items: [
         { n: '30', u: 'let', x: 'minimální věk soudce' },
@@ -157,43 +167,45 @@ registerTopic({
         { h: 'Krajské soudy' },
         { h: 'Okresní soudy', x: 'v Praze obvodní' }
       ] },
-      { t: 'warn', x: 'Slajd uvádí „krajské soudy (14)“ – krajských soudů (vč. Městského soudu v Praze) je ve skutečnosti 8, ne 14 (14 je počet krajů). U zkoušky počítejte s uvedením soustavy bez čísla.' },
+      { t: 'warn', x: 'Slajd uvádí „krajské soudy (14)“ – krajských soudů (vč. Městského soudu v Praze) je ve skutečnosti 8, ne 14 (14 je počet krajů). U zkoušky počítejte s uvedením soustavy bez čísla. Mezi podmínkami pro soudce uvádí slajd i praxi justičního čekatele; dnes ji zákon jako povinnou podmínku nevyžaduje.' },
       { t: 'ul', items: [
         '<b>Ústavní soud</b> (čl. 83–89, zákon č. 182/1993 Sb.): samostatný specializovaný nezávislý orgán soudní moci, orgán <b>ochrany ústavnosti</b>; sídlo <b>Brno</b>.',
         '<b>Není součástí soustavy obecných soudů</b> (čl. 91 odst. 1); nerozpustitelný a neodvolatelný.'
       ] },
       { t: 'icons', title: 'Pravomoci Ústavního soudu', items: [
-        { i: '✂️', h: 'Ruší předpisy', x: 'na návrh ruší zákony a jiné právní předpisy (nebo jejich části) v rozporu s Ústavou' },
+        { i: '✂️', h: 'Ruší předpisy', x: 'na návrh ruší zákony v rozporu s ústavním pořádkem a jiné předpisy v rozporu s ústavním pořádkem nebo zákonem' },
         { i: '🌐', h: 'Mezinárodní smlouvy', x: 'rozhoduje o souladu s ústavním pořádkem' },
-        { i: '📮', h: 'Ústavní stížnosti', x: 'proti pravomocným rozhodnutím orgánů veřejné moci porušujícím ústavně zaručená práva a svobody' },
+        { i: '📮', h: 'Ústavní stížnosti', x: 'proti pravomocnému rozhodnutí nebo jinému zásahu úřadu či soudu, který porušil ústavně zaručená práva' },
         { i: '📣', h: 'Ústavní žaloba', x: 'proti prezidentovi' }
       ] },
       { t: 'ul', items: [
-        '<b>Rozhodnutí = nález</b>; vykonatelný vyhlášením ve Sbírce zákonů (neurčí-li ÚS jinak); závazný pro všechny orgány a osoby.'
+        '<b>Nález</b> = rozhodnutí ve věci samé, například že se zákon ruší nebo že rozsudek porušil stěžovatelova práva. Ostatní věci řeší ÚS <b>usnesením</b>, třeba když stížnost odmítne pro opožděnost.',
+        '<b>Odkdy nález působí</b>: o zrušení předpisu zpravidla dnem vyhlášení ve Sbírce zákonů (ÚS může určit pozdější den), o ústavní stížnosti doručením písemného nálezu účastníkům.',
+        'Vykonatelná rozhodnutí ÚS zavazují <b>všechny orgány i osoby</b> (čl. 89).'
       ] },
       { t: 'icons', title: 'Ústavní principy soudnictví', items: [
         { i: '🏛️', h: 'Jménem republiky', x: 'výkon soudní moci' },
         { i: '🛡️', h: 'Nezávislost soudů a soudců' },
         { i: '⚖️', h: 'Nestrannost soudců' },
-        { i: '👥', h: 'Senát a samosoudce', x: 'rozhodování senátem i samosoudcem' },
-        { i: '🙋', h: 'Účast lidu', x: 'přísedící' },
-        { i: '📖', h: 'Vázanost zákonem' },
+        { i: '👥', h: 'Senát a samosoudce', x: 'rozhoduje skupina soudců (soudní senát, nezaměňuj s komorou Parlamentu), nebo jeden soudce' },
+        { i: '🙋', h: 'Účast lidu', x: 'přísedící = občan, který v některých věcech rozhoduje společně s profesionálním soudcem' },
+        { i: '📖', h: 'Vázanost zákonem', x: 'a mezinárodní smlouvou' },
         { i: '🤝', h: 'Rovnost účastníků řízení' },
         { i: '🗣️', h: 'Ústnost a veřejnost jednání' }
       ] }
     ] },
     { title: 'NKÚ, ČNB, územní samospráva', blocks: [
       { t: 'p', x: 'Vedle tří klasických složek státní moci (zákonodárné, výkonné a soudní) vyčleňuje Ústava samostatné hlavy pro dvě nezávislé kontrolní a finanční instituce – Nejvyšší kontrolní úřad a Českou národní banku – a pro územní samosprávu obcí a krajů.' },
-      { t: 'versus', title: 'Nejvyšší kontrolní úřad × Česká národní banka', x: 'Obě instituce jsou nezávislé a každá má v Ústavě vlastní hlavu, ale hlídají něco jiného. Nejvyšší kontrolní úřad kontroluje, jak stát hospodaří se svým majetkem a s penězi ze státního rozpočtu, aby se s prostředky daňových poplatníků nakládalo hospodárně. Česká národní banka je ústřední banka státu: pečuje o stabilitu měny, určuje měnovou politiku, vydává bankovky a mince a dohlíží na banky, pojišťovny a kapitálový trh. Zjednodušeně: NKÚ hlídá, jak stát utrácí, ČNB hlídá hodnotu peněz a stabilitu finančního systému.', cols: [
+      { t: 'versus', title: 'Nejvyšší kontrolní úřad × Česká národní banka', x: 'Obě instituce jsou nezávislé a každá má v Ústavě vlastní hlavu, ale hlídají něco jiného. Nejvyšší kontrolní úřad kontroluje, jak stát hospodaří se svým majetkem a s penězi ze státního rozpočtu, aby se s prostředky daňových poplatníků nakládalo hospodárně. Česká národní banka je ústřední banka státu: hlídá, aby ceny nerostly příliš rychle (cenová stabilita), určuje měnovou politiku, vydává bankovky a mince a dohlíží na banky, pojišťovny a kapitálový trh. Zjednodušeně: NKÚ hlídá, jak stát utrácí, ČNB hlídá hodnotu peněz a stabilitu finančního systému.', cols: [
         { h: 'NKÚ (čl. 97)', items: ['Nezávislý orgán, nezávislost institucionální i finanční; v čele prezident NKÚ', 'Kontroluje hospodaření se státním majetkem, finanční prostředky vybírané podle zákona a plnění státního rozpočtu', 'Cíl: hospodárné nakládání s prostředky daňových poplatníků', 'Zákon č. 166/1993 Sb.; první kontrolní instituce u nás: Dvorská účetní komora (1761)'] },
-        { h: 'ČNB (čl. 98)', items: ['Ústřední a emisní banka státu, sídlo Praha', 'Hlavní úkol: péče o stabilitu měny; určuje měnovou politiku, vydává bankovky a mince, řídí peněžní oběh a platební styk', 'Dohlíží na bankovní sektor, kapitálový trh, pojišťovnictví, penzijní připojištění, družstevní záložny a další', 'Zákon č. 6/1993 Sb.'] }
+        { h: 'ČNB (čl. 98)', items: ['Ústřední a emisní banka státu, sídlo Praha', 'Hlavní cíl: péče o <b>cenovou stabilitu</b>; pečuje i o finanční stabilitu, určuje měnovou politiku, vydává bankovky a mince, řídí peněžní oběh a platební styk', 'Dohlíží na bankovní sektor, kapitálový trh, pojišťovnictví, penzijní připojištění, družstevní záložny a další', 'Zákon č. 6/1993 Sb.'] }
       ] },
       { t: 'nums', title: 'Bankovní rada ČNB', items: [
         { n: '7', u: 'členů', x: 'guvernér, 2 viceguvernéři, 4 další členové' },
         { n: '6', u: 'let', x: 'funkční období' },
         { n: '2×', u: 'nejvýše', x: 'jmenuje je prezident' }
       ] },
-      { t: 'warn', x: 'Slajd uvádí u NKÚ zákon „č. 66/1993 Sb.“ – správně je to <b>zákon č. 166/1993 Sb.</b>, o Nejvyšším kontrolním úřadu. Informace o obsazení funkce prezidenta NKÚ a jména funkcionářů (NKÚ, ČNB, ombudsman) ve slajdech jsou zastaralé – ověřte aktuální stav.' },
+      { t: 'warn', x: 'Přednáška uvádí jako hlavní úkol ČNB péči o stabilitu měny. Ústava (čl. 98) mluví o <b>cenové stabilitě</b>: cílem je nízká a stálá inflace, ne určitý kurz koruny k euru. Slajd uvádí u NKÚ zákon „č. 66/1993 Sb.“ – správně je to <b>zákon č. 166/1993 Sb.</b>, o Nejvyšším kontrolním úřadu. Informace o obsazení funkce prezidenta NKÚ a jména funkcionářů (NKÚ, ČNB, ombudsman) ve slajdech jsou zastaralé – ověřte aktuální stav.' },
       { t: 'def', term: 'Územní samospráva', x: 'Prostorově vymezený funkční celek nadaný právem sám rozhodovat o svých záležitostech.', items: ['územní samosprávné celky jsou územní společenství občanů s právem na samosprávu', 'spravuje je zastupitelstvo – volený orgán chráněný proti zásahům státní moci', 'může v mezích působnosti vydávat obecně závazné vyhlášky'] },
       { t: 'nums', title: 'Územní samospráva v číslech', items: [
         { n: '6 254', u: 'obcí', x: 'základní ÚSC (čl. 99; údaj slajdů); zákon č. 128/2000 Sb.' },
@@ -269,19 +281,20 @@ registerTopic({
       { t: 'versus', title: 'Veřejný ochránce práv × Evropský veřejný ochránce práv', x: 'Oba ochránci pomáhají lidem proti špatně fungujícím úřadům, liší se tím, na které úřady dosáhnou. Český veřejný ochránce práv prošetřuje postup českých úřadů včetně jejich nečinnosti, dohlíží na zacházení s lidmi omezenými na svobodě a pomáhá obětem diskriminace. Evropský veřejný ochránce práv vyšetřuje stížnosti na nesprávný postup institucí a orgánů Evropské unie, například Evropské komise. Ani jeden nemůže rozhodnutí úřadu zrušit ani změnit – mají jen doporučovací pravomoc a jejich síla spočívá v autoritě a v tom, že úřady musí na jejich zjištění reagovat.', cols: [
         { h: 'Veřejný ochránce práv (ombudsman)', items: [
           'V ČR od roku 2000',
-          'Volí <b>Poslanecká sněmovna</b> na <b>6 let</b>, nejvýše 2 po sobě jdoucí období; věk <b>40 let</b>',
+          'Volí <b>Poslanecká sněmovna</b> na <b>6 let</b>, nejvýše 2× po sobě; musí to být bezúhonný občan ČR, aspoň <b>40 let</b>, s magisterským vzděláním a nejméně 5 lety praxe v ochraně základních práv za posledních 10 let',
           'Chrání před jednáním úřadů i jejich nečinností; dohled nad právy osob omezených na svobodě; pomáhá obětem diskriminace',
           '<b>Nemá rozhodovací pravomoc</b>, jen doporučení; vstup do úřadů, nahlížení do spisů, vysvětlení a důkazy; jedná i z vlastní iniciativy',
           'Obrátit se může každý (FO i PO) ve věci spadající do působnosti'
         ] },
         { h: 'Evropský veřejný ochránce práv', items: [
           'Zřízen Maastrichtskou smlouvou (Smlouva o EU)',
-          'Jmenován Evropským parlamentem na <b>5 let</b> (opakovaně)',
-          'Vyšetřuje stížnosti na nesprávný úřední postup institucí a orgánů EU (Komise, Rada, EP, Účetní dvůr aj.)',
-          'Obrátit se mohou občané členských států, osoby s povolením k pobytu a společnosti či sdružení se sídlem v EU',
+          'Volí ho Evropský parlament na své volební období, tedy na <b>5 let</b> (i opakovaně)',
+          'Vyšetřuje stížnosti na nesprávný úřední postup institucí a orgánů EU (Komise, Rada, Účetní dvůr aj.); nepodléhá mu Soudní dvůr EU, když rozhoduje jako soud',
+          'Obrátit se může každý občan EU a každý, kdo má v EU bydliště nebo (jako právnická osoba) sídlo',
           'Sídlo: Štrasburk, budova Evropského parlamentu'
         ] }
       ] },
+      { t: 'p', x: 'Vedle veřejného ochránce práv existuje v Česku i <b>ochránce práv dětí</b>. Je to samostatná funkce s vlastními podmínkami: stačí věk 35 let, ale je nutné právnické vzdělání a praxe v ochraně práv dětí (§ 2 zákona č. 349/1999 Sb.).' },
       { t: 'tree', title: 'Subjekty ústavního práva', root: { h: 'Subjekty ústavního práva', kids: [
         { h: 'Stát a jeho orgány', kids: [
           { h: 'Zákonodárné', x: 'Parlament, PS, Senát, výbory, komise, předsedové, poslanci, senátoři' },
@@ -308,24 +321,25 @@ registerTopic({
     'Zaměnit volební systémy: PS = poměrné zastoupení, Senát = většinový.',
     'Zaměnit vládu a Poslaneckou sněmovnu: vláda odpovídá PS (ne Senátu ani prezidentovi), členy jmenuje prezident.',
     'Zaměnit Ústavní soud a Nejvyšší soud / soustavu obecných soudů – ÚS (Brno) <b>není</b> součástí soustavy obecných soudů a nerozhoduje o věcech jako odvolací soud.',
-    'Tvrdit, že Listina je součástí Ústavy jako její kapitola – je samostatným ústavním zákonem (2/1993 Sb.) v ústavním pořádku.',
+    'Tvrdit, že Listina je součástí Ústavy jako její kapitola – je samostatnou součástí ústavního pořádku (vyhlášena pod č. 2/1993 Sb.).',
     'Zaměnit právo na život, osobní svobodu a lhůty (48 h zadržení × 24 h předání soudu zatčeného) a práva, která se týkají jen občanů (volební právo, zakládání politických stran, bezplatné vzdělání).'
   ],
   qa: [
     { q: 'Co tvoří ústavní pořádek ČR?', a: 'Ústava (1/1993 Sb.), Listina základních práv a svobod (2/1993 Sb.), ústavní zákony přijaté podle Ústavy, ústavní zákony ČSR/FS/ČNR upravující státní hranice a ústavní zákony ČNR přijaté po 6. 6. 1992 (čl. 112). Jde o tzv. polylegální ústavu.' },
-    { q: 'Jak je členěna Ústava ČR?', a: 'Preambule + 8 hlav (113 článků): 1. základní ustanovení, 2. moc zákonodárná, 3. moc výkonná (prezident, vláda), 4. moc soudní (ÚS, soudy), 5. NKÚ, 6. ČNB, 7. územní samospráva, 8. přechodná a závěrečná ustanovení.' },
-    { q: 'Porovnejte Poslaneckou sněmovnu a Senát (počet, volební období, systém, věkové hranice).', a: 'PS: 200 poslanců, 4 roky, poměrný systém, aktivní právo 18, pasivní 21, lze rozpustit. Senát: 81 senátorů, 6 let (1/3 se obměňuje každé 2 roky), většinový systém, aktivní 18, pasivní 40, nelze rozpustit.' },
+    { q: 'Jak je členěna Ústava ČR?', a: 'Preambule + 8 hlav (končí čl. 113): 1. základní ustanovení, 2. moc zákonodárná, 3. moc výkonná (prezident, vláda), 4. moc soudní (ÚS, soudy), 5. NKÚ, 6. ČNB, 7. územní samospráva, 8. přechodná a závěrečná ustanovení.' },
+    { q: 'Porovnejte Poslaneckou sněmovnu a Senát (počet, volební období, systém, věkové hranice).', a: 'PS: 200 poslanců, 4 roky, poměrný systém, aktivní právo 18, pasivní 21, lze rozpustit v případech podle čl. 35. Senát: 81 senátorů, 6 let (1/3 se obměňuje každé 2 roky), většinový systém, aktivní 18, pasivní 40, nelze rozpustit.' },
     { q: 'Jaká většina je potřeba ke schválení ústavního zákona?', a: '3/5 všech poslanců a 3/5 přítomných senátorů (čl. 39 odst. 4); stejná většina i k souhlasu s ratifikací mezinárodní smlouvy o přenosu pravomocí (čl. 10a). Běžný zákon: nadpoloviční většina přítomných (při přítomnosti alespoň 1/3 členů).' },
+    { q: 'Senát vrátil Sněmovně zákon s pozměňovacími návrhy. Co bude dál?', a: 'Sněmovna nejprve hlasuje o znění Senátu; stačí většina přítomných. Neprojde-li, hlasuje o svém původním znění a k přijetí potřebuje nadpoloviční většinu všech poslanců (101 hlasů). U ústavních zákonů a zákonů podle čl. 40 (např. volební zákon) Senát přehlasovat nelze.' },
     { q: 'Kazuistika: Pepovi je 20 let a je občanem ČR. Může volit do Poslanecké sněmovny? Může kandidovat? A do Senátu?', a: 'Volit může (aktivní právo od 18 let). Kandidovat do PS nemůže (pasivní právo od 21 let) a do Senátu také ne (40 let).' },
     { q: 'Kdo může podat návrh zákona (zákonodárná iniciativa)?', a: 'Jednotliví poslanci, skupina poslanců, Senát, vláda a zastupitelstvo vyššího územního samosprávného celku (kraje) – čl. 41 Ústavy.' },
-    { q: 'Jaké je postavení prezidenta republiky?', a: 'Hlava státu, volená přímo na 5 let, nejvýše 2 období po sobě, od 40 let; z výkonu funkce není nikomu odpovědný. Zastupuje stát navenek, jmenuje předsedu a členy vlády, soudce, členy Bankovní rady ČNB, rozpouští PS, vrchní velitel ozbrojených sil, uděluje amnestii. Po dobu funkce nelze trestně stíhat; Senát se souhlasem PS může podat ústavní žalobu pro velezradu nebo hrubé porušení Ústavy.' },
-    { q: 'Jak se skládá vláda a komu odpovídá?', a: 'Z předsedy, místopředsedů a ministrů; odpovídá Poslanecké sněmovně. Předsedu jmenuje prezident, ostatní členy na návrh předsedy vlády. Vydává nařízení vlády k provedení zákona (čl. 78).' },
-    { q: 'Co je Ústavní soud a čím se liší od obecných soudů?', a: 'Samostatný specializovaný nezávislý orgán soudní moci (Brno), ochránce ústavnosti, není součástí soustavy obecných soudů. 15 soudců na 10 let. Ruší zákony a předpisy v rozporu s Ústavou, rozhoduje o ústavních stížnostech proti pravomocným rozhodnutím a o souladu mezinárodních smluv s ústavním pořádkem. Rozhoduje nálezem, závazným pro všechny orgány a osoby.' },
-    { q: 'Jakou funkci mají NKÚ a ČNB?', a: 'NKÚ je nezávislý orgán kontrolující hospodaření se státním majetkem a plnění státního rozpočtu (zákon č. 166/1993 Sb.). ČNB je ústřední banka a emisní banka, pečuje o stabilitu měny a dohlíží na finanční trh; Bankovní rada má 7 členů jmenovaných prezidentem na 6 let (max. 2×).' },
+    { q: 'Jaké je postavení prezidenta republiky?', a: 'Hlava státu, volená přímo na 5 let, nejvýše 2 období po sobě, od 40 let; z výkonu funkce není nikomu odpovědný. Zastupuje stát navenek, jmenuje předsedu a členy vlády, soudce, členy Bankovní rady ČNB, v případech podle čl. 35 rozpouští PS, je vrchní velitel ozbrojených sil, ratifikuje smlouvy a uděluje amnestii (tyto akty podle čl. 63 se spolupodpisem předsedy vlády nebo pověřeného ministra). Po dobu funkce ho nelze stíhat trestně ani za přestupek; Senát se souhlasem PS může podat ústavní žalobu pro velezradu nebo hrubé porušení Ústavy či jiné součásti ústavního pořádku.' },
+    { q: 'Jak se skládá vláda a komu odpovídá?', a: 'Z předsedy, místopředsedů a ministrů; odpovídá Poslanecké sněmovně. Předsedu jmenuje prezident, ostatní členy na návrh předsedy vlády. Do 30 dnů po jmenování žádá vláda Sněmovnu o důvěru. Vydává nařízení vlády k provedení zákona (čl. 78).' },
+    { q: 'Co je Ústavní soud a čím se liší od obecných soudů?', a: 'Samostatný specializovaný nezávislý orgán soudní moci (Brno), ochránce ústavnosti, není součástí soustavy obecných soudů. 15 soudců na 10 let. Ruší zákony v rozporu s ústavním pořádkem a jiné předpisy v rozporu i se zákonem, rozhoduje o ústavních stížnostech proti pravomocným rozhodnutím a jiným zásahům veřejné moci a o souladu mezinárodních smluv s ústavním pořádkem. Ve věci samé rozhoduje nálezem, jinak usnesením; vykonatelná rozhodnutí zavazují všechny orgány a osoby.' },
+    { q: 'Jakou funkci mají NKÚ a ČNB?', a: 'NKÚ je nezávislý orgán kontrolující hospodaření se státním majetkem a plnění státního rozpočtu (zákon č. 166/1993 Sb.). ČNB je ústřední a emisní banka, jejím hlavním cílem je cenová stabilita; pečuje i o finanční stabilitu a dohlíží na finanční trh; Bankovní rada má 7 členů jmenovaných prezidentem na 6 let (max. 2×).' },
     { q: 'Jak je organizována územní samospráva ČR?', a: 'Dvoustupňově: obce (základní ÚSC, cca 6 254; zákon 128/2000 Sb.) a kraje (vyšší ÚSC, 14 vč. Prahy; zákony 129/2000 a 131/2000 Sb.). Samosprávu vykonávají volená zastupitelstva, která mohou vydávat obecně závazné vyhlášky.' },
     { q: 'Jak se člení práva v Listině?', a: 'Obecná ustanovení (čl. 1–4); občanská práva a svobody (5–16); politická práva (17–23); práva menšin (24–25); hospodářská, sociální a kulturní práva (26–35); právo na soudní a jinou ochranu (36–40); společná ustanovení (41–44). Jde o 6 hlav s preambulí.' },
     { q: 'Kazuistika: Policie zadrží Pepu pro podezření z trestného činu. Dokdy ho musí propustit nebo předat soudu? Co když šlo o zatčení na příkaz soudce?', a: 'Zadržení policií smí trvat nejdéle 48 hodin, poté propuštění nebo předání soudu (soud pak rozhoduje o vazbě). Zatčená osoba se musí odevzdat soudu do 24 hodin (čl. 8 Listiny).' },
     { q: 'Jaké jsou znaky lidských práv podle Listiny?', a: 'Jsou přirozená – nezadatelná, nezrušitelná, nepromlčitelná a nezcizitelná; zaručují se všem bez rozdílu a stát je musí garantovat a zajistit jejich dodržování.' },
-    { q: 'Kdo je veřejný ochránce práv a jaké má pravomoci?', a: 'Ombudsman, volený Poslaneckou sněmovnou na 6 let (max. 2 po sobě, od 40 let). Chrání před nezákonným jednáním či nečinností úřadů, dohlíží na místa omezení svobody, pomáhá obětem diskriminace. Nemá rozhodovací pravomoc, jen doporučení; může šetřit v úřadech, nahlížet do spisů a jednat i z vlastní iniciativy. Podnět může podat FO i PO.' }
+    { q: 'Kdo je veřejný ochránce práv a jaké má pravomoci?', a: 'Ombudsman, volený Poslaneckou sněmovnou na 6 let (max. 2× po sobě; bezúhonný občan ČR od 40 let s magisterským vzděláním a pětiletou praxí v ochraně práv). Chrání před nezákonným jednáním či nečinností úřadů, dohlíží na místa omezení svobody, pomáhá obětem diskriminace. Nemá rozhodovací pravomoc, jen doporučení; může šetřit v úřadech, nahlížet do spisů a jednat i z vlastní iniciativy. Podnět může podat FO i PO.' }
   ]
 });
