@@ -1,0 +1,159 @@
+=== SLIDE 1 ===
+*
+=== SLIDE 2 ===
+PRÁVNÍ ÚPRAVA DĚDICKÉHO PRÁVA
+LZPS čl. 11 odst.1 - „Dědění se zaručuje“
+Zákon č. 89/2012 Sb., občanský zákoník
+Zákon č. 292/2013 Sb., o zvláštních řízeních soudních
+Zákon č. 358/1992 Sb., o notářích a jejich činnosti
+
+
+=== SLIDE 3 ===
+ZÁKLADNÍ POJMY
+DĚDICKÉ PRÁVO 
+upravuje nástupnictví do majetkoprávních poměrů zemřelého člověka
+jedná se o právo absolutní (kogentní normy), ale i relativní (respektuje se autonomie vůle zůstavitele)
+hlavním rysem je soudním ingerence – nabytí dědictví potvrzuje soud
+vzniká smrtí zůstavitele 
+
+
+
+=== SLIDE 4 ===
+ZÁKLADNÍ POJMY
+POZŮSTALOST 
+klíčový pojem dědického práva, jedná se o veškeré jmění (aktiva, pasiva) zůstavitele v okamžiku jeho smrti, které je způsobilé přejít na dědice
+dědic vstupuje okamžikem smrti zůstavitele do všech práv a povinností, které měl zůstavitel v době smrti, resp. do jejich poměrných podílů – tzv. univerzální sukcese
+není možné, aby dědic přijal pouze majetek zůstavitele a dluhy odmítl
+osoba, která vstupuje pouze do jednoho určitého práva (nikoliv povinnosti) – tzv. singulární sukcese (např. v případě odkazu, peněžité nároky ze sociálního zabezpečení, dávky sociální péče, plnění ze stavebního, důchodového, životního pojištění, přechod nájmu bytu.
+
+
+
+
+=== SLIDE 5 ===
+ZÁKLADNÍ POJMY
+DĚDICTVÍ
+to, co z pozůstalosti skutečně připadá na konkrétního zůstavitelova dědice
+DĚDĚNÍ
+jeden ze způsobů nabytí vlastnického práva z důvodu právního nástupnictví
+základní předpoklady dědění:
+smrt fyzické osoby (zůstavitele)
+existence pozůstalosti
+existence způsobilého dědice
+dědický titul (resp. není nařízena likvidace pozůstalosti)
+
+
+
+=== SLIDE 6 ===
+ZÁKLADNÍ POJMY
+DĚDICKÉ TITULY:
+
+DĚDICKÁ SMLOUVA
+ZÁVĚŤ
+ZÁKON (podle tzv. zákonných dědických tříd)
+
+
+
+=== SLIDE 7 ===
+ZÁKLADNÍ POJMY
+DĚDICKÁ SMLOUVA
+je dvoustranné právní jednání mezi zůstavitelem a osobou zůstavitelem povolanou za dědice o tom, že budoucí dědic své ustavení za dědice přijímá
+uzavřením dědické smlouvy povolává osobně zůstavitel za nějaké protiplnění nebo bez protiplnění druhou smluvní stranu nebo třetí osobu za dědice části své pozůstalosti, přičemž druhá smluvní strana tento závazek zůstavitele přijímá
+může být uzavřena a měněna pouze ve formě notářského zápisu a pouze osobním jednáním
+nemůže být uzavřena ohledně celé pozůstalosti, ¼ musí zůstat volná
+dědická smlouva nebrání zůstaviteli, aby se svým majetkem nakládal za života dle libosti
+
+
+=== SLIDE 8 ===
+ZÁKLADNÍ POJMY
+DĚDĚNÍ ZE ZÁVĚTI
+nejužívanější institut dědického práva
+je to projev vůle, kterým zůstavitel pro případ své smrti osobně zůstavuje jedné či více osobám alespoň podíl na pozůstalosti, případně i odkaz
+závěť může zůstavitel kdykoliv změnit nebo zrušit, je to jednostranné právní jednání – zrušit závěť lze jejím ODVOLÁNÍM  nebo pořízením POZDĚJŠÍ ZÁVĚTI
+
+=== SLIDE 9 ===
+ZÁKLADNÍ POJMY
+závěť lze pořídit:
+jako závěť ve formě notářského zápisu
+jako holografní závěť – sepsaná, podepsaná a datovaná vlastní rukou
+jako alografní závěť – nesepsaná vlastní rukou, např. na počítači, kterou zůstavitel podepsal a před 2 současně přítomnými svědky výslovně prohlásil, že obsahuje jeho poslední vůli, jenž je svědky podepsaná a nejedná se o veřejnou listinu
+jako privilegovanou závěť (závěť pořízená s úlevami) – lze pořídit jen v omezených případech, kdy nastane událost, při které má pořizovatel starosti o svůj život nebo o život svých blízkých a pořízení pro případ smrti není jeho prioritou
+
+
+=== SLIDE 10 ===
+ZÁKLADNÍ POJMY
+DĚDĚNÍ ZE ZÁKONA
+k dědění dle zákonné dědické posloupnosti dojde, pokud zůstavitel nepořídil o pozůstalosti buď vůbec nebo jen o části
+je založena zejména na příbuzenství
+stanoveny jsou dědické třídy ( 1. – 6. dědická třída)
+=== SLIDE 11 ===
+ZÁKLADNÍ POJMY
+DĚDICKÁ NEZPŮSOBILOST
+jedná se o zákonem stanovené důvody, prpo které je dědic vyloučen z dědické posloupnosti
+k dědické nezpůsobilosti není zapotřebí žádné zůstavitelovo právní  jednání, nastává ex lege, a přihlíží k ní soud z úřední povinnosti
+dědic je vyloučen z dědické posloupnosti, pokud:
+se dopustil činu povahy úmyslného trestného činu proti zůstaviteli, jeho předku, potomku nebo manželu, nebo
+zavrženíhodného činu proti zůstavitelově poslední vůli
+probíhá – li v den zůstavitelovy smrti řízení o rozvod manželství zahájené na zůstavitelův návrh podaný v důsledku toho, že se manžel vůči zůstaviteli dopustil činu naplňujícího znaky domácího násilí
+byl – li rodič zbaven rodičovské odpovědnosti proto, že ji či její výkon zneužíval nebo že výkon rodičovské odpovědnosti z vlastní viny závažným způsobem zanedbával
+=== SLIDE 12 ===
+ZÁKLADNÍ POJMY
+VYDĚDĚNÍ
+je k němu třeba zůstavitelův projev vůle
+spočívá v prohlášení o vydědění 
+je možné učinit jen vůči nepominutelným dědicům
+je ze zákonem stanovených důvodů:
+dědic neposkytl potřebnou pomoc zůstaviteli v nouzi
+o zůstavitele neprojevuje opravdový zájem
+byl odsouzen pro trestný čin spáchaný za okolností svědčících o jeho zvrhlé povaze
+vede trvale nezřízený život
+nepominutelný dědic je zadlužen nebo si počíná tak marnotratně, že je tu obava, že se pro jeho potomky nezachová povinný díl
+=== SLIDE 13 ===
+ZÁKLADNÍ POJMY
+NEGATIVNÍ ZÁVĚŤ
+zůstavitel může způsobem, kterým se pořizuje závěť, prohlásit o některém z nikoli nepominutelných dědiců, že dědictví po něm nenabude
+není třeba splnění žádného důvodu vydědění
+dědictví pak nabudou zbývající zákonní dědicové
+=== SLIDE 14 ===
+ZÁKLADNÍ POJMY
+ZŘEKNUTÍ SE DĚDICKÉHO PRÁVA
+jedná se o dvoustranné, popř. vícestranné právní jednání, když jednou ze smluvních stran je zůstavitel a druhou jeden nebo více dědiců, kteří se zříkají svého dědického práva nebo v případě nepominutelných dědiců jen práva na povinný díl
+dědického práva se lze zříci smlouvou se zůstavitelem – poté zůstavitelův potomek přestane být zcela jeho dědicem
+účinné i vůči potomkům dědice, který se zřekne dědického práva 
+vyžaduje se forma notářského zápisu
+=== SLIDE 15 ===
+ZÁKLADNÍ POJMY
+ODMÍTNUTÍ DĚDICTVÍ
+je jednostranné právní jednání dědice, kterým dává najevo, že po zůstaviteli dědit nechce
+dědic nemusí k odmítnutí udávat žádný důvod – rozhodnutí závisí pouze na něm
+nejčastějším důvodem je obava dědice z předlužení dědictví
+dědictví lze odmítnout až po smrti zůstavitele
+lhůta pro odmítnutí dědictví je 1 měsíc ode dne, kdy soud dědice vyrozuměl o jeho právu odmítnout dědictví a o následcích odmítnutí
+odmítnutí dědictví musí být výslovné – písemné a doručení soudu do uplynutí lhůty nebo ústně do protokolu u notáře
+prohlášení o odmítnutí dědictví nemůže vzít dědic zpět
+následkem odmítnutí dědictví je, že dědic přestane být dědicem hledí se na něj jako by dědicem nikdy nebyl
+=== SLIDE 16 ===
+ZÁKLADNÍ POJMY
+VZDÁNÍ SE DĚDICTVÍ
+jedná se o dvoustranné právní jednání dědice, který dědictví neodmítl, kterým dává najevo, že dědictví nabýt nechce a přeje si, aby jeho dědický podíl nabyl jiný zůstavitelův dědic, který s tímto jednáním musí vyslovit souhlas
+nelze se dědictví vzdát ve prospěch třetí osoby, která není dědicem
+vzdá-li se dědictví nepominutelný dědic, vzdává se současně i svého práva na povinný díl s účinností i pro své potomky
+=== SLIDE 17 ===
+ZÁKLADNÍ POJMY
+NAŘÍZENÍ LIKVIDACE POZŮSTALOSTI
+jedná se o zvláštní případ, kdy nedojde k dědění
+zpravidla se jedná o situaci, kdy je pozůstalost předlužena
+účelem likvidace je zpeněžení veškerého zůstavitelova majetku a rozdělení výtěžku mezi věřitele
+nařízením likvidace dochází k zániku dědického práva zůstavitelových dědiců
+=== SLIDE 18 ===
+ZÁKLADNÍ POJMY
+ODKAZ
+odkazem se odkazovníku zřizuje pohledávka na vydání určité věci nebo na zřízení určitého práva
+odkazovník není dědicem a neodpovídá za dluhy zůstavitele
+odkazovník má právo odkaz odmítnou
+=== SLIDE 19 ===
+
+
+
+--- poznámky ---
+*
+
