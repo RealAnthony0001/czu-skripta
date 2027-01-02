@@ -12,8 +12,8 @@
     input: (ui, k) => { if (/^w\d$/.test(k)) ui.w[+k[1]] = Math.max(0, ui[k]); if (/^p\d\d$/.test(k)) ui.p[+k[1]][+k[2]] = Math.min(5, Math.max(1, ui[k])); },
     view: ui => {
       const W = ui.w.reduce((a, b) => a + b, 0) || 1, sc = ui.p.map(p => p.reduce((s, x, i) => s + x * ui.w[i], 0) / W), best = Math.max(...sc);
-      return WG.tbl(['varianta', ...CRIT.map(c => c + ' (body 1–5)'), 'součet bodů', 'vážený součet'], VARS.map(([n], v) => ({ cls: sc[v] === best ? 'ok' : '', cells: [n, ...ui.p[v].map((x, i) => WG.sel('p' + v + i, [1, 2, 3, 4, 5].map(y => [y, y]), x)), ui.p[v].reduce((a, b) => a + b, 0), `<b>${f3(sc[v]).replace(/0+$/, '').replace(/,$/, '')}</b>`] })))
-        + WG.note(`Váhy ${ui.w.join(' : ')} (součet ${W}). Vážený součet = Σ (váha · body) / ${W}. Nejlepší: <b>${VARS.filter((_, v) => sc[v] === best).map(x => x[0]).join(', ')}</b>.`, 'ok')
+      return WG.tbl(['varianta', ...CRIT, 'součet bodů', 'vážený součet'], VARS.map(([n], v) => ({ cls: sc[v] === best ? 'ok' : '', cells: [n, ...ui.p[v].map((x, i) => WG.sel('p' + v + i, [1, 2, 3, 4, 5].map(y => [y, y]), x)), ui.p[v].reduce((a, b) => a + b, 0), `<b>${f3(sc[v]).replace(/0+$/, '').replace(/,$/, '')}</b>`] })))
+        + WG.note(`U kritérií vybíráš body 1–5. Váhy ${ui.w.join(' : ')} (součet ${W}). Vážený součet = Σ (váha · body) / ${W}. Nejlepší: <b>${VARS.filter((_, v) => sc[v] === best).map(x => x[0]).join(', ')}</b>.`, 'ok')
         + `<p class="mu" style="font-size:13px">Výchozí body a váhy 2/6, 3/6, 1/6 jsou z příkladu ve skriptech (nákup výrobního zařízení). Změň váhy a sleduj, kdy se pořadí otočí – pořadí závisí víc na zadání než na metodě.</p>`;
     }
   }));
