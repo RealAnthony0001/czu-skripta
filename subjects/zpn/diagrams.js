@@ -100,16 +100,17 @@ const ZPN = (() => {
     text(465, 272, '+ konstitutivní rozhodnutí soudu či jiného orgánu (zakládá, mění, ruší vztah)', 'c sm mu'));
 
   // 8) zdánlivé × neplatné × platné jednání – rozhodovací postup
-  const defectsDiagram = () => svg(760, 330,
-    box(20, 18, 300, 58, 'b', 'Má jednání náležitosti pro vznik?', 'vůle, vážnost, určitost, srozumitelnost') +
-    line(320, 47, 418, 47, 'ln', 'end') + text(368, 40, 'NE', 'c sm tW') + box(420, 18, 320, 58, 'fW', 'Zdánlivé jednání', 'jako by nebylo – nepřihlíží se (§ 554)') +
-    line(170, 76, 170, 118, 'ln', 'end') + text(180, 102, 'ANO', 'sm mu') +
-    box(20, 120, 300, 58, 'b', 'Trpí vadou platnosti?', 'svéprávnost, forma, omyl, tíseň, předmět…') +
-    line(320, 149, 418, 149, 'ln', 'end') + text(368, 142, 'NE', 'c sm tD') + box(420, 120, 320, 58, 'fD', 'Platné jednání', 'spíše platné než neplatné (§ 574)') +
-    line(170, 178, 170, 220, 'ln', 'end') + text(180, 204, 'ANO', 'sm mu') +
-    box(20, 222, 300, 58, 'b', 'Zjevný rozpor s dobrými mravy', 'či zákonem a veřejným pořádkem? (§ 588)') +
-    path('M320,240 L360,240 L360,232 L418,232', 'ln', 'end') + text(368, 225, 'ANO', 'c sm tA') + box(420, 206, 320, 52, 'fA', 'Absolutní neplatnost', 'namítne kdokoli, soud i bez návrhu, bez lhůty') +
-    path('M320,262 L360,262 L360,294 L418,294', 'ln', 'end') + text(368, 312, 'NE', 'c sm tE') + box(420, 268, 320, 52, 'fE', 'Relativní neplatnost', 'dovolá se jen chráněná osoba, v promlčecí době'));
+  const defectsDiagram = () => svg(760, 400,
+    box(20, 14, 320, 58, 'b', '1 Má náležitosti pro vznik?', 'vůle, vážnost, určitost, srozumitelnost') +
+    line(340, 43, 428, 43, 'ln', 'end') + text(384, 36, 'NE', 'c sm bd') + box(430, 14, 310, 58, 'fW', 'Zdánlivé jednání', 'jako by nebylo, nepřihlíží se k němu (§ 554)') +
+    line(180, 72, 180, 112, 'ln', 'end') + text(190, 97, 'ANO', 'sm bd') +
+    box(20, 114, 320, 58, 'b', '2 Trpí vadou, která vede k neplatnosti?', 'svéprávnost, forma, omyl, lest, hrozba…') +
+    line(340, 143, 428, 143, 'ln', 'end') + text(384, 136, 'NE', 'c sm bd') + box(430, 114, 310, 58, 'fD', 'Platné jednání', 'v pochybnosti spíše platné (§ 574)') +
+    line(180, 172, 180, 212, 'ln', 'end') + text(190, 197, 'ANO', 'sm bd') +
+    rect(20, 214, 320, 104, 'b') + text(180, 236, '3 Jde o vadu podle § 588?', 'c bd') + rows(36, 258, ['• zjevně se příčí dobrým mravům, nebo', '• odporuje zákonu a zjevně narušuje veřejný', '&#160;&#160;pořádek, nebo', '• plnění je od počátku nemožné']) +
+    line(340, 241, 428, 241, 'ln', 'end') + text(384, 234, 'ANO', 'c sm bd') + box(430, 214, 310, 52, 'fA', 'Absolutní neplatnost', 'soud k ní přihlédne sám, čas ji nezhojí') +
+    line(340, 300, 428, 300, 'ln', 'end') + text(384, 293, 'NE', 'c sm bd') + box(430, 274, 310, 52, 'fE', 'Relativní neplatnost', 'namítne ji jen chráněná osoba (§ 586)') +
+    rows(20, 356, ['Tíseň sama smlouvu nezneplatní. Vada vznikne, až když ji druhá strana zneužije k hrubě nepoměrnému', 'plnění; tomu se říká lichva (§ 1796).'], 'sm mu'));
 
   // 9) kalendář k příkladu: lhůta 8 dnů od 21. 10. 2024, 28. 10. svátek
   const calendarDiagram = () => {

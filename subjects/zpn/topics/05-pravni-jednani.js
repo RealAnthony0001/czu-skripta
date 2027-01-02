@@ -150,7 +150,7 @@ registerTopic({
           '<b>Zhojení:</b> oprávněný neplatnost nenamítne nebo se vada odstraní'
         ] }
       ] },
-      { t: 'svg', title: 'Zdánlivé, neplatné, nebo platné?', x: ZPN.defectsDiagram(), cap: 'Zdánlivé jednání vůbec nevzniklo; neplatné vzniklo, ale trpí vadou.' },
+      { t: 'svg', title: 'Zdánlivé, neplatné, nebo platné?', x: ZPN.defectsDiagram(), cap: 'Postupuj po číslech shora dolů a odpovídej ANO, nebo NE. Zdánlivé jednání vůbec nevzniklo, neplatné vzniklo, ale má vadu. Třetí otázka rozhoduje o druhu neplatnosti: chrání-li pravidlo veřejný zájem, je neplatnost absolutní, chrání-li určitou osobu, je relativní.' },
       { t: 'timeline', title: 'Osa relativní neplatnosti', items: [
         { when: 'Vznik', h: 'Jednání platí', x: 'vada (omyl, lest, výhrůžka) existuje, ale nikdo ji nenamítl' },
         { when: 'Běží lhůta', h: 'Chráněná osoba namítne neplatnost', x: 'obecně do 3 let od chvíle, kdy o důvodu věděla nebo vědět měla, nejdéle do 10 let' },
