@@ -73,7 +73,7 @@ registerTopic({
   src: 'podklady',             // 'podklady' = z dodaných materiálů; 'doplneno' = bez podkladů → téma je ZAMČENÉ (SUBJECT.lockDraft)
   lec: [6],                    // čísla přednášek (štítek P6 v menu a na kartě); u více přednášek [6, 9]
   where: 'Přednáška 6 + Cvičení 3',   // volitelné, zdroj
-  vocab: [{ w: 'pojem', x: 'vysvětlení' }],          // slovníček nahoře
+  vocab: [{ w: 'pojem', x: 'vysvětlení' }],          // slovníček: heslo se ukáže v sekci, kde se pojem poprvé objeví
   key: ['<b>…</b> …'],                                // rychlý přehled nahoře přes celou šířku tématu
   sections: [{ title: 'Název sekce', blocks: [ … ] }],
   mistakes: ['…'],                                   // časté chyby
@@ -102,7 +102,7 @@ Texty jsou HTML (`<b>`, `<sub>`, `<sup>`, `<i>`). Bloky v `blocks` (`t` = typ):
 | `timeline` | `title`, `items: [{when, h, x}]` | časová osa (vodorovně, zalamuje se) |
 | `nums` | `title`, `items: [{n, u, x}]` | čísla k zapamatování |
 | `icons` | `title`, `items: [{i, h, x}]` | dlaždice s emoji |
-| `versus` | `title`, `cols: [{h, items}]`, `x` | srovnání sloupců (2 → zrcadlo kolem středového pruhu: stejný počet bodů se páruje po řádcích, proto piš body ve stejném pořadí; začnou-li oba body v řádku stejným `Hledisko: …`, hledisko se ukáže uprostřed; × jen s „×“ v `title`); `x` = souvislé vysvětlení pod sloupci („Srozumitelně“) – u ZPN ho má každé porovnání |
+| `versus` | `title`, `cols: [{h, items}]`, `x` | srovnání sloupců (stejný počet bodů se páruje po řádcích, proto piš body ve stejném pořadí; začnou-li body v řádku stejným `Hledisko: …`, hledisko se ukáže v prvním sloupci); `x` = souvislé vysvětlení pod sloupci („Srozumitelně“) – u ZPN ho má každé porovnání |
 | `svg` | `title`, `x`, `cap` | vlastní diagram, `x: UPP.nazev()` |
 | `widget` | `name`, `title`, `fig`, `figcap`, `how`, `sol`, `cap` + libovolné parametry (`alg`, `k`, `m`, `items`, `pairs` …) | interaktivní prvek; kód ve `subjects/<předmět>/*.js` (před `topics/*.js`, po `../../assets/wg.js`) se registruje `WG.reg(name, (element, blok) => WG.app(element, {…}))`; styly s předponou `qw-` v `style.css`; vzory: `mlg/qm-widget.js` (Quine–McCluskey, vlastní UI), `mlg/wg-graf.js` (krokování nad grafy), `upp/wg-data.js` (převodníky), `ang/wg.js` (kvíz s daty přímo v bloku) |
 
@@ -145,7 +145,7 @@ V `subjects/<předmět>/diagrams.js` uvnitř `const XXX = (() => { const { svg, 
 
 ## Vzhled
 
-Vzhled („učebnice s okrajem“, převzatý z cvut-skripta) popisuje `DESIGN.md` – při změně `style.css` nebo vykreslování v `app.js` ho udržuj aktuální. `tip` a `warn` se vykreslí jako marginálie na okraji, `svg` jako číslovaný obrázek s popiskem (`title` + `cap`), slovníček jde na okraj vedle první sekce.
+Vzhled („učebnice s okrajem“, převzatý z cvut-skripta) popisuje `DESIGN.md` – při změně `style.css` nebo vykreslování v `app.js` ho udržuj aktuální. Bloky piš v pořadí, v jakém se mají číst: na široké obrazovce je engine podle změřených výšek sám složí do jednoho nebo dvou sloupců, takže šířku ani umístění neřeš. `tip`, `warn` a hesla slovníčku smějí stát vedle textu, `svg` se vykreslí jako číslovaný obrázek s popiskem (`title` + `cap`).
 
 ## Ověření změn
 - `node tools/vyklad.js <předmět>` – žádná sekce bez souvislého výkladu.
