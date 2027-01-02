@@ -8,7 +8,7 @@ registerTopic({
     { w: 'Nevyvratitelná domněnka', x: 'Zákonné pravidlo, proti kterému nelze vést důkaz opaku – platí, i kdyby skutečnost byla jiná.' },
     { w: 'Rodičovská odpovědnost', x: 'Souhrn práv a povinností rodičů vůči dítěti (péče, výchova, zastupování, správa jmění); vzniká narozením, zaniká svéprávností dítěte.' },
     { w: 'Vyživovací povinnost', x: 'Povinnost přispívat na výživu (rodiče ↔ děti, manželé, příbuzní); není součástí rodičovské odpovědnosti.' },
-    { w: 'Insolvenční správce', x: 'Osoba, která v insolvenčním řízení spravuje majetek dlužníka; při konkurzu jedná i o vypořádání SJM.' }
+    { w: 'Insolvenční správce', x: 'Osoba, která v insolvenčním řízení spravuje majetek dlužníka; při konkursu jedná i o vypořádání SJM.' }
   ],
   key: [
     '<b>Rodinné právo</b>: část druhá OZ (§ 655–975); vztahy mezi manžely, partnery, rodiči a dětmi, jinými příbuznými a v náhradní rodinné výchově.',
@@ -166,13 +166,13 @@ registerTopic({
         '<b>Podíl na zisku</b> odpovídá míře, v jaké se člen na zisku podílí (množství a druh práce).',
         'Rozhoduje, <b>kdo se provozu účastní</b>, ne kdo je vlastníkem: všichni pracující členové spolurozhodují o nakládání se závodem, o přírůstcích a úrodě i o přijetí dalšího člena.'
       ] },
-      { t: 'p', x: '<b>Podnikání manželů a konkurz</b> (§ 268–276 insolvenčního zákona): prohlášením konkurzu na jednoho z manželů <b>SJM zaniká</b> a musí se vypořádat. Místo dlužníka ale jedná <b>insolvenční správce</b>: jen on může uzavřít dohodu o vypořádání nebo ho navrhnout soudu. Dohody o vypořádání SJM uzavřené dlužníkem po prohlášení konkurzu jsou <b>neplatné</b>.' },
+      { t: 'p', x: '<b>Podnikání manželů a konkurs</b> (§ 268–276 insolvenčního zákona): prohlášením konkursu na jednoho z manželů <b>SJM zaniká</b> a musí se vypořádat. Místo dlužníka ale jedná <b>insolvenční správce</b>: jen on může uzavřít dohodu o vypořádání nebo ho navrhnout soudu. Dohody o vypořádání SJM uzavřené dlužníkem po prohlášení konkursu jsou <b>neplatné</b>.' },
       { t: 'ul', items: [
         'Část SJM, kterou dlužník <b>se souhlasem manžela použil k podnikání</b>, spadá při vypořádání vždy do <b>majetkové podstaty</b>.',
         'Dohoda insolvenčního správce o vypořádání SJM je účinná, jakmile ji <b>schválí insolvenční soud</b>; ten ji neschválí, je-li v rozporu s předpisy nebo nesouhlasí-li věřitelský výbor.',
-        'Po dobu účinků konkurzu <b>nemůže vzniknout nové SJM</b>; uzavře-li dlužník nové manželství, vznik SJM se odkládá ke dni zániku účinků.'
+        'Po dobu účinků konkursu <b>nemůže vzniknout nové SJM</b>; uzavře-li dlužník nové manželství, vznik SJM se odkládá ke dni zániku účinků.'
       ] },
-      { t: 'ex', x: 'Pepa podniká jako OSVČ a se souhlasem Marie použil k podnikání peníze ze SJM na nákup dodávky. Na Pepu je prohlášen konkurz. Dohodu o vypořádání SJM už s Marií sám platně uzavřít nemůže – oprávnění má insolvenční správce – a dodávka jako část SJM použitá k podnikání se souhlasem manželky spadne do majetkové podstaty.' }
+      { t: 'ex', x: 'Pepa podniká jako OSVČ a se souhlasem Marie použil k podnikání peníze ze SJM na nákup dodávky. Na Pepu je prohlášen konkurs. Dohodu o vypořádání SJM už s Marií sám platně uzavřít nemůže – oprávnění má insolvenční správce – a dodávka jako část SJM použitá k podnikání se souhlasem manželky spadne do majetkové podstaty.' }
     ] },
     { title: 'Co platilo do 31. 12. 2025', blocks: [
       { t: 'p', x: 'Přednáška vznikla před novelou (zák. č. 268/2025 Sb.), a proto v ní najdeš pravidla, která už neplatí. U zkoušky se vyplatí znát obojí: dnešní úpravu i to, co se změnilo. Smyslem novely bylo ulehčit dětem. Místo dokazování, kdo za rozpad manželství může, podporuje dohodu rodičů a místo nálepek pro péči řeší, kolik času dítě u každého z nich stráví.' },
@@ -218,7 +218,7 @@ registerTopic({
     { q: 'Jaké druhy vyživovací povinnosti znáš?', a: 'Rodičů k dětem, dětí k rodičům, mezi ostatními předky a potomky (ne mezi sourozenci), mezi manžely, mezi rozvedenými manžely (jen za zvláštních podmínek) a příspěvek neprovdané matce od otce dítěte po 2 roky.' },
     { q: 'Jak vzniká partnerství a čím se liší od manželství?', a: 'Uzavírají ho dva lidé stejného pohlaví stejným způsobem jako manželství (§ 655 odst. 2) a pravidla o manželství pro ně platí obdobně, včetně překážek, SJM a dědění. Hlavní odchylka: společně osvojit dítě mohou jen manželé, partner může osvojit dítě druhého partnera. Registrovaná partnerství uzavřená do konce roku 2024 trvají podle zák. č. 115/2006 Sb.' },
     { q: 'Co je rodinný závod a kdo jsou jeho členové?', a: 'Obchodní jmění sloužící podnikání, které vlastní člen rodiny a na jehož provozu se trvalou prací podílejí členové širší rodiny bez společenské či pracovní smlouvy (§ 700–707). Členy jsou společně pracující manželé (aspoň jeden), příbuzní do 3. stupně a sešvagření do 2. stupně.' },
-    { q: 'Co se stane se SJM při konkurzu na jednoho z manželů?', a: 'Zaniká a vypořádá se. Dohodu o vypořádání může uzavřít nebo vypořádání soudem navrhnout místo dlužníka insolvenční správce; dohody dlužníka po prohlášení konkurzu jsou neplatné. Část SJM použitá se souhlasem manžela k podnikání spadá do majetkové podstaty. Za trvání účinků konkurzu nevznikne nové SJM.' },
+    { q: 'Co se stane se SJM při konkursu na jednoho z manželů?', a: 'Zaniká a vypořádá se. Dohodu o vypořádání může uzavřít nebo vypořádání soudem navrhnout místo dlužníka insolvenční správce; dohody dlužníka po prohlášení konkursu jsou neplatné. Část SJM použitá se souhlasem manžela k podnikání spadá do majetkové podstaty. Za trvání účinků konkursu nevznikne nové SJM.' },
     { q: 'Co se v rodinném právu změnilo od 1. 1. 2026?', a: 'Smluvený rozvod místo nesporného, bez 6 měsíců odděleného života; spojené řízení o rozvodu a dětech; rozsah péče místo typů péče; nepřímý styk s dítětem; větší váha možných příjmů u výživného a postoupení splatného výživného; výslovný zákaz tělesných trestů (zák. č. 268/2025 Sb.).' }
   ]
 });
