@@ -151,7 +151,7 @@ function fitFigures(root) {
   for (const x of root.querySelectorAll('.bk>.tbl:not(.bin)')) x.classList.toggle('st', x.offsetWidth > x.parentElement.clientWidth * 0.68);
 }
 // štítky přednášek (t.lec): odstín podle čísla, světlost podle motivu (CSS .lec.p)
-const lecPills = (t, long) => semPills(t) + (t.lec || []).map(n => `<span class="lec p" title="Přednáška ${n}" style="--lh:${Math.round(n * 137.5 % 360)}">${long ? 'Přednáška ' : 'P'}${n}</span>`).join('');
+const lecPills = t => semPills(t) + (t.lec || []).map(n => `<span class="lec p" title="Přednáška ${n}" style="--lh:${Math.round(n * 137.5 % 360)}">P${n}</span>`).join('');
 const sid = (t, i) => `${t.id}-s${i}`;
 // Nezalomitelné mezery patří jen do zobrazeného textu. Zdroj pro hledání a Anki zůstává beze změny.
 function czechSpacing(text) {
@@ -235,7 +235,7 @@ function okruhList() {
   const O = okruhy(), nd = O.filter(o => done.has(o.id)).length, rest = topics.filter(t => !locked(t) && t.order && !O.some(o => o.parts.some(p => [...p.from, ...p.see].some(x => x.t === t))));
   return `<header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a></div><h2>Okruhy ke zkoušce</h2><p>Každý okruh má osnovu odpovědi a pod ní celé části skript, které k němu patří, ve stejném pořadí jako podotázky.</p>
   <div class="meta"><span>${O.length} okruhů · ~${fmtMin(O.reduce((a, o) => a + o.min, 0))} čtení · umím ${nd} z ${O.length}</span></div></header>
-  <div class="grid tlist idx">${O.map(o => `<a href="#/${o.id}" class="tcard${done.has(o.id) ? ' done' : ''}"><div class="n">${o.n}</div><b>${o.title}</b><span class="s">${o.parts.filter(p => p.from.length).map(p => p.h).join(' · ')}</span><div class="f"><span>${nSec(o.secs.length)}</span><span>${nQa(o.qa.length)}</span><span title="Odhad doby čtení">~${fmtMin(o.min)}</span><span class="okm">${done.has(o.id) ? '✔' : ''}</span></div></a>`).join('')}</div>
+  <div class="grid tlist">${O.map(o => `<a href="#/${o.id}" class="tcard${done.has(o.id) ? ' done' : ''}"><div class="n">${o.n}</div><b>${o.title}</b><span class="s">${o.parts.filter(p => p.from.length).map(p => p.h).join(' · ')}</span><div class="f"><span>${nSec(o.secs.length)}</span><span>${nQa(o.qa.length)}</span><span title="Odhad doby čtení">~${fmtMin(o.min)}</span><span class="okm">${done.has(o.id) ? '✔' : ''}</span></div></a>`).join('')}</div>
   ${rest.length ? `<div class="gh">Témata bez vlastního okruhu</div><p class="okr-rest">V seznamu okruhů nejsou, ale patří k látce předmětu: ${rest.map(t => `<a href="#/${t.id}">${t.title}</a>`).join(', ')}.</p>` : ''}`;
 }
 const soloPart = p => p.from.length === 1 && p.from[0].t.sections[p.from[0].k].title === p.h;
@@ -276,13 +276,13 @@ function home() {
   const ok = topics.filter(t => !locked(t) && inG(t) && inS(t)), wip = topics.filter(t => locked(t) && inG(t) && inS(t)), cnt = ok.filter(t => !GROUPS || t.group), nd = cnt.filter(t => done.has(t.id)).length;
   const totalMin = cnt.reduce((a, t) => a + readMin(t), 0);
   const card = t => { const i = topics.indexOf(t), l = locked(t);
-    return `<${l ? 'div' : 'a href="#/' + t.id + '"'} class="tcard${l ? ' lock' : ''}${done.has(t.id) ? ' done' : ''}"><div class="n">${num(i)}</div>${l || !(t.lec || t.sem) ? '' : `<div class="lecs">${lecPills(t, 1)}</div>`}<b>${t.title}</b>
+    return `<${l ? 'div' : 'a href="#/' + t.id + '"'} class="tcard${l ? ' lock' : ''}${done.has(t.id) ? ' done' : ''}"><div class="n">${num(i)}</div>${l || !(t.lec || t.sem) ? '' : `<div class="lecs">${lecPills(t)}</div>`}<b>${t.title}</b>
     <span class="s">${t.summary || ''}</span>${l ? '<span class="wip">Nedodělané – chybí podklady</span>' : `<div class="f"><span>${nSec(t.sections.length)}</span><span>${nQa((t.qa || []).length)}</span><span title="Odhad doby čtení">~${readMin(t)}\u00a0min</span><span class="okm">${done.has(t.id) ? '✔' : ''}</span></div>`}</${l ? 'div' : 'a'}>`; };
   return `<header class="hero"><div class="bc">${SUBJECT.code || ''}</div><h2>${SUBJECT.name}</h2><p>${SUBJECT.desc || ''}</p>
   <div class="meta"><span>${cnt.length} témat · ${cnt.reduce((a, t) => a + (t.qa || []).length, 0)} otázek · <span title="Celkový odhad doby čtení">~${fmtMin(totalMin)} čtení</span> · naučeno ${nd} z ${cnt.length}</span></div></header>
   ${gTabs(1)}${semBar(1)}${curS ? `<div class="notice">Zobrazena jen témata potřebná na <b>cvičení ${curS}: ${SEMS.find(x => x.n === curS).h}</b>${SEMS.find(x => x.n === curS).all ? ' (všechna témata ze cvičení)' : ''}. Filtr platí i pro menu vlevo; zrušíš ho tlačítkem „Vše“.</div>` : ''}
   ${window.OKRUHY ? `<a class="okl" href="#/okruhy"><b>Okruhy ke zkoušce</b><span>${okruhy().length} okruhů s osnovou odpovědi a částmi skript, které k nim patří · umím ${okruhy().filter(o => done.has(o.id)).length} z ${okruhy().length}</span></a>` : ''}
-  <div class="grid tlist idx">${ok.map(card).join('')}</div>
+  <div class="grid tlist">${ok.map(card).join('')}</div>
   ${semExamples()}
   ${wip.length ? `<div class="gh">Nedodělané (${wip.length})</div><div class="notice">K těmto tématům nebyly dodány podklady, proto jsou zatím zamčená. Po dodání materiálů se odemknou.</div><div class="grid tlist" style="margin-top:12px">${wip.map(card).join('')}</div>` : ''}`;
 }
