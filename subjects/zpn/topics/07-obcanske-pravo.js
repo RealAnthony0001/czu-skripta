@@ -97,7 +97,7 @@ registerTopic({
         { i: '🚷', h: 'Nikdo netěží z bezpráví', x: 'kdo způsobí neplatnost, nemůže se jí dovolávat; kdo poruší povinnost, nahradí újmu' }
       ] },
       { t: 'svg', title: 'Pořadí použití pravidel', x: ZPN.rulesOrder(), cap: 'Červený rámec tvoří pravidla, od kterých se odchýlit nelze. Uvnitř něj má přednost dohoda stran (modře). Dispozitivní zákon se použije jen tam, kde si strany nic neujednaly.' },
-      { t: 'tip', x: 'Hierarchie: nejdřív dohoda stran (autonomie), pokud ji není, použije se dispozitivní zákon; kogentní normy a dobré mravy vždy platí. Odborník = vyšší standard péče (§ 5).' },
+      { t: 'tip', x: 'Kdo vystupuje jako <b>odborník</b>, musí jednat s odbornou péčí (§ 5). Zákon na něj klade vyšší nároky než na běžného člověka.' },
       { t: 'law', ref: '§ 4 NOZ', x: '<b>Průměrný člověk:</b> každá svéprávná osoba má rozum průměrného člověka i schopnost užívat jej s běžnou péčí a opatrností. Kdo se jeví jako průměrný člověk, může se spolehnout, že i ostatní tak jednají. Posuzování, co osoba měla a mohla vědět, je objektivizováno.' },
       { t: 'law', ref: '§ 5 NOZ', x: '<b>Odborná péče:</b> kdo se veřejně nebo ve styku s jinou osobou přihlásí k odbornému výkonu jako příslušník určitého povolání nebo stavu, dává najevo, že je schopen jednat se znalostí a pečlivostí s povoláním spojenou. Významné hlavně pro <b>náhradu škody</b> (odborná péče se vyžaduje, jakmile se někdo za odborníka vydává).' },
       { t: 'warn', x: 'Slajdy zdůrazňují, že NOZ <b>výslovně neobsahuje zásadu rovnosti stran</b> (dřívější absolutizace rovnosti zastírala přirozenou nerovnost). Zákon vychází z autonomie vůle a ochrany slabší strany.' }
