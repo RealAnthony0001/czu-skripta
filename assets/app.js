@@ -134,7 +134,23 @@ function sectionHTML(t, k, gs = glosses(t)) {
 // Oživí vložené sekce: mezery, vzorce, interaktivní prvky a velikost kreseb.
 function mountSections(root) {
   spaceArticle(root);
-  if (SUBJECT.math && typeof MATH !== 'undefined') MATH.typeset(root);
+  if (SUBJECT.math && typeof MATH !== 'undefined') {
+    MATH.typeset(root);
+    // M1: samostatné vzorce ($$…$$) do knižního rámečku s číslem rovnice (téma.pořadí)
+    const eqCount = new Map();
+    root.querySelectorAll('section.sec .mx.mdisp').forEach(el => {
+      if (el.parentElement.classList.contains('eq-wrap')) return;
+      const sn = el.closest('section.sec')?.querySelector('.sn')?.textContent || '';
+      const ti = sn.split('.')[0] || '1';
+      const n = (eqCount.get(ti) || 0) + 1;
+      eqCount.set(ti, n);
+      const wrap = document.createElement('div');
+      wrap.className = 'eq-wrap';
+      wrap.dataset.eq = `${ti}.${n}`;
+      el.replaceWith(wrap);
+      wrap.append(el);
+    });
+  }
   root.querySelectorAll('.wg:empty').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
   fitFigures(root);
 }

@@ -87,7 +87,7 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 - Na obrazovce od 1300 px smí širší kresba využít okraj listu (`calc(100% + 76px)`), ale nevystoupí mimo papír na stůl.
 - `max-width` z `DG.svg(w, h, body, max)` platí – malé diagramy (strukturogramy) se nenafukují na šířku sloupce
 - Abstraktní diagramy mají sjednocené silnější čáry (`.dg svg:not(.nv)`: hrany 2 px barvou `--dvs`, barevné 2.3 px, obrysy 1.4 px, kružnice 2 px)
-- Vzorce: `assets/math.js`, třídy `.mx*` v `style.css`; Latin Modern Roman + Latin Modern Math (velikost 117 % kvůli menší výšce malých písmen), proměnné kurzívou, zlomky a odmocniny kreslené v CSS
+- Vzorce: `assets/math.js`, třídy `.mx*` v `style.css`; Latin Modern Roman + Latin Modern Math (velikost 117 % kvůli menší výšce malých písmen), proměnné kurzívou, zlomky a odmocniny kreslené v CSS. Samostatné vzorce `$$…$$` (`.mx.mdisp`) obaluje `mountSections` do `.eq-wrap` s knižním rámečkem, levým modrým pruhem a číslem rovnice vpravo `(téma.pořadí)`, široké vzorce mají na pravém okraji scroll stín (`local`/`scroll` gradient). Inline vzorce v běžném textu mají jemný modrý podtón a tenkou spodní linku (mimo nadpisy, štítky a záhlaví tabulek); v tisku jsou podklady vypnuté.
 - Realistické ilustrace: `assets/dg-net.js` (NET, z cvut-skripta) – kresby zařízení a předmětů (počítač, notebook, deska s čipy, RAM, disk, přístupový bod, okna aplikací, soubory, databáze, osoby, telefon); `svg` s třídou `nv`, barvy přes `s-*`/`f-*`/`t-*`/`m-*`. Používají se jen tam, kde existují reálné objekty; stav po předmětech v `TODO.md`. Čísla kroků ①②③ v kresbě mají v legendě stejnou barvu.
 - Pravidlo čitelnosti: každý diagram vypráví jeden děj; pořadí kroků je očíslované přímo na kresbě a stejná čísla nese popisek. Text v diagramu ≥ 12 px, kontrast plný, šipky ukazují směr toku.
 
@@ -101,6 +101,7 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 
 ## Changelog
 
+- 2027-01-02 – matematické vzorce (M1, M3, P6): samostatné vzorce `$$…$$` v knižním rámečku `.eq-wrap` s číslem rovnice vpravo `(téma.pořadí)` a scroll stínem na mobilu; inline vzorce v běžném textu s jemným modrým podtónem a spodní linkou.
 - 2027-01-02 – odebrán boční stínový/světelný gradient na okrajích listu knihy (`.layout > main`, `.home`, i na mobilu).
 - 2027-01-02 – odebráno vodorovné řádkování ze textury papíru i kartiček `.fc`; přidány prvky A1 (dvojitý rám na Definici), A2 (vodoznak `§` u Zákona), B1 (plastická tlačítka se stiskem) a C1 (textura plátna/kůže v `nav.side` a `.top` + zahloubená kapsa filtrů).
 - 2027-01-02 – ztmavená `book-dark`, užší boční okraje listu a 5 nových skeumorfních prvků: registrační hmatníky (`.book-tabs`), nalepený lísteček `Pozor` (`.box.warn`), reliéf tisku inkoustem (`--press-sh`), plastické lepicí etikety štítků (`.lec`) a perforovaný pracovní list u widgetů (`.qw::before`) a tabulek (`.tbl`).
