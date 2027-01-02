@@ -7,7 +7,7 @@ registerTopic({
     { w: 'Opinio iuris', x: 'Přesvědčení států, že určitá praxe je právní povinností; spolu s ustálenou praxí tvoří mezinárodní obyčej.' },
     { w: 'Jus cogens', x: 'Kogentní (nepřekročitelné) normy mezinárodního práva, od nichž se nelze odchýlit ani smlouvou.' },
     { w: 'Rozhodné právo', x: 'Právo, podle kterého se posoudí soukromý vztah s cizím prvkem (např. české nebo německé).' },
-    { w: 'Nařízení × směrnice', x: 'Nařízení EU platí přímo ve všech státech; směrnici musí stát převést (transponovat) do svého zákona.' },
+    { w: 'Nařízení × směrnice', x: 'Nařízení EU je přímo použitelné. Směrnice zavazuje stát k výsledku, formu a prostředky provedení si volí stát.' },
     { w: 'SEU, SFEU', x: 'Smlouva o Evropské unii a Smlouva o fungování EU – základní (primární) smlouvy EU.' },
     { w: 'SDEU', x: 'Soudní dvůr Evropské unie – zajišťuje jednotný výklad a platnost práva EU.' }
   ],
@@ -83,32 +83,38 @@ registerTopic({
     { title: 'Právo Evropské unie', blocks: [
       { t: 'p', x: 'Aby na společném trhu platila stejná pravidla, nemohou si je státy měnit každý po svém. Právo EU proto má ve své oblasti přednost před právem členských států a části z něj se lze dovolat přímo před českým soudem. Základem jsou smlouvy, na kterých se státy dohodly, a z nich odvozené předpisy. U těch je důležité rozlišovat nařízení, které platí rovnou, a směrnici, která určí cíl a způsob provedení nechá na státech.' },
       { t: 'svg', title: 'Prameny a zásady práva EU', x: ZPN.pravoEU(), cap: 'Vlevo hierarchie pramenů: primární právo (smlouvy) nad sekundárním (akty orgánů EU); pod nimi rozdíl mezi nařízením, směrnicí a nezávaznými akty. Vpravo pět základních zásad a dva příklady ze slajdů – přednost a přímý účinek. Dole dva pilíře soudní ochrany.' },
-      { t: 'versus', title: 'Primární × sekundární právo EU', x: 'Primární právo tvoří smlouvy, na nichž Unie stojí – určují, co EU smí a jak funguje. Sekundární právo jsou akty, které orgány EU vydávají na základě těchto smluv. Nejdůležitější rozdíl uvnitř sekundárního práva je mezi nařízením, které platí přímo ve všech státech stejně jako zákon, a směrnicí, která stanoví cíl a stát ji musí převést do vlastního zákona. GDPR je nařízení – platí v ČR přímo; pravidla o právech spotřebitelů přicházejí ze směrnic, a proto je najdeme převzatá v občanském zákoníku.', cols: [
+      { t: 'versus', title: 'Primární × sekundární právo EU', x: 'Primární právo tvoří smlouvy, na nichž Unie stojí – určují, co EU smí a jak funguje. Sekundární právo jsou akty, které orgány EU vydávají na základě těchto smluv. Nejdůležitější rozdíl uvnitř sekundárního práva je mezi nařízením, které platí přímo ve všech státech stejně jako zákon, a směrnicí, která stanoví cíl a stát zvolí, jak ho ve svém právu zajistí. GDPR je nařízení – platí v ČR přímo; pravidla o právech spotřebitelů přicházejí ze směrnic, a proto je najdeme převzatá v občanském zákoníku.', cols: [
         { h: 'Primární právo', items: ['Smlouva o EU (SEU)', 'Smlouva o fungování EU (SFEU)', 'Listina základních práv EU', 'přístupové smlouvy'] },
         { h: 'Sekundární právo', items: ['<b>nařízení</b> – přímo použitelná', '<b>směrnice</b> – vyžadují transpozici', 'rozhodnutí', 'doporučení a stanoviska'] }
       ] },
-      { t: 'table', head: ['Zásada', 'Význam a příklad ze slajdů'], rows: [
+      { t: 'table', head: ['Zásada', 'Význam pro praxi'], rows: [
         ['<b>Přednost</b> (primacy)', 'právo EU má přednost před vnitrostátním; <b>obecní úřad musí aplikovat nařízení EU i proti rozpornému českému zákonu</b>'],
-        ['<b>Přímý účinek</b> (direct effect)', 'jednotlivec se může dovolávat práva EU; <b>spotřebitel se dovolá jasných ustanovení směrnice vůči státu</b> (vertikální přímý účinek)'],
+        ['<b>Přímý účinek</b> (direct effect)', 'jednotlivec se může před soudem přímo opřít o unijní ustanovení, i když ho stát nepřevzal do svého práva'],
         ['<b>Loajalita</b>', 'povinnost státu plnit závazky z práva EU'],
         ['<b>Ekvivalence a efektivita</b>', 'ochrana práv z EU nesmí být horší než u obdobných vnitrostátních nároků a nesmí být prakticky znemožněna']
       ] },
-      { t: 'warn', x: 'Výklad zásad loajality, ekvivalence a efektivity v tabulce je jen stručné vysvětlení – slajd je pouze vyjmenovává.' }
+      { t: 'ex', x: 'Stát směrnici ve lhůtě neprovedl nebo ji provedl chybně. Po uplynutí lhůty se vůči němu můžeš dovolávat ustanovení, které je <b>bezpodmínečné a dostatečně přesné</b> (vertikální přímý účinek). Ve sporu se soukromým prodejcem mu ale samotná směrnice nemůže uložit povinnost.' }
     ] },
     { title: 'Soudní ochrana v EU', blocks: [
       { t: 'p', x: 'Soudní ochrana v EU má <b>dva pilíře</b>: <b>vnitrostátní soudy</b>, které unijní právo aplikují, a <b>Soudní dvůr EU (SDEU)</b>, který zajišťuje jednotný výklad a platnost práva EU.' },
       { t: 'svg', title: 'Řízení před soudy EU podle SFEU', x: ZPN.zalobyEU(), cap: 'Každý řádek je jedno řízení: vlevo článek SFEU, pak název, kdo se obrací na koho a podstatná podmínka nebo následek. Modře zvýrazněná předběžná otázka je jediná, kterou zahajuje národní soud. Dole státní odpovědnost, o které rozhoduje vnitrostátní soud.' },
       { t: 'def', term: 'Předběžná otázka (čl. 267 SFEU)', x: 'Dotaz národního soudu na SDEU k <b>výkladu</b> nebo <b>platnosti</b> unijních aktů.', items: [
-        'národní soud <b>může</b>, soud <b>poslední instance musí</b> otázku položit',
-        'rozhodnutí SDEU je <b>závazné</b> a zajišťuje jednotný výklad',
-        'příklad: soud pochybuje o výkladu směrnice → položí předběžnou otázku'
+        'Potřebuje-li soud k rozhodnutí výklad unijního práva, může otázku předložit. Pokud už v dané věci proti jeho rozhodnutí není opravný prostředek, musí se zeptat, ledaže odpověď plyne z judikatury nebo o ní není rozumná pochybnost.',
+        'Žádný vnitrostátní soud nesmí sám prohlásit akt EU za neplatný. Chce-li i soud prvního stupně založit rozsudek na neplatnosti aktu, musí věc předložit Soudnímu dvoru.',
+        'Odpověď je pro předkládající soud závazná. Samotný spor pak rozhodne tento soud.'
       ] },
       { t: 'ul', items: [
         '<b>Žaloba pro nesplnění povinnosti</b> (čl. 258–260): Komise nebo jiný členský stát žaluje stát, který porušil právo EU; SDEU určí porušení, a nevyhoví-li stát, může mu uložit <b>pokutu nebo penále</b>.',
-        '<b>Žaloba na neplatnost</b> (čl. 263): kontrola legality aktů EU; <b>privilegovaní žalobci</b> (státy, Parlament, Rada, Komise) mají plnou legitimaci, <b>jednotlivci</b> musí prokázat, že jsou aktem <b>přímo a osobně dotčeni</b>.',
-        '<b>Žaloba na nečinnost</b> (čl. 265): orgán EU nekoná, ačkoli měl povinnost jednat.',
+        '<b>Žaloba na neplatnost</b> (čl. 263) slouží ke kontrole zákonnosti aktů EU. Státy, Parlament, Rada a Komise nemusí prokazovat vlastní dotčení. Základní lhůta je dva měsíce od vyhlášení, oznámení, případně ode dne, kdy se žalobce o aktu dozvěděl.',
+        '<b>Žaloba na nečinnost</b> (čl. 265) vyžaduje nejprve výzvu orgánu EU, aby splnil povinnost jednat. Nezaujme-li do dvou měsíců postoj, má žalobce další dva měsíce na podání žaloby.',
         '<b>Odpovědnost EU za škodu</b> (čl. 268/340): škodu způsobenou orgány EU; podmínky – porušení normy přiznávající práva jednotlivcům, porušení <b>dostatečně závažné</b>, <b>příčinná souvislost</b>.'
       ] },
+      { t: 'def', term: 'Žaloba jednotlivce na neplatnost', x: 'Člověk nebo firma může podle čl. 263 SFEU napadnout kterýkoli z těchto tří druhů aktů.', items: [
+        'Akt určený přímo žalobci, třeba když firma napadá rozhodnutí o pokutě uložené právě jí.',
+        'Akt, který se žalobce <b>bezprostředně a osobně</b> dotýká.',
+        'Nelegislativní akt s obecnou působností, který se žalobce <b>bezprostředně</b> dotýká a nevyžaduje prováděcí opatření.'
+      ] },
+      { t: 'warn', x: 'Přednáška uvádí jen druhou možnost žaloby. Také povinnost položit předběžnou otázku zjednodušuje na stupeň soudu. Záleží i na tom, zda jde o výklad, nebo o platnost aktu.' },
       { t: 'def', term: 'Státní odpovědnost za porušení práva EU (Francovich, Brasserie)', x: 'Poruší-li stát právo EU (např. <b>neprovede směrnici</b>), nahradí škodu jednotlivcům.', items: [
         'norma přiznává práva jednotlivcům',
         'porušení je závažné',
@@ -134,8 +140,8 @@ registerTopic({
     'Zaměnit Brusel I bis (<b>který soud</b>) a Řím I / II (<b>které právo</b>).',
     'Řím I = <b>smluvní</b> závazky (volba práva), Řím II = <b>mimosmluvní</b> (u škody zpravidla místo přímé škody).',
     'Nařízení platí <b>přímo</b>, směrnice se musí <b>transponovat</b>.',
-    'Předběžnou otázku <b>musí</b> položit jen soud poslední instance; ostatní soudy mohou.',
-    'Jednotlivec může podat žalobu na neplatnost jen při <b>přímém a osobním dotčení</b>.'
+    'I soud prvního stupně se musí zeptat, pokud chce rozhodnout na základě neplatnosti aktu EU. U výkladu může i poslední instance využít jasnou odpověď z judikatury.',
+    'Bezprostřední a osobní dotčení je jen jedna ze tří možností, jak může jednotlivec napadnout akt EU.'
   ],
   qa: [
     { q: 'Jaké jsou hlavní prameny mezinárodního práva veřejného podle čl. 38 Statutu MSD?', a: 'Mezinárodní smlouvy, mezinárodní obyčej, obecné právní zásady uznávané civilizovanými národy; pomocně soudní rozhodnutí a nauka (doktrína).' },
@@ -148,9 +154,9 @@ registerTopic({
     { q: 'Jak se určuje mezinárodní příslušnost soudů v EU podle nařízení Brusel I bis?', a: 'Základním pravidlem je bydliště žalovaného. Existují zvláštní pravidla například pro spotřebitele a zaměstnance i možnost sjednat soud. Uznání nevyžaduje zvláštní řízení. O výkon rozhodnutí vykonatelného v zemi původu je třeba požádat a předložit rozhodnutí a osvědčení.' },
     { q: 'Kdy se použije Řím I a kdy Řím II?', a: 'Řím I řeší smlouvy. Bez volby práva se zkoumají zvláštní pravidla a typ smlouvy, až poté charakteristické plnění. Řím II řeší mimosmluvní závazky, u škody zpravidla rozhoduje místo přímé škody. Přednost může mít mezinárodní úmluva.' },
     { q: 'Jaké jsou prameny práva EU?', a: 'Primární: SEU, SFEU, Listina základních práv EU, přístupové smlouvy. Sekundární: nařízení (přímo použitelná), směrnice (transpozice), rozhodnutí, doporučení a stanoviska.' },
-    { q: 'Co znamená zásada přednosti a přímého účinku práva EU?', a: 'Přednost: unijní právo má přednost před rozporným vnitrostátním – obecní úřad aplikuje nařízení EU i proti českému zákonu. Přímý účinek: jednotlivec se může práva EU dovolat – např. spotřebitel jasného ustanovení směrnice vůči státu (vertikálně).' },
-    { q: 'Jak funguje řízení o předběžné otázce podle čl. 267 SFEU?', a: 'Národní soud požádá SDEU o výklad nebo posouzení platnosti unijního aktu; soud poslední instance tak musí učinit. Odpověď SDEU je závazná a zajišťuje jednotný výklad.' },
-    { q: 'Jaké žaloby lze podat u soudů EU podle SFEU?', a: 'Žalobu pro nesplnění povinnosti (čl. 258–260, Komise nebo stát proti státu; pokuta, penále), žalobu na neplatnost (čl. 263; jednotlivec jen při přímém a osobním dotčení), žalobu na nečinnost (čl. 265) a žalobu na náhradu škody proti EU (čl. 268/340).' },
+    { q: 'Co znamená zásada přednosti a přímého účinku práva EU?', a: 'Při rozporu má použitelné unijní právo přednost. Přímý účinek umožňuje dovolat se ustanovení před soudem. U chybně nebo vůbec neprovedené směrnice musí být ustanovení bezpodmínečné a dostatečně přesné a lhůta k provedení musí uplynout. Jednotlivec se ho může dovolat proti státu, nikoli k uložení povinnosti soukromému prodejci.' },
+    { q: 'Jak funguje řízení o předběžné otázce podle čl. 267 SFEU?', a: 'Soud bez možnosti dalšího opravného prostředku musí předložit nezbytnou otázku výkladu, pokud odpověď neplyne z judikatury ani není bez rozumných pochybností jasná. Na neplatnosti aktu EU nesmí bez předložení otázky založit rozhodnutí ani nižší soud. Odpověď je závazná.' },
+    { q: 'Jaké žaloby lze podat u soudů EU podle SFEU?', a: 'Pro nesplnění povinnosti státem, na neplatnost aktu, na nečinnost po předchozí výzvě a na náhradu škody proti EU. Jednotlivec může napadnout akt určený jemu, akt s bezprostředním a osobním dopadem na něj nebo obecně působící nelegislativní akt s bezprostředním dopadem na něj bez prováděcích opatření.' },
     { q: 'Za jakých podmínek vzniká státní odpovědnost za porušení práva EU?', a: 'Podle rozsudků Francovich a Brasserie: norma přiznává práva jednotlivcům, porušení je závažné a existuje příčinná souvislost se škodou – typicky stát neprovedl směrnici.' },
     { q: 'Jaké povinnosti mají správní orgány a samosprávy při aplikaci práva EU?', a: 'Zajistit plnou účinnost a přednost unijního práva, vykládat vnitrostátní předpisy eurokonformně, respektovat judikaturu SDEU a předcházet nesprávnému úřednímu postupu, který by mohl založit odpovědnost státu nebo obce za škodu.' }
   ]
