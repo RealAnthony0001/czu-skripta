@@ -74,7 +74,7 @@ registerTopic({
   lec: [6],                    // čísla přednášek (štítek P6 v menu a na kartě); u více přednášek [6, 9]
   where: 'Přednáška 6 + Cvičení 3',   // volitelné, zdroj
   vocab: [{ w: 'pojem', x: 'vysvětlení' }],          // slovníček nahoře
-  key: ['<b>…</b> …'],                                // rychlý přehled vedle slovníčku (pod 1000 px pod ním)
+  key: ['<b>…</b> …'],                                // rychlý přehled nahoře přes celou šířku tématu
   sections: [{ title: 'Název sekce', blocks: [ … ] }],
   mistakes: ['…'],                                   // časté chyby
   qa: [{ q: 'otázka', a: 'odpověď' }]                // otázky + kartičky

@@ -144,6 +144,7 @@ function topicHTML(t, i) {
   return `<article style="--tn:'${i}'">
   <header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> <span>§ ${i}</span></div><h2>${t.title}</h2>${t.summary ? `<p>${t.summary}</p>` : ''}
     <div class="meta">${semPills(t)}${t.where ? `<span class="badge where">${t.where}</span>` : ''}<span>${t.sections.length} sekcí · ${(t.qa || []).length} otázek · <span title="Odhad doby čtení (200 slov/min + 15 s na diagram, bez otázek)">~${readMin(t)}\u00a0min čtení</span></span>${src}<button class="lnk${done.has(t.id) ? ' on' : ''}" data-done aria-pressed="${done.has(t.id)}">${done.has(t.id) ? '☑ naučeno' : '☐ označit jako naučené'}</button></div></header>
+  ${t.key?.length ? `<section class="key" id="${t.id}-key"><h3>Rychlý přehled</h3><ul>${t.key.map(x => `<li>${x}</li>`).join('')}</ul></section>` : ''}
   ${t.vocab?.length ? `<aside class="mn vocab" id="${t.id}-vocab"><div class="mh">Slovníček</div><dl>${t.vocab.map(v => `<div><dt>${v.w}</dt><dd>${v.x}</dd></div>`).join('')}</dl></aside>` : ''}
   ${t.sections.map((s, k) => `<section id="${sid(t, k)}"><h3><span class="sn">${i}.${k + 1}</span>${s.title}</h3>${s.blocks.map(block).join('')}</section>`).join('')}
   ${t.mistakes?.length ? `<section class="mist" id="${t.id}-mist"><h3><span class="sn">${i}.!</span>Časté chyby</h3><ul>${t.mistakes.map(m => `<li>${m}</li>`).join('')}</ul></section>` : ''}
@@ -157,7 +158,7 @@ function topicHTML(t, i) {
 // obsah stránky – vnořený pod aktuálním tématem v levém panelu (jako strom wiki)
 function tocHTML(t) {
   const i = topics.indexOf(t);
-  return `<div class="toc">${t.sections.map((s, k) => `<a href="#" data-go="${sid(t, k)}"><span>${i}.${k + 1}</span>${s.title}</a>`).join('')}${t.mistakes?.length ? `<a href="#" data-go="${t.id}-mist"><span>${i}.!</span>Časté chyby</a>` : ''}<a href="#" data-go="${t.id}-qa"><span>${i}.Q</span>Otázky</a></div>`;
+  return `<div class="toc">${t.key?.length ? `<a href="#" data-go="${t.id}-key"><span>${i}.0</span>Rychlý přehled</a>` : ''}${t.sections.map((s, k) => `<a href="#" data-go="${sid(t, k)}"><span>${i}.${k + 1}</span>${s.title}</a>`).join('')}${t.mistakes?.length ? `<a href="#" data-go="${t.id}-mist"><span>${i}.!</span>Časté chyby</a>` : ''}<a href="#" data-go="${t.id}-qa"><span>${i}.Q</span>Otázky</a></div>`;
 }
 function semExamples() {
   if (!curS) return '';
@@ -198,6 +199,7 @@ function findHits(q) {
   const ok = x => { const f = fold(x); return ws.every(w => f.includes(w)); };
   return topics.filter(t => !locked(t)).map(t => ({ t, parts: [
     ...t.sections.flatMap((s, k) => s.blocks.map(b => [s.title, strip(flat(b)), sid(t, k)])),
+    ...(t.key || []).map(x => ['Rychlý přehled', strip(x), t.id + '-key']),
     ...(t.vocab || []).map(v => ['Slovníček', strip(v.w + ' ' + v.x), t.id + '-vocab']),
     ['Časté chyby', strip(flat(t.mistakes || [])), ''],
     ...(t.qa || []).map(x => ['Otázky', strip(x.q + ' ' + x.a), ''])
@@ -331,7 +333,7 @@ document.addEventListener('click', e => {
   if (f) fcAct(f);
   if (e.target.dataset.anki === 'dl') ankiDl();
   const z = e.target.closest('[data-qz]'); if (z) qzAct(z.dataset.qz, z.dataset.k);
-  const h3 = e.target.closest('article section>h3'); if (h3) h3.parentElement.classList.toggle('fold');
+  const h3 = e.target.closest('article section:not(.key)>h3'); if (h3) h3.parentElement.classList.toggle('fold');
   if (e.target.closest('[data-done]')) { const id = topics.find(t => '#/' + t.id === location.hash).id; done.has(id) ? done.delete(id) : done.add(id); store.set(KEY + '-done', [...done]); const y = scrollY; route(); scrollTo(0, y); }
 });
 // Anki: textový import (Soubor → Importovat), 1 řádek = otázka, odpověď, balíček podle tématu, štítek; zamčená témata vynechá

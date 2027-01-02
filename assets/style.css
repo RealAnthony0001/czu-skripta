@@ -130,6 +130,14 @@ article p{margin:0 0 14px}
 article ul,article ol{margin:0 0 12px;padding-left:22px}article li{margin:3px 0}article li::marker{color:var(--muted)}
 article b{font-weight:600}
 
+/* rychlý přehled (t.key): jádro tématu přes celou šířku, dva sloupce čtené shora dolů */
+article section.key{margin:0 0 30px;padding:11px 0 0;border-top:3px solid var(--accent)}
+article section.key>*{max-width:none!important}
+article section.key>h3{margin:0 0 8px;padding:0;border:0;color:var(--text);font-size:18px;cursor:default;user-select:auto}
+.key ul{list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);columns:2 400px;column-gap:48px}
+.key li{margin:0;padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid;text-wrap:pretty}
+article section.key b{color:var(--text)}
+
 /* slovníček a popisky marginálií na okraji */
 .mn .mh,.mn .lb{display:block;font:600 12.5px var(--sans);letter-spacing:.01em;color:var(--muted);margin:0 0 4px}
 .mn.vocab dl{margin:0}.mn.vocab dl>div{padding:0 0 9px}.mn.vocab dt{font-weight:600;color:var(--text)}.mn.vocab dd{margin:0;color:var(--muted)}
