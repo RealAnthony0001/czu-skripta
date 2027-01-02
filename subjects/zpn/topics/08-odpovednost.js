@@ -33,7 +33,7 @@ registerTopic({
     ] },
     { title: 'Předpoklady vzniku povinnosti k náhradě škody', blocks: [
       { t: 'p', x: 'To, že se někomu stala škoda, ještě neznamená, že ji musí někdo jiný zaplatit. Strom, který spadne při vichřici na auto, je prostě smůla. Náhradu lze chtít teprve tehdy, když jsou splněny zákonné předpoklady. Při řešení příkladu je procházej jeden po druhém; chybí-li jediný, povinnost nevznikne.' },
-      { t: 'def', term: 'Předpoklady odpovědnosti za škodu (§ 2910)', x: 'Obecně musí být splněny čtyři podmínky zároveň.', items: [
+      { t: 'def', term: 'Předpoklady odpovědnosti za škodu (§ 2909, 2910 a 2913)', x: 'Obecně musí být splněny čtyři podmínky zároveň.', items: [
         '<b>protiprávnost</b> – škůdce porušil zákon, smlouvu nebo úmyslně dobré mravy, a to konáním i opomenutím',
         '<b>újma</b> – poškozený o něco přišel; bez újmy není co nahrazovat',
         '<b>příčinná souvislost</b> – bez škůdcova jednání by újma nevznikla',
