@@ -270,7 +270,7 @@ registerTopic({
         ['<b>právní osobnost</b>', 'způsobilost k právům a povinnostem'],
         ['<b>svéprávnost</b>', 'způsobilost k právním úkonům'],
         ['<b>právní jednání</b>', 'právní úkon'],
-        ['<b>pozůstalost</b>', 'souhrnný pojem pro dědictví a odkaz'],
+        ['<b>pozůstalost</b>', 'dědictví; dnes je <b>pozůstalost</b> celé jmění zemřelého, které může přejít na právní nástupce, a <b>dědictví</b> jen ta její část, která připadne dědici (§ 1475 OZ)'],
         ['<b>obchodní korporace</b>', 'obchodní společnosti a družstva'],
         ['<b>veřejný rejstřík</b>', 'obchodní, nadační rejstřík a rejstřík obecně prospěšných společností']
       ] }
