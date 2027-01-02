@@ -19,7 +19,7 @@ registerTopic({
     '<b>Žaloba</b>: obecné náležitosti (soud, kdo, věc, co sleduje, podpis, datum) + označení účastníků, vylíčení skutečností s důkazy, <b>petit</b>. Druhy: na plnění, určovací, právotvorná.',
     '<b>Rozhodnutí</b>: rozsudek (věc sama), usnesení (procesní otázky), rozhodnutí ve zkráceném řízení (<b>platební rozkaz</b> – odpor, u směnky či šeku námitky, obojí do 15 dnů).',
     'Přípustné <b>odvolání</b> se podává zpravidla do 15 dnů od doručení. Mimořádné prostředky zahrnují <b>dovolání</b> (2 měsíce), žalobu na obnovu řízení a žalobu pro zmatečnost.',
-    '<b>Výkon rozhodnutí</b> jen na návrh oprávněného na základě exekučního titulu; od 2013 se upřednostňují <b>soudní exekutoři</b>.'
+    'Běžný vykonatelný dluh lze vymáhat <b>soudním výkonem</b> nebo přes <b>soudního exekutora</b>, kterého pověří soud.'
   ],
   sections: [
     { title: 'Pojem a prameny občanského práva procesního', blocks: [
@@ -90,7 +90,7 @@ registerTopic({
       ] },
       { t: 'warn', x: 'Přednáška uvádí u dětí 24 hodin nebo tři dny. Tyto údaje nelze použít jako obecné lhůty pro oba postupy.' },
       { t: 'def', term: 'Řízení vykonávací', x: 'Řízení, ve kterém se vynucuje povinnost z vykonatelného rozhodnutí (<b>exekučního titulu</b>), kterou povinný nesplnil dobrovolně.', items: [
-        'zahajuje se <b>vždy na návrh oprávněného</b>; <b>není další fází nalézacího řízení</b>',
+        'zahajuje se <b>u běžného dluhu na návrh oprávněného</b>; <b>není další fází nalézacího řízení</b>',
         'výkon rozhodnutí <b>soudem</b> (část šestá OSŘ) nebo <b>soudními exekutory</b> (exekuční řád) – podrobně níže'
       ] }
     ] },
@@ -233,21 +233,20 @@ registerTopic({
       { t: 'warn', x: 'Slajd o dovolání uvádí lhůtu „od doručení rozhodnutí odvolacího soudu prvního stupně“ – správně běží <b>2 měsíce od doručení rozhodnutí odvolacího soudu</b> (soudu druhého stupně).' }
     ] },
     { title: 'Výkon rozhodnutí a exekuce', blocks: [
-      { t: 'p', x: 'Řízení vykonávací se zahajuje <b>vždy na návrh oprávněného</b>, který doloží stejnopis rozhodnutí s <b>doložkou vykonatelnosti</b>. Výkon rozhodnutí soudem se nařizuje <b>usnesením</b>. Splnění povinnosti lze vymáhat prostřednictvím <b>soudů</b> nebo <b>soudních exekutorů</b>.' },
-      { t: 'versus', title: 'Soudní výkon rozhodnutí × exekuce exekutorem', x: 'Od novely OSŘ k 1. 1. 2013 je pravidlem exekuce: oprávněný se obrací přímo na soudního exekutora, který exekuci sám nařídí a provede, a soud už ho nepověřuje. Soud výkon rozhodnutí nařizuje a provádí jen ve vyjmenovaných citlivých věcech – hlavně kolem dětí, vyklizení bytu s bytovou náhradou, domácího násilí a cizích či unijních rozhodnutí. Podá-li věřitel k soudu návrh na výkon rozsudku o zaplacení dluhu, soud ho odmítne a věřitel musí jít k exekutorovi.', cols: [
-        { h: 'Soud nařizuje a provádí', items: ['výchova nezletilých dětí', 'vyklizení bytu se zajištěním bytové náhrady', 'vykázání ze společného obydlí, zákaz kontaktu', 'rozhodnutí orgánů EU, cizí rozhodnutí'] },
-        { h: 'Soudní exekutor (od 2013 přednostně)', items: ['všechny ostatní případy', 'exekuci nařizuje sám exekutor', 'autoremedura – může plně vyhovět odvolání', 'nové způsoby: správa nemovitosti, správa podniku, pozastavení řidičského oprávnění'] }
+      { t: 'p', x: 'Jára nezaplatil kupní cenu ani ve lhůtě stanovené rozsudkem. Pepa jako oprávněný může navrhnout soudní výkon nebo zvolit soudního exekutora. K návrhu zpravidla přiloží stejnopis rozsudku s <b>doložkou vykonatelnosti</b>, tedy úřední vyhotovení s potvrzením soudu, že už lze povinnost vymáhat.' },
+      { t: 'versus', title: 'Soudní výkon rozhodnutí × exekuce exekutorem', x: 'U běžné peněžité pohledávky má věřitel na výběr. Při soudním výkonu sám navrhne způsob vymáhání, třeba srážky ze mzdy. Při exekuci jej podle zjištěného majetku dlužníka vybere exekutor. Za dluh z koupě však nemůže pozastavit řidičské oprávnění.', cols: [
+        { h: 'Soudní výkon (§ 251 OSŘ)', items: ['Věřitel podá návrh soudu.', 'Soud nařídí výkon usnesením.', 'Soud také výkon provede.'] },
+        { h: 'Exekuce (§ 35 a násl. exekučního řádu)', items: ['Řízení začne doručením návrhu zvolenému exekutorovi.', 'Exekutor zpravidla do 15 dnů požádá exekuční soud o pověření a nařízení exekuce.', 'Po pověření určí způsob provedení exekučním příkazem.'] }
       ] },
+      { t: 'warn', x: 'Přednáška uvádí, že od roku 2013 už soud exekutora nepověřuje. Soudní pověření je nadále nutné (§ 43a exekučního řádu).' },
+      { t: 'tip', x: '<b>Autoremedura</b> znamená, že v zákonem dovolených případech může exekutor sám změnit své usnesení, pokud odvolání plně vyhoví. Proti samotnému exekučnímu příkazu odvolání přípustné není.' },
       { t: 'table', head: ['Plnění', 'Způsoby výkonu'], rows: [
         ['<b>Peněžité</b> (§ 258 OSŘ)', 'srážky ze mzdy a jiných příjmů; přikázání pohledávky; správa nemovité věci; prodej movitých věcí; prodej nemovitých věcí; postižení závodu; zřízení soudcovského zástavního práva k nemovitostem'],
-        ['<b>Nepeněžité</b> (§ 339–351a)', 'vyklizení nemovitosti bez náhrady (oznámí se povinnému a obci nejméně <b>5 dnů</b> předem); vyklizení bytu s náhradou nebo přístřeším; odebrání věci; rozdělení společné věci; provedení prací a výkonů (pokuta až <b>100 000 Kč</b> při nespolupráci)']
+        ['<b>Nepeněžité</b> (§ 340–351 OSŘ)', 'vyklizení, odebrání věci nebo provedení prací. U zastupitelných prací může soud dovolit oprávněnému zajistit je na náklad povinného. U jiných povinností podle § 351 může uložit pokutu do 100 000 Kč.']
       ] },
-      { t: 'ul', items: [
-        '<b>Cizozemské exekuční tituly</b>: přímo vykonatelné (evropský platební rozkaz, evropské řízení o drobných nárocích) – exekutor jen ověří doložku a postupuje jako u tuzemského rozhodnutí.',
-        'Rozhodnutí podle nařízení <b>Brusel I</b>: oprávněný si nejprve vyžádá prohlášení vykonatelnosti (usnesení soudu), pak žádá exekutora.',
-        'Rozhodnutí vydaná před vstupem do EU a rozhodnutí jiných soudů – jen soudním výkonem rozhodnutí, ne exekucí.'
-      ] },
-      { t: 'ex', x: 'Pepa žaluje Járu o zaplacení 120 000 Kč z kupní smlouvy u okresního soudu podle Járova bydliště (<b>obecná místní příslušnost</b>). Soud vydá <b>rozsudek</b> „zaplatit do 3 dnů od právní moci“. Rozsudek je Járovi doručen; Jára se do <b>15 dnů</b> neodvolá → <b>právní moc</b>. Za další 3 dny bez platby → <b>vykonatelnost</b>. Pepa podá návrh <b>soudnímu exekutorovi</b>, který exekuci sám nařídí (např. srážky ze mzdy).' }
+      { t: 'warn', x: 'Přednáška uvádí u vyklizení pět dnů. Při soudním výkonu musí soud povinného vyrozumět nejméně <b>15 dnů předem</b> (§ 340 OSŘ). Vyrozumí i oprávněného a příslušný orgán obce.' },
+      { t: 'p', x: 'U <b>cizího rozhodnutí</b> nejprve ověř pravidla uznání a vykonatelnosti. Samotné datum vstupu ČR do EU nestačí. Například v režimu Brusel I bis není třeba nové prohlášení vykonatelnosti. Věřitel ale žádá o výkon a předkládá rozhodnutí a osvědčení.' },
+      { t: 'ex', x: 'Pepa má vykonatelný rozsudek na 120 000 Kč. Zná-li Járova zaměstnavatele, může soudu navrhnout srážky ze mzdy. Může se také obrátit na exekutora, který po pověření soudem zjistí, že Jára má dost peněz na účtu, a postihne pohledávku vůči bance.' }
     ] },
     { title: 'Rozhodčí řízení', blocks: [
       { t: 'p', x: 'Majetkové spory nemusí vždy rozhodovat jen státní soud – strany se mohou dohodnout, že spor svěří nezávislým rozhodcům. Rozhodčí řízení bývá rychlejší a neveřejné, ale má svá zákonná omezení.' },
@@ -278,7 +277,7 @@ registerTopic({
   mistakes: [
     'Zaměnit <b>OSŘ</b> (99/1963 Sb., sporné řízení) a <b>ZŘS</b> (292/2013 Sb., nesporné řízení); OSŘ se na nesporná řízení použije jen subsidiárně.',
     'Přiřadit nespornému řízení zásadu dispoziční a projednací – tam platí <b>oficialita, vyhledávací zásada a materiální pravda</b>.',
-    'Myslet si, že vykonávací řízení je pokračováním nalézacího – je to <b>samostatné</b> řízení a zahajuje se jen na návrh oprávněného.',
+    'Myslet si, že vykonávací řízení je pokračováním nalézacího – je to <b>samostatné</b> řízení a u běžného dluhu se zahajuje na návrh oprávněného.',
     'Zaměnit <b>právní moc</b> (nelze podat odvolání) a <b>vykonatelnost</b> (marně uplynula lhůta k plnění).',
     'Odvolání se nepodává přímo odvolacímu soudu, ale <b>prostřednictvím soudu prvního stupně</b>.',
     'Na odpor proti běžnému platebnímu rozkazu i na námitky proti směnečnému či šekovému rozkazu je <b>15 dnů od doručení</b>.',
@@ -307,8 +306,8 @@ registerTopic({
     { q: 'Jaké jsou opravné prostředky v civilním řízení?', a: 'Řádné (proti nepravomocnému): odvolání, odpor, námitky. Mimořádné (proti pravomocnému): dovolání, žaloba na obnovu řízení, žaloba pro zmatečnost.' },
     { q: 'Jak se podává odvolání a jak může odvolací soud rozhodnout?', a: 'Zpravidla do 15 dnů od doručení, prostřednictvím soudu 1. stupně; včasné přípustné odvolání oprávněné osoby zpravidla brání právní moci. Odvolací soud odvolání odmítne (opožděné), rozhodnutí potvrdí, změní, nebo zruší a vrátí soudu 1. stupně, který je vázán jeho názorem.' },
     { q: 'Kdy lze podat dovolání?', a: 'Zpravidla do dvou měsíců od doručení rozhodnutí odvolacího soudu. Musí záviset na právní otázce řešené odchylně od praxe Nejvyššího soudu, dosud neřešené, rozhodované rozdílně nebo vyžadující jiné posouzení. Platí výluky § 238 a zpravidla povinné zastoupení podle § 241.' },
-    { q: 'Kdo dnes provádí výkon rozhodnutí?', a: 'Od 1. 1. 2013 přednostně soudní exekutoři, kteří exekuci sami nařizují. Soud nařizuje a provádí výkon jen ve věcech výchovy nezletilých, vyklizení bytu s bytovou náhradou, vykázání ze společného obydlí, zákazu kontaktu, u rozhodnutí orgánů EU a cizích rozhodnutí.' },
+    { q: 'Kdo dnes provádí výkon rozhodnutí?', a: 'U běžného vykonatelného peněžitého dluhu lze navrhnout soudní výkon nebo podat návrh zvolenému exekutorovi. Exekuci nařizuje soud a pověřuje exekutora. Ten volí způsob provedení.' },
     { q: 'Jaké jsou výhody rozhodčího řízení?', a: 'Je neveřejné, rychlé, levnější, jednoinstanční a méně formální; rozhodčí nález je doručením pravomocný a vykonatelný; strany si vybírají rozhodce. Rozhodčí smlouva musí být písemná; se spotřebitelem ji od 1. 12. 2016 nelze platně uzavřít.' },
-    { q: 'Kazuistika: Rozsudek byl Járovi doručen 1. března a ukládá zaplatit do 3 dnů od právní moci. Kdy nastane právní moc a vykonatelnost?', a: 'Lhůta k odvolání je 15 dnů od doručení – začíná běžet 2. března a končí 16. března. Neodvolá-li se nikdo, rozsudek nabude právní moci uplynutím této lhůty. Od právní moci běží 3denní lhůta k plnění; teprve když marně uplyne, je rozsudek vykonatelný a lze podat návrh na exekuci.' }
+    { q: 'Rozsudek na 120 000 Kč byl oběma stranám doručen v pondělí 1. 3. 2027. Nikdo se neodvolal. Jára má zaplatit do tří dnů od právní moci. Kdy lze dluh vymáhat?', a: 'Odvolací lhůta běží od 2. do 16. března. Právní moc nastane 17. března. Třetí den k zaplacení vychází na sobotu 20. března, takže lhůta skončí v pondělí 22. března (§ 57 OSŘ). Nezaplatí-li Jára, rozsudek je vykonatelný od <b>23. 3. 2027</b>.' }
   ]
 });
