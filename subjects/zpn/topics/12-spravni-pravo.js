@@ -19,7 +19,7 @@ registerTopic({
     '<b>Správní řád – zákon č. 500/2004 Sb.</b> je obecný a <b>subsidiární</b> předpis. Stádia: zahájení → podklady → rozhodnutí → přezkoumání → výkon.',
     'Rozhodnutí: výrok, odůvodnění (nemusí být, vyhoví-li se všem), poučení – <b>odvolání zpravidla do 15 dnů od oznámení</b>. <b>Autoremedura</b> (§ 87): orgán sám plně vyhoví odvolání.',
     '<b>Opravné prostředky</b> podává účastník (řádné: odvolání, rozklad, odpor; mimořádné: obnova na návrh); <b>dozorčí</b> uplatňuje orgán ex offo (přezkumné řízení, obnova z moci úřední).',
-    '<b>Správní exekuce</b> na nepeněžité plnění: nařídit do <b>5 let</b>, provést do <b>10 let</b>; donucovací pokuty až <b>100 000 Kč</b>; exekuční výzva → exekuční příkaz.'
+    '<b>Správní exekuci</b> na nepeněžité plnění lze nařídit do <b>5 let</b> a provést do <b>10 let</b> od uplynutí lhůty k dobrovolnému splnění. Výzva před exekučním příkazem je možná, nikoli povinná.'
   ],
   sections: [
     { title: 'Správa: pojem, veřejná × soukromá', blocks: [
@@ -241,30 +241,31 @@ registerTopic({
       { t: 'warn', x: 'K exekuci <b>nemůže dojít</b>, obsahuje-li rozhodnutí <b>jen práva</b> (stavební povolení, přijetí na školu), nebo byla-li povinnost <b>dobrovolně splněna</b>.' },
       { t: 'table', head: ['Způsob vymožení', 'Předpis', 'Kdo'], rows: [
         ['<b>Soudní výkon rozhodnutí</b>', 'občanský soudní řád', 'soud'],
-        ['<b>Exekuce soudním exekutorem</b>', 'exekuční řád', 'exekutor pověřený usnesením soudu'],
+        ['<b>Exekuce soudním exekutorem</b>', 'exekuční řád', 'exekutor pověřený soudem'],
         ['<b>Správní exekuce</b>', 'správní řád, daňový řád', 'exekuční správní orgán']
       ] },
-      { t: 'def', term: 'Exekuční titul', x: 'Pravomocné a <b>vykonatelné</b> rozhodnutí nebo jiná listina vydaná oprávněným orgánem, která je podkladem pro exekuci.', items: [
-        'vykonatelné rozhodnutí, příkaz nebo schválený smír (pravomocné + marně uplynula lhůta k plnění)',
+      { t: 'def', term: 'Exekuční titul', x: '<b>Vykonatelné</b> rozhodnutí nebo jiná listina vydaná oprávněným orgánem, která je podkladem pro exekuci.', items: [
+        'zpravidla pravomocné rozhodnutí po uplynutí lhůty k plnění, výjimečně i rozhodnutí vykonatelné před právní mocí (§ 74), případně vykonatelný schválený smír',
         'oprávněný ho musí uplatnit u <b>exekučního správního orgánu</b>',
         'podnět k exekuci dává orgán, který rozhodl v 1. stupni (nebo schválil smír), nebo osoba oprávněná z titulu'
       ] },
       { t: 'versus', title: 'Peněžité × nepeněžité plnění', x: 'Správní řád rozlišuje, zda se vymáhají peníze, nebo jiné plnění. Peníze se vymáhají z majetku a příjmů povinného – ze mzdy, z účtu nebo prodejem věcí v dražbě. U nepeněžitého plnění musí orgán dosáhnout určitého jednání: buď nechá práci udělat někoho jiného na náklady povinného, nebo věc přímo vynutí, anebo ukládá donucovací pokuty, dokud povinný nesplní. Nezaplacenou pokutu tak úřad strhne z účtu; nezbouranou černou stavbu nechá odstranit firmou na náklad stavebníka.', cols: [
         { h: 'Peněžité', items: ['srážky ze mzdy a jiných příjmů', 'přikázání pohledávky z účtu', 'prodej movitých a nemovitých věcí v dražbě'] },
-        { h: 'Nepeněžité', items: ['<b>náhradní výkon</b> (zastupitelné plnění) – jiná osoba na náklad a nebezpečí povinného', '<b>přímé vynucení</b> – vyklizení, odejmutí věci, předvedení; oznámit 5 dnů předem, za přítomnosti nestranné osoby', '<b>donucovací pokuty</b> – do výše nákladů náhradního výkonu, jinak až 100 000 Kč'] }
+        { h: 'Nepeněžité', items: ['<b>náhradní výkon</b> (zastupitelné plnění) – jiná osoba na náklad a nebezpečí povinného', '<b>přímé vynucení</b> – vyklizení, odejmutí věci, předvedení', '<b>donucovací pokuty</b> – jen pokud jiné způsoby nejsou možné nebo účelné. Nejvýše do nákladů náhradního výkonu, a pokud ten nelze provést, do 100 000 Kč'] }
       ] },
       { t: 'flow', title: 'Exekuce na nepeněžité plnění', steps: [
         { h: 'Exekuční titul', x: 'vykonatelné rozhodnutí nebo vykonatelný smír' },
-        { h: 'Exekuční výzva', x: 'výzva k plnění s náhradní lhůtou; forma usnesení – nelze se odvolat; jen nehrozí-li zmaření účelu exekuce' },
+        { h: 'Možná exekuční výzva', x: 'Nehrozí-li vážné nebezpečí zmaření účelu exekuce, úřad může dát náhradní lhůtu ke splnění. Proti této výzvě se nelze odvolat.' },
         { h: 'Exekuční příkaz', x: 'nařizuje exekuci; označení povinného, titulu a způsobu exekuce; usnesení – nelze se odvolat' },
         { h: 'Provedení', x: 'náhradní výkon, přímé vynucení nebo donucovací pokuty; proti úkonům lze podat námitky' }
       ] },
       { t: 'nums', title: 'Lhůty a částky správní exekuce', items: [
         { n: '5', u: 'let', x: 'nařídit exekuci na nepeněžité plnění lze nejpozději do 5 let od uplynutí lhůty k plnění' },
-        { n: '10', u: 'let', x: 'provést (ukončit) ji lze nejpozději do 10 let' },
-        { n: '5', u: 'dnů', x: 'předem se oznamuje přímé vynucení' },
+        { n: '10', u: 'let', x: 'provést (ukončit) ji lze nejpozději do 10 let od uplynutí téže lhůty' },
+        { n: '5', u: 'dnů', x: 'předem se zpravidla oznamuje vyklizení objektu (minimální předstih)' },
         { n: '100 000', u: 'Kč', x: 'horní hranice donucovací pokuty (není-li vázána na náklady náhradního výkonu)' }
       ] },
+      { t: 'warn', x: 'Přednáška uvádí pět dnů obecně u přímého vynucení. Podle § 121 správního řádu se tato lhůta týká vyklizení objektu.' },
       { t: 'p', x: '<b>Exekuční správní orgán</b> pro nepeněžité plnění je orgán, který vydal rozhodnutí v 1. stupni (popř. schválil smír) a je orgánem moci výkonné; jinak obecní úřad (rozhodl-li orgán obce), krajský úřad (rozhodl-li orgán kraje) nebo obecní úřad obce s rozšířenou působností.' }
     ] },
     { title: 'Lhůty a soudní přezkum (doplněno)', blocks: [
@@ -306,7 +307,7 @@ registerTopic({
     { q: 'Co obsahuje správní rozhodnutí?', a: 'Formální náležitosti (orgán, datum, příslušnost), výrok, odůvodnění (lze vynechat, vyhovuje-li se plně všem účastníkům) a poučení o opravném prostředku – odvolání zpravidla do 15 dnů od oznámení.' },
     { q: 'Jaký je rozdíl mezi opravnými a dozorčími prostředky?', a: 'Opravné podává účastník (řádné proti nepravomocnému: odvolání, rozklad, odpor; mimořádné proti pravomocnému: obnova na návrh). Dozorčí uplatňuje orgán z moci úřední (přezkumné řízení, obnova z moci úřední); účastník dává jen podnět.' },
     { q: 'Co je autoremedura?', a: 'Podle § 87 správního řádu může orgán, který rozhodnutí vydal, sám rozhodnutí změnit nebo zrušit, jestliže tím plně vyhoví odvolání a nikomu nevznikne újma (ledaže všichni souhlasí). Proti novému rozhodnutí lze podat odvolání.' },
-    { q: 'Jak probíhá exekuce na nepeněžité plnění?', a: 'Exekuční titul → exekuční výzva (usnesení s náhradní lhůtou, bez odvolání) → exekuční příkaz (usnesení, nařizuje exekuci a její způsob) → provedení náhradním výkonem, přímým vynucením nebo donucovacími pokutami (až 100 000 Kč). Nařídit do 5 let, provést do 10 let od uplynutí lhůty k plnění.' },
-    { q: 'Kazuistika: Stavební úřad Pepovi nařídil odstranit plot, Pepa ve lhůtě nic neudělal. Co může úřad dělat?', a: 'Rozhodnutí je exekučním titulem (pravomocné, marně uplynula lhůta). Úřad vydá exekuční výzvu s náhradní lhůtou, pak exekuční příkaz. Odstranění plotu je zastupitelné plnění → náhradní výkon jinou osobou na Pepův náklad; případně donucovací pokuty. Exekuci musí nařídit do 5 let.' }
+    { q: 'Jak probíhá exekuce na nepeněžité plnění?', a: 'Na základě vykonatelného titulu úřad vydá exekuční příkaz. Předem může dát náhradní lhůtu, pokud vážně nehrozí zmaření účelu. Použije náhradní výkon nebo přímé vynucení, a pokud nejsou možné či účelné, donucovací pokuty. Od uplynutí lhůty k plnění má 5 let na nařízení a 10 let na provedení.' },
+    { q: 'Kazuistika: Stavební úřad Pepovi nařídil odstranit plot, Pepa ve lhůtě nic neudělal. Co může úřad dělat?', a: 'Je-li rozhodnutí vykonatelné, úřad může nařídit exekuci i bez předchozí výzvy. Plot lze odstranit náhradním výkonem. Úřad tím pověří souhlasící třetí osobu, která práci provede na Pepův náklad a nebezpečí.' }
   ]
 });
