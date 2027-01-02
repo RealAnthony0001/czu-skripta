@@ -1,6 +1,16 @@
 // Diagramy předmětu Základy právních nauk (SVG, skládané přes helpery DG z assets/dg.js)
 const ZPN = (() => {
-  const { svg, text, rect, line, path, box } = DG;
+  const { text, rect, line, path, box } = DG;
+  // v předmětu platí nejmenší písmo 12 px; na úzkém displeji se diagram nezmenší, ale posouvá do strany (.dg má overflow-x)
+  const wide = s => (/^<svg [^>]*style="/.test(s) ? s.replace('style="', 'style="min-width:640px;') : s.replace('<svg ', '<svg style="min-width:640px" '));
+  const svg = (w, h, body) => wide(DG.svg(w, h, body.replace(/class="([^"]*\bsm\b[^"]*)"/g, 'class="$1" style="font-size:12px"'), w));
+  // více řádků textu pod sebou
+  const rows = (x, y, arr, cls = 'sm', step = 17) => arr.map((s, i) => text(x, y + i * step, s, cls)).join('');
+  // rámeček s nadpisem a libovolným počtem řádků pod ním
+  const card = (x, y, w, h, cls, title, arr, tcls = 'c sm mu') => {
+    const top = y + (h - 16 * arr.length - 14) / 2 + 12;
+    return rect(x, y, w, h, cls) + text(x + w / 2, top, title, 'c bd') + rows(x + w / 2, top + 17, arr, tcls, 16);
+  };
 
   // 1) soukromé × veřejné právo: vztah rovných × vztah nadřízenosti
   const publicPrivate = () => svg(760, 250,
