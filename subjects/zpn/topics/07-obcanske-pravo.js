@@ -21,7 +21,7 @@ registerTopic({
     '<b>Spoluvlastnictví</b>: podíl určuje váhu hlasu. Běžná správa víc než polovina, významná záležitost aspoň dvě třetiny, zatížení věci všichni. Kdo chce odejít, může: dohodou, jinak soudem.',
     '<b>Nabytí</b>: originární × derivativní; <b>převod</b> (z vůle vlastníka) × <b>přechod</b> (dědění, rozhodnutí). Nemovitost se při převodu nabývá <b>vkladem</b> do katastru, jednotlivě určená movitá věc už účinností smlouvy. <b>Vydržení</b>: movitá 3 roky, nemovitá 10 let (mimořádné 6 / 20).',
     '<b>Věcná práva k věci cizí</b>: právo stavby, věcná břemena (služebnost × reálné břemeno), zástavní právo, zadržovací právo. Patří někomu jinému než vlastníkovi a zavazují i dalšího vlastníka. <b>Držba</b> = výkon práva pro sebe (má se za to, že je řádná, poctivá a pravá).',
-    '<b>Ochrana vlastnictví</b>: vlastnická (reivindikační) žaloba o vydání věci (§ 1040), zápůrčí o zdržení se rušení (§ 1042), publiciánská (§ 1044), určovací (§ 80 o. s. ř.).'
+    '<b>Ochrana vlastnictví</b>: vlastnická (reivindikační) žaloba o vydání věci (§ 1040), zápůrčí (negatorní) proti jinému rušení (§ 1042), publiciánská pro poctivého držitele (§ 1043), určovací při naléhavém právním zájmu (§ 80 o. s. ř.).'
   ],
   sections: [
     { title: 'Cíle, struktura a rekodifikace', blocks: [
@@ -287,23 +287,31 @@ registerTopic({
       { t: 'p', x: 'Smlouva o zástavě movité věci musí být písemná, pokud věc zůstává u toho, kdo ji zastavil. Zvláštní přísnost platí u nemovitosti, která se do katastru nezapisuje: smlouva musí mít podobu veřejné listiny a zástavní právo vzniká zápisem do rejstříku zástav. Jako věcné právo lze sjednat i <b>předkupní právo</b> k nemovitosti, zapsané v katastru – viz téma Vybrané smlouvy.' }
     ] },
     { title: 'Ochrana vlastnictví', blocks: [
-      { t: 'p', x: 'Zasáhne-li někdo neoprávněně do vlastnického práva, může se vlastník bránit u soudu pomocí vlastnických žalob. Volba konkrétní žaloby závisí na tom, zda někdo věc přímo zadržuje, nebo vlastníka ruší jiným způsobem.' },
-      { t: 'tree', title: 'Čím se bránit', root: { h: 'Ochrana vlastnického práva', x: '§ 1040–1044; prevence a obecné prostředky ochrany subjektivních práv', kids: [
+      { t: 'p', x: 'Někdo ti odmítne vrátit půjčené kolo. Jindy soused parkuje na tvém pozemku. V obou případech se můžeš bránit, ale pokaždé potřebuješ něco jiného. Nejdřív si proto ujasni, zda chceš věc zpět, zastavit rušení, nebo odstranit nejistotu o tom, kdo je vlastník. Podle toho zvolíš žalobu.' },
+      { t: 'tree', title: 'Čím se bránit', root: { h: 'Ochrana vlastnického práva', x: 'soukromé žaloby, ochrana držby a svépomoc', kids: [
         { h: 'Věc neprávem zadržena', kids: [
-          { h: 'Vlastnická (reivindikační, vindikační) žaloba', x: '§ 1040–1041 – vydání věci, vyklizení bytu; nutná identifikace věci' }
+          { h: 'Vlastnická (reivindikační, vindikační) žaloba', x: '§ 1040–1041 – vydání věci, vyklizení bytu' }
         ] },
         { h: 'Rušení jinak než zadržením', kids: [
-          { h: 'Zápůrčí (negatorní) žaloba', x: '§ 1042 – zdržet se protiprávního jednání či obnovit původní stav (zákaz imisí, upuštění od stavby na cizím pozemku)' }
+          { h: 'Zápůrčí (negatorní) žaloba', x: '§ 1042 – zdržet se zásahů (imise, parkování, cizí stavba)' }
         ] },
-        { h: 'Zlepšená pozice držitele', kids: [
-          { h: 'Publiciánská žaloba', x: '§ 1044' }
+        { h: 'Vlastnictví neumím dokázat', kids: [
+          { h: 'Publiciánská žaloba', x: '§ 1043 – poctivý držitel se brání jako vlastník' }
         ] },
         { h: 'Nejistota o právu', kids: [
-          { h: 'Žaloba na určení vlastnického práva', x: '§ 80 o. s. ř. – deklaruje existenci nebo neexistenci práva' }
+          { h: 'Žaloba na určení', x: '§ 80 o. s. ř. – soud určí, zda právo existuje' }
         ] }
       ] } },
-      { t: 'ex', x: 'Soused ti na tvém pozemku postavil garáž a navíc ti zadržuje ukradené kolo. Proti garáži a parkování se bráníš <b>zápůrčí žalobou</b> (zdržet se rušení, odstranit stav); kolo vyžaduješ <b>vlastnickou (vindikační) žalobou</b>.' },
-      { t: 'p', x: '<b>(doplněno)</b> Svépomoc proti bezprostřední hrozbě zásahu a ochrana držby v krátké lhůtě u soudu jsou v podkladech jen zmíněny jako obecné prostředky – podrobnosti si ověř v zákoně.' }
+      { t: 'ul', items: [
+        '<b>Vlastnická žaloba:</b> musíš doložit, že věc je tvoje, a popsat ji tak, aby se nedala zaměnit. U kola pomůže číslo rámu, doklad o koupi a fotografie. Neuspěješ, má-li druhý právo věc držet, třeba podle výpůjčky, která ještě neskončila.',
+        '<b>Zápůrčí žaloba:</b> přesně popíšeš rušení, kterého se má soused zdržet. Nepomůže, má-li k němu soused právo, například služebnost cesty.',
+        '<b>Publiciánská žaloba:</b> kolo sis poctivě koupil v bazaru, doklad nemáš a soused si ho vezme. Nemusíš dokazovat, komu patřilo dřív. Stačí, že jsi držbu nabyl poctivě, řádně a pravým způsobem a soused má slabší důvod nebo žádný.',
+        '<b>Určovací žaloba:</b> v katastru je zapsán někdo jiný než skutečný vlastník. Musíš mít na určení <b>naléhavý právní zájem</b>, tedy vysvětlit, k čemu ti samotný výrok soudu bude. Vydat věc takový rozsudek nikomu nenařídí.'
+      ] },
+      { t: 'warn', x: 'Seminář uvádí u publiciánské žaloby § 1044. Domnělého vlastníka chrání <b>§ 1043</b>; § 1044 dovoluje bránit se i tomu, kdo má věc jen u sebe, třeba vypůjčiteli.' },
+      { t: 'p', x: 'Vedle žalob o vlastnictví existují dvě rychlejší cesty <i>(doplněno)</i>. <b>Ochrana držby</b> vrací věci do původního stavu a neřeší, kdo je vlastník. Kdo tě z držby vypudil, toho můžeš žalovat na její obnovení, ale musíš to stihnout do <b>šesti týdnů</b> od chvíle, kdy ses o zásahu a rušiteli dozvěděl, nejdéle do roka (§ 1007–1008). Vlastnická žaloba takovou lhůtu nemá, protože vlastnictví se nepromlčuje.' },
+      { t: 'p', x: '<b>Svépomoc</b> (§ 14) znamená, že si své právo výjimečně uhájíš sám. Musí být ohrožené, pomoc úřadů by zjevně přišla pozdě a prostředky musí být přiměřené. Zloději smíš kolo vytrhnout přímo při krádeži. Jít si pro něj za týden k němu domů už ne, to je úkol policie a soudu.' },
+      { t: 'ex', x: 'Kamarád odmítá vrátit půjčené kolo, ačkoli výpůjčka skončila: podáš <b>vlastnickou žalobu</b> na vydání. Soused bez dovolení parkuje na tvé zahradě: <b>zápůrčí žalobou</b> chceš, aby toho nechal. Postaví-li tam bez práva i garáž, můžeš navrhnout, aby soud nařídil její odstranění na sousedovy náklady (§ 1085). Soud přitom přihlédne k tomu, zda stavěl v dobré víře.' }
     ] }
   ],
   mistakes: [
@@ -332,7 +340,8 @@ registerTopic({
     { q: 'Co mají společného věcná práva k věci cizí a jak se dělí?', a: 'Patří někomu jinému než vlastníkovi, vlastníka omezují, působí vůči všem a zavazují i nového vlastníka. Užívat cizí věc nebo z ní něco dostávat umožňuje právo stavby a věcná břemena (služebnost – vlastník trpí nebo se zdrží; reálné břemeno – vlastník něco dává nebo koná). Dluh zajišťuje zástavní právo (uspokojení z výtěžku zástavy) a zadržovací právo (zadržení cizí movité věci).' },
     { q: 'Jak věcná práva k věci cizí vznikají a zanikají?', a: 'K nemovitosti smluvně až zápisem do katastru, zástava movité věci jejím odevzdáním, zadržovací právo jednostranným zadržením. Služebnost a právo stavby lze i vydržet. Zanikají hlavně dohodou a uplynutím doby; osobní služebnost smrtí oprávněného, zástavní a zadržovací právo zánikem dluhu nebo poskytnutím jistoty u zadržení. Právo stavby trvá nejdéle 99 let.' },
     { q: 'Čím se liší držba od vlastnictví a držitel od detentora?', a: 'Držba je faktický výkon práva pro sebe (faktická moc + vůle mít věc jako vlastní); vlastnictví je právo. Má se za to, že držba je řádná, poctivá a pravá. Detentor (nájemce, vypůjčitel) drží věc pro jiného, <i>(doplněno)</i> a proto nevydrží. Poctivá a pravá držba s právním důvodem vede po 3 / 10 letech k vydržení.' },
-    { q: 'Pepovi někdo zadržuje jeho jízdní kolo a Pepovu sousedovi zasahuje do pozemku sousední stavba. Jakou žalobou se budou bránit?', a: 'Při neprávě zadržované věci vlastnickou (reivindikační) žalobou – o vydání kola. Při zásahu stavby, imisí a podobně zápůrčí (negatorní) žalobou – o zdržení se rušení a odstranění následků.' },
+    { q: 'Pepovi někdo zadržuje jeho jízdní kolo a na jeho zahradě bez dovolení parkuje soused. Jakou žalobou se bude bránit?', a: 'Kolo vymáhá vlastnickou (reivindikační) žalobou o vydání věci (§ 1040); musí doložit vlastnictví a kolo přesně popsat. Proti parkování podá zápůrčí (negatorní) žalobu, aby se ho soused zdržel (§ 1042).' },
+    { q: 'Komu pomůže publiciánská žaloba a co je ochrana držby?', a: 'Publiciánská žaloba (§ 1043) chrání toho, kdo nabyl držbu poctivě, řádně a pravým způsobem, ale vlastnictví neumí dokázat: proti tomu, kdo má slabší důvod nebo žádný, se na něj hledí jako na vlastníka. Ochrana držby (§ 1003–1008) obnoví pokojný stav bez ohledu na vlastnictví, žalovat je ale nutné do 6 týdnů od zjištění zásahu a rušitele, nejdéle do 1 roku.' },
     { q: 'Jaké jsou lhůty a podmínky pro vydržení? A kdy se má věc za opuštěnou?', a: 'Řádné vydržení: poctivá, pravá a nepřerušená držba s právním důvodem po 3 roky (movitá) nebo 10 let (nemovitá). Mimořádné: 6 / 20 let, právní důvod se neprokazuje, ale nesmí být prokázán nepoctivý úmysl. Držbu přeruší nevykonávání delší než rok. Opuštění se předpokládá, když vlastník právo nevykonává 3 roky u movité a 10 let u nemovité věci.' },
     { q: 'Rozdíl mezi převodem a přechodem vlastnického práva.', a: '<b>Převod</b> = nabytí z vůle vlastníka (kupní, darovací smlouva). <b>Přechod</b> = nabytí na základě jiné skutečnosti (dědění, příklep v dražbě, rozhodnutí orgánu). Do katastru se obojí zapisuje vkladem: při převodu teprve vkladem vlastnictví vznikne, při dědění vklad jen zapíše změnu, která nastala smrtí.' },
     { q: 'Jak lze omezit vlastnické právo a co je imise?', a: 'Se souhlasem vlastníka (přenechání věci, věcné břemeno) nebo ze zákona – ve veřejném zájmu, jen na nezbytnou dobu a v nezbytné míře, za plnou náhradu. Imise jsou odpad, kouř, prach, pach, hluk, otřesy apod. vnikající na sousední pozemek. Zakázané jsou, jsou-li nepřiměřené místním poměrům a podstatně omezují obvyklé užívání; přímo je přivádět nelze bez zvláštního práva vůbec.' },
