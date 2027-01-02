@@ -106,7 +106,7 @@ registerTopic({
       { t: 'p', x: 'Nový zákoník přinesl pojmy, které starší úprava neznala nebo na ně zapomněla. Většina z nich řeší konkrétní potíž: co s plotem na hranici pozemků, jak postavit dům na cizí půdě, jak vyčlenit majetek pro vnuky. Nauč se je proto vždy spolu se situací, pro kterou vznikly. Definici si pak snadno odvodíš, kdežto samotný název často mnoho nenapoví.' },
       { t: 'icons', title: 'Nemovitosti a sousedství', items: [
         { i: '🧱', h: 'Rozhrady', x: 'ploty, zdi, meze, strouhy na hranici pozemků' },
-        { i: '🪹', h: 'Přivlastnění', x: 'nabytí věci, která nikomu nepatří (opuštěná), dovoluje-li to zákon' },
+        { i: '🪹', h: 'Přivlastnění', x: 'nabytí věci, která nikomu nepatří (opuštěná movitá věc), nebrání-li tomu zákon nebo právo jiného (§ 1045)' },
         { i: '🏠', h: 'Přestavek', x: 'trvalá stavba na vlastním pozemku přesahuje malou částí na malou část sousedova pozemku' },
         { i: '🏗️', h: 'Právo stavby', x: 'právo mít na cizím pozemku stavbu (i teprve ji postavit), nejdéle na 99 let; samo je nemovitou věcí' },
         { i: '🚪', h: 'Služebnost', x: '(věcné břemeno) vlastník zatížené věci něco strpí nebo se něčeho zdrží: okap, pastva, voda, sítě, cesta' }
