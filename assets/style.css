@@ -112,23 +112,11 @@ main{min-width:0;width:100%;container-type:inline-size}
 .layout>main,.home{
   position:relative;
   background-color:var(--panel);
-  background-image:
-    var(--paper-tex),
-    /* vlevo plastický ohyb u vazby + náznak protější stránky; vpravo měkké světlo u ořízky */
-    linear-gradient(to right,
-      var(--spine-deep) 0,
-      var(--spine-sh) 7px,
-      var(--spine-hi) 18px,
-      rgba(255,245,220,.018) 28px,
-      transparent 52px,
-      transparent calc(100% - 34px),
-      var(--spine-hi) calc(100% - 14px),
-      var(--spine-sh) 100%);
+  background-image:var(--paper-tex);
   border:1px solid var(--sheet-border);
   border-radius:2px 5px 5px 2px;
   /* bohatá ořízka stránek vpravo a dole + přesahující pevná kožená/plátěná deska + vržený stín na stůl */
   box-shadow:
-    inset 2px 0 0 var(--spine-deep),
     inset 1px 1px 0 var(--sheet-hi),
     /* naznačený blok dalších listů (ořízka) */
     1px 0 0 var(--edge1l),
@@ -679,7 +667,7 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
     max-width:none;
     margin:10px 12px 30px 8px;
     padding:24px 14px 36px;
-    background-image:var(--paper-tex),linear-gradient(to right,var(--spine-sh) 0,transparent 12px,transparent calc(100% - 10px),var(--spine-sh) 100%);
+    background-image:var(--paper-tex);
     box-shadow:
       inset 1px 0 0 var(--sheet-hi),
       1px 0 0 var(--edge1l),
@@ -711,7 +699,27 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 .mx{font-family:"Latin Modern Roman","Latin Modern Math","Cambria Math",serif;font-size:1em;font-style:normal;white-space:normal;line-height:1.35}
 .mx .mfrac,.mx .munder,.mx .mlr,.mx sup,.mx sub{white-space:nowrap}
 .mx i{font-style:italic;padding-right:.04em}.mx b{font-weight:700}.mx .mrm{font-style:normal}
-.mx.mdisp{display:block;text-align:center;margin:.7em 0;font-size:1.18em;white-space:normal;overflow-x:auto;overflow-y:hidden;padding:.15em 0}
+/* M3: jemné oddělení inline vzorců v běžném textu (mimo nadpisy, štítky a vnořené vzorce) */
+:is(p,li,dd,td,.box,.fc .a,details.qa .a) .mx:not(.mdisp):not(.mx .mx){
+  background:color-mix(in oklab,var(--def) 11%,transparent);
+  border-bottom:1px solid color-mix(in oklab,var(--def) 36%,transparent);
+  padding:0 3px;border-radius:2px}
+:is(h1,h2,h3,h4,.lb,.tbl th,.fc .q) .mx:not(.mdisp){background:none;border-bottom:0;padding:0}
+/* M1 + P6: knižní rámeček pro samostatný vzorec ($$…$$) s číslem rovnice vpravo a scroll stínem na mobilu */
+.eq-wrap{
+  position:relative;margin:.8em 0;padding:12px 58px 12px 18px;
+  background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--def);border-radius:2px;
+  box-shadow:inset 0 1px 0 var(--sheet-hi)}
+.eq-wrap::after{
+  content:"(" attr(data-eq) ")";position:absolute;right:12px;top:50%;transform:translateY(-50%);
+  font:600 12px var(--mono);color:var(--muted);white-space:nowrap}
+.mx.mdisp{
+  display:block;text-align:center;margin:.7em 0;font-size:1.18em;white-space:normal;overflow-x:auto;overflow-y:hidden;padding:.2em 0;
+  background:linear-gradient(to left,var(--panel) 50%,transparent) right/32px 100% no-repeat local,linear-gradient(to left,color-mix(in oklch,var(--text) 32%,transparent),transparent) right/14px 100% no-repeat scroll}
+.eq-wrap>.mx.mdisp{
+  margin:0;
+  background:linear-gradient(to left,var(--panel2) 50%,transparent) right/32px 100% no-repeat local,linear-gradient(to left,color-mix(in oklch,var(--text) 32%,transparent),transparent) right/14px 100% no-repeat scroll}
+@media(max-width:700px){.eq-wrap{padding:10px 46px 10px 12px}.eq-wrap::after{right:8px;font-size:11px}}
 .mx .mrel{margin:0 .28em}.mx .mbin{margin:0 .22em}.mx .mpunct{margin-right:.17em}.mx .mop{margin-right:.17em}.mx .mpre{margin:0 .05em 0 .18em}
 .mx sup,.mx sub{font-size:.72em;line-height:0}.mx sup{vertical-align:.55em}.mx sub{vertical-align:-.3em}
 .mx .mss{display:inline-flex;flex-direction:column;vertical-align:.42em;margin-left:.04em}.mx .mss>span{font-size:.72em;line-height:1.02}
@@ -809,6 +817,8 @@ body:not(:has(main.topic)) .focus-option{display:none}
   .box,.fig,.tbl,.fc,.qz-o{break-inside:avoid;box-shadow:none!important;background-image:none!important}
   h2,h3,.okh{break-after:avoid}
   .dg svg text{stroke:#fff!important}
-  figure.fig>.dg{background:none!important;overflow:visible}
+  figure.fig>.dg,.mx.mdisp{background:none!important;overflow:visible}
+  .eq-wrap{background:#f8f8f8!important;border-color:#999!important;box-shadow:none!important;break-inside:avoid}
+  :is(p,li,dd,td,.box,.fc .a,details.qa .a) .mx:not(.mdisp){background:none!important;border-bottom:0!important;padding:0!important}
   @page{margin:16mm 14mm}
 }
