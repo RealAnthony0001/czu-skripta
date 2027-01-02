@@ -120,26 +120,23 @@ const ZPN = (() => {
     o += ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne'].map((d, i) => N.t(x0 + i * w + w / 2, y0 - 8, d, 'nv-sub c')).join('');
     for (let d = 1; d <= 31; d++) {
       const k = first + d - 1, x = x0 + (k % 7) * w, y = y0 + Math.floor(k / 7) * h;
-      const c = d === 29 ? 'A' : d === 28 ? 'W' : d >= 21 && d < 28 ? 'D' : '';
+      const c = d === 20 ? 'E' : d === 29 ? 'A' : d === 28 ? 'W' : d >= 21 && d < 28 ? 'D' : '';
       o += N.r(x + 1, y + 1, w - 2, h - 2, c ? `f-${c} s-${c}` : 'nv-fld', 2) + N.t(x + w / 2, y + h / 2 + 5, d, `nv-code c${k % 7 > 4 && !c ? ' t-M' : ''}`);
     }
-    const lx = 380;
-    return N.svg(760, 268, o +
-      N.r(lx, 70, 18, 18, 'f-D s-D', 2) + N.t(lx + 28, 84, '1.–7. den lhůty: 21.–27. 10.', 'nv-lg') +
-      N.r(lx, 110, 18, 18, 'f-W s-W', 2) + N.t(lx + 28, 124, '8. den 28. 10. – státní svátek', 'nv-lg') +
-      N.r(lx, 150, 18, 18, 'f-A s-A', 2) + N.t(lx + 28, 164, 'konec lhůty: úterý 29. 10. (§ 607)', 'nv-lg bd') +
-      N.lines(lx, 210, ['Padne-li poslední den na sobotu, neděli', 'nebo svátek, posouvá se na nejbližší', 'následující pracovní den.'], 'nv-sub', 18));
+    const lx = 380, L = [['E', 'rozhodná událost 20. 10., do lhůty se nepočítá'], ['D', '1.–7. den lhůty: 21.–27. 10.'], ['W', '8. den 28. 10. – státní svátek'], ['A', 'konec lhůty: úterý 29. 10. (§ 607)']];
+    o += L.map(([c, s], i) => N.r(lx, 46 + i * 34, 18, 18, `f-${c} s-${c}`, 2) + N.t(lx + 28, 60 + i * 34, s, 'nv-lg' + (c === 'A' ? ' bd' : ''))).join('');
+    return wide(N.svg(760, 268, o + N.lines(lx, 206, ['Padne-li poslední den na sobotu, neděli', 'nebo svátek, posouvá se na nejbližší', 'následující pracovní den.'], 'nv-sub', 18)));
   };
 
   // 10) promlčení × prekluze: co zbude po uplynutí doby
-  const promlceniDiagram = () => svg(760, 260,
-    text(20, 52, 'Promlčení', 'bd tD') + rect(150, 30, 300, 36, 'fD') + text(300, 53, 'lze vymáhat u soudu', 'c bd') +
-    rect(450, 30, 290, 36, 'pd') + text(595, 53, 'právo trvá – dlužník může namítnout', 'c sm') +
-    text(595, 86, 'naturální obligace · soud jen na námitku', 'c sm mu') +
-    text(20, 152, 'Prekluze', 'bd tA') + rect(150, 130, 300, 36, 'fA') + text(300, 153, 'propadná lhůta', 'c bd') +
-    line(450, 120, 450, 176, 'lA') + text(595, 153, 'právo zaniklo', 'c bd tA') + text(595, 186, 'soud přihlédne sám', 'c sm mu') +
-    line(150, 210, 740, 210, 'ln', 'end') + text(150, 230, 'vznik práva', 'sm mu') + text(450, 230, 'uplynutí doby / lhůty', 'c sm mu') +
-    text(20, 252, 'Plnění po uplynutí: promlčení → nelze žádat zpět · prekluze → bezdůvodné obohacení, vrací se', 'sm'));
+  const promlceniDiagram = () => svg(760, 272,
+    text(20, 52, 'Promlčení', 'bd tD') + rect(150, 30, 290, 36, 'fD') + text(295, 53, 'právo lze vymáhat u soudu', 'c bd') +
+    rect(440, 30, 300, 36, 'pd') + text(590, 53, 'právo trvá, dlužník smí namítnout promlčení', 'c sm') +
+    text(590, 86, 'naturální obligace · soud jen na námitku', 'c sm mu') +
+    text(20, 152, 'Prekluze', 'bd tA') + rect(150, 130, 290, 36, 'fA') + text(295, 153, 'právo lze uplatnit', 'c bd') +
+    line(440, 120, 440, 176, 'lA') + text(590, 153, 'právo zaniklo', 'c bd tA') + text(590, 186, 'soud přihlédne sám', 'c sm mu') +
+    line(150, 206, 740, 206, 'ln', 'end') + text(150, 226, 'vznik práva', 'sm mu') + text(440, 226, 'uplynutí lhůty', 'c sm mu') +
+    text(20, 258, 'Kdo zaplatil po lhůtě: u promlčení peníze zpět nedostane, u prekluze zpravidla ano (bezdůvodné obohacení).', 'sm'));
 
   // 11) struktura NOZ v poměru počtu paragrafů
   const nozBar = () => {
