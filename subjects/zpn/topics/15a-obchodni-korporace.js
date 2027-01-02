@@ -32,7 +32,7 @@ registerTopic({
         ['<b>k.s.</b>', 'komplementář(i)', 'společníci', 'není', 'lze sjednat ve společenské smlouvě'],
         ['<b>s.r.o.</b>', 'jednatel(é)', 'valná hromada', 'dozorčí rada (není povinná)', 'dozorčí rada, poradní orgány'],
         ['<b>a.s.</b>', 'představenstvo, nebo správní rada', 'valná hromada', 'dozorčí rada; v monistickém systému dohlíží správní rada', 'auditní výbor a další výbory'],
-        ['<b>družstvo</b>', 'představenstvo (příp. předseda)', 'členská schůze', 'kontrolní komise (do 50 členů nemusí být)', 'další orgány dle stanov']
+        ['<b>družstvo</b>', 'představenstvo (příp. předseda)', 'členská schůze', 'kontrolní komise (pod 50 členů nemusí být)', 'další orgány dle stanov']
       ] },
       { t: 'warn', x: 'Tabulka ze 4. semináře uvádí u k.s. „minimální základní kapitál 5 000 Kč“. To odpovídá dřívějšímu obchodnímu zákoníku (minimální vklad komanditisty); <b>ZOK minimum pro k.s. nestanoví</b> – IV. seminář uvádí, že ZK v k.s. tvoří vklady komanditistů a zákonné minimum ZK má <b>jen a.s.</b>' },
       { t: 'ul', items: [
@@ -136,7 +136,7 @@ registerTopic({
       ] },
       { t: 'table', head: ['Valná hromada (vzor)', 'Pravidlo'], rows: [
         ['O čem rozhoduje', 'změna společenské smlouvy a základního kapitálu; volba a odvolání jednatele; schválení účetní závěrky a rozdělení zisku; zrušení společnosti; prodej závodu'],
-        ['Usnášeníschopnost', 'přítomni společníci s <b>alespoň polovinou všech hlasů</b>'],
+        ['Kdy smí jednat', 'je usnášeníschopná, jsou-li přítomni společníci s <b>alespoň polovinou všech hlasů</b>'],
         ['Běžné rozhodnutí', '<b>prostá většina hlasů přítomných</b>'],
         ['Kvalifikovaná většina', '<b>⅔ hlasů všech společníků</b>: změna společenské smlouvy, připuštění nepeněžitého vkladu či započtení, zrušení s likvidací; osvědčuje se veřejnou listinou'],
         ['Svolání', 'jednatel aspoň 1× za účetní období (a hned při hrozícím úpadku); pozvánka písemně <b>nejméně 15 dnů</b> předem s návrhem usnesení; kvalifikovaný společník (≥ 10 % ZK) může žádat svolání a po 1 měsíci svolat sám'],
