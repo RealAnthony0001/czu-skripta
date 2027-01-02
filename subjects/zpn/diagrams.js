@@ -140,14 +140,14 @@ const ZPN = (() => {
 
   // 11) struktura NOZ v poměru počtu paragrafů
   const nozBar = () => {
-    const parts = [[1, 654, '1. Obecná část', 'fD'], [655, 975, '2. Rodinné', 'fE'], [976, 1474, '3. Věcná', 'fA'], [1475, 1720, 'Dědické', 'fA'], [1721, 3014, '4. Relativní majetková práva', 'fW'], [3015, 3081, '5.', 'b']];
+    const parts = [[1, 654, '1. Obecná část', 'fD'], [655, 975, '2. Rodinné', 'fE'], [976, 1474, '3. Věcná', 'fA'], [1475, 1720, 'Děd.', 'fA'], [1721, 3014, '4. Relativní majetková práva', 'fW'], [3015, 3081, '5.', 'b']];
     const X = p => 30 + (p - 1) / 3081 * 700;
-    let o = path(`M${X(976)},64 v-8 H${X(1721)} v8`) + text((X(976) + X(1721)) / 2, 46, 'absolutní majetková práva (§ 976–1720)', 'c sm tA');
+    let o = path(`M${X(976)},64 v-8 H${X(1721)} v8`) + text((X(976) + X(1721)) / 2, 46, '3. absolutní majetková práva (§ 976–1720)', 'c sm tA');
     parts.forEach(([a, b, l, c], i) => {
-      const x = X(a), w = X(b + 1) - x;
-      o += rect(x, 70, w, 50, c) + (w > 50 ? text(x + w / 2, 100, l, 'c sm bd') : '') + text(x + w / 2, 140 + (i % 2) * 16, `§ ${a}–${b}`, 'c sm mu');
+      const x = X(a), w = X(b + 1) - x, last = i === parts.length - 1;
+      o += rect(x, 70, w, 50, c) + text(x + w / 2, 100, l, 'c sm bd') + text(last ? 740 : x + w / 2, 140 + (i % 2) * 17, `§ ${a}–${b}`, (last ? 'e' : 'c') + ' sm mu');
     });
-    return svg(760, 200, o + text(X(3015) + 10, 188, '5. společná, přechodná a závěrečná', 'e sm mu') + text(30, 188, 'celkem 3081 paragrafů', 'sm mu'));
+    return svg(760, 196, o + text(740, 186, '5. společná, přechodná a závěrečná ustanovení', 'e sm mu') + text(30, 186, 'Číslování končí § 3081.', 'sm mu'));
   };
 
   // 12) pořadí pravidel v soukromém právu

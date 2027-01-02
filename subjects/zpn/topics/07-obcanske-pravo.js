@@ -55,7 +55,7 @@ registerTopic({
         { h: '4. Relativní majetková práva', x: '§ 1721–3014: závazky ze smluv, z deliktů (náhrada újmy), bezdůvodné obohacení' },
         { h: '5. Společná, přechodná a závěrečná', x: '§ 3015–3081: přechodná úprava, zrušovací ustanovení (§ 3080)' }
       ] } },
-      { t: 'svg', title: 'NOZ v poměru počtu paragrafů', x: ZPN.nozBar(), cap: 'Pruhy ukazují rozsah částí NOZ: obecná část § 1–654, rodinné právo § 655–975, absolutní majetková práva § 976–1720, relativní § 1721–3014, společná a závěrečná ustanovení § 3015–3081; celkem 3 081 paragrafů.' },
+      { t: 'svg', title: 'NOZ v poměru počtu paragrafů', x: ZPN.nozBar(), cap: 'Čím delší pruh, tím víc čísel paragrafů část má. Dědické právo (Děd.) patří s věcnými právy do třetí části, absolutních majetkových práv. Poslední paragraf je § 3081; přesný počet je jiný, protože novely vkládají i paragrafy s písmenem.' },
       { t: 'warn', x: 'Slajdy uvádějí část 1 jako „§ 1–302“ a dědictví řadí do relativních práv – to je nepřesné. Podle zákona je obecná část § 1–654 a <b>dědické právo je součástí třetí části</b> (absolutní majetková práva), nikoli relativních práv. (Ve slajdech také „91/212“ – správně 91/2012 Sb.)' },
       { t: 'ul', items: [
         'Členění: části → hlavy → díly → oddíly. Zásada: <b>jeden paragraf nejvýše dva odstavce, odstavec nejvýše dvě věty</b> (ne vždy dodržena).',
@@ -96,7 +96,7 @@ registerTopic({
         { i: '📃', h: 'Pacta sunt servanda', x: 'smlouvy se mají dodržovat' },
         { i: '🚷', h: 'Nikdo netěží z bezpráví', x: 'kdo způsobí neplatnost, nemůže se jí dovolávat; kdo poruší povinnost, nahradí újmu' }
       ] },
-      { t: 'svg', title: 'Pořadí použití pravidel', x: ZPN.rulesOrder(), cap: 'Schody shora dolů: nejdřív to, co platí vždy, pak dohoda, nakonec dispozitivní zákon.' },
+      { t: 'svg', title: 'Pořadí použití pravidel', x: ZPN.rulesOrder(), cap: 'Červený rámec tvoří pravidla, od kterých se odchýlit nelze. Uvnitř něj má přednost dohoda stran (modře). Dispozitivní zákon se použije jen tam, kde si strany nic neujednaly.' },
       { t: 'tip', x: 'Hierarchie: nejdřív dohoda stran (autonomie), pokud ji není, použije se dispozitivní zákon; kogentní normy a dobré mravy vždy platí. Odborník = vyšší standard péče (§ 5).' },
       { t: 'law', ref: '§ 4 NOZ', x: '<b>Průměrný člověk:</b> každá svéprávná osoba má rozum průměrného člověka i schopnost užívat jej s běžnou péčí a opatrností. Kdo se jeví jako průměrný člověk, může se spolehnout, že i ostatní tak jednají. Posuzování, co osoba měla a mohla vědět, je objektivizováno.' },
       { t: 'law', ref: '§ 5 NOZ', x: '<b>Odborná péče:</b> kdo se veřejně nebo ve styku s jinou osobou přihlásí k odbornému výkonu jako příslušník určitého povolání nebo stavu, dává najevo, že je schopen jednat se znalostí a pečlivostí s povoláním spojenou. Významné hlavně pro <b>náhradu škody</b> (odborná péče se vyžaduje, jakmile se někdo za odborníka vydává).' },
