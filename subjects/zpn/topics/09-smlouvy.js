@@ -9,7 +9,7 @@ registerTopic({
     {w:'Adhezní smlouva',x:'Smlouva, jejíž základní podmínky určila jedna strana a druhá je nemohla ovlivnit („take it or leave it“).'},
     {w:'Spotřebitel × podnikatel',x:'Spotřebitel jedná mimo své podnikání (§ 419) a má zvláštní ochranu; podnikatel jedná v rámci výdělečné činnosti (§ 420–421).'},
     {w:'Cese',x:'Postoupení pohledávky: věřitel se mění, dluh a dlužník zůstávají.'},
-    {w:'Novace × narovnání',x:'Novace nahrazuje původní závazek novým, narovnání odstraňuje nejistotu o právech a povinnostech dohodou.'}
+    {w:'Novace × narovnání',x:'Novace nahradí starý závazek novým; narovnání dělá totéž se závazkem, o který se strany přou, aby spor skončil.'}
   ],
   key: [
     '<b>Závazek</b> (obligace) = relativní vztah věřitel × dlužník; dlužník musí něco <b>dát, konat, zdržet se nebo strpět</b>. NOZ: čtvrtá část, <b>§ 1721–3014</b>, jedna úprava pro občanské i obchodní závazky.',
@@ -17,7 +17,7 @@ registerTopic({
     '<b>Zásady</b>: pacta sunt servanda, dobrá víra a poctivost (§ 6–7), autonomie vůle a dispozitivnost (§ 1 odst. 2), bezformálnost (§ 559), favor contractus (§ 574), ochrana slabší strany a spotřebitele.',
     '<b>Smlouva je uzavřena, jakmile si strany ujednaly její obsah</b> (§ 1725): oferta (§ 1732) + akceptace; přijetí s dodatkem je nová nabídka, nepodstatná odchylka smlouvu nebrání.',
     '<b>Předsmluvní odpovědnost</b> (§ 1729): kdo bezdůvodně ukončí jednání, které se jevilo jako vysoce pravděpodobně úspěšné, hradí škodu (omezeně: ztrátu z obdobných případů).',
-    '<b>Změna závazku</b>: v subjektech (cese, převzetí dluhu, přistoupení k dluhu, postoupení smlouvy) a v obsahu (novace, narovnání).',
+    '<b>Změna závazku</b>: nový věřitel (cese, <b>bez</b> souhlasu dlužníka), nový dlužník (převzetí dluhu, <b>se</b> souhlasem věřitele), další dlužník (přistoupení), celá smlouva (postoupení smlouvy); obsah mění novace a narovnání.',
     '<b>Zánik závazku</b>: splnění, dohoda, započtení, odstupné, splynutí, prominutí dluhu, výpověď, odstoupení, nemožnost plnění, smrt (u osobního plnění).',
     '<b>Zajišťovací</b> instituty dávají věřiteli náhradní zdroj (zástava, ručení, jistota, závdavek…); <b>utvrzovací</b> jen zlepšují kvalitu pohledávky (smluvní pokuta, uznání dluhu, úrok z prodlení).'
   ],
@@ -106,14 +106,18 @@ registerTopic({
       { t: 'warn', x: 'Slajd 3. semináře uvádí § 1726 jako příklad <b>relativní neplatnosti</b>. Ve skutečnosti § 1726 řeší <b>neúplnou smlouvu</b> (viz tabulka). Příklady <b>absolutní neplatnosti</b> ze stejného slajdu jsou správné: nedodržení povinné (písemné) formy a nedostatek svéprávnosti.' }
     ] },
     { title: 'Změny závazku', blocks: [
-      { t: 'p', x: 'Závazek nemusí po vzniku zůstat beze změny. Smluvní strany si mohou změnu ujednat podle zásady autonomie vůle; dohodou lze změnit závazek ze smlouvy i z jiné skutečnosti (např. z deliktu).' },
-      { t: 'table', head: ['Změna', 'Způsoby'], rows: [
-        ['<b>V subjektech – na straně věřitele</b>', 'postoupení pohledávky (<b>cese</b>); postoupení smlouvy'],
-        ['<b>V subjektech – na straně dlužníka</b>', 'převzetí dluhu (privativní intercese); přistoupení k dluhu (kumulativní intercese); převzetí plnění; převzetí majetku; postoupení smlouvy'],
-        ['<b>V obsahu</b>', 'dohoda o <b>novaci</b> (privativní – původní závazek zaniká a nahrazuje ho nový); dohoda o změně závazku (kumulativní novace); dohoda o <b>narovnání</b>']
+      { t: 'p', x: 'Závazek se po vzniku může změnit dvěma způsoby. Buď se vymění nebo přibude <b>osoba</b> (jiný věřitel nebo dlužník), nebo se upraví <b>obsah</b> (co, kolik a kdy se má plnit). U osob rozhoduje jednoduchá úvaha. Dlužníkovi zpravidla nevadí, komu zaplatí, proto lze věřitele vyměnit bez jeho souhlasu. Věřiteli naopak záleží na tom, kdo mu dluží, protože nový dlužník nemusí mít peníze. Dlužníka proto bez souhlasu věřitele vyměnit nelze. Obsah závazku mění strany dohodou (§ 1901), a to i u závazku, který nevznikl ze smlouvy, například u náhrady škody.' },
+      { t: 'table', head: ['Změna', 'Co se stane a kdo musí souhlasit', 'Příklad: Petr dluží Evě 10 000 Kč'], rows: [
+        ['<b>Postoupení pohledávky</b> (cese, § 1879)', 'nový <b>věřitel</b>; souhlas dlužníka není třeba', 'Eva pohledávku prodá Ivanovi; jakmile se to Petr dozví, platí Ivanovi'],
+        ['<b>Převzetí dluhu</b> (privativní intercese, § 1888)', 'nový <b>dlužník místo</b> starého; věřitel musí souhlasit', 'dluh převezme Petrova sestra, Eva souhlasí a Petr už nedluží'],
+        ['<b>Přistoupení k dluhu</b> (kumulativní intercese, § 1892)', 'nový <b>dlužník vedle</b> starého; dohodne se s věřitelem a oba dluží společně a nerozdílně', 'sestra se dohodne s Evou, ta pak může chtít celých 10 000 Kč po kterémkoli z nich'],
+        ['<b>Postoupení smlouvy</b> (§ 1895)', 'třetí osoba vstoupí do smlouvy se všemi právy i povinnostmi; druhá strana musí souhlasit a smlouva ještě nesmí být splněna', 'Petr si objednal kolo, ale koupí ho místo něj kamarád: zaplatí cenu a může chtít vydání kola'],
+        ['<b>Novace</b> (privativní, § 1902)', 'starý závazek se ruší a <b>nahradí ho nový</b>', 'místo placení Petr Evě vymaluje byt'],
+        ['<b>Dohoda o změně</b> (kumulativní novace, § 1902)', 'starý závazek <b>trvá dál</b>, jen se upraví', 'splatnost se posune o měsíc'],
+        ['<b>Narovnání</b> (§ 1903)', 'strany nahradí <b>sporný</b> závazek novým, aby skončily spor', 'Petr tvrdí, že dluží 8 000 Kč, Eva 10 000 Kč; dohodnou se na 9 000 Kč']
       ] },
-      { t: 'p', x: '<b>Postoupení smlouvy</b> (§ 1895 an.): jedna strana smlouvy si vymění své postavení s třetí osobou, pokud s tím druhá strana souhlasí a závazek dosud nebyl splněn. Příklad: kupující se po uzavření kupní smlouvy dohodne s kamarádem, že věc koupí místo něj; prodávající souhlasí – kamarád musí zaplatit cenu a může požadovat vydání věci.' },
-      { t: 'p', x: '<b>Společné dluhy a pohledávky</b> <i>(doplněno)</i>: u více dlužníků je dluh buď <b>solidární</b> (věřitel může chtít celé plnění po kterémkoli), nebo <b>dílčí</b> (každý jen svůj podíl).' }
+      { t: 'p', x: 'Přednáška řadí mezi změny na straně dlužníka ještě dva případy. Při <b>převzetí plnění</b> (§ 1889) někdo slíbí jen dlužníkovi, že dluh zařídí. Věřitel po něm nic chtít nemůže a dlužníkem zůstává Petr. Při <b>převzetí majetku</b> (§ 1893) odpovídá ten, kdo převezme celé jmění nebo jeho podíl, vedle převodce i za dluhy s ním spojené, o nichž věděl nebo musel vědět. Jinak než u blízkých osob platí nejvýš do hodnoty toho, co získal. Novace a narovnání musejí být <b>písemné</b>, byl-li původní závazek písemný nebo jde o promlčené právo (§ 1906).' },
+      { t: 'p', x: '<b>Více dlužníků</b> <i>(doplněno)</i>: u dělitelného plnění dluží každý jen svůj díl (<b>dílčí</b> závazek). Jsou-li zavázáni <b>společně a nerozdílně</b> (solidárně), může věřitel chtít vše po kterémkoli z nich a dlužníci se pak vypořádají mezi sebou. Solidární je dluh, jen když to určí smlouva, zákon nebo soud.' }
     ] },
     { title: 'Zánik závazku a prodlení', blocks: [
       { t: 'p', x: 'Závazek vzniká proto, aby zanikl – nejlépe tím, že dlužník řádně a včas splní. Ostatní způsoby přicházejí na řadu, když se splnit nedá, nemusí nebo nechce: strany se dohodnou, vzájemné dluhy se započtou, jedna strana smlouvu ukončí. Prodlení znamená, že se neplnilo včas. Závazek tím nekončí, ale věřitel získává další práva, například na úrok z prodlení nebo za určitých podmínek na odstoupení.' },
@@ -169,7 +173,8 @@ registerTopic({
     { q: 'Co je neúplná smlouva?', a: 'Strany považují smlouvu za uzavřenou, ač neujednaly všechny náležitosti; hledí se na ni jako na uzavřenou, lze-li předpokládat, že by vznikla i bez nich (podle následného chování). Netýká se podstatných náležitostí (§ 1726).' },
     { q: 'Co tvoří obsah smlouvy?', a: 'Práva a povinnosti stran. Složky jsou podstatné (bez nich smlouva daného typu nevznikne: u koupě věc a cena), pravidelné (když chybějí, doplní je zákon: doba a místo plnění) a nahodilé (platí jen při výslovném ujednání: smluvní pokuta).' },
     { q: 'Jakou formu může mít smlouva a co se stane, když předepsaná forma chybí?', a: 'Písemnou, ústní nebo konkludentní; strany si ji zásadně volí. Písemnou vyžaduje zákon např. u převodu nemovitosti a nájmu bytu. Bez předepsané formy je smlouva neplatná, ledaže strany vadu zhojí (§ 582). U formy, kterou si strany zvolily nebo kterou vyžaduje čtvrtá část OZ, nelze neplatnost namítat, jakmile se plnilo.' },
-    { q: 'Jak lze závazek změnit?', a: 'V subjektech: cese, postoupení smlouvy, převzetí dluhu, přistoupení k dluhu. V obsahu: novace (privativní i kumulativní) a narovnání.' },
+    { q: 'Jak lze závazek změnit?', a: '<b>V osobách</b>: postoupení pohledávky (nový věřitel, bez souhlasu dlužníka), převzetí dluhu (nový dlužník místo starého, se souhlasem věřitele), přistoupení k dluhu (další dlužník vedle starého), postoupení smlouvy (třetí osoba vstoupí do celé smlouvy, druhá strana souhlasí). <b>V obsahu</b>: novace (starý závazek nahradí nový), dohoda o změně (starý trvá, jen se upraví) a narovnání (nahradí sporný závazek).' },
+    { q: 'Proč lze věřitele vyměnit bez souhlasu dlužníka, ale dlužníka bez souhlasu věřitele ne?', a: 'Dlužníkovi je zpravidla jedno, komu zaplatí. Pro věřitele má ale pohledávka jen takovou hodnotu, jakou má dlužník schopnost platit, proto musí s novým dlužníkem souhlasit.' },
     { q: 'Jak zanikne závazek?', a: 'Splněním, dohodou, započtením, zaplacením odstupného, splynutím, prominutím dluhu, výpovědí, odstoupením od smlouvy, následnou nemožností plnění; smrtí jen tam, kde plnění mělo být osobní.' },
     { q: 'Jaké podmínky musí splnit jednostranné započtení?', a: 'Započítávající má splatnou pohledávku vůči druhé straně a jeho dluh je splnitelný (nemusí být splatný). Nelze započítat pohledávky nejisté či neurčité (§ 1987) ani výživné pro nezletilého (§ 1988).' },
     { q: 'Co je prodlení dlužníka a jaké má důsledky?', a: 'Dlužník neplní řádně a včas. Věřitel může vymáhat splnění, nebo odstoupit, a u peněžitého dluhu žádat úrok z prodlení (§ 1970). Dlužník není v prodlení, pokud nemůže plnit kvůli prodlení věřitele.' },
