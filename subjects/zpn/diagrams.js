@@ -292,25 +292,27 @@ const ZPN = (() => {
   };
 
   // ---- Rodinné právo ----
-  const sjmVyporadani = () => svg(760, 268,
+  const sjmVyporadani = () => svg(760, 330,
     line(20, 70, 740, 70, 'ln', 'end') +
-    line(70, 58, 70, 82, 'lA') + text(70, 46, 'zánik SJM', 'c sm bd') + text(20, 100, 'rozvod (PM), smrt,', 'sm mu') + text(20, 116, 'zrušení, zúžení', 'sm mu') +
-    rect(90, 56, 380, 28, 'fD') + text(280, 75, '3 roky od právní moci rozsudku o rozvodu', 'c bd') +
-    line(470, 58, 470, 82, 'lA') + text(470, 46, 'uplynutí 3 let', 'c sm bd') +
-    box(150, 130, 150, 56, 'fD', 'a) dohoda manželů', 'o vypořádání SJM') + box(315, 130, 160, 56, 'fD', 'b) rozhodnutí soudu', 'na návrh manžela') +
-    rect(490, 110, 250, 128, 'fA') + text(615, 130, 'c) domněnka § 741 (nevyvratitelná)', 'c sm bd') +
-    text(500, 154, '• movité věci tomu, kdo je 3 roky', 'sm') + text(512, 170, 'účelně držel a užíval', 'sm') +
-    text(500, 192, '• ostatní věci: podílové spoluvlastnictví ½', 'sm') + text(500, 214, '• práva, dluhy, pohledávky: oběma', 'sm') + text(512, 230, 'společně, stejným dílem', 'sm') +
-    text(312, 214, 'po uplynutí 3 let se a), b) promlčí', 'c sm mu') +
-    text(20, 260, 'd) při smrti jednoho z manželů rozhodne o vypořádání SJM soud v dědickém řízení', 'sm mu'));
-  const sjmRezimy = () => svg(760, 210,
-    box(280, 14, 200, 50, 'fD', 'Společné jmění manželů', 'vzniká sňatkem, končí zánikem') +
+    line(60, 56, 60, 84, 'lA') + text(20, 42, 'zánik, zrušení nebo zúžení SJM', 'sm bd') +
+    rect(61, 56, 399, 28, 'fD') + text(260, 75, '3 roky na dohodu nebo návrh k soudu', 'c bd') +
+    line(460, 56, 460, 84, 'lA') + text(460, 42, 'uplynutí 3 let', 'c sm bd') + text(600, 60, 'manželé nic neudělali', 'c sm') +
+    line(135, 84, 135, 126, 'ln', 'end') + line(325, 84, 325, 126, 'ln', 'end') +
+    card(50, 128, 170, 74, 'fD', 'a) dohoda manželů', ['u nemovitosti nebo za', 'manželství písemná']) + card(240, 128, 170, 74, 'fD', 'b) rozhodnutí soudu', ['do 3 let stačí podat', 'návrh, rozsudek počká']) +
+    line(600, 70, 600, 126, 'lA', 'end') +
+    rect(470, 128, 270, 150, 'fA') + text(605, 150, 'c) rozdělí zákon (§ 741)', 'c bd') +
+    rows(484, 174, ['• movité věci: kdo je výlučně užívá', '&#160;&#160;jako vlastník', '• nemovitosti a ostatní věci: spolu-', '&#160;&#160;vlastnictví, každý polovinu', '• pohledávky a dluhy: oba stejným', '&#160;&#160;dílem']) +
+    text(20, 240, 'Domněnka c) je nevyvratitelná: opak už', 'sm mu') + text(20, 257, 'nejde dokazovat.', 'sm mu') +
+    line(20, 294, 740, 294, 'ln ds') + text(20, 316, 'd) Zemře-li jeden z manželů, vypořádá se SJM v dědickém řízení.', 'sm'));
+  const sjmRezimy = () => svg(760, 236,
+    box(270, 14, 220, 50, 'fD', 'Společné jmění manželů', 'podle čeho se řídí jeho rozsah') +
     line(380, 64, 380, 84, 'ln') + line(130, 84, 630, 84, 'ln') +
-    line(130, 84, 130, 100, 'ln', 'end') + line(380, 84, 380, 100, 'ln', 'end') + line(630, 84, 630, 100, 'ln', 'end') +
-    box(30, 100, 200, 50, 'b', 'Zákonný režim', 'vzniká ze zákona sňatkem') + box(280, 100, 200, 50, 'fW', 'Smluvený režim', 'manželé si ho upraví smlouvou') +
-    box(530, 100, 200, 50, 'fA', 'Režim založený soudem', 'na návrh manžela') +
-    text(630, 172, 'zrušení SJM · zúžení SJM', 'c sm') + text(630, 190, 'režim oddělených jmění', 'c sm') +
-    text(130, 172, 'majetek, dluhy, příjmy,', 'c sm mu') + text(130, 190, 'zisk z výlučného majetku', 'c sm mu'));
+    line(130, 84, 130, 106, 'ln', 'end') + line(380, 84, 380, 106, 'ln', 'end') + line(630, 84, 630, 106, 'ln', 'end') +
+    box(20, 108, 220, 50, 'b', 'Zákonný režim', 'platí sám od uzavření manželství') + box(270, 108, 220, 50, 'fW', 'Smluvený režim', 'smlouva u notáře (§ 716)') +
+    box(520, 108, 220, 50, 'fA', 'Režim založený soudem', 'na návrh, závažný důvod (§ 724)') +
+    rows(130, 180, ['co manželé za manželství', 'nabyli, i většina dluhů; ne dary,', 'dědictví a osobní věci'], 'c sm') +
+    rows(380, 180, ['rozšíření nebo zúžení SJM,', 'oddělená jmění, odložení vzniku', 'SJM na konec manželství'], 'c sm') +
+    rows(630, 180, ['zúžení SJM,', 'nebo jeho zrušení;', 'potom mají oddělená jmění'], 'c sm'));
 
   // ---- Podnikání ----
   const zivnostiStrom = () => svg(760, 236,
