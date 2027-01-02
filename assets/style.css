@@ -409,6 +409,8 @@ mark{background:color-mix(in oklch,var(--accent) 30%,transparent);color:var(--te
 .qw-cv{overflow-x:auto}.qw-cv table{border-collapse:collapse;font:13.5px var(--mono);width:auto}
 .qw-cv th,.qw-cv td{border:1px solid var(--line);padding:4px 10px;text-align:center}.qw-cv th{background:var(--panel2);color:var(--muted);font:500 12px var(--mono)}.qw-cv td:first-child{font-weight:400}
 .qw-cv tr:hover td{background:none}
+/* sloupec s pruhem: šířka pruhu je v procentech buňky, sama buňka by se smrskla na nulu */
+.qw-cv td:has(>div[style*="height:12px"]){width:180px;min-width:clamp(70px,20vw,180px)}
 .qw-cv td.pn{text-align:left;white-space:nowrap}.qw-cv td.pn .qw-tm{color:var(--muted);margin-left:6px}.qw-cv td.x{color:var(--def);font-weight:600;font-size:15px}
 .qw-cv td.lt{color:var(--muted)}.qw-cv .hv{background:var(--panel2)}.qw-cv td.x.hv{background:var(--def-s)}
 .qw-cv tr.pick td{background:var(--law-s)}.qw-cv tr.pick td.pn{box-shadow:inset 3px 0 var(--law)}.qw-cv th.cv,.qw-cv td.cv.x{background:var(--ok-s)}.qw-cv th.sg,.qw-cv td.sg.x{color:var(--warn);background:var(--warn-s);outline:2px solid var(--warn);outline-offset:-2px}
