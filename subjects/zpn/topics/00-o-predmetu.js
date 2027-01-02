@@ -45,6 +45,11 @@ registerTopic({
         'Studijní materiál = přednášky a semináře v Moodlu + příslušné zákony.'
       ] }
     ] },
+    { title: 'Okruhy ke zkoušce', blocks: [
+      { t: 'p', x: 'Otázky ke zkoušce jsou rozdělené do <b>14 okruhů</b> od významu práva až po náhradu škody. Každý okruh má tady vlastní stránku v části <a href="#/okruhy">Okruhy ke zkoušce</a>. Nahoře je osnova, podle které můžeš odpověď postavit, a pod ní celé části skript, které k podotázkám patří. Najdeš tam i vybrané otázky a kartičky.' },
+      { t: 'ol', items: ['Látku si nejdřív přečti v tématech, hlavně když ji vidíš poprvé.', 'Potom otevři okruh a zkus podle osnovy mluvit nahlas, než se podíváš pod ni.', 'Co nevíš, dočti v příslušné části a ověř si to kartičkami.', 'Okruh, který zvládneš bez nápovědy, si označ jako „umím“.'] },
+      { t: 'tip', x: 'Osnovy odpovědí nejsou z podkladů, sestavila je skripta. Názvy okruhů a podotázky vycházejí z dokumentu s otázkami ke zkoušce.' }
+    ] },
     { title: 'Sylabus', blocks: [
       { t: 'timeline', title: 'Přednášky 1–12', items: [
         { when: '1', h: 'Úvod do práva', x: 'Právo, dualismus, prameny práva, právní systémy, právní normy' },

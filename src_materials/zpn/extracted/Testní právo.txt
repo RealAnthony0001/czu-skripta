@@ -1,0 +1,283 @@
+=== SLIDE 1 ===
+Základy trestního práva, správního práva, finančního práva
+Trestná činnost úředních osob, zneužití pravomoci, přijetí úplatku, porušení povinnosti při správě cizího majetku a trestní odpovědnost právnických osob
+JUDr. Ing. Eva Daniela Cvik, Ph. D. et. Ph.D.
+email: cvik@pef.czu.cz
+1
+=== SLIDE 2 ===
+Základy právních nauk
+JUDr. Ing. Eva Daniela Cvik, Ph.D. et. Ph.D.
+email: cvik@pef.czu.cz
+10/12/25
+Trestná činnost úředních osob, zneužití pravomoci, přijetí úplatku, porušení povinnosti při správě cizího majetku a trestní odpovědnost právnických osob
+=== SLIDE 3 ===
+Základní členění práva
+Právo
+Veřejné
+- Finanční
+- Správní
+- Trestní
+Hmotné
+Procení
+Soukromé
+-Občanské
+-Obchodní
+- Pracovní
+=== SLIDE 4 ===
+Trestní právo
+- trestní právo je odvětvím veřejného práva,
+- rozlišujeme trestní právo hmotné (materiální) stanovící, co je trestným činem a jakou sankci za něj uložit, a trestní právo procesní (formální) upravující trestní řízení (procedurální postup),
+- trestní právo hmotné: odvětví práva, které chrání oprávněné zájmy FO a PO, zájmy společnosti a ústavní zřízení ČR před trestnými činy taxativně vypočtenými v trestněprávních normách určuje za jakých podmínek určitý způsob jednání představuje trestný čin a jaké sankce za něj mohou být uloženy),
+- trestní právo procesní: upravuje postup orgánů činných v trestním řízení, jejich oprávnění a povinnosti, opravné prostředky.
+- orgány činné v trestním řízení mají právo a povinnost provádět proti obviněnému trestní řízení,
+- obviněný může být stíhán jen způsobem stanoveným trestním řádem
+=== SLIDE 5 ===
+Trestní právo
+Funkce trestního práva:
+- ochranná funkce – chrání společnost a určený okruh společenských vztahů před společensky nejvíce nebezpečnými útoky fyzických osob,
+- preventivní funkce - sleduje ochranu společnosti předcházením trestné činnosti, jakož i činnosti jinak trestné
+- represivní funkce – účelem je zabránit pachatelům páchat další trestnou činnost a během trestu vytvářet podmínky pro převýchovu pachatele a jeho integraci do společnosti
+- regulativní funkce – trestní právo co nejpřesněji vymezuje zákonné podmínky trestní odpovědnosti i beztrestnosti, zakotvuje podmínky ukládání trestů a ochranných opatření  a stanoví působnost trestního zákona.
+=== SLIDE 6 ===
+Trestní právo
+Trestní zákon
+- složen ze 3 částí:
+- 1. část obecná - ustanovení společná zčásti nebo zcela všem trestným činům
+- v úvodní hlavě je vymezen účel zákona a v následujících základy trestní odpovědnosti, působnost trestních zákonů, ukládání trestů a ochranných opatření
+- 2. zvláštní část trestního zákona - ustanovení věnovaná jednotlivým trestným činům,
+- 3. část obsahující přechodná a závěrečná ustanovení
+Trestní řád
+- upravuje postup orgánů činných v trestním řízení,
+- norma procesního práva.
+=== SLIDE 7 ===
+Trestní právo
+Trestněprávní vztah:
+- vztah mezi orgánem činným v trestním řízení (státem) a pachatelem trestného činu,
+- má hmotněprávní charakter a vzniká na základě protiprávního úkonu (spáchání trestného činu),
+- stát zde má povinnost uložit tresty, pachatel se jim musí podrobit, ale jeho činy musí být posuzovány dle zákona,
+- subjektem trestněprávního vztahu je jedině pachatel trestného činu, subjektem trestněprocesního vztahu je však i ten, kdo trestný čin nespáchal, vede-li se proti němu na základě podezření z trestného činu trestní řízení,
+=== SLIDE 8 ===
+Trestní právo
+Trestný čin:
+- protiprávní čin, který trestní zákon označuje za trestný, a který vykazuje znaky v zákoně,
+- pouze čin soudně trestný,
+- za trestný čin je považována i příprava, pokus, organizátorství, návod pomoc (za splnění určitých podmínek),
+- rozlišuje se přečin ( nedbalostní trestný čin a úmyslný trestní čin s horní hranicí do 5 let), zločiny (úmyslné trestné činy), zvlášť závažný zločin (horní hranice nejméně 10 let).
+Znaky trestného činu (skutková podstata):
+- Protiprávnost – rozpor s právní normou, trestné činy jsou pouze takové, které jsou uvedeny v zákoně a jsou nedovolené,
+- Formální znaky trestného činu :
+    - Obecné znaky: věk a příčetnost, rozumová a mravní vyspělost,
+    - Formální znaky: skutková podstata trestného činu (objekt, objektivní stránka, subjekt, subjektivní stránka),
+    - Materiální korektiv: trestní odpovědnost pachatele a trestně právní důsledky s ní spojené, lze uplatňovat pouze u činů společensky škodlivých,
+=== SLIDE 9 ===
+Trestní právo
+Zákon hovoří o trestních sankcí, které dělí na tresty a ochranná opatření.
+Druhy trestů:
+- Odnětí svobody (nepodmíněný trest odnětí svobody, podmíněné odsouzení, podmíněné odsouzení s dohledem, výjimečný trest, doživotí),
+- Domácí vězení,
+- Obecně prospěšné práce,
+- Propadnutí majetku,
+- Peněžitý trest,
+- Propadnutí věci, nebo jiné majetkové hodnoty,
+- Zákaz činnosti,
+- Zákaz pobytu,
+- Zákaz vstupu na sportovní, kulturní a jiné společenské akce,
+- Ztráta čestných titulů, nebo vyznamenání,
+- Ztráta vojenské hodnosti,
+- Vyhoštění,
+=== SLIDE 10 ===
+Trestní právo
+- Nepodmíněný trest odnětí svobody – trest postihující svobodu, lze ho uložit společně s jiným trestem, lze uložit maximálně na dvacet let (pokud nejde o výjimečný trest, mimořádné zvýšení trestní sazby a ukládání trestu pachateli ve prospěch organizované zločinecké skupiny.
+- Podmíněný trest odnětí svobody – soud může podmíněně odložit výkon trestu nepřevyšujícího tři roky, jestliže vzhledem k osobě a poměrům pachatele a k okolnostem případu má důvodně za to, že k působení na pachatele, aby vedl řádný život, není třeba jeho výkonu. Pokud je třeba sledovat život pachatele může být uložen soudem dohled probačního úředníka.
+- Výjimečný trest – odsouzení pachatele na 20-30 let, nebo na doživotí.
+- Obecně prospěšné práce – odsuzuje-li soud pachatele za přečin, 50 – 300 hodin, v případě nesplnění se každá hodina mění na jeden den odnětí svobody,
+- Domácí vězení – odsuzuje-li soud pachatele za přečin, jako trest je dostačující, pachatel dá slib, že se bude zdržovat v obydlí na určené adrese, lze uložit až na dva roky,
+- Peněžitý trest – lze uložit i vedle jiného trestu, jestliže pachatel pro sebe, nebo pro jiného úmyslným trestným činem získal, nebo se snažil získat majetkový prospěch.
+=== SLIDE 11 ===
+Základy trestního práva – Trestné činy
+- Trestné činy proti životu a zdraví (vražda, úmyslné zabití, účast na sebevraždě)
+- Trestné činy proti svobodě a právům na ochranu osobnosti, soukromí a listovnímu
+tajemství ( obchodování s lidmi, loupež, vydírání),
+- Trestné činy proti lidské důstojnosti v sexuální oblasti (znásilnění, šíření pornografie)
+- Trestné činy proti rodině a dětem (dvojí manželství, týrání svěřené osoby),
+- Trestné činy proti majetku (krádež, podvod),
+- Trestné činy hospodářské (padělání a pozměňování peněž),
+- Trestné činy obecně nebezpečné (obecné ohrožení, ohrožení pod vlivem návykové látky),
+- Trestné činy proti životnímu prostředí (poškození lesa, týrání zvířat),
+- Trestné činy proti České republice, cizím státům a mezinárodním organizacím (vlastizrada, teroristický útok),
+- Trestné činy proti pořádku ve věcech veřejných (násilí proti úřední osobě, podplácení),
+- Trestné činy proti branné povinnosti ( obcházení branné povinnosti, nenastoupení služby),
+- Trestné činy vojenské (neuposlechnutí rozkazu),
+- Trestné činy proti lidskosti, míru, válečné trestné zločiny (genocida, příprava války).
+=== SLIDE 12 ===
+Omezení osobní svobody
+Omezení osobní svobody (lze pouze na základě zákona)
+- Výkon trestu odnětí svobody – na základě pravomocného odsuzujícího rozsudku, kterým byl obžalovaný uznán vinným,
+- Vazba – do vazby lze vzít obviněného pouze ze zákonných důvodů pokud je důvodná obava, že:
+- uprchne nebo se bude skrývat, aby se tak vyhnul trestnímu stíhání, zejména nelze-li jeho totožnost ihned zjistit, nemá-li stálé bydliště, anebo hrozí-li mu vysoký trest (vazba útěková),
+- bude působit na dosud nevyslechnuté svědky nebo spoluobviněné, nebo jinak mařit objasňování skutečností závažných pro trestní stíhání (vazba koluzní)
+- bude opakovat trestnou činnost, pro niž je stíhán, dokoná trestný čin, o který se pokusil nebo vykoná trestný čin, který připravoval nebo kterým hrozil (vazba předstižná)
+a dosud zjištěné skutečnosti nasvědčují tomu, že skutek, pro který bylo zahájeno trestní stíhání, byl spáchán, má všechny znaky trestného činu, jsou zřejmé důvody k podezření, že tento trestný čin spáchal obviněný a s ohledem na osobu obviněného, povahu a závažnost trestného činu, pro který je stíhán, nelze v době účelu vazby dosáhnout jiným účelem.
+=== SLIDE 13 ===
+Základy trestního práva - Vazba
+Vazba:
+- nejzávažnější trestně procesní zajišťovací opatření, má vždy jen zajišťovací funkci,
+- podstatou vazby je dočasné omezení osobní svobody obviněného rozhodnutím soudu,
+- o vzetí do vazby vždy rozhoduje soud (v přípravném řízení tak soudce činí jen na návrh státního zástupce)
+- výkon vazby zajišťuje Vězeňská služba ve vazební věznici,
+- orgány činné v trestním řízení jsou povinny vazební věci vyřizovat přednostně s největším urychlením,
+- do vazby lze vzít pouze obviněného, tzn. toho proti komu bylo zahájeno trestní stíhání,
+- pokud je dán některý z důvodů vazby a obviněného nelze předvolat, předvést, nebo zadržet a zajistit tak jeho přítomnost u výslechu, je vydán příslušným orgánem činným v trestním řízení příkaz k zatčení.
+=== SLIDE 14 ===
+Příkaz k zatčení
+Příkaz k zatčení:
+- vydává soud,
+- musí obsahovat přesné označení obviněného, tak aby ho nebylo možné zaměnit s někým jiným, stručný popis skutku, pro něhož je obviněný stíhán, označení trestného činu, který se v tomto skutku spatřuje,
+- zatčení provádí policejní orgán,
+- policejní orgán, který obviněného zatkl, je povinen ho neodkladně, nejpozději však do 24 hodin, dodat nejbližšímu soudu k výslechu. Soudce musí zatčeného neprodleně vyslechnout, rozhodnout o vazbě a rozhodnutí mu oznámit nejpozději do 24 hodin od doby, kdy byl obviněný dodán.
+- o vzetí do vazby je třeba bez průtahů vyrozumět některého z rodinných příslušníků,
+- všechny orgány činné v trestním řízení jsou povinni průběžně zkoumat, zda důvody vazby ještě trvají nebo se nezměnily,
+- Vazba může být nahrazena zárukou (peněžitá záruka, dohledem nebo slibem osoby).
+=== SLIDE 15 ===
+Zadržení
+Zadržení:
+- I. Zadržení osoby obviněné – jestliže je dán některý z důvodů vazby a pro neodkladnost nelze rozhodnutí o vazbě předem opatřit, může policejní orgán obviněného zadržet prozatím sám, avšak je toto povinen oznámit státnímu zástupci.
+- II. Zadržení osoby podezřelé – policejní orgán může zadržet osobu podezřelou ze spáchání trestného činu, je-li je dán některý z důvodů vazby, i když dosud proti ní nebylo zahájeno trestní stíhání.
+- Policejní orgán, který provedl zadržení, osobu vyslechne a o výslechu sepíše protokol. Protokol předá společně s návrhem na zahájení trestního stíhání státnímu zástupci a další důkazní materiál, aby mohl podat návrh na vzetí do vazby. Návrh musí policejní orgán předat bez odkladu, aby osoba zadržené mohla být odevzdána soudu nejpozději do 48 hodin od zadržení.
+- Soudce je povinen vyslechnout zadrženou osobu a do 24 hodin od doručení návrhu státního zástupce rozhodnout o jejím propuštění či vzetí do vazby.
+=== SLIDE 16 ===
+Důležité pojmy
+- Trestní řízení – řízení dle trestního řádu, postup orgánů činných v trestním řízení směřujících k odhalení a potrestání pachatele trestného činu.
+- Trestní stíhání – úsek trestního řízení od zahájení trestního stíhání až do právní moci rozsudku.
+- Přípravné řízení – řízení od sepsání záznamu o zahájení úkonů trestního řízení, nebo provedené neodkladných a neopakovatelných úkonů, nebyli – li provedeny, od zahájení trestního stíhání do podání obžaloby, postoupení věci, nebo zastavení trestního stíhání, přípravné řízení zahrnuje objasňování a prověřování skutečností nasvědčujících tomu, že byl spáchán trestný čin a vyšetřování.
+- Zahájení trestního stíhání – vydání a předložení usnesení o zahájení trestního stíhání podezřelému, ve kterém je uveden skutek, pro který je trestní stíhání zahájeno.
+- Orgány činné v trestním řízení – soud, státní zástupce, policejní orgán.
+=== SLIDE 17 ===
+Důležité pojmy
+- Podezřelý – osoba, která je podezřelá ze spáchání trestného činu,
+- Poškozený – osoba, které byla spácháním trestného činu způsobena škoda (škoda na zdraví, škoda na majetku apod.),
+- Obviněný – osoba, proti níž bylo zahájeno trestní stíhání, může být totožná s podezřelým (předložením usnesení o zahájení trestního stíhání se stává z podezřelého obviněný),
+- Obžalovaný – obviněný se stává obžalovaným okamžikem, kdy bylo nařízeno hlavní líčení, v němž se bude prokazovat jeho vina či nevina,
+- Odsouzený – obžalovaný se stává odsouzeným, pokud byl příslušným soudem vydán rozsudek, kterým byl uznán vinným a tento rozsudek nabyl právní moci.
+=== SLIDE 18 ===
+Trestná činnost úředních osob, zneužití pravomoci, přijetí úplatku, porušení povinnosti při správě cizího majetku a trestní odpovědnost právnických osob
+Obsah
+- Vymezení pojmu „úřední osoba“ podle trestního zákoníku
+- Postavení úřední osoby ve veřejné správě
+- Trestný čin zneužití pravomoci úřední osoby (§ 329 TZ)
+- Trestný čin přijetí úplatku (§ 331 TZ) a podplacení (§ 332 TZ)
+- Porušení povinnosti při správě cizího majetku (§ 220 a § 221 TZ)
+- Trestní odpovědnost právnických osob (zákon č. 418/2011 Sb.)
+- Příklady z praxe a aktuální judikatura
+- Kontrolní otázky
+=== SLIDE 19 ===
+Pojem úřední osoba
+Podle § 127 trestního zákoníku (zákon č. 40/2009 Sb.) je úřední osobou ten, kdo:
+- plní úkoly státu nebo společnosti a používá přitom pravomoc svěřenou zákonem,
+- nebo vykonává rozhodovací, dozorovou nebo kontrolní činnost orgánů veřejné moci.
+Za úřední osobu se považuje zejména:
+- člen vlády, poslanec, senátor, prezident, soudce, státní zástupce,
+- zaměstnanec orgánu státní správy, územní samosprávy nebo jiného orgánu veřejné moci,
+- příslušník bezpečnostních sborů, ozbrojených sil,
+- osoba, která vykonává správní činnost z pověření státu nebo samosprávy (např. znalec, exekutor, notář).
+- Smyslem ochrany je důvěra společnosti ve výkon veřejné moci a nestranné rozhodování.
+=== SLIDE 20 ===
+Trestný čin zneužití pravomoci úřední osoby (§ 329 TZ)
+Základní skutková podstata:
+- Úřední osoba se dopustí trestného činu, pokud:
+    1. vykonává svou pravomoc způsobem odporujícím zákonu,
+    2. nesplní povinnost vyplývající z její pravomoci,
+a tím jinému způsobí škodu nebo jinému opatří neoprávněný prospěch, popř. způsobí 	vážnou újmu na právech.
+Příklad z praxe
+- Starosta úmyslně podepíše smlouvu o prodeji obecního pozemku za cenu výrazně nižší, než je cena obvyklá, a to bez schválení zastupitelstva.
+Tím poruší zákon o obcích (§ 85) a způsobí obci škodu – naplnění skutkové podstaty § 329 TZ.
+Trestní sazba
+- základní skutková podstata: trest odnětí svobody 1 až 5 let, zákaz činnosti, případně peněžitý trest,
+- kvalifikované skutkové podstaty (např. škoda velkého rozsahu, zneužití v úmyslu opatřit značný prospěch) – až 12 let.
+=== SLIDE 21 ===
+Trestné činy úplatkářství
+Přijetí úplatku (§ 331 TZ)
+- Kdo jako úřední osoba nebo osoba obstarávající věci obecného zájmu přijme nebo si dá slíbit úplatek za to, že:
+    - bude jednat nebo se zdrží jednání, k němuž má pravomoc,
+    - svým vlivem působí na výkon pravomoci jiné osoby.
+- Úplatkem se rozumí jakákoli neoprávněná výhoda (peníze, dary, služby, protislužba)
+Příklad
+Vedoucí odboru stavebního úřadu přijme finanční částku za urychlení vydání stavebního povolení
+Podplacení (§ 332 TZ)
+- Kdo jinému (úřední osobě nebo osobě obstarávající věci obecného zájmu) poskytne, nabídne nebo slíbí úplatek, dopouští se podplácení.
+Trestní sazby u obou činů se odvíjejí podle výše úplatku a povahy jednání (typicky 1–10 let).
+=== SLIDE 22 ===
+Porušení povinnosti při správě cizího majetku (§ 220 a § 221 TZ)
+Subjekt a objekt ochrany
+- Tento trestný čin chrání majetek svěřený do správy jiné osobě – typicky majetek státu, obce nebo právnické osoby.
+Pachatelem je osoba, která je povinna majetek spravovat nebo s ním hospodařit.
+Skutková podstata (§ 220 TZ)
+- Kdo poruší zákonem nebo smlouvou uloženou povinnost opatrovat nebo spravovat cizí majetek a způsobí tím jinému škodu nikoli malou, dopustí se trestného činu.
+Způsobení škody z hrubé nedbalosti upravuje § 221 TZ.
+Příklad
+- Úředník obce schválí výdaj bez rozpočtového krytí a bez řádného výběrového řízení, čímž obci vznikne škoda.
+Takové jednání může být posouzeno jako porušení povinnosti při správě cizího majetku
+Sazba
+- základní – do 2 let,
+- při značné škodě nebo porušení důležité povinnosti – až 8 let.
+=== SLIDE 23 ===
+Trestní odpovědnost právnických osob
+Trestní odpovědnost právnických osob upravuje zákon č. 418/2011 Sb., ve znění pozdějších předpisů.
+1. Princip odpovědnosti
+- Právnická osoba se dopouští trestného činu, pokud:
+- trestný čin spáchala fyzická osoba, která jednala v rámci oprávnění, pověření nebo zájmů právnické osoby,
+- a jednání je přičitatelné právnické osobě.
+- Zodpovědnými osobami mohou být:
+- členové statutárních orgánů,
+- vedoucí zaměstnanci,
+- osoby s rozhodovací pravomocí,
+- zaměstnanci, pokud nebyla nastavena dostatečná kontrolní opatření.
+2. Vyloučení odpovědnosti
+- Právnická osoba není odpovědná, pokud prokáže, že vynaložila veškeré úsilí, které po ní lze spravedlivě požadovat, aby trestnému činu zabránila
+(např. účinný compliance systém, vnitřní kontrolní mechanismy).
+=== SLIDE 24 ===
+3. Tresty
+- zrušení právnické osoby,
+- propadnutí majetku nebo věci,
+- peněžitý trest,
+- zákaz činnosti nebo plnění veřejných zakázek,
+- zákaz přijímání dotací,
+- zveřejnění rozsudku.
+4. Společné řízení
+- Lze vést současně proti fyzické i právnické osobě, pokud jednaly ve vzájemné souvislosti (např. starosta a obec).
+=== SLIDE 25 ===
+Prevence trestní odpovědnosti a compliance systémy
+Každá organizace veřejné správy i soukromý subjekt by měl zavést vnitřní kontrolní a etické mechanismy, které snižují riziko trestní odpovědnosti:
+- etický kodex a povinnost hlásit korupční jednání,
+- kontrola veřejných zakázek,
+- interní audity,
+- oddělení rozhodovacích pravomocí,
+- systém oznamování protiprávního jednání (whistleblowing – zákon č. 171/2023 Sb.).
+Příklad
+Obec zavede interní směrnici o přijímání darů, povinné oznámení střetu zájmů a pravidelné školení úředníků – to může výrazně omezit riziko korupce a současně prokázat, že vynaložila potřebné úsilí k zabránění trestnému činu.
+=== SLIDE 26 ===
+Příklady z praxe a judikatura
+1. Rozsudek Nejvyššího soudu 7 Tdo 1140/2019:
+Úřední osoba, která schválila dotaci v rozporu s právními předpisy a způsobila škodu, naplnila znaky trestného činu zneužití pravomoci úřední osoby.
+2. Rozsudek Nejvyššího soudu 8 Tdo 1286/2020:
+Zaměstnanec kraje přijal úplatek za příslib ovlivnění výběrového řízení – soud posoudil jako přijetí úplatku podle § 331 TZ.
+3. Rozsudek Vrchního soudu v Praze 4 To 15/2021:
+Statutární orgán společnosti nedohlédl na hospodaření, čímž došlo k úmyslnému poškození věřitelů – odpovědnost právnické osoby podle zákona č. 418/2011 Sb.
+=== SLIDE 27 ===
+Shrnutí
+Trestná činnost úředních osob patří mezi nejzávažnější zásahy do důvěry společnosti ve veřejnou správu.
+Odpovědnost je dvojí – individuální (fyzické osoby) a korporátní (právnické osoby).
+Prevence, transparentní rozhodování a efektivní kontrolní mechanismy jsou klíčem k ochraně veřejného majetku a důvěry občanů ve stát.
+=== SLIDE 28 ===
+Kontrolní otázky
+1. Kdo je podle trestního zákoníku považován za úřední osobu?
+2. Jaké jsou znaky trestného činu zneužití pravomoci úřední osoby?
+3. Jak se liší přijetí úplatku od podplacení?
+4. Co chrání trestný čin porušení povinnosti při správě cizího majetku?
+5. Kdo může být pachatelem tohoto trestného činu?
+6. Jaké jsou možné tresty za úplatkářství?
+7. Za jakých podmínek nese právnická osoba trestní odpovědnost?
+8. Jak může právnická osoba svou odpovědnost vyloučit?
+9. Jaké tresty lze uložit právnické osobě?
+10. Jaké preventivní kroky může úřad nebo obec přijmout ke snížení rizika trestní odpovědnosti?
+=== SLIDE 29 ===

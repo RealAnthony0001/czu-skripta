@@ -7,18 +7,17 @@ registerTopic({
     { w: 'Opinio iuris', x: 'Přesvědčení států, že určitá praxe je právní povinností; spolu s ustálenou praxí tvoří mezinárodní obyčej.' },
     { w: 'Jus cogens', x: 'Kogentní (nepřekročitelné) normy mezinárodního práva, od nichž se nelze odchýlit ani smlouvou.' },
     { w: 'Rozhodné právo', x: 'Právo, podle kterého se posoudí soukromý vztah s cizím prvkem (např. české nebo německé).' },
-    { w: 'Nařízení × směrnice', x: 'Nařízení EU platí přímo ve všech státech; směrnici musí stát převést (transponovat) do svého zákona.' },
+    { w: 'Nařízení × směrnice', x: 'Nařízení EU je přímo použitelné. Směrnice zavazuje stát k výsledku, formu a prostředky provedení si volí stát.' },
     { w: 'SEU, SFEU', x: 'Smlouva o Evropské unii a Smlouva o fungování EU – základní (primární) smlouvy EU.' },
     { w: 'SDEU', x: 'Soudní dvůr Evropské unie – zajišťuje jednotný výklad a platnost práva EU.' }
   ],
   key: [
-    '<b>MPV</b> = normy upravující vztahy mezi <b>státy</b> a dalšími subjekty mezinárodního práva; cíl: mírové soužití, spolupráce, lidská práva, řešení sporů.',
     '<b>Prameny MPV (čl. 38 Statutu MSD)</b>: mezinárodní smlouvy, mezinárodní obyčej (praxe + <i>opinio iuris</i>), obecné právní zásady; pomocné – soudní rozhodnutí a doktrína.',
     '<b>Jus cogens</b>: zákaz agrese, genocidy, otroctví, mučení. <b>Subjekty</b>: státy (plná subjektivita), mezinárodní organizace (odvozená), jednotlivci a PO (omezeně).',
-    'Porušení závazku → <b>odpovědnost státu</b>: ukončit protiprávní jednání + reparace (restituce, náhrada škody, satisfakce).',
+    'Porušení mezinárodního závazku jednáním přičitatelným státu → <b>odpovědnost státu</b>: ukončit protiprávní jednání + reparace (restituce, náhrada škody, satisfakce).',
     '<b>MPS</b> = soukromé vztahy s <b>cizím prvkem</b>; určuje příslušný soud, rozhodné právo, uznání a výkon cizích rozhodnutí. ČR: <b>zákon 91/2012 Sb.</b> + nařízení EU.',
-    '<b>Brusel I bis (1215/2012)</b>: soud bydliště žalovaného; zvláštní ochrana spotřebitelů a zaměstnanců; rozsudky z jiného státu EU se uznávají <b>bez exequatur</b>.',
-    '<b>Řím I (593/2008)</b> – smluvní závazky, přednost má <b>volba práva</b>; <b>Řím II (864/2007)</b> – mimosmluvní závazky, právo místa škody (<i>lex loci damni</i>).',
+    '<b>Brusel I bis (1215/2012)</b> určuje příslušnost soudu, zpravidla podle bydliště žalovaného. Rozsudek se uznává bez zvláštního řízení, o výkon je třeba požádat.',
+    '<b>Řím I (593/2008)</b> – smluvní závazky, přednost má <b>volba práva</b>; <b>Řím II (864/2007)</b> – mimosmluvní závazky, zpravidla právo místa přímé škody (<i>lex loci damni</i>).',
     '<b>Právo EU</b>: primární (SEU, SFEU, Listina EU) a sekundární (nařízení, směrnice, rozhodnutí, doporučení, stanoviska). Zásady: <b>přednost</b>, <b>přímý účinek</b>, loajalita, ekvivalence, efektivita.',
     '<b>Soudní ochrana EU</b>: předběžná otázka (čl. 267), nesplnění povinnosti (258–260), neplatnost (263), nečinnost (265), odpovědnost EU (268/340); <b>Francovich</b> – stát nahradí škodu za porušení práva EU.'
   ],
@@ -50,19 +49,13 @@ registerTopic({
         ['<b>Mezinárodní organizace</b>', '<b>odvozená</b> subjektivita (OSN, Rada Evropy, Evropská unie)'],
         ['<b>Jednotlivci a právnické osoby</b>', 'jen v <b>omezeném rozsahu</b> – mezinárodní trestní právo (válečné zločiny), ochrana lidských práv (stížnosti k mezinárodním orgánům)']
       ] },
-      { t: 'def', term: 'Odpovědnost státu', x: 'Porušení mezinárodního závazku zakládá odpovědnost státu za <b>protiprávní čin</b>.', items: [
+      { t: 'def', term: 'Odpovědnost státu', x: 'Stát odpovídá za jednání, které mu lze přičíst a které porušuje jeho mezinárodní závazek.', items: [
         'následek: <b>ukončení</b> protiprávního jednání',
         'a <b>reparace</b>: restituce, náhrada škody, satisfakce'
       ] },
-      { t: 'flow', title: 'Prosazování norem MPV (od mírných prostředků k nejpřísnějším)', steps: [
-        { h: 'Diplomatická jednání', x: 'přímá jednání států' },
-        { h: 'Mediace, smírčí řízení', x: 'zprostředkování třetí stranou' },
-        { h: 'Arbitráž', x: 'rozhodčí řízení (např. ICSID u investic)' },
-        { h: 'Mezinárodní soudní dvůr', x: 'soudní řízení mezi státy' },
-        { h: 'Sankce Rady bezpečnosti OSN', x: 'kolektivní donucení' },
-        { h: 'Protiopatření', x: 'krajní prostředek (countermeasures), jen v mezích mezinárodního práva' }
-      ] },
-      { t: 'ex', x: 'Stát jednostranně <b>znárodní majetek zahraničního investora bez náhrady</b>. Vzniká odpovědnost státu za protiprávní čin a investor může stát žalovat před rozhodčím soudem (např. <b>ICSID</b>).' }
+      { t: 'p', x: 'Způsoby řešení sporu nejsou povinné kroky v pevném pořadí. Státy mohou jednat přímo nebo přizvat prostředníka. Předložení sporu rozhodcům či Mezinárodnímu soudnímu dvoru vyžaduje souhlas stran, který mohly dát už dříve ve smlouvě. Sankce Rady bezpečnosti OSN a protiopatření jsou formy donucení.' },
+      { t: 'ex', x: 'Stát znárodní továrnu zahraničního investora bez náhrady. Nejprve ověř, zda tím porušil závazek třeba ze smlouvy o ochraně investic. Pak zvlášť zkoumej, kdo smí spor rozhodnout. Pro arbitráž u <b>ICSID</b> podle čl. 25 Washingtonské úmluvy musí jít o právní spor přímo z investice mezi smluvním státem a investorem jiného smluvního státu. Oba musí písemně souhlasit. Nabídku souhlasu může stát učinit už v investiční smlouvě mezi státy.' },
+      { t: 'warn', x: 'Přednáška ze znárodnění bez náhrady rovnou dovozuje odpovědnost i možnost arbitráže. Samotné znárodnění ani jednu z těchto otázek nerozhodne.' }
     ] },
     { title: 'Mezinárodní právo soukromé', blocks: [
       { t: 'p', x: 'Koupíš-li zboží v německém e-shopu a přijde vadné, vzniknou tři otázky: u kterého soudu se máš domáhat práva, podle jakého práva soud rozhodne a zda se rozsudek uzná i v druhém státě. Mezinárodní právo soukromé na ně odpovídá právě v tomto pořadí. Rozhodným právem může být i právo cizí, takže český soud někdy rozhoduje podle německého zákona. V Evropské unii tyto otázky z velké části sjednocují nařízení.' },
@@ -76,43 +69,52 @@ registerTopic({
         'zvláštní příslušnosti – např. místo plnění smlouvy, místo vzniku škody',
         'zvláštní ochrana <b>spotřebitelů a zaměstnanců</b>',
         '<b>prorogační doložky</b> – smluvní volba soudu',
-        'rozsudky z jednoho státu EU se v jiném státě EU <b>uznávají a vykonávají automaticky</b>, bez zvláštního řízení (exequatur)'
+        'rozhodnutí v působnosti nařízení se v jiném členském státě <b>uznává bez zvláštního řízení</b>. Je-li vykonatelné ve státě původu, nepotřebuje další prohlášení vykonatelnosti (exequatur)',
+        'o výkon musí oprávněný požádat a předložit vyhotovení rozhodnutí a osvědčení soudu původu. Za podmínek nařízení lze uznání či výkon odepřít (čl. 36, 39, 42, 45–46 a 53)'
       ] },
-      { t: 'versus', title: 'Řím I × Řím II', x: 'Obě nařízení odpovídají na otázku, podle jakého práva se vztah posoudí, ale pro různé druhy závazků. Řím I se týká smluv: strany si mohou právo zvolit, a když to neudělají, použije se právo obvyklého bydliště strany, která poskytuje charakteristické plnění (např. prodávajícího). Řím II se týká závazků mimo smlouvu, typicky náhrady škody, a vychází z práva státu, kde škoda vznikla. Spor o zaplacení zboží z německého e-shopu se tak řídí Římem I, náhrada škody po dopravní nehodě v Rakousku Římem II, tedy zpravidla rakouským právem.', cols: [
-        { h: 'Řím I – (ES) č. 593/2008', items: ['<b>smluvní</b> závazky', 'přednost má <b>volba práva</b>', 'jinak právo obvyklého bydliště strany s <b>charakteristickým plněním</b>'] },
-        { h: 'Řím II – (ES) č. 864/2007', items: ['<b>mimosmluvní</b> závazky (např. škoda)', 'právo místa, kde vznikla škoda – <i>lex loci damni</i>', 's možností výjimek'] }
+      { t: 'warn', x: 'Přednáška označuje výkon za automatický. Odpadá jen další prohlášení vykonatelnosti. Také u smluv bez volby práva přednáška přeskakuje pravidla pro jednotlivé typy smluv.' },
+      { t: 'versus', title: 'Řím I × Řím II', x: 'Nejdřív se ptej, odkud povinnost pochází. Zaplacení zboží vyplývá ze smlouvy. Při běžné koupi mezi podnikateli bez volby práva se zpravidla použije právo obvyklého bydliště prodávajícího. Když někdo poškodí cizí zboží mimo smluvní vztah, bývá rozhodující místo přímé škody.', cols: [
+        { h: 'Řím I – (ES) č. 593/2008', items: ['<b>smluvní</b> závazky', 'při absenci volby práva nejdřív zvláštní pravidla a pravidla pro typ smlouvy (čl. 4–8)', 'u nezařazených nebo smíšených smluv zpravidla obvyklé bydliště strany poskytující <b>charakteristické plnění</b>'] },
+        { h: 'Řím II – (ES) č. 864/2007', items: ['<b>mimosmluvní</b> závazky', 'u škody zpravidla právo místa přímé škody (<i>lex loci damni</i>)', 'pozor na výjimky a přednost mezinárodních úmluv (čl. 4 a 28)'] }
       ] },
-      { t: 'ex', x: '<b>Český spotřebitel</b> uzavře smlouvu s <b>německým e-shopem</b>. Příslušnost podle <b>Brusel I bis</b> má soud v <b>ČR</b> (ochrana spotřebitele). Rozhodné právo podle <b>Řím I</b> může být <b>české</b>, pokud jde o ochranu spotřebitele.' }
+      { t: 'ex', x: 'Bydlíš a obvykle žiješ v ČR. Pro sebe si objednáš zboží z nabídky německého e-shopu cílené na český trh. Prodejce můžeš žalovat u soudu svého bydliště v ČR nebo v Německu (Brusel I bis, čl. 17–18). Bez volby práva platí české právo. Ani volba německého práva tě nepřipraví o českou ochranu, od které se nelze smluvně odchýlit (Řím I, čl. 6).' },
+      { t: 'ex', x: 'U silniční nehody v Rakousku český soud nejprve ověří, zda se použije Haagská úmluva (č. 130/1976 Sb.). V rozsahu své působnosti má před Římem II přednost. Obvykle rozhoduje místo nehody, v některých případech stát registrace vozidla.' }
     ] },
     { title: 'Právo Evropské unie', blocks: [
       { t: 'p', x: 'Aby na společném trhu platila stejná pravidla, nemohou si je státy měnit každý po svém. Právo EU proto má ve své oblasti přednost před právem členských států a části z něj se lze dovolat přímo před českým soudem. Základem jsou smlouvy, na kterých se státy dohodly, a z nich odvozené předpisy. U těch je důležité rozlišovat nařízení, které platí rovnou, a směrnici, která určí cíl a způsob provedení nechá na státech.' },
-      { t: 'svg', title: 'Prameny a zásady práva EU', x: ZPN.pravoEU(), cap: 'Vlevo hierarchie pramenů: primární právo (smlouvy) nad sekundárním (akty orgánů EU); pod nimi rozdíl mezi nařízením, směrnicí a nezávaznými akty. Vpravo pět základních zásad a dva příklady ze slajdů – přednost a přímý účinek. Dole dva pilíře soudní ochrany.' },
-      { t: 'versus', title: 'Primární × sekundární právo EU', x: 'Primární právo tvoří smlouvy, na nichž Unie stojí – určují, co EU smí a jak funguje. Sekundární právo jsou akty, které orgány EU vydávají na základě těchto smluv. Nejdůležitější rozdíl uvnitř sekundárního práva je mezi nařízením, které platí přímo ve všech státech stejně jako zákon, a směrnicí, která stanoví cíl a stát ji musí převést do vlastního zákona. GDPR je nařízení – platí v ČR přímo; pravidla o právech spotřebitelů přicházejí ze směrnic, a proto je najdeme převzatá v občanském zákoníku.', cols: [
+      { t: 'svg', title: 'Prameny a zásady práva EU', x: ZPN.pravoEU(), cap: 'Vlevo prameny: ze smluv (červeně) vycházejí akty orgánů EU (oranžově) a pod nimi je, jak který působí. Vpravo zásady; dvě modré jsou vysvětlené na příkladu. Přímý účinek směrnice má dvě podmínky a platí jen vůči státu.' },
+      { t: 'versus', title: 'Primární × sekundární právo EU', x: 'Primární právo tvoří smlouvy, na nichž Unie stojí – určují, co EU smí a jak funguje. Sekundární právo jsou akty, které orgány EU vydávají na základě těchto smluv. Nejdůležitější rozdíl uvnitř sekundárního práva je mezi nařízením, které platí přímo ve všech státech stejně jako zákon, a směrnicí, která stanoví cíl a stát zvolí, jak ho ve svém právu zajistí. GDPR je nařízení – platí v ČR přímo; pravidla o právech spotřebitelů přicházejí ze směrnic, a proto je najdeme převzatá v občanském zákoníku.', cols: [
         { h: 'Primární právo', items: ['Smlouva o EU (SEU)', 'Smlouva o fungování EU (SFEU)', 'Listina základních práv EU', 'přístupové smlouvy'] },
         { h: 'Sekundární právo', items: ['<b>nařízení</b> – přímo použitelná', '<b>směrnice</b> – vyžadují transpozici', 'rozhodnutí', 'doporučení a stanoviska'] }
       ] },
-      { t: 'table', head: ['Zásada', 'Význam a příklad ze slajdů'], rows: [
+      { t: 'table', head: ['Zásada', 'Význam pro praxi'], rows: [
         ['<b>Přednost</b> (primacy)', 'právo EU má přednost před vnitrostátním; <b>obecní úřad musí aplikovat nařízení EU i proti rozpornému českému zákonu</b>'],
-        ['<b>Přímý účinek</b> (direct effect)', 'jednotlivec se může dovolávat práva EU; <b>spotřebitel se dovolá jasných ustanovení směrnice vůči státu</b> (vertikální přímý účinek)'],
+        ['<b>Přímý účinek</b> (direct effect)', 'jednotlivec se může před soudem přímo opřít o unijní ustanovení, i když ho stát nepřevzal do svého práva'],
         ['<b>Loajalita</b>', 'povinnost státu plnit závazky z práva EU'],
         ['<b>Ekvivalence a efektivita</b>', 'ochrana práv z EU nesmí být horší než u obdobných vnitrostátních nároků a nesmí být prakticky znemožněna']
       ] },
-      { t: 'warn', x: 'Výklad zásad loajality, ekvivalence a efektivity v tabulce je jen stručné vysvětlení – slajd je pouze vyjmenovává.' }
+      { t: 'ex', x: 'Stát směrnici ve lhůtě neprovedl nebo ji provedl chybně. Po uplynutí lhůty se vůči němu můžeš dovolávat ustanovení, které je <b>bezpodmínečné a dostatečně přesné</b> (vertikální přímý účinek). Ve sporu se soukromým prodejcem mu ale samotná směrnice nemůže uložit povinnost.' }
     ] },
     { title: 'Soudní ochrana v EU', blocks: [
       { t: 'p', x: 'Soudní ochrana v EU má <b>dva pilíře</b>: <b>vnitrostátní soudy</b>, které unijní právo aplikují, a <b>Soudní dvůr EU (SDEU)</b>, který zajišťuje jednotný výklad a platnost práva EU.' },
-      { t: 'svg', title: 'Řízení před soudy EU podle SFEU', x: ZPN.zalobyEU(), cap: 'Každý řádek je jedno řízení: vlevo článek SFEU, pak název, kdo se obrací na koho a podstatná podmínka nebo následek. Modře zvýrazněná předběžná otázka je jediná, kterou zahajuje národní soud. Dole státní odpovědnost, o které rozhoduje vnitrostátní soud.' },
+      { t: 'svg', title: 'Řízení před soudy EU podle SFEU', x: ZPN.zalobyEU(), cap: 'Každý řádek je jedno řízení. Modrá předběžná otázka je jediná, kterou zahajuje národní soud. U žaloby na neplatnost stačí člověku nebo firmě splnit jednu z možností a), b), c); státy, Parlament, Rada a Komise vlastní dotčení neprokazují.' },
       { t: 'def', term: 'Předběžná otázka (čl. 267 SFEU)', x: 'Dotaz národního soudu na SDEU k <b>výkladu</b> nebo <b>platnosti</b> unijních aktů.', items: [
-        'národní soud <b>může</b>, soud <b>poslední instance musí</b> otázku položit',
-        'rozhodnutí SDEU je <b>závazné</b> a zajišťuje jednotný výklad',
-        'příklad: soud pochybuje o výkladu směrnice → položí předběžnou otázku'
+        'Potřebuje-li soud k rozhodnutí výklad unijního práva, může otázku předložit. Pokud už v dané věci proti jeho rozhodnutí není opravný prostředek, musí se zeptat, ledaže odpověď plyne z judikatury nebo o ní není rozumná pochybnost.',
+        'Žádný vnitrostátní soud nesmí sám prohlásit akt EU za neplatný. Chce-li i soud prvního stupně založit rozsudek na neplatnosti aktu, musí věc předložit Soudnímu dvoru.',
+        'Odpověď je pro předkládající soud závazná. Samotný spor pak rozhodne tento soud.'
       ] },
       { t: 'ul', items: [
         '<b>Žaloba pro nesplnění povinnosti</b> (čl. 258–260): Komise nebo jiný členský stát žaluje stát, který porušil právo EU; SDEU určí porušení, a nevyhoví-li stát, může mu uložit <b>pokutu nebo penále</b>.',
-        '<b>Žaloba na neplatnost</b> (čl. 263): kontrola legality aktů EU; <b>privilegovaní žalobci</b> (státy, Parlament, Rada, Komise) mají plnou legitimaci, <b>jednotlivci</b> musí prokázat, že jsou aktem <b>přímo a osobně dotčeni</b>.',
-        '<b>Žaloba na nečinnost</b> (čl. 265): orgán EU nekoná, ačkoli měl povinnost jednat.',
+        '<b>Žaloba na neplatnost</b> (čl. 263) slouží ke kontrole zákonnosti aktů EU. Státy, Parlament, Rada a Komise nemusí prokazovat vlastní dotčení. Základní lhůta je dva měsíce od vyhlášení, oznámení, případně ode dne, kdy se žalobce o aktu dozvěděl.',
+        '<b>Žaloba na nečinnost</b> (čl. 265) vyžaduje nejprve výzvu orgánu EU, aby splnil povinnost jednat. Nezaujme-li do dvou měsíců postoj, má žalobce další dva měsíce na podání žaloby.',
         '<b>Odpovědnost EU za škodu</b> (čl. 268/340): škodu způsobenou orgány EU; podmínky – porušení normy přiznávající práva jednotlivcům, porušení <b>dostatečně závažné</b>, <b>příčinná souvislost</b>.'
       ] },
+      { t: 'def', term: 'Žaloba jednotlivce na neplatnost', x: 'Člověk nebo firma může podle čl. 263 SFEU napadnout kterýkoli z těchto tří druhů aktů.', items: [
+        'Akt určený přímo žalobci, třeba když firma napadá rozhodnutí o pokutě uložené právě jí.',
+        'Akt, který se žalobce <b>bezprostředně a osobně</b> dotýká.',
+        'Nelegislativní akt s obecnou působností, který se žalobce <b>bezprostředně</b> dotýká a nevyžaduje prováděcí opatření.'
+      ] },
+      { t: 'warn', x: 'Přednáška uvádí jen druhou možnost žaloby. Také povinnost položit předběžnou otázku zjednodušuje na stupeň soudu. Záleží i na tom, zda jde o výklad, nebo o platnost aktu.' },
       { t: 'def', term: 'Státní odpovědnost za porušení práva EU (Francovich, Brasserie)', x: 'Poruší-li stát právo EU (např. <b>neprovede směrnici</b>), nahradí škodu jednotlivcům.', items: [
         'norma přiznává práva jednotlivcům',
         'porušení je závažné',
@@ -136,25 +138,25 @@ registerTopic({
     'Mezinárodní obyčej není jen praxe – musí ji provázet <b>opinio iuris</b> (přesvědčení o právní povinnosti).',
     'Mezinárodní organizace mají subjektivitu <b>odvozenou</b>, jednotlivci jen omezenou; plnou mají státy.',
     'Zaměnit Brusel I bis (<b>který soud</b>) a Řím I / II (<b>které právo</b>).',
-    'Řím I = <b>smluvní</b> závazky (volba práva), Řím II = <b>mimosmluvní</b> (místo škody).',
+    'Řím I = <b>smluvní</b> závazky (volba práva), Řím II = <b>mimosmluvní</b> (u škody zpravidla místo přímé škody).',
     'Nařízení platí <b>přímo</b>, směrnice se musí <b>transponovat</b>.',
-    'Předběžnou otázku <b>musí</b> položit jen soud poslední instance; ostatní soudy mohou.',
-    'Jednotlivec může podat žalobu na neplatnost jen při <b>přímém a osobním dotčení</b>.'
+    'I soud prvního stupně se musí zeptat, pokud chce rozhodnout na základě neplatnosti aktu EU. U výkladu může i poslední instance využít jasnou odpověď z judikatury.',
+    'Bezprostřední a osobní dotčení je jen jedna ze tří možností, jak může jednotlivec napadnout akt EU.'
   ],
   qa: [
     { q: 'Jaké jsou hlavní prameny mezinárodního práva veřejného podle čl. 38 Statutu MSD?', a: 'Mezinárodní smlouvy, mezinárodní obyčej, obecné právní zásady uznávané civilizovanými národy; pomocně soudní rozhodnutí a nauka (doktrína).' },
     { q: 'Co je mezinárodní obyčej a jak se prokazuje opinio iuris?', a: 'Ustálená praxe států doprovázená přesvědčením, že jde o právní povinnost (opinio iuris). Nestačí, že státy něco dělají – musí to dělat proto, že se cítí právně vázány.' },
     { q: 'Co je jus cogens?', a: 'Kogentní, nepřekročitelné normy MPV, od nichž se nelze odchýlit – např. zákaz agrese, genocidy, otroctví a mučení.' },
     { q: 'Kdo jsou subjekty mezinárodního práva veřejného?', a: 'Státy (plná subjektivita), mezinárodní organizace (odvozená – OSN, Rada Evropy, EU) a jednotlivci a PO jen v omezeném rozsahu (mezinárodní trestní právo, ochrana lidských práv).' },
-    { q: 'Jaké následky má porušení mezinárodního závazku státem?', a: 'Odpovědnost státu za protiprávní čin: povinnost ukončit protiprávní jednání a reparace (restituce, náhrada škody, satisfakce). Prosazuje se jednáním, mediací, arbitráží, před MSD, sankcemi RB OSN a krajně protiopatřeními.' },
-    { q: 'Vysvětlete rozdíl mezi MPV a MPS na praktickém příkladu.', a: 'MPV upravuje vztahy států – např. odpovědnost státu, který bez náhrady znárodní majetek investora. MPS upravuje soukromé vztahy s cizím prvkem – např. který soud a podle jakého práva rozhodne spor českého spotřebitele s německým e-shopem.' },
+    { q: 'Jaké následky má porušení mezinárodního závazku státem?', a: 'Je-li jednání přičitatelné státu a porušuje jeho závazek, musí trvající porušování ukončit a napravit způsobenou újmu. Možnost arbitráže závisí na souhlasu stran.' },
+    { q: 'Vysvětlete rozdíl mezi MPV a MPS na praktickém příkladu.', a: 'MPV upravuje vztahy států – např. odpovědnost státu, který znárodněním porušil investiční smlouvu. MPS upravuje soukromé vztahy s cizím prvkem – např. který soud a podle jakého práva rozhodne spor českého spotřebitele s německým e-shopem.' },
     { q: 'Co určuje mezinárodní právo soukromé a kde je upraveno?', a: 'Mezinárodní příslušnost soudů, rozhodné právo a uznání a výkon cizích rozhodnutí. V ČR zákon č. 91/2012 Sb., o mezinárodním právu soukromém, doplněný nařízeními EU.' },
-    { q: 'Jak se určuje mezinárodní příslušnost soudů v EU podle nařízení Brusel I bis?', a: 'Základně soud bydliště žalovaného; dále zvláštní příslušnosti (místo plnění smlouvy, místo škody), zvláštní ochrana spotřebitelů a zaměstnanců a možnost volby soudu prorogační doložkou. Rozsudky z jiného státu EU se uznávají a vykonávají bez exequatur.' },
-    { q: 'Kdy se použije Řím I a kdy Řím II?', a: 'Řím I (593/2008) na smluvní závazky – rozhoduje zvolené právo, jinak právo obvyklého bydliště strany s charakteristickým plněním. Řím II (864/2007) na mimosmluvní závazky – zpravidla právo místa vzniku škody (lex loci damni).' },
+    { q: 'Jak se určuje mezinárodní příslušnost soudů v EU podle nařízení Brusel I bis?', a: 'Základním pravidlem je bydliště žalovaného. Existují zvláštní pravidla například pro spotřebitele a zaměstnance i možnost sjednat soud. Uznání nevyžaduje zvláštní řízení. O výkon rozhodnutí vykonatelného v zemi původu je třeba požádat a předložit rozhodnutí a osvědčení.' },
+    { q: 'Kdy se použije Řím I a kdy Řím II?', a: 'Řím I řeší smlouvy. Bez volby práva se zkoumají zvláštní pravidla a typ smlouvy, až poté charakteristické plnění. Řím II řeší mimosmluvní závazky, u škody zpravidla rozhoduje místo přímé škody. Přednost může mít mezinárodní úmluva.' },
     { q: 'Jaké jsou prameny práva EU?', a: 'Primární: SEU, SFEU, Listina základních práv EU, přístupové smlouvy. Sekundární: nařízení (přímo použitelná), směrnice (transpozice), rozhodnutí, doporučení a stanoviska.' },
-    { q: 'Co znamená zásada přednosti a přímého účinku práva EU?', a: 'Přednost: unijní právo má přednost před rozporným vnitrostátním – obecní úřad aplikuje nařízení EU i proti českému zákonu. Přímý účinek: jednotlivec se může práva EU dovolat – např. spotřebitel jasného ustanovení směrnice vůči státu (vertikálně).' },
-    { q: 'Jak funguje řízení o předběžné otázce podle čl. 267 SFEU?', a: 'Národní soud požádá SDEU o výklad nebo posouzení platnosti unijního aktu; soud poslední instance tak musí učinit. Odpověď SDEU je závazná a zajišťuje jednotný výklad.' },
-    { q: 'Jaké žaloby lze podat u soudů EU podle SFEU?', a: 'Žalobu pro nesplnění povinnosti (čl. 258–260, Komise nebo stát proti státu; pokuta, penále), žalobu na neplatnost (čl. 263; jednotlivec jen při přímém a osobním dotčení), žalobu na nečinnost (čl. 265) a žalobu na náhradu škody proti EU (čl. 268/340).' },
+    { q: 'Co znamená zásada přednosti a přímého účinku práva EU?', a: 'Při rozporu má použitelné unijní právo přednost. Přímý účinek umožňuje dovolat se ustanovení před soudem. U chybně nebo vůbec neprovedené směrnice musí být ustanovení bezpodmínečné a dostatečně přesné a lhůta k provedení musí uplynout. Jednotlivec se ho může dovolat proti státu, nikoli k uložení povinnosti soukromému prodejci.' },
+    { q: 'Jak funguje řízení o předběžné otázce podle čl. 267 SFEU?', a: 'Soud bez možnosti dalšího opravného prostředku musí předložit nezbytnou otázku výkladu, pokud odpověď neplyne z judikatury ani není bez rozumných pochybností jasná. Na neplatnosti aktu EU nesmí bez předložení otázky založit rozhodnutí ani nižší soud. Odpověď je závazná.' },
+    { q: 'Jaké žaloby lze podat u soudů EU podle SFEU?', a: 'Pro nesplnění povinnosti státem, na neplatnost aktu, na nečinnost po předchozí výzvě a na náhradu škody proti EU. Jednotlivec může napadnout akt určený jemu, akt s bezprostředním a osobním dopadem na něj nebo obecně působící nelegislativní akt s bezprostředním dopadem na něj bez prováděcích opatření.' },
     { q: 'Za jakých podmínek vzniká státní odpovědnost za porušení práva EU?', a: 'Podle rozsudků Francovich a Brasserie: norma přiznává práva jednotlivcům, porušení je závažné a existuje příčinná souvislost se škodou – typicky stát neprovedl směrnici.' },
     { q: 'Jaké povinnosti mají správní orgány a samosprávy při aplikaci práva EU?', a: 'Zajistit plnou účinnost a přednost unijního práva, vykládat vnitrostátní předpisy eurokonformně, respektovat judikaturu SDEU a předcházet nesprávnému úřednímu postupu, který by mohl založit odpovědnost státu nebo obce za škodu.' }
   ]

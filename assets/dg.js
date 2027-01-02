@@ -1,6 +1,7 @@
 // SVG helpery pro diagramy (blok { t: 'svg', title, x, cap }); třídy se styly viz style.css (.dg)
+let dgN = 0; // každá kresba má vlastní id šipky: kdyby ho sdílely, zmizely by šipky všude, když se skryje první kresba na stránce
 const DG = {
-  svg: (w, h, body, max = 720) => `<svg viewBox="0 0 ${w} ${h}" style="max-width:${max}px" role="img"><defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L8,4L0,8z"/></marker></defs>${body}</svg>`,
+  svg: (w, h, body, max = 720) => (dgN++, `<svg viewBox="0 0 ${w} ${h}" style="max-width:${max}px" role="img"><defs><marker id="ar${dgN}" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L8,4L0,8z"/></marker></defs>${body.replaceAll('url(#ar)', `url(#ar${dgN})`)}</svg>`),
   text: (x, y, s, cls = '') => `<text x="${x}" y="${y}" class="${cls}">${s}</text>`,
   rect: (x, y, w, h, cls = 'b') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" class="${cls}"/>`,
   // arrow: '' | 'end' | 'both'

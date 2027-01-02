@@ -173,7 +173,7 @@
   }
   WG.reg('tok', root => WG.app(root, {
     state: tokDef(),
-    top: ui => `${WG.lbl('Kapacity hran:')}${TOK.E.map(([a, c], i) => `${WG.lbl(`${a}→${c}`)}${WG.num('c' + i, ui['c' + i], 0, 99)}`).join('')}${WG.btn('reset', 'výchozí (přednáška)')}`,
+    top: ui => `${WG.lbl('Kapacity hran:')}${TOK.E.map(([a, c], i) => `<span style="display:inline-flex;align-items:center;gap:6px">${WG.lbl(`${a}→${c}`)}${WG.num('c' + i, ui['c' + i], 0, 99)}</span>`).join('')}${WG.btn('reset', 'výchozí (přednáška)')}`,
     input: ui => { ui.ci = 0; },
     act: (ui, a, d) => { if (a === 'reset') { Object.assign(ui, tokDef()); ui.step = 0; } if (a === 'cut') ui.ci = +d.ci; },
     steps: tokSteps
