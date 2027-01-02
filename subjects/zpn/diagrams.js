@@ -522,5 +522,24 @@ const ZPN = (() => {
     return svg(760, 512, o);
   };
 
-  return { skodaPostup, skodaUjma, soustavaSoudu, druhyRizeni, opravneCivil, verejnaSprava, obecKraj, spravniStadia, prezkumSpravni, mpvMps, pravoEU, zalobyEU, poradiTitulu, predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
+  // ---- Spoluvlastnictví: potřebné většiny (Anna 3/6, Cyril 1/6, Boris 2/6) ----
+  const spoluvlVetsiny = () => {
+    const P = [['Anna ½', 3, 'fD'], ['Cyril ⅙', 1, 'fE'], ['Boris ⅓', 2, 'fW']], U = 70, X0 = 300;
+    const R = [
+      ['Běžná správa', 'drobná oprava, pojištění', 'víc než ½', 3, 2, 'Anna s Cyrilem mají ⅔, to stačí. Anna sama má přesně ½, a to je málo.'],
+      ['Významná záležitost', 'přestavba, změna účelu', 'aspoň ⅔', 4, 2, 'Anna s Cyrilem mají přesně ⅔, a to stačí. Anna s Borisem také.'],
+      ['Zatížení celé věci', 'služebnost cesty pro souseda', 'všichni', 6, 3, 'Chybí-li souhlas jediného z nich, třeba Cyrila, rozhodnutí neprojde.']
+    ];
+    let o = text(20, 20, 'O CO JDE', 'sm bd mu') + text(X0, 20, 'KDO HLASUJE PRO (podle velikosti podílu)', 'sm bd mu');
+    R.forEach(([h, s, t, n, k, e], i) => {
+      const y = 62 + i * 104; let x = X0;
+      o += text(20, y + 14, h, 'bd') + text(20, y + 32, s, 'sm mu');
+      P.forEach(([p, w, c], j) => { o += rect(x, y, w * U, 38, j < k ? c : 'pd') + text(x + w * U / 2, y + 24, p, 'c sm' + (j < k ? ' bd' : ' mu')); x += w * U; });
+      const m = X0 + n * U;
+      o += line(m, y - 10, m, y + 46, 'lA') + text(m, y - 15, t, (n === 6 ? 'e' : 'c') + ' sm bd tA') + text(X0, y + 62, e, 'sm');
+    });
+    return svg(760, 344, o);
+  };
+
+  return { spoluvlVetsiny, skodaPostup, skodaUjma, soustavaSoudu, druhyRizeni, opravneCivil, verejnaSprava, obecKraj, spravniStadia, prezkumSpravni, mpvMps, pravoEU, zalobyEU, poradiTitulu, predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
 })();
