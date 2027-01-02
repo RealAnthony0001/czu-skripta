@@ -110,7 +110,7 @@ main{min-width:0;width:100%;container-type:inline-size}
     var(--sh-book)}
 .layout>main{
   width:calc(100% - 48px);
-  max-width:calc(var(--reading-width,45em) + 132px);
+  max-width:calc(var(--reading-width,765px) + 132px);
   margin:22px auto 52px;
   padding:36px 56px 60px 76px}
 .layout>main:not(.topic){max-width:calc(765px + 132px)}
