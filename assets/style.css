@@ -3,49 +3,53 @@
 
 /* ── tokeny ─────────────────────────────────────────────── */
 :root,[data-theme=book-dark]{
-  --desk:#211c17;
-  --desk-glow:#312921;
-  --desk-edge:#171310;
-  --bg:#2f2923;--panel:#383129;--panel2:#2e2821;--card:#3f372e;
-  --line:#554b3e;--line2:#8d7e6b;--text:#ece2d0;--muted:#cbbda7;
-  --accent:#e89b74;--on:#241a13;
-  --def:#93c0e2;--law:#d6c680;--tip:#e0d5c1;--warn:#e6b466;
-  --bad:#ec9b94;--ex:#e4a2c0;--ok:#96d0a8;
-  --tint:18%;
-  --paper-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cpath d='M0 8h160M0 24h160M0 40h160M0 56h160M0 72h160M0 88h160M0 104h160M0 120h160M0 136h160M0 152h160' stroke='%23f5ead6' stroke-opacity='.022' stroke-width='.7'/%3E%3Cpath d='M0 16h160M0 48h160M0 80h160M0 112h160M0 144h160' stroke='%23110c07' stroke-opacity='.05' stroke-width='.6'/%3E%3Cg fill='%23f5ead6' fill-opacity='.032'%3E%3Ccircle cx='17' cy='11' r='.65'/%3E%3Ccircle cx='63' cy='29' r='.55'/%3E%3Ccircle cx='121' cy='19' r='.6'/%3E%3Ccircle cx='149' cy='53' r='.7'/%3E%3Ccircle cx='39' cy='67' r='.6'/%3E%3Ccircle cx='88' cy='77' r='.55'/%3E%3Ccircle cx='11' cy='103' r='.65'/%3E%3Ccircle cx='74' cy='119' r='.55'/%3E%3Ccircle cx='137' cy='97' r='.6'/%3E%3Ccircle cx='52' cy='143' r='.7'/%3E%3Ccircle cx='106' cy='149' r='.6'/%3E%3Ccircle cx='155' cy='131' r='.55'/%3E%3C/g%3E%3Cg fill='%230d0905' fill-opacity='.06'%3E%3Ccircle cx='28' cy='37' r='.6'/%3E%3Ccircle cx='97' cy='43' r='.7'/%3E%3Ccircle cx='141' cy='73' r='.55'/%3E%3Ccircle cx='61' cy='93' r='.65'/%3E%3Ccircle cx='115' cy='125' r='.6'/%3E%3Ccircle cx='23' cy='135' r='.55'/%3E%3C/g%3E%3C/svg%3E");
-  --desk-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M0 10h120M0 34h120M0 58h120M0 82h120M0 106h120' stroke='%23000' stroke-opacity='.045' stroke-width='1'/%3E%3Cpath d='M0 22h120M0 70h120M0 94h120' stroke='%23f0dec4' stroke-opacity='.018' stroke-width='.7'/%3E%3C/svg%3E");
-  --bar-bg:#2a241d;--side-bg:#2f2821;--side-edge:#4a4035;
-  --sheet-border:#594e40;--sheet-hi:rgba(255,244,224,.06);
-  --spine-sh:rgba(12,8,4,.34);--spine-hi:rgba(255,238,210,.055);
-  --edge1:#2e2821;--edge1l:#4e4437;--edge2:#27221c;--edge2l:#443b30;--edge3:#211d18;
-  --sh-book:0 20px 46px -18px rgba(8,5,2,.65),0 6px 16px -4px rgba(8,5,2,.38);
-  --sh-book-m:0 8px 20px -10px rgba(8,5,2,.55);
-  --sh-card:0 4px 12px -5px rgba(8,5,2,.5),0 1px 0 rgba(255,244,224,.04) inset;
-  --sh-bar:0 2px 10px -2px rgba(8,5,2,.55);
+  --desk:#14100d;
+  --desk-glow:#241c15;
+  --desk-edge:#0b0806;
+  --bg:#211d18;--panel:#28231d;--panel2:#201c17;--card:#302922;
+  --line:#443b31;--line2:#827360;--text:#e6dac4;--muted:#bcae98;
+  --accent:#e09168;--on:#1f1610;
+  --def:#8bb8dc;--law:#cbb973;--tip:#d9ccb6;--warn:#dea85a;
+  --bad:#e39089;--ex:#dc99b8;--ok:#8cc69f;
+  --tint:20%;
+  --paper-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cpath d='M0 6h180M0 18h180M0 30h180M0 42h180M0 54h180M0 66h180M0 78h180M0 90h180M0 102h180M0 114h180M0 126h180M0 138h180M0 150h180M0 162h180M0 174h180' stroke='%23f5e8cf' stroke-opacity='.026' stroke-width='.7'/%3E%3Cpath d='M0 12h180M0 36h180M0 60h180M0 84h180M0 108h180M0 132h180M0 156h180' stroke='%23080503' stroke-opacity='.08' stroke-width='.7'/%3E%3Cpath d='M24 0v180M96 0v180M152 0v180' stroke='%23f5e8cf' stroke-opacity='.014' stroke-width='.6'/%3E%3Cg fill='%23f5e8cf' fill-opacity='.04'%3E%3Ccircle cx='17' cy='11' r='.7'/%3E%3Ccircle cx='63' cy='29' r='.6'/%3E%3Ccircle cx='121' cy='19' r='.65'/%3E%3Ccircle cx='149' cy='53' r='.75'/%3E%3Ccircle cx='39' cy='67' r='.6'/%3E%3Ccircle cx='88' cy='77' r='.6'/%3E%3Ccircle cx='11' cy='103' r='.7'/%3E%3Ccircle cx='74' cy='119' r='.55'/%3E%3Ccircle cx='137' cy='97' r='.65'/%3E%3Ccircle cx='52' cy='143' r='.75'/%3E%3Ccircle cx='106' cy='149' r='.6'/%3E%3Ccircle cx='165' cy='131' r='.6'/%3E%3Ccircle cx='31' cy='167' r='.65'/%3E%3Ccircle cx='129' cy='171' r='.55'/%3E%3C/g%3E%3Cg fill='%23050301' fill-opacity='.11'%3E%3Ccircle cx='28' cy='37' r='.7'/%3E%3Ccircle cx='97' cy='43' r='.75'/%3E%3Ccircle cx='141' cy='73' r='.6'/%3E%3Ccircle cx='61' cy='93' r='.7'/%3E%3Ccircle cx='115' cy='125' r='.65'/%3E%3Ccircle cx='23' cy='135' r='.6'/%3E%3Ccircle cx='82' cy='15' r='.6'/%3E%3Ccircle cx='158' cy='109' r='.65'/%3E%3C/g%3E%3C/svg%3E");
+  --desk-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160' viewBox='0 0 240 160'%3E%3Cpath d='M0 12c40-3 80 4 120 0s80-4 120 1M0 38c50 4 100-5 150-1s60 3 90-1M0 68c45-2 95 3 145-1s65-3 95 2M0 98c55 3 110-4 165-1s50 2 75-1M0 128c40-3 85 4 130 0s75-3 110 1M0 152c60 2 115-3 180-1s40 2 60 0' fill='none' stroke='%23000' stroke-opacity='.22' stroke-width='1.4'/%3E%3Cpath d='M0 24c45 2 90-3 135 0s70 3 105-1M0 82c50-2 100 3 150 0s60-2 90 1M0 140c45 2 90-2 135 0s75 2 105-1' fill='none' stroke='%23e8cfa8' stroke-opacity='.022' stroke-width='.9'/%3E%3C/svg%3E");
+  --bar-bg:#211914;--side-bg:#221b15;--side-edge:#3f3328;--gold-line:rgba(218,178,112,.26);
+  --cover:#3b261d;--cover-hi:#54372a;--cover-edge:#241610;--cover-trim:#9d7c52;
+  --ribbon:#8f2b25;--ribbon-hi:#b33b33;--ribbon-lo:#5d1814;--ribbon-gold:rgba(222,188,128,.55);
+  --sheet-border:#4a3f33;--sheet-hi:rgba(255,240,214,.065);
+  --spine-deep:rgba(6,3,1,.58);--spine-sh:rgba(10,6,3,.38);--spine-hi:rgba(255,235,200,.065);
+  --edge1:#221d18;--edge1l:#3c3329;--edge2:#1d1914;--edge2l:#362d24;--edge3:#181410;--edge3l:#2f271f;--edge4:#14100d;
+  --sh-book:0 28px 60px -16px rgba(0,0,0,.85),0 10px 26px -6px rgba(0,0,0,.58);
+  --sh-book-m:0 12px 26px -8px rgba(0,0,0,.72);
+  --sh-card:0 5px 14px -5px rgba(0,0,0,.65),0 1px 0 rgba(255,242,216,.05) inset;
+  --sh-bar:0 4px 16px -2px rgba(0,0,0,.72);
   --serif:"Literata","Noto Sans","Noto Sans Math",Georgia,serif;--sans:"Noto Sans","Noto Sans Math",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono","Noto Sans Math",ui-monospace,SFMono-Regular,Menlo,monospace;
   --reading-size:17px;--reading-leading:1.6;--reading-font:var(--serif);
   --r:2px;--top:48px;--ease:cubic-bezier(.2,.7,.3,1);
   color-scheme:dark}
 [data-theme=book-light]{
-  --desk:#d7ccba;
-  --desk-glow:#e5dccb;
-  --desk-edge:#c3b59d;
+  --desk:#cfc2ad;
+  --desk-glow:#e1d7c5;
+  --desk-edge:#b9a990;
   --bg:#efe5d0;--panel:#f8f1e2;--panel2:#ede3ce;--card:#fcf7ec;
   --line:#d2c3a7;--line2:#8d7b60;--text:#291f16;--muted:#5a4b3c;
   --accent:#8c2c16;--on:#fbf6ea;
   --def:#154a75;--law:#54460e;--tip:#362a20;--warn:#754004;
   --bad:#891922;--ex:#7b1f4c;--ok:#135730;
   --tint:13%;
-  --paper-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cpath d='M0 8h160M0 24h160M0 40h160M0 56h160M0 72h160M0 88h160M0 104h160M0 120h160M0 136h160M0 152h160' stroke='%23684c28' stroke-opacity='.028' stroke-width='.7'/%3E%3Cpath d='M0 16h160M0 48h160M0 80h160M0 112h160M0 144h160' stroke='%23ffffff' stroke-opacity='.18' stroke-width='.6'/%3E%3Cg fill='%235a4122' fill-opacity='.038'%3E%3Ccircle cx='17' cy='11' r='.65'/%3E%3Ccircle cx='63' cy='29' r='.55'/%3E%3Ccircle cx='121' cy='19' r='.6'/%3E%3Ccircle cx='149' cy='53' r='.7'/%3E%3Ccircle cx='39' cy='67' r='.6'/%3E%3Ccircle cx='88' cy='77' r='.55'/%3E%3Ccircle cx='11' cy='103' r='.65'/%3E%3Ccircle cx='74' cy='119' r='.55'/%3E%3Ccircle cx='137' cy='97' r='.6'/%3E%3Ccircle cx='52' cy='143' r='.7'/%3E%3Ccircle cx='106' cy='149' r='.6'/%3E%3Ccircle cx='155' cy='131' r='.55'/%3E%3C/g%3E%3Cg fill='%23fffaf0' fill-opacity='.25'%3E%3Ccircle cx='28' cy='37' r='.6'/%3E%3Ccircle cx='97' cy='43' r='.7'/%3E%3Ccircle cx='141' cy='73' r='.55'/%3E%3Ccircle cx='61' cy='93' r='.65'/%3E%3Ccircle cx='115' cy='125' r='.6'/%3E%3Ccircle cx='23' cy='135' r='.55'/%3E%3C/g%3E%3C/svg%3E");
-  --desk-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M0 10h120M0 34h120M0 58h120M0 82h120M0 106h120' stroke='%235a4122' stroke-opacity='.032' stroke-width='1'/%3E%3Cpath d='M0 22h120M0 70h120M0 94h120' stroke='%23ffffff' stroke-opacity='.1' stroke-width='.7'/%3E%3C/svg%3E");
-  --bar-bg:#ebe0ca;--side-bg:#f1e7d3;--side-edge:#cbbba0;
-  --sheet-border:#c9b89c;--sheet-hi:rgba(255,253,245,.85);
-  --spine-sh:rgba(76,54,28,.16);--spine-hi:rgba(255,253,246,.55);
-  --edge1:#eee3ce;--edge1l:#c8b698;--edge2:#e5d8c0;--edge2l:#beaa8c;--edge3:#dbccb0;
-  --sh-book:0 20px 44px -18px rgba(56,38,18,.34),0 6px 14px -4px rgba(56,38,18,.14);
-  --sh-book-m:0 8px 18px -10px rgba(56,38,18,.26);
-  --sh-card:0 3px 10px -4px rgba(56,38,18,.22),0 1px 0 rgba(255,253,246,.8) inset;
-  --sh-bar:0 2px 10px -2px rgba(56,38,18,.18);
+  --paper-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cpath d='M0 6h180M0 18h180M0 30h180M0 42h180M0 54h180M0 66h180M0 78h180M0 90h180M0 102h180M0 114h180M0 126h180M0 138h180M0 150h180M0 162h180M0 174h180' stroke='%23684c28' stroke-opacity='.032' stroke-width='.7'/%3E%3Cpath d='M0 12h180M0 36h180M0 60h180M0 84h180M0 108h180M0 132h180M0 156h180' stroke='%23ffffff' stroke-opacity='.22' stroke-width='.6'/%3E%3Cpath d='M24 0v180M96 0v180M152 0v180' stroke='%23684c28' stroke-opacity='.016' stroke-width='.6'/%3E%3Cg fill='%235a4122' fill-opacity='.044'%3E%3Ccircle cx='17' cy='11' r='.7'/%3E%3Ccircle cx='63' cy='29' r='.6'/%3E%3Ccircle cx='121' cy='19' r='.65'/%3E%3Ccircle cx='149' cy='53' r='.75'/%3E%3Ccircle cx='39' cy='67' r='.6'/%3E%3Ccircle cx='88' cy='77' r='.6'/%3E%3Ccircle cx='11' cy='103' r='.7'/%3E%3Ccircle cx='74' cy='119' r='.55'/%3E%3Ccircle cx='137' cy='97' r='.65'/%3E%3Ccircle cx='52' cy='143' r='.75'/%3E%3Ccircle cx='106' cy='149' r='.6'/%3E%3Ccircle cx='165' cy='131' r='.6'/%3E%3C/g%3E%3Cg fill='%23fffaf0' fill-opacity='.28'%3E%3Ccircle cx='28' cy='37' r='.7'/%3E%3Ccircle cx='97' cy='43' r='.75'/%3E%3Ccircle cx='141' cy='73' r='.6'/%3E%3Ccircle cx='61' cy='93' r='.7'/%3E%3Ccircle cx='115' cy='125' r='.65'/%3E%3C/g%3E%3C/svg%3E");
+  --desk-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='160' viewBox='0 0 240 160'%3E%3Cpath d='M0 12c40-3 80 4 120 0s80-4 120 1M0 38c50 4 100-5 150-1s60 3 90-1M0 68c45-2 95 3 145-1s65-3 95 2M0 98c55 3 110-4 165-1s50 2 75-1M0 128c40-3 85 4 130 0s75-3 110 1M0 152c60 2 115-3 180-1s40 2 60 0' fill='none' stroke='%235a4122' stroke-opacity='.075' stroke-width='1.3'/%3E%3Cpath d='M0 24c45 2 90-3 135 0s70 3 105-1M0 82c50-2 100 3 150 0s60-2 90 1M0 140c45 2 90-2 135 0s75 2 105-1' fill='none' stroke='%23fff8ec' stroke-opacity='.16' stroke-width='.9'/%3E%3C/svg%3E");
+  --bar-bg:#e8dcc6;--side-bg:#ede2cc;--side-edge:#c3b193;--gold-line:rgba(140,98,42,.22);
+  --cover:#5c3828;--cover-hi:#754a36;--cover-edge:#3d2419;--cover-trim:#c8a873;
+  --ribbon:#9e2a22;--ribbon-hi:#c23c32;--ribbon-lo:#681712;--ribbon-gold:rgba(244,216,158,.72);
+  --sheet-border:#c4b192;--sheet-hi:rgba(255,253,245,.9);
+  --spine-deep:rgba(62,40,18,.28);--spine-sh:rgba(76,54,28,.16);--spine-hi:rgba(255,253,246,.62);
+  --edge1:#ede2cc;--edge1l:#c3b090;--edge2:#e4d6bc;--edge2l:#b9a484;--edge3:#dbccb0;--edge3l:#ae9876;--edge4:#d1c0a2;
+  --sh-book:0 24px 52px -16px rgba(48,30,12,.42),0 8px 20px -6px rgba(48,30,12,.22);
+  --sh-book-m:0 10px 22px -8px rgba(48,30,12,.34);
+  --sh-card:0 4px 12px -4px rgba(56,38,18,.25),0 1px 0 rgba(255,253,246,.85) inset;
+  --sh-bar:0 3px 12px -2px rgba(56,38,18,.22);
   color-scheme:light}
 /* tinty se míchají v oklab: oklch by odstín stočilo k modré barvě panelu a výplně diagramů by splynuly */
 :root,[data-theme]{
@@ -77,44 +81,87 @@ button:disabled{opacity:.4;cursor:default;border-color:var(--line2);color:var(--
 button.lnk{border:0;background:none;padding:0;min-height:24px;color:var(--muted);font:inherit}button.lnk:hover{color:var(--accent)}button.lnk.on{background:none;color:var(--ok)}
 input,select{font-family:inherit}
 
-/* ── horní lišta: záhlaví svázané knihy ─────────────────── */
-.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:0 20px;height:var(--top);background-color:var(--bar-bg);background-image:var(--paper-tex);border-bottom:1px solid var(--side-edge);box-shadow:var(--sh-bar),inset 0 -1px 0 var(--sheet-hi)}
+/* ── horní lišta: kožený / plátěný hřbet knihy ───────────── */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:0 20px;height:var(--top);
+  background-color:var(--bar-bg);
+  background-image:var(--paper-tex),linear-gradient(to bottom,rgba(255,244,224,.045) 0%,transparent 45%,rgba(0,0,0,.16) 100%);
+  border-bottom:1px solid var(--side-edge);
+  box-shadow:var(--sh-bar),inset 0 -1px 0 var(--gold-line)}
 .top h1{font:500 14px/1.2 var(--sans);margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:0}
 .top h1 a{text-decoration:none;color:var(--muted)}.top h1 a:hover{color:var(--text)}.top h1 a:last-of-type{color:var(--text);font-weight:600}
 .top .code{font:12px var(--mono);color:var(--muted);margin-left:10px}
 .top h1 .ver{display:block;font:10.5px/1.2 var(--mono);color:var(--muted);margin-top:1px;font-weight:400}
 .top button,.top #q,.top .week{height:30px}
-.top #q{flex:0 1 300px;min-width:0;padding:0 10px;border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);color:var(--text);font-size:13px;box-shadow:inset 0 1px 2px rgba(0,0,0,.14)}
+.top #q{flex:0 1 300px;min-width:0;padding:0 10px;border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);color:var(--text);font-size:13px;box-shadow:inset 0 1px 3px rgba(0,0,0,.22)}
 .top #q::placeholder{color:var(--muted)}.top #q:focus{outline:none;border-color:var(--accent)}
 .top #sbtn{display:none}
-.top .week{display:inline-flex;align-items:center;flex:none;font:600 11.5px var(--mono);padding:2px 9px;background:var(--accent);color:var(--on);border-radius:2px;white-space:nowrap;box-shadow:inset 0 -1px 0 rgba(0,0,0,.18),0 1px 2px rgba(0,0,0,.22)}
+.top .week{display:inline-flex;align-items:center;flex:none;font:600 11.5px var(--mono);padding:2px 9px;background:linear-gradient(to bottom,var(--ribbon-hi),var(--ribbon));color:#fbf4e6;border-radius:2px;white-space:nowrap;box-shadow:inset 0 1px 0 var(--ribbon-gold),inset 0 -1px 0 var(--ribbon-lo),0 2px 4px rgba(0,0,0,.32)}
 .burger{display:none}
 
-/* ── rozvržení: předsádka s obsahem | list knihy na stole ─ */
+/* ── rozvržení: předsádka s obsahem | vázaná kniha na stole ─ */
 .layout{display:grid;grid-template-columns:256px minmax(0,1fr);align-items:start}
 main{min-width:0;width:100%;container-type:inline-size}
 .layout>main,.home{
+  position:relative;
   background-color:var(--panel);
-  background-image:var(--paper-tex),linear-gradient(to right,var(--spine-sh) 0,var(--spine-hi) 14px,transparent 34px,transparent calc(100% - 26px),var(--spine-sh) 100%);
+  background-image:
+    var(--paper-tex),
+    /* vlevo plastický ohyb u vazby + náznak protější stránky; vpravo měkké světlo u ořízky */
+    linear-gradient(to right,
+      var(--spine-deep) 0,
+      var(--spine-sh) 7px,
+      var(--spine-hi) 18px,
+      rgba(255,245,220,.018) 28px,
+      transparent 52px,
+      transparent calc(100% - 34px),
+      var(--spine-hi) calc(100% - 14px),
+      var(--spine-sh) 100%);
   border:1px solid var(--sheet-border);
-  border-radius:2px 4px 4px 2px;
+  border-radius:2px 5px 5px 2px;
+  /* bohatá ořízka stránek vpravo a dole + přesahující pevná kožená/plátěná deska + vržený stín na stůl */
   box-shadow:
-    inset 1px 0 0 var(--sheet-hi),
-    inset 0 1px 0 var(--sheet-hi),
+    inset 2px 0 0 var(--spine-deep),
+    inset 1px 1px 0 var(--sheet-hi),
+    /* naznačený blok dalších listů (ořízka) */
     1px 0 0 var(--edge1l),
-    4px 1px 0 var(--edge1),
-    5px 2px 0 var(--edge1l),
-    8px 3px 0 var(--edge2),
-    9px 4px 0 var(--edge2l),
-    12px 5px 0 var(--edge3),
+    3px 1px 0 var(--edge1),
+    4px 2px 0 var(--edge1l),
+    6px 3px 0 var(--edge2),
+    7px 4px 0 var(--edge2l),
+    9px 5px 0 var(--edge3),
+    10px 6px 0 var(--edge3l),
+    12px 7px 0 var(--edge4),
+    /* tvrdé knižní desky vyčnívající pod blokem stránek */
+    -5px 8px 0 -2px var(--cover),
+    17px 11px 0 -1px var(--cover),
+    18px 12px 0 var(--cover-edge),
+    /* stín desek na dřevěném stole */
     var(--sh-book)}
+/* červená tkaná záložková stuha s vykrojeným koncem vyčnívající u horní hrany */
+.layout>main::before,.home::before{
+  content:"";position:absolute;top:-1px;right:34px;width:22px;height:52px;pointer-events:none;z-index:2;
+  background:
+    linear-gradient(to right,var(--ribbon-lo) 0,var(--ribbon) 22%,var(--ribbon-hi) 48%,var(--ribbon) 78%,var(--ribbon-lo) 100%);
+  border-inline:1px solid var(--ribbon-lo);
+  box-shadow:
+    inset 3px 0 0 -2px var(--ribbon-gold),
+    inset -3px 0 0 -2px var(--ribbon-gold),
+    -2px 4px 7px rgba(0,0,0,.38),
+    2px 4px 7px rgba(0,0,0,.22);
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
+/* vlevo na otevřené knize tenká naznačená hrana protější levé stránky */
+.layout>main::after,.home::after{
+  content:"";position:absolute;top:1px;bottom:-3px;left:-11px;width:10px;pointer-events:none;
+  background:linear-gradient(to left,var(--edge1l) 0,var(--edge1) 35%,var(--edge2l) 65%,var(--edge3) 100%);
+  border:1px solid var(--cover-edge);border-right:0;border-radius:3px 0 0 3px;
+  box-shadow:-2px 2px 6px rgba(0,0,0,.35)}
 .layout>main{
-  width:calc(100% - 48px);
+  width:calc(100% - 68px);
   max-width:calc(var(--reading-width,765px) + 132px);
-  margin:22px auto 52px;
-  padding:36px 56px 60px 76px}
+  margin:22px auto 58px;
+  padding:42px 56px 64px 76px}
 .layout>main:not(.topic){max-width:calc(765px + 132px)}
-nav.side{position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100dvh - var(--top));display:flex;flex-direction:column;border-right:1px solid var(--side-edge);font-size:13.5px;background-color:var(--side-bg);background-image:var(--paper-tex),linear-gradient(to left,var(--spine-sh) 0,transparent 14px);box-shadow:2px 0 14px -6px rgba(0,0,0,.3)}
+nav.side{position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100dvh - var(--top));display:flex;flex-direction:column;border-right:1px solid var(--side-edge);font-size:13.5px;background-color:var(--side-bg);background-image:var(--paper-tex),linear-gradient(to left,var(--spine-deep) 0,transparent 16px);box-shadow:inset -1px 0 0 var(--gold-line),3px 0 18px -6px rgba(0,0,0,.45)}
 .shead{flex:none;padding:14px 0 8px}
 .snav{position:relative;flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 0 calc(28px + env(safe-area-inset-bottom))}
 nav.side a{display:flex;gap:8px;align-items:baseline;padding:3px 14px 3px 18px;text-decoration:none;color:var(--text);line-height:1.4}
@@ -133,7 +180,7 @@ nav.side .grp{font:600 12px var(--sans);color:var(--muted);margin:14px 18px 4px}
 @media(hover:hover){.toc a:hover{color:var(--text)!important}}.toc a.act{color:var(--text)!important;box-shadow:inset 2px 0 var(--accent)}.toc a.act span{color:var(--accent)}
 
 /* ── hlavička stránky ───────────────────────────────────── */
-.crumb,.bc{color:var(--muted);font:13px var(--sans);margin-bottom:8px}.crumb a,.bc a{color:var(--muted);text-decoration:none}.crumb a:hover,.bc a:hover{color:var(--accent)}
+.crumb,.bc{color:var(--muted);font:13px var(--sans);margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--line);padding-right:34px}.crumb a,.bc a{color:var(--muted);text-decoration:none}.crumb a:hover,.bc a:hover{color:var(--accent)}
 .bc span{font-family:var(--mono);font-size:12px;margin-left:6px}
 .hero{margin-bottom:20px}
 .hero h2{font-size:32px;line-height:1.1;margin:0 0 6px;font-weight:600}
@@ -314,13 +361,14 @@ details.qa summary:hover{color:var(--accent)}
 details.qa summary::before{content:"+";font:500 15px/1.3 var(--mono);color:var(--muted);flex:none;width:12px}
 details.qa[open] summary::before{content:"–";color:var(--accent)}
 details.qa .a{padding:0 0 10px 24px;font:var(--reading-size)/var(--reading-leading) var(--reading-font);max-width:calc(41em + 24px)}
-.fc{background-color:var(--card);background-image:var(--paper-tex);border:1px solid var(--line2);border-top:2.5px solid var(--accent);padding:16px 20px 18px;margin:12px 0 18px;border-radius:2px;box-shadow:var(--sh-card)}
+.fc{position:relative;background-color:var(--card);background-image:var(--paper-tex),repeating-linear-gradient(to bottom,transparent 0,transparent 27px,color-mix(in oklab,var(--line) 42%,transparent) 27px,color-mix(in oklab,var(--line) 42%,transparent) 28px);border:1px solid var(--line2);border-top:2px solid var(--ribbon);padding:16px 20px 18px 26px;margin:12px 0 18px;border-radius:2px;box-shadow:inset 4px 0 0 color-mix(in oklab,var(--ribbon) 42%,transparent),var(--sh-card)}
 .fc .cnt{font:12px var(--mono);color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between}
 .fc .q{font:600 20px/1.35 var(--sans);font-stretch:90%;margin-bottom:14px}
 .fc .a{font:var(--reading-size)/var(--reading-leading) var(--reading-font);max-width:41em;margin:0 0 14px;padding-left:16px;border-left:2px solid var(--ok)}
 .fc .yes{border-color:var(--ok);color:var(--ok)}.fc .no{border-color:var(--bad);color:var(--bad)}
 .fc .yes::before{content:"✔"}.fc .no::before{content:"✘"}
-.pager{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px;border-top:3px double var(--line2);padding-top:12px;font:15px/1.4 var(--sans)}
+.pager{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:44px;border-top:3px double var(--line2);padding-top:16px;font:15px/1.4 var(--sans)}
+.pager::before{content:"§";position:absolute;top:-13px;left:50%;transform:translateX(-50%);padding:0 10px;background:var(--panel);color:var(--accent);font:600 13px/20px var(--serif)}
 .pager a{text-decoration:none;color:var(--text);font-weight:600}.pager a:hover{color:var(--accent)}
 .pager a span{display:block;font:400 12.5px var(--sans);color:var(--muted)}.pager .nx{text-align:right}
 .qz-opts{display:grid;gap:6px;margin-bottom:12px}.qz-o{text-align:left;justify-content:flex-start;display:flex;gap:12px;padding:9px 12px;font-size:14.5px;font-weight:400;background:var(--panel);border-color:var(--line2)}.qz-o b{font-family:var(--mono);color:var(--accent)}
@@ -345,20 +393,31 @@ details.qa .a{padding:0 0 10px 24px;font:var(--reading-size)/var(--reading-leadi
 .tcard .vbadge{font:600 11px var(--mono);color:var(--def)}
 /* rejstřík předmětu: jeden sloupec, čísla vlevo, počty vpravo */
 /* kořenový rozcestník: otevřený obsah učebnice se svazky předmětů */
-.home{max-width:1040px;width:calc(100% - 48px);margin:24px auto 64px;padding:28px 40px 44px}
+.home{max-width:1040px;width:calc(100% - 72px);margin:24px auto 68px;padding:34px 44px 48px 54px}
 /* rozcestník: řazení předmětů – textové odkazy, vybraný podtržený, šipka = směr */
-.sortbar{font:12.5px var(--sans);color:var(--muted);margin:0 0 12px;display:flex;align-items:center;gap:6px}
+.sortbar{font:12.5px var(--sans);color:var(--muted);margin:0 0 14px;padding-bottom:8px;padding-right:34px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px}
 .sortbar button.lnk{font:inherit}.sortbar button.lnk.sel{color:var(--text);text-decoration:underline;text-underline-offset:3px}.sortbar button.lnk.sel::after{content:attr(data-dir);margin-left:3px;font-size:11px;color:var(--muted)}
-/* rozcestník: karta předmětu = svazek/štítkový list na papíře (hřbet vlevo, kód | název + popis | kresba) */
-.grid.tlist.subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;border-top:0}
-.subjects .tcard{--h:250;--sc:oklch(0.76 0.095 var(--h));
-  grid-template-columns:68px minmax(0,1fr)!important;gap:1px 12px!important;padding:10px 122px 10px 14px!important;align-items:baseline;
-  background-color:color-mix(in oklab,var(--sc) 8%,var(--card));background-image:var(--paper-tex);
-  overflow:hidden;border:1px solid color-mix(in oklab,var(--sc) 36%,var(--line))!important;border-left:5px solid var(--sc)!important;border-radius:2px 3px 3px 2px;
-  box-shadow:var(--sh-card);transition:border-color .15s var(--ease),background-color .15s var(--ease),transform .15s var(--ease)}
-.subjects .tcard:hover{border-color:var(--sc)!important;background-color:color-mix(in oklab,var(--sc) 14%,var(--card))}
+/* rozcestník: karta předmětu = malá vázaná kniha (plastický hřbet s vazy vlevo, papírová deska, ořízka vpravo) */
+.grid.tlist.subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;border-top:0}
+.subjects .tcard{--h:250;--sc:oklch(0.72 0.095 var(--h));
+  grid-template-columns:68px minmax(0,1fr)!important;gap:1px 12px!important;padding:11px 122px 11px 18px!important;align-items:baseline;
+  background-color:color-mix(in oklab,var(--sc) 9%,var(--card));
+  background-image:
+    var(--paper-tex),
+    /* plastický ohyb/žebrování hřbetu vlevo */
+    linear-gradient(to right,
+      color-mix(in oklab,var(--sc) 55%,#000) 0,
+      var(--sc) 5px,
+      color-mix(in oklab,var(--sc) 65%,#fff) 8px,
+      color-mix(in oklab,var(--sc) 45%,#000) 11px,
+      rgba(0,0,0,.18) 12px,
+      transparent 20px);
+  overflow:hidden;border:1px solid color-mix(in oklab,var(--sc) 38%,var(--line))!important;border-left:1px solid color-mix(in oklab,var(--sc) 55%,#000)!important;border-radius:2px 4px 4px 2px;
+  box-shadow:inset 0 1px 0 var(--sheet-hi),inset -2px 0 0 var(--edge1l),2px 2px 0 var(--edge1),3px 3px 0 var(--cover-edge),var(--sh-card);
+  transition:border-color .15s var(--ease),background-color .15s var(--ease),transform .15s var(--ease)}
+.subjects .tcard:hover{border-color:var(--sc)!important;background-color:color-mix(in oklab,var(--sc) 15%,var(--card));transform:translateY(-1px)}
 .subjects .tcard:hover b{color:var(--sc)!important}
-[data-theme=book-light] .subjects .tcard{--sc:oklch(0.46 0.14 var(--h));background-color:color-mix(in oklab,var(--sc) 6%,var(--card))}
+[data-theme=book-light] .subjects .tcard{--sc:oklch(0.46 0.14 var(--h));background-color:color-mix(in oklab,var(--sc) 7%,var(--card))}
 .subjects .tcard .n{display:none}
 .subjects .tcard .lecs{grid-column:1;grid-row:1;justify-content:flex-start;padding-top:0}
 .subjects .tcard .lec{border:0;background:none;padding:0;font:600 12.5px var(--mono);color:var(--sc)}
@@ -477,12 +536,12 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 
 
 /* ── abstraktní diagramy (DG, vše mimo svg.nv): silnější hrany a obrysy (styl z cvut-skripta) ─ */
-:root,[data-theme=book-dark]{--dvs:#a59782}[data-theme=book-light]{--dvs:#665847}
+:root,[data-theme=book-dark]{--dvs:#9b8c78}[data-theme=book-light]{--dvs:#665847}
 .dg svg:not(.nv) circle{stroke-width:2}.dg svg:not(.nv) rect.b,.dg svg:not(.nv) rect.fA,.dg svg:not(.nv) rect.fD,.dg svg:not(.nv) rect.fW,.dg svg:not(.nv) rect.fE{stroke-width:1.4}.dg svg:not(.nv) .b{stroke:var(--dvs)}
 .dg svg:not(.nv) .ln{stroke:var(--dvs);stroke-width:2;stroke-linecap:round}.dg svg:not(.nv) .lA,.dg svg:not(.nv) .lD,.dg svg:not(.nv) .lW{stroke-width:2.3;stroke-linecap:round}
 
 /* ── realistické ilustrace (assets/dg-net.js, NET – převzato z cvut-skripta) ─ */
-:root,[data-theme=book-dark]{--dvb:#473e34;--dvf:#3a322a;--dvs:#a59782;--dvo:#231d17;--scr:#23201b;--scrt:#a8dec0}
+:root,[data-theme=book-dark]{--dvb:#383028;--dvf:#2c251f;--dvs:#9b8c78;--dvo:#17120e;--scr:#181511;--scrt:#a2dab9}
 [data-theme=book-light]{--dvb:#e8dec9;--dvf:#d3c5aa;--dvs:#665847;--dvo:#3f3326;--scr:#2d251d;--scrt:#c8ecd7}
 .dg svg.nv{font:13px var(--sans)}
 .nv .nv-ar{fill:none;stroke-linecap:round;stroke-linejoin:round}.nv .nv-ds{stroke-dasharray:6 5}
@@ -555,12 +614,20 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
   nav.side{position:fixed;z-index:15;left:0;top:var(--top);bottom:0;height:auto;width:300px;max-width:88vw;transform:translateX(-100%);transition:transform .16s var(--ease);border-right:1px solid var(--line2)}
   body.nav nav.side{transform:none}
   .layout>main,.home{
-    width:calc(100% - 12px);
+    width:calc(100% - 20px);
     max-width:none;
-    margin:8px 6px 28px;
-    padding:18px 14px 36px;
+    margin:10px 12px 30px 8px;
+    padding:24px 14px 36px;
     background-image:var(--paper-tex),linear-gradient(to right,var(--spine-sh) 0,transparent 12px,transparent calc(100% - 10px),var(--spine-sh) 100%);
-    box-shadow:inset 1px 0 0 var(--sheet-hi),1px 0 0 var(--edge1l),3px 1px 0 var(--edge1),var(--sh-book-m)}
+    box-shadow:
+      inset 1px 0 0 var(--sheet-hi),
+      1px 0 0 var(--edge1l),
+      3px 1px 0 var(--edge1),
+      4px 2px 0 var(--edge2l),
+      7px 4px 0 -1px var(--cover),
+      var(--sh-book-m)}
+  .layout>main::before,.home::before{right:14px;width:16px;height:36px}
+  .layout>main::after,.home::after{display:none}
   .layout>main:not(.topic){max-width:none}
   article h3 .sn{position:static;margin:0 8px 0 0;vertical-align:2px}
   .hero h2{font-size:28px}
@@ -632,10 +699,10 @@ body:not(:has(main.topic)) .focus-option{display:none}
 .focus-reading main.topic{margin-inline:auto}
 
 /* Kontrast diagramů. Obrys pod písmem oddělí popisek i od křížící se hrany. */
-.dg{--dvs:#a59782;--line2:var(--dvs)}
+.dg{--dvs:#9b8c78;--line2:var(--dvs)}
 [data-theme=book-dark] .dg{
-  --accent-s:color-mix(in oklab,#e89b74 20%,var(--panel));--def-s:color-mix(in oklab,#66a6d8 20%,var(--panel));
-  --warn-s:color-mix(in oklab,#e09f42 22%,var(--panel));--ex-s:color-mix(in oklab,#d879a5 20%,var(--panel));--ok-s:color-mix(in oklab,#62ba82 20%,var(--panel))}
+  --accent-s:color-mix(in oklab,#e09168 22%,var(--panel));--def-s:color-mix(in oklab,#62a2d6 22%,var(--panel));
+  --warn-s:color-mix(in oklab,#dc9a3d 24%,var(--panel));--ex-s:color-mix(in oklab,#d676a2 22%,var(--panel));--ok-s:color-mix(in oklab,#5eb67e 22%,var(--panel))}
 [data-theme=book-light] .dg{ /* výplně boxů: tinta vlastní barvy, na kterou odkazují popisky */
   --accent-s:color-mix(in oklab,#c94426 17%,var(--panel));--def-s:color-mix(in oklab,#1f72b8 17%,var(--panel));
   --warn-s:color-mix(in oklab,#d98200 21%,var(--panel));--ex-s:color-mix(in oklab,#b8347f 17%,var(--panel));--ok-s:color-mix(in oklab,#169250 17%,var(--panel))}
@@ -667,6 +734,7 @@ body:not(:has(main.topic)) .focus-option{display:none}
   .layout>main,.home{
     width:auto!important;max-width:none!important;margin:0!important;padding:0!important;
     border:0!important;box-shadow:none!important;background:#fff!important;border-radius:0!important}
+  .layout>main::before,.layout>main::after,.home::before,.home::after,.pager::before{display:none!important}
   .layout>main:not(.topic)>*,article{max-width:none!important}
   article h3 .sn{position:static;margin:0 8px 0 0}
   .box,.fig,.tbl,.fc,.qz-o{break-inside:avoid;box-shadow:none!important;background-image:none!important}
