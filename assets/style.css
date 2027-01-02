@@ -112,23 +112,11 @@ main{min-width:0;width:100%;container-type:inline-size}
 .layout>main,.home{
   position:relative;
   background-color:var(--panel);
-  background-image:
-    var(--paper-tex),
-    /* vlevo plastický ohyb u vazby + náznak protější stránky; vpravo měkké světlo u ořízky */
-    linear-gradient(to right,
-      var(--spine-deep) 0,
-      var(--spine-sh) 7px,
-      var(--spine-hi) 18px,
-      rgba(255,245,220,.018) 28px,
-      transparent 52px,
-      transparent calc(100% - 34px),
-      var(--spine-hi) calc(100% - 14px),
-      var(--spine-sh) 100%);
+  background-image:var(--paper-tex);
   border:1px solid var(--sheet-border);
   border-radius:2px 5px 5px 2px;
   /* bohatá ořízka stránek vpravo a dole + přesahující pevná kožená/plátěná deska + vržený stín na stůl */
   box-shadow:
-    inset 2px 0 0 var(--spine-deep),
     inset 1px 1px 0 var(--sheet-hi),
     /* naznačený blok dalších listů (ořízka) */
     1px 0 0 var(--edge1l),
@@ -679,7 +667,7 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
     max-width:none;
     margin:10px 12px 30px 8px;
     padding:24px 14px 36px;
-    background-image:var(--paper-tex),linear-gradient(to right,var(--spine-sh) 0,transparent 12px,transparent calc(100% - 10px),var(--spine-sh) 100%);
+    background-image:var(--paper-tex);
     box-shadow:
       inset 1px 0 0 var(--sheet-hi),
       1px 0 0 var(--edge1l),
