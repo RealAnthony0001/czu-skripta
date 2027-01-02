@@ -495,5 +495,32 @@ const ZPN = (() => {
     return svg(760, 224, o);
   };
 
-  return { soustavaSoudu, druhyRizeni, opravneCivil, verejnaSprava, obecKraj, spravniStadia, prezkumSpravni, mpvMps, pravoEU, zalobyEU, poradiTitulu, predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
+  // ---- Újma × škoda × nemajetková újma ----
+  const skodaUjma = () => svg(760, 300,
+    rect(10, 10, 740, 210, 'pd') + text(380, 32, 'ÚJMA – každá ztráta, kterou člověk utrpí', 'c bd') +
+    rect(26, 46, 444, 160, 'fD') + text(248, 68, 'ŠKODA = majetková újma', 'c bd tD') + text(248, 86, 'dá se vyčíslit v penězích; hradí se při splnění podmínek vždy', 'c sm mu') +
+    card(40, 100, 200, 92, 'b', 'Skutečná škoda', ['o kolik se majetek zmenšil', 'oprava taxíku 30 000 Kč']) + card(256, 100, 200, 92, 'b', 'Ušlý zisk', ['o kolik majetek nepřibyl', '10 dnů bez jízd 20 000 Kč']) +
+    rect(486, 46, 248, 160, 'fE') + text(610, 68, 'NEMAJETKOVÁ ÚJMA', 'c bd tE') + rows(610, 92, ['bolest, strach, čest,', 'soukromí, ztráta blízkého'], 'c sm') + rows(610, 144, ['hradí se, jen když to stanoví', 'zákon, nebo si to strany', 'ujednaly'], 'c sm mu') +
+    line(248, 206, 248, 246, 'ln', 'end') + line(610, 206, 610, 246, 'ln', 'end') +
+    box(26, 248, 444, 44, 'b', 'oprava nebo náhradní věc, v praxi většinou peníze') + box(486, 248, 248, 44, 'b', 'omluva nebo peníze'));
+
+  // ---- Odpovědnost za škodu: rozhodovací postup ----
+  const skodaPostup = () => {
+    const Q = [['1 Porušil povinnost?', 'nebo jde o zákonnou výjimku (zvíře, provoz auta)', ['např. šlo o nutnou obranu', 'nebo krajní nouzi']], ['2 Vznikla újma?', 'majetková, nebo nemajetková', ['není co nahrazovat']], ['3 Vznikla právě kvůli tomu?', 'příčinná souvislost', ['stalo by se to', 'i bez něj']]];
+    let o = rect(540, 12, 200, 218, 'b') + text(640, 34, 'ŠKŮDCE NEPLATÍ', 'c bd');
+    Q.forEach(([h, s, r], i) => {
+      const y = 12 + i * 80;
+      o += box(20, y, 330, 54, 'b', h, s) + line(350, y + 32, 538, y + 32, 'ln', 'end') + text(444, y + 25, 'NE', 'c sm bd') + rows(640, y + (r.length > 1 ? 52 : 36) - (i === 2 ? 20 : 0), r, 'c sm mu') +
+        line(185, y + 54, 185, y + 78, 'ln', 'end') + text(195, y + 71, 'ANO', 'sm bd');
+    });
+    o += box(20, 252, 330, 54, 'b', '4 Záleží na zavinění?', 'podle toho, o jaký případ jde') +
+      line(185, 306, 185, 344, 'ln', 'end') + text(195, 329, 'ANO – obecné pravidlo', 'sm bd') + path('M350,279 H575 V344', 'ln', 'end') + text(585, 318, 'NE – zákonné', 'sm bd') + text(585, 334, 'výjimky', 'sm bd') +
+      card(20, 346, 330, 72, 'fW', 'Subjektivní odpovědnost', ['porušil-li zákon, nedbalost se předpokládá;', 'škůdce musí dokázat, že škodu nezavinil']) +
+      card(410, 346, 330, 72, 'fE', 'Objektivní odpovědnost', ['smlouva, provoz auta, zvíře, vada výrobku;', 'zprostí ho jen důvod ze zákona (liberace)']) +
+      line(185, 418, 185, 454, 'ln', 'end') + text(195, 441, 'nedokázal', 'sm') + line(575, 418, 575, 454, 'ln', 'end') + text(585, 441, 'nedokázal', 'sm') +
+      box(20, 456, 720, 46, 'fA', 'ŠKODU NAHRADÍ', 'kdo svou obranu dokáže, neplatí');
+    return svg(760, 512, o);
+  };
+
+  return { skodaPostup, skodaUjma, soustavaSoudu, druhyRizeni, opravneCivil, verejnaSprava, obecKraj, spravniStadia, prezkumSpravni, mpvMps, pravoEU, zalobyEU, poradiTitulu, predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
 })();
