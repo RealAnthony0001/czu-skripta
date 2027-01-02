@@ -12,8 +12,8 @@ registerTopic({
   ],
   key: [
     '<b>Rodinné právo</b>: část druhá OZ (§ 655–975); vztahy mezi manžely, partnery, rodiči a dětmi, jinými příbuznými a v náhradní rodinné výchově.',
-    '<b>Manželství</b> = trvalý svazek muže a ženy; vzniká <b>souhlasným a úplným projevem vůle</b> svéprávného muže a ženy při sňatečném obřadu (občanský / církevní) za přítomnosti <b>2 svědků</b>.',
-    '<b>Překážky</b>: věk (18, od 16 se přivolením soudu), nedostatek plné svéprávnosti, trvající manželství či partnerství, příbuzenství a adopce, poručenství, pěstounství, svěření do péče.',
+    '<b>Manželství</b> = trvalý svazek muže a ženy; vzniká <b>souhlasným a úplným projevem vůle</b> svéprávného muže a ženy při sňatečném obřadu (občanský / církevní) za přítomnosti <b>2 svědků</b>. Dva lidé stejného pohlaví uzavírají od 1. 1. 2025 <b>partnerství</b>, a to stejným způsobem.',
+    '<b>Překážky</b>: věk (18, výjimečně od 16 s povolením soudu), omezení svéprávnosti v této oblasti, trvající manželství či partnerství, příbuzenství a osvojení, poručenství, pěstounství, svěření do péče.',
     '<b>Zánik manželství</b>: smrt, prohlášení za mrtvého, rozvod. Podmínka rozvodu: <b>hluboký, trvalý a nenapravitelný rozvrat</b>. <b>Smluvený rozvod</b>: shoda obou, manželství ≥ 1 rok, písemná dohoda o majetku a bydlení s ověřenými podpisy, soudem schválená dohoda o dětech.',
     '<b>SJM</b>: co manželé nabyli za manželství, včetně zisku z výlučného majetku. Ne osobní věci, dary, dědictví, odkazy, bolestné a náhrady za výlučný majetek. <b>Dluhy</b> ano, kromě dluhů na výlučný majetek a dluhů bez souhlasu druhého mimo běžné potřeby rodiny. Režim zákonný, smluvený (notář), založený soudem.',
     '<b>Vypořádání SJM</b>: dohoda → soud na návrh podaný do <b>3 let</b> → jinak zákon (§ 741). Podíly stejné, vklady ze svého se vracejí (§ 742). Při smrti manžela v řízení o pozůstalosti.',
@@ -37,7 +37,7 @@ registerTopic({
         ['Zákon č. 89/2012 Sb., občanský zákoník', 'část druhá § 655–975; dále zejm. § 1–80, § 100, § 457 a násl., § 613, § 1918, § 3019–3022, § 3028–3030, § 3035–3040'],
         ['Zákon č. 99/1963 Sb., občanský soudní řád', 'soudní řízení ve věcech rodinněprávních'],
         ['Zákon č. 292/2013 Sb., o zvláštních řízeních soudních', 'nesporná řízení'],
-        ['Zákon č. 115/2006 Sb., o registrovaném partnerství', 'partnerství osob stejného pohlaví'],
+        ['Zákon č. 115/2006 Sb., o registrovaném partnerství', 'jen registrovaná partnerství uzavřená do konce roku 2024; nová partnerství upravuje občanský zákoník'],
         ['Zákon č. 301/2000 Sb., o matrikách, jménu a příjmení', 'matriky, jména'],
         ['Zákon č. 218/2003 Sb., o soudnictví ve věcech mládeže', 'odpovědnost mládeže za protiprávní činy'],
         ['Zákon č. 359/1999 Sb., o sociálně-právní ochraně dětí', 'sociálně-právní ochrana dětí']
@@ -49,25 +49,24 @@ registerTopic({
       { t: 'p', x: 'Manželství není jen osobní slib, ale právní svazek, se kterým zákon spojuje řadu následků: společné jmění, vzájemnou vyživovací povinnost i dědické právo. Proto přesně stanoví, jak vzniká a kdo do něj vstoupit nemůže. Obřad má zajistit, že je souhlas svobodný, vážný a veřejný. Závažnost vady pak určuje následek – někdy manželství vůbec nevznikne, jindy vznikne a soud ho může prohlásit za neplatné.' },
       { t: 'def', term: 'Manželství', x: 'Trvalý svazek muže a ženy založený způsobem, který stanoví zákon.', items: ['hlavní účel: <b>založení rodiny, řádná výchova dětí a vzájemná podpora a pomoc</b>'] },
       { t: 'flow', title: 'Podmínky vzniku manželství', steps: [
-        { h: 'Projev vůle', x: 'souhlasný a úplný projev vůle <b>svéprávného muže a svéprávné ženy</b>; za jednoho snoubence může projev vůle učinit i <b>zmocněnec</b>' },
+        { h: 'Projev vůle', x: 'muž a žena svobodně a souhlasně prohlásí, že spolu vstupují do manželství; zmocněnec může jednoho z nich zastoupit jen s <b>povolením krajského úřadu</b> z důležitých důvodů (§ 669)' },
         { h: 'Sňatečný obřad', x: 'před orgánem veřejné moci (<b>občanský sňatek</b>) nebo před orgánem církve (<b>církevní sňatek</b>)' },
         { h: 'Svědci', x: 'za přítomnosti <b>dvou svéprávných svědků</b>' }
       ] },
       { t: 'table', head: ['Zákonná překážka', 'Obsah'], rows: [
-        ['<b>Nedostatek věku</b>', 'zásadně 18 let; od <b>16 let</b> jen s <b>přivolením soudu</b>'],
-        ['<b>Nedostatek plné svéprávnosti</b>', 'snoubenec musí být plně svéprávný'],
-        ['<b>Trvající svazek</b>', 'trvající manželství (bigamie), registrované partnerství nebo obdobný svazek uzavřený v zahraničí'],
+        ['<b>Nedostatek věku</b> (§ 672)', 'zásadně 18 let; od <b>16 let</b> jen výjimečně, s <b>povolením soudu</b> a z důležitých důvodů (např. těhotenství)'],
+        ['<b>Omezená svéprávnost</b> (§ 673)', 'jen je-li člověk omezen právě v uzavírání manželství; kdo nesmí sám prodat byt, oženit se může'],
+        ['<b>Trvající svazek</b>', 'trvající manželství (bigamie), partnerství nebo obdobný svazek uzavřený v zahraničí'],
         ['<b>Příbuzenství, adopce</b>', 'zakázáno manželství mezi sourozenci a mezi předky a potomky bez ohledu na stupeň'],
-        ['<b>Poručenství, pěstounství, svěření do péče</b>', 'překážka zaniká zletilostí, emancipací nebo rozhodnutím soudu']
+        ['<b>Poručenství, pěstounství, svěření do péče</b>', 'poručník si nesmí vzít svého poručence, pěstoun svěřené dítě; překážka trvá jen po dobu tohoto vztahu']
       ] },
-      { t: 'def', term: 'Neplatnost manželství', x: 'Manželství, které vzniklo, přestože trpí právní vadou v podobě zákonné překážky.', items: [
-        'považuje se za <b>platné, dokud soud nerozhodne</b> o jeho neplatnosti rozsudkem – na návrh každého, kdo osvědčí právní zájem',
-        'neplatnost nastává až <b>právní mocí rozsudku</b>',
-        '<b>vadné projevy vůle při obřadu</b>: nátlak, omyl v povaze sňatečného jednání (snoubenci neznají následky manželství), omyl v totožnosti snoubence',
-        '<b>vady týkající se osoby snoubence</b>: nedostatek věku, omezená svéprávnost',
-        '<b>závady ve vztahu snoubenců</b>: příbuzenství, poručenství, pěstounství, svěření do péče'
+      { t: 'def', term: 'Neplatné manželství (§ 680–687)', x: 'Manželství, které bylo uzavřeno, ačkoli mu bránila překážka nebo byla vůle vadná.', items: [
+        'považuje se za <b>platné, dokud ho soud neprohlásí za neplatné</b>; potom se na něj hledí, jako by uzavřeno <b>nebylo</b> (§ 681)',
+        '<b>překážka</b> (např. věk): návrh podá každý, kdo na tom má právní zájem',
+        '<b>bigamie a blízké příbuzenství</b>: soud rozhodne i bez návrhu',
+        '<b>nátlak, omyl</b> v totožnosti snoubence nebo v povaze obřadu: návrh podá jen dotčený manžel, a to do <b>1 roku</b> (§ 684)'
       ] },
-      { t: 'tip', x: 'Přednáška zmiňuje i <b>zdánlivé manželství</b>, ale slajd obsahuje jen nadpis. Rozdíl oproti neplatnému: neplatné manželství vzniklo a platí do rozsudku; zdánlivé vůbec nevzniklo (pojem „zdánlivé právní jednání“ znáš z tématu o právním jednání).' }
+      { t: 'def', term: 'Zdánlivé manželství (§ 677)', x: 'Manželství, které vůbec nevzniklo, protože chyběla některá podstatná náležitost.', items: ['příklad: dva herci si řeknou „ano“ v divadelní hře', 'není co rušit; soud může i bez návrhu určit, že manželství není', 'rozdíl: <b>neplatné</b> manželství vzniklo a až do rozsudku má všechny účinky'] }
     ] },
     { title: 'Práva a povinnosti manželů', blocks: [
       { t: 'p', x: 'Manželé mají <b>rovné povinnosti a rovná práva</b>. Jsou si navzájem povinni <b>úctou</b>, jsou povinni <b>žít spolu, být si věrni</b>, vzájemně respektovat svou důstojnost, podporovat se, udržovat rodinné společenství, vytvářet zdravé rodinné prostředí a společně pečovat o děti.' },
@@ -135,25 +134,25 @@ registerTopic({
       { t: 'p', x: 'Rodina je první, kdo má pomoci člověku, který se sám neuživí. Vyživovací povinnost proto vzniká ze zákona, bez jakékoli dohody. Její rozsah vychází ze dvou stran: z potřeb toho, kdo výživné dostává, a z možností toho, kdo ho platí. U dětí je měřítko přísnější, mají právo na stejnou životní úroveň jako rodiče. Povinnost nekončí osmnáctými narozeninami, ale ve chvíli, kdy se dítě dokáže živit samo.' },
       { t: 'tip', x: 'Vyživovací povinnost a právo na výživné <b>nejsou součástí rodičovské odpovědnosti</b>; jejich trvání <b>nezávisí na nabytí zletilosti ani svéprávnosti</b>.' },
       { t: 'table', head: ['Vyživovací povinnost', 'Pravidlo'], rows: [
-        ['<b>Rodičů vůči dětem</b>', 'trvá i po zletilosti, dokud se dítě nemůže samo živit'],
+        ['<b>Rodičů vůči dětem</b>', 'dokud se dítě neuživí samo, tedy i po 18. narozeninách (např. student); dítě má mít stejnou životní úroveň jako rodiče (§ 915)'],
         ['<b>Dětí vůči rodičům</b>', 'vzniká soběstačným dětem, když rodiče nejsou schopni se sami živit a dítě může zajistit jejich výživu'],
-        ['<b>Mezi ostatními příbuznými</b>', 'především mezi příbuznými v řadě přímé; přihlíží se k majetkovým poměrům a schopnostem všech příbuzných téhož stupně'],
-        ['<b>Mezi manžely za trvání manželství</b>', 'vyplývá ze zásady rovnosti a vzájemnosti manželů'],
-        ['<b>Mezi rozvedenými manžely</b>', 'přispívat bývalému manželovi, který se z objektivních důvodů nemůže sám živit (zdravotní stav, péče o malé dítě)'],
-        ['<b>Příspěvek neprovdané matce</b>', 'na výživu a úhradu některých nákladů; od otce dítěte, jehož otcovství bylo určeno podle zákona']
+        ['<b>Mezi předky a potomky</b> (§ 910)', 'i prarodiče a vnuci, když bližší příbuzní výživu dát nemohou; <b>sourozenci</b> tuto povinnost navzájem nemají'],
+        ['<b>Mezi manžely za trvání manželství</b>', 'oba mají mít zásadně stejnou životní úroveň (§ 697)'],
+        ['<b>Mezi rozvedenými manžely</b> (§ 760)', 'není automatická: bývalý manžel se neuživí sám, souvisí to s manželstvím (např. roky péče o děti) a lze to po druhém spravedlivě požadovat'],
+        ['<b>Příspěvek neprovdané matce</b> (§ 920)', 'otec dítěte jí přispívá na výživu <b>2 roky</b> od narození dítěte a na náklady těhotenství a porodu']
       ] }
     ] },
-    { title: 'Registrované partnerství', blocks: [
-      { t: 'p', x: 'Partnerství dalo soužití dvou osob stejného pohlaví právní rámec, aby si partneři nemuseli každou otázku řešit zvláštní smlouvou. Vzniká podobně jako manželství souhlasným prohlášením a podobné jsou i překážky, které mu brání. Při učení proto postupuj srovnáváním: u každého pravidla si řekni, zda je stejné jako u manželství, nebo v čem se liší.' },
-      { t: 'def', term: 'Registrované partnerství (zák. č. 115/2006 Sb.)', x: 'Institut, který upravuje soužití dvojic <b>stejného pohlaví</b>.', items: [
-        'vzniká souhlasným, svobodným a úplným prohlášením dvou osob stejného pohlaví, že spolu vstupují do partnerství',
-        'prohlášení se činí <b>osobně před matričním úřadem</b>',
-        'alespoň jedna z osob musí být <b>státním občanem ČR</b>',
-        'partneři mají <b>vzájemnou vyživovací povinnost</b>'
+    { title: 'Partnerství', blocks: [
+      { t: 'p', x: 'Partnerství dává soužití dvou lidí stejného pohlaví právní rámec, aby nemuseli každou otázku řešit zvláštní smlouvou. Od roku 2025 je součástí občanského zákoníku a má skoro stejné účinky jako manželství. Při učení proto postupuj srovnáváním: základem jsou pravidla o manželství a zapamatovat si stačí to, v čem se partnerství liší.' },
+      { t: 'def', term: 'Partnerství (§ 655 odst. 2)', x: 'Trvalý svazek dvou lidí <b>stejného pohlaví</b>, který se uzavírá stejným způsobem jako manželství.', items: [
+        'pravidla o manželství platí <b>obdobně</b>: překážky, vzájemná práva a povinnosti, výživné, společné jmění, dědění i rozvod',
+        'české občanství se <b>nevyžaduje</b>',
+        '<b>hlavní odchylka</b>: partner může osvojit dítě druhého partnera, společně osvojit cizí dítě ale mohou jen manželé (§ 800)'
       ] },
-      { t: 'versus', title: 'Kdo nemůže vstoupit × jak partnerství zaniká', x: 'Překážky partnerství jsou podobné jako u manželství: příbuzenství v přímé linii a mezi sourozenci, nedostatek věku a svéprávnosti a trvající svazek. Rozdíl je ve věku – do partnerství nelze vstoupit před 18. rokem, výjimka od 16 let s přivolením soudu, kterou zná manželství, tu není. Partnerství zaniká smrtí nebo prohlášením za mrtvého, anebo zrušením soudem – obdoba rozvodu.', cols: [
-        { h: 'Nemůže vstoupit', items: ['příbuzní v linii přímé a sourozenci', 'osoba mladší 18 let', 'osoba bez svéprávnosti', 'osoba v trvajícím manželství, partnerství nebo obdobném zahraničním svazku'] },
-        { h: 'Zánik', items: ['smrt jednoho z partnerů', 'prohlášení partnera za mrtvého', 'zrušení rozhodnutím soudu'] }
+      { t: 'warn', x: 'Přednáška popisuje jen starší registrované partnerství. Podmínky, které uvádí (matriční úřad, české občanství), pro dnes uzavíraná partnerství neplatí.' },
+      { t: 'versus', title: 'Partnerství × dřívější registrované partnerství', x: 'Registrované partnerství zavedl zvláštní zákon z roku 2006 a dávalo méně práv než manželství. Partneři neměli společné jmění a vznikalo prohlášením na matričním úřadě. Od 1. 1. 2025 (zák. č. 123/2024 Sb.) už nové registrované partnerství uzavřít nelze. Páry, které ho uzavřely dříve, v něm mohou zůstat a řídí se dál starým zákonem; samo se v nové partnerství nezměnilo.', cols: [
+        { h: 'Partnerství (od 1. 1. 2025)', items: ['Úprava: občanský zákoník', 'Vznik: obřad jako u manželství', 'Občanství: nerozhoduje', 'Majetek: společné jmění jako u manželů', 'Věk: 18, výjimečně 16 s povolením soudu'] },
+        { h: 'Registrované (do 31. 12. 2024)', items: ['Úprava: zák. č. 115/2006 Sb.', 'Vznik: prohlášení před matričním úřadem', 'Občanství: aspoň jeden z partnerů český občan', 'Majetek: společné jmění nevznikalo', 'Věk: vždy 18 let'] }
       ] }
     ] },
     { title: 'Rodinný závod a podnikání manželů', blocks: [
@@ -190,22 +189,22 @@ registerTopic({
     ] }
   ],
   mistakes: [
-    'Manželství vzniká jen za přítomnosti <b>dvou svědků</b> a souhlasným projevem vůle svéprávného muže a ženy; za snoubence může jednat i zmocněnec.',
-    'Neplatné manželství se považuje za platné, <b>dokud soud nerozhodne</b>; neplatnost nastává až právní mocí rozsudku.',
+    'Zmocněnec nemůže u obřadu zastoupit snoubence jen na základě plné moci. Musí to z důležitých důvodů povolit krajský úřad.',
+    'Neplatné manželství se považuje za platné, <b>dokud soud nerozhodne</b>; po rozsudku se na něj hledí, jako by uzavřeno nebylo. Zdánlivé manželství naopak nevzniklo nikdy.',
     'Do SJM patří i <b>zisk z výlučného majetku</b> a většina dluhů, ne však dluh, který jeden převzal bez souhlasu druhého mimo běžné potřeby rodiny. Věřitel na SJM přesto může dosáhnout.',
     'U § 741 rozhoduje, zda byl do 3 let <b>podán návrh</b>, ne zda soud stihl rozhodnout. Movitou věc získá ten, kdo ji <b>užívá jako vlastník</b>; zákon nežádá tři roky držby.',
     'Dohoda manželů, kdo splatí dluh, <b>neváže banku</b>.',
     'Vyživovací povinnost <b>není součástí</b> rodičovské odpovědnosti a nekončí zletilostí; trvá i u rodiče zbaveného rodičovské odpovědnosti.',
     'Od 1. 1. 2026 už neplatí dělení na sporný a nesporný rozvod ani podmínka 6 měsíců odděleného života. Podmínka, že manželství trvalo aspoň <b>rok</b>, u smluveného rozvodu zůstala.',
-    'Do registrovaného partnerství nelze vstoupit před 18. rokem; alespoň jeden partner musí být občanem ČR.',
+    'Nové <b>registrované</b> partnerství už uzavřít nelze. Od 1. 1. 2025 se uzavírá partnerství podle občanského zákoníku, bez podmínky českého občanství a se společným jměním.',
     'Rodinný závod se nepoužije na manžele, kteří pracují oba – na ně se použije manželské majetkové právo.'
   ],
   qa: [
     { q: 'Co je předmětem rodinného práva a kde je upraveno?', a: 'Vztahy mezi manžely, partnery, rodiči a dětmi, jinými příbuznými a účastníky náhradní rodinné výchovy. Upraveno v části druhé OZ (§ 655–975).' },
     { q: 'Jaké jsou základní zásady rodinného práva?', a: 'Dobrovolnost vstupu do manželství, rovnost subjektů, ochrana vztahů v rodině, péče rodiny o rozvoj dětí, povinnost společnosti pečovat o potřeby dětí a solidarita členů rodiny.' },
-    { q: 'Jaké jsou podmínky vzniku manželství?', a: 'Souhlasný a úplný projev vůle svéprávného muže a ženy při sňatečném obřadu – občanském (před orgánem veřejné moci) nebo církevním – za přítomnosti dvou svéprávných svědků. Projev vůle může učinit i zmocněnec.' },
-    { q: 'Jaké jsou zákonné překážky manželství?', a: 'Nedostatek věku (18 let, od 16 s přivolením soudu), nedostatek plné svéprávnosti, trvající manželství či partnerství, příbuzenství a adopce, poručenství, pěstounství a svěření do péče.' },
-    { q: 'Kdy je manželství neplatné a od kdy?', a: 'Vzniklo-li přes zákonnou překážku (vadný projev vůle – nátlak, omyl; vada osoby – věk, svéprávnost; vztah snoubenců – příbuzenství, poručenství). Je platné, dokud soud rozsudkem nerozhodne; neplatnost nastává právní mocí rozsudku.' },
+    { q: 'Jaké jsou podmínky vzniku manželství?', a: 'Souhlasný a úplný projev vůle svéprávného muže a ženy při sňatečném obřadu – občanském (před orgánem veřejné moci) nebo církevním – za přítomnosti dvou svědků. Zmocněnec může jednoho ze snoubenců zastoupit jen s povolením krajského úřadu.' },
+    { q: 'Jaké jsou zákonné překážky manželství?', a: 'Nedostatek věku (18 let, výjimečně od 16 s povolením soudu), omezení svéprávnosti v této oblasti, trvající manželství či partnerství, příbuzenství v přímé linii a mezi sourozenci (i osvojením), poručenství, pěstounství a svěření do péče.' },
+    { q: 'Jaký je rozdíl mezi neplatným a zdánlivým manželstvím?', a: 'Neplatné vzniklo přes překážku nebo s vadnou vůlí (nátlak, omyl); platí, dokud ho soud neprohlásí za neplatné, a pak se na něj hledí jako na neuzavřené. Zdánlivé vůbec nevzniklo, protože chyběla podstatná náležitost (např. „svatba“ v divadelní hře).' },
     { q: 'Jak zaniká manželství a co je předpokladem rozvodu?', a: 'Smrtí, prohlášením za mrtvého a rozvodem. Podmínkou rozvodu je hluboký, trvalý a nenapravitelný rozvrat soužití, jehož obnovení nelze čekat (§ 755).' },
     { q: 'Jaké jsou podmínky smluveného rozvodu?', a: 'Společný návrh nebo připojení druhého manžela, shodné tvrzení o rozvratu a o vůli se rozvést, manželství trvající aspoň rok, písemná dohoda o majetku, bydlení a případném výživném s ověřenými podpisy a soudem schválená dohoda o nezletilých dětech (§ 757). Dřívější nesporný rozvod navíc vyžadoval 6 měsíců odděleného života.' },
     { q: 'Kdy soud manželství nerozvede, i když je rozvrácené?', a: 'Je-li to ze zvláštních důvodů proti zájmu nezletilého dítěte, nebo by rozvod zvlášť závažně poškodil manžela, který se na rozvratu převážně nepodílel, a mimořádné okolnosti mluví pro zachování manželství. Druhý důvod odpadá po 3 letech odděleného života (§ 755).' },
@@ -216,8 +215,8 @@ registerTopic({
     { q: 'Jak lze vypořádat SJM a podle jakých pravidel?', a: 'Dohodou, jinak rozhodnutím soudu na návrh podaný do 3 let, jinak ze zákona podle § 741; při smrti manžela v řízení o pozůstalosti. Soud vychází ze stejných podílů, vrací vklady mezi společným a výlučným majetkem a přihlíží k dětem, péči o rodinu a zásluhám (§ 742).' },
     { q: 'Co stanoví domněnka § 741?', a: 'Nedojde-li do 3 let od zániku, zrušení či zúžení SJM k dohodě ani k podání návrhu, platí nevyvratitelně: movité věci má ten, kdo je výlučně jako vlastník užívá; nemovitosti a ostatní věci jsou v podílovém spoluvlastnictví po ½; ostatní práva, pohledávky a dluhy náleží oběma stejným dílem.' },
     { q: 'Co zahrnuje rodičovská odpovědnost a kdy vzniká a zaniká?', a: 'Péči o dítě a jeho zdraví a vývoj, ochranu, osobní styk, výchovu a vzdělání, určení bydliště, zastupování a správu jmění. Náleží oběma rodičům, vzniká narozením dítěte a zaniká jeho svéprávností; soud ji může pozastavit, omezit nebo rodiče zbavit.' },
-    { q: 'Jaké druhy vyživovací povinnosti znáš?', a: 'Rodičů k dětem, dětí k rodičům, mezi ostatními příbuznými (hlavně v přímé řadě), mezi manžely, mezi rozvedenými manžely a příspěvek neprovdané matce od otce dítěte.' },
-    { q: 'Jak vzniká registrované partnerství a kdo do něj nemůže vstoupit?', a: 'Souhlasným prohlášením dvou osob stejného pohlaví osobně před matričním úřadem; aspoň jedna musí být občanem ČR. Nemůže vstoupit příbuzný v přímé linii nebo sourozenec, osoba mladší 18 let, bez svéprávnosti nebo v trvajícím manželství či partnerství.' },
+    { q: 'Jaké druhy vyživovací povinnosti znáš?', a: 'Rodičů k dětem, dětí k rodičům, mezi ostatními předky a potomky (ne mezi sourozenci), mezi manžely, mezi rozvedenými manžely (jen za zvláštních podmínek) a příspěvek neprovdané matce od otce dítěte po 2 roky.' },
+    { q: 'Jak vzniká partnerství a čím se liší od manželství?', a: 'Uzavírají ho dva lidé stejného pohlaví stejným způsobem jako manželství (§ 655 odst. 2) a pravidla o manželství pro ně platí obdobně, včetně překážek, SJM a dědění. Hlavní odchylka: společně osvojit dítě mohou jen manželé, partner může osvojit dítě druhého partnera. Registrovaná partnerství uzavřená do konce roku 2024 trvají podle zák. č. 115/2006 Sb.' },
     { q: 'Co je rodinný závod a kdo jsou jeho členové?', a: 'Obchodní jmění sloužící podnikání, které vlastní člen rodiny a na jehož provozu se trvalou prací podílejí členové širší rodiny bez společenské či pracovní smlouvy (§ 700–707). Členy jsou společně pracující manželé (aspoň jeden), příbuzní do 3. stupně a sešvagření do 2. stupně.' },
     { q: 'Co se stane se SJM při konkurzu na jednoho z manželů?', a: 'Zaniká a vypořádá se. Dohodu o vypořádání může uzavřít nebo vypořádání soudem navrhnout místo dlužníka insolvenční správce; dohody dlužníka po prohlášení konkurzu jsou neplatné. Část SJM použitá se souhlasem manžela k podnikání spadá do majetkové podstaty. Za trvání účinků konkurzu nevznikne nové SJM.' },
     { q: 'Co se v rodinném právu změnilo od 1. 1. 2026?', a: 'Smluvený rozvod místo nesporného, bez 6 měsíců odděleného života; spojené řízení o rozvodu a dětech; rozsah péče místo typů péče; nepřímý styk s dítětem; větší váha možných příjmů u výživného a postoupení splatného výživného; výslovný zákaz tělesných trestů (zák. č. 268/2025 Sb.).' }
