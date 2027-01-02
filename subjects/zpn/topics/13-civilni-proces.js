@@ -12,7 +12,6 @@ registerTopic({
     { w: 'Litispendence × res iudicata', x: 'Překážka věci zahájené (o téže věci už běží řízení) × překážka věci rozhodnuté (o téže věci mezi týmiž účastníky už bylo pravomocně rozhodnuto).' }
   ],
   key: [
-    '<b>Občanské právo procesní</b> = normy upravující postup soudů a účastníků; cílem je <b>ochrana porušených či ohrožených subjektivních práv</b>. Každý má právo domáhat se ochrany u soudu (LZPS čl. 36).',
     'Prameny: <b>OSŘ – zákon č. 99/1963 Sb.</b> (sporné řízení) a <b>ZŘS – zákon č. 292/2013 Sb.</b> (nesporné řízení, účinný od 1. 1. 2014); dále Ústava čl. 81 an., LZPS čl. 36 an., exekuční řád 120/2001 Sb., zákon o rozhodčím řízení 216/1994 Sb. aj.',
     'Druhy řízení: <b>nalézací</b> (sporné × nesporné), <b>zajišťovací</b> (předběžné opatření…) a <b>vykonávací</b> (výkon rozhodnutí, exekuce).',
     '<b>Sporné</b>: zásada dispoziční, projednací, formální pravdy; zahajuje se vždy návrhem. <b>Nesporné</b>: oficialita, vyhledávací zásada, materiální pravda; lze zahájit i bez návrhu.',
@@ -42,8 +41,10 @@ registerTopic({
         ['Insolvenční zákon – č. 182/2006 Sb.', 'úpadek a jeho řešení'],
         ['Zákon o rozhodčím řízení – č. 216/1994 Sb.', 'rozhodčí řízení a výkon rozhodčích nálezů'],
         ['Zákon o mezinárodním právu soukromém – č. 91/2012 Sb.', 'vztahy s cizím prvkem'],
-        ['Zákon o znalcích a tlumočnících – č. 36/1967 Sb.', 'znalci a tlumočníci v řízení']
-      ] }
+        ['Zákon č. 254/2019 Sb.', 'znalci, znalecké kanceláře a znalecké ústavy'],
+        ['Zákon č. 354/2019 Sb.', 'soudní tlumočníci a překladatelé']
+      ] },
+      { t: 'warn', x: 'Přednáška odkazuje na zrušený zákon č. 36/1967 Sb. Znalce a soudní tlumočníky dnes upravují dva různé zákony.' }
     ] },
     { title: 'Soustava soudů', blocks: [
       { t: 'p', x: 'Soudů je víc stupňů proto, aby chybu jednoho mohl napravit jiný. Většina sporů začíná u okresního soudu, odvolání řeší soud krajský; složitější věci začínají rovnou u krajského a odvolání pak patří soudu vrchnímu. Nejvyšší soud už znovu nezjišťuje, co se stalo, ale dbá na to, aby soudy rozhodovaly jednotně. Spory s úřady mají vlastní větev, v jejímž čele stojí Nejvyšší správní soud.' },
@@ -74,16 +75,20 @@ registerTopic({
       ] },
       { t: 'def', term: 'Řízení zajišťovací', x: 'Zvláštní druh civilního řízení, v němž soud <b>předběžně</b> chrání porušené nebo ohrožené zájmy – o samotném právu ale nerozhoduje (prozatímní rozhodnutí).', items: [
         '<b>předběžná opatření</b> (obecná a zvláštní – ve věcech nezletilých dětí, domácího násilí)',
-        '<b>prétorský smír</b> (smírčí řízení), určení otcovství souhlasným prohlášením rodičů',
+        'smírčí řízení (<b>prétorský smír</b>) – soud pomůže stranám dohodnout se ještě před žalobou. Schválený smír má účinky pravomocného rozsudku. Dalším příkladem je určení otcovství souhlasným prohlášením rodičů',
         '<b>zajištění důkazů</b>, zřízení soudcovského a exekutorského zástavního práva na nemovitostech, <b>ochrana pokojného stavu</b>'
       ] },
       { t: 'nums', title: 'Předběžné opatření (§ 74–77a OSŘ)', items: [
         { n: '7', u: 'dnů', x: 'soud (předseda senátu) rozhodne o návrhu bezodkladně, nejpozději do 7 dnů, bez slyšení účastníků' },
-        { n: '10 000', u: 'Kč', x: 'jistota, kterou navrhovatel složí nejpozději v den podání návrhu' },
-        { n: '50 000', u: 'Kč', x: 'jistota ve věcech mezi podnikateli z podnikatelské činnosti' },
-        { n: '24 h', u: '/ 3 dny', x: 'lhůta u předběžných opatření týkajících se dětí' }
+        { n: '10 000', u: 'Kč', x: 'obvyklá jistota na případnou újmu, kterou navrhovatel složí nejpozději v den podání návrhu' },
+        { n: '50 000', u: 'Kč', x: 'jistota ve věcech mezi podnikateli z podnikatelské činnosti' }
       ] },
       { t: 'p', x: 'Předběžným opatřením soud <b>dočasně upraví poměry účastníků</b> do rozhodnutí ve věci samé, hrozí-li poškození práv. Může uložit, aby účastník nenakládal s určitými právy, něco vykonal, něčeho se zdržel, něco snášel nebo složil peníze či věc do úschovy. Rozhoduje <b>usnesením</b>, vykonatelným vyhlášením (jinak doručením povinnému).' },
+      { t: 'def', term: 'Dočasná ochrana dítěte podle ZŘS', x: 'Od roku 2026 záleží především na naléhavosti zásahu. Obecné částky jistoty uvedené výše se tu automaticky neuplatní.', items: [
+        'Při vážném ohrožení dítěte (§ 452) soud o <b>předběžném opatření</b> rozhodne bezodkladně. Překročí-li 24 hodin od zahájení, musí vysvětlit proč.',
+        'Je-li v zájmu dítěte upravit třeba rozsah péče rodičů zatímně i bez takového ohrožení, soud vydá <b>prozatímní rozhodnutí</b> bez zbytečného odkladu, nejpozději do tří měsíců. Platí zpravidla nejvýše tři měsíce od vykonatelnosti, lze je prodloužit (§ 465a a § 465g).'
+      ] },
+      { t: 'warn', x: 'Přednáška uvádí u dětí 24 hodin nebo tři dny. Tyto údaje nelze použít jako obecné lhůty pro oba postupy.' },
       { t: 'def', term: 'Řízení vykonávací', x: 'Řízení, ve kterém se vynucuje povinnost z vykonatelného rozhodnutí (<b>exekučního titulu</b>), kterou povinný nesplnil dobrovolně.', items: [
         'zahajuje se <b>vždy na návrh oprávněného</b>; <b>není další fází nalézacího řízení</b>',
         'výkon rozhodnutí <b>soudem</b> (část šestá OSŘ) nebo <b>soudními exekutory</b> (exekuční řád) – podrobně níže'
@@ -111,11 +116,12 @@ registerTopic({
       { t: 'p', x: '<b>Pravomoc</b> (§ 7 OSŘ): soudy v občanském soudním řízení projednávají a rozhodují spory a jiné právní věci z poměrů <b>soukromého práva</b>, pokud je podle zákona nerozhodují jiné orgány. <b>Příslušnost</b> pak určuje, který konkrétní soud věc rozhodne.' },
       { t: 'table', head: ['Příslušnost', 'Co určuje'], rows: [
         ['<b>Věcná</b> (§ 9–12 OSŘ)', 'který soud rozhoduje v <b>prvním stupni</b>: ve většině případů <b>okresní (obvodní)</b> soud; krajský soud jen v případech § 9 odst. 2 OSŘ'],
-        ['<b>Místní – obecná</b> (§ 84 an.)', 'vždy <b>bydliště či sídlo žalovaného</b>'],
+        ['<b>Místní – obecná</b> (§ 84 an.)', 'zpravidla <b>bydliště či sídlo žalovaného</b>'],
         ['<b>Místní – na výběr</b>', 'navrhovatel si může vybrat jiný soud dle OSŘ, např. místo pracoviště odpůrce nebo místo, kde došlo k újmě'],
-        ['<b>Místní – výlučná</b> (§ 88)', 'určena taxativně; předchozí dvě pak použít nelze (např. poslední společné bydliště manželů u rozvodu)'],
+        ['<b>Místní – výlučná</b> (§ 88)', 'vylučuje obecnou příslušnost i možnost výběru. Spor o vlastnictví pozemku řeší soud v místě pozemku.'],
         ['<b>Dohoda o příslušnosti</b>', 'podnikatelé se ve sporech z podnikání mohou <b>písemně</b> dohodnout, který soud bude místně příslušný']
       ] },
+      { t: 'p', x: 'U <b>rozvodu</b> se společným nezletilým dítětem rozhoduje soud podle § 467 ZŘS, zpravidla obecný soud dítěte. Jinak má přednost soud posledního společného bydliště manželů v ČR, pokud v jeho obvodu jeden z nich dosud bydlí. Následuje obecný soud manžela, který návrh nepodal, a nakonec obecný soud navrhovatele (§ 383 ZŘS).' },
       { t: 'def', term: 'Podmínky řízení', x: 'Podmínky, které musí být splněny, aby civilní řízení vůbec mohlo proběhnout:', items: [
         '<b>pravomoc a příslušnost</b> soudu',
         '<b>způsobilost být účastníkem</b>, popřípadě zastoupení (např. nezletilého)',
@@ -277,8 +283,8 @@ registerTopic({
     { q: 'Na jaké druhy se dělí občanské soudní řízení?', a: 'Nalézací (soud zjišťuje, co je právem; dělí se na sporné a nesporné), zajišťovací (prozatímní ochrana – předběžné opatření, zajištění důkazů…) a vykonávací (vynucení povinnosti z exekučního titulu).' },
     { q: 'Jaký je rozdíl mezi sporným a nesporným řízením?', a: 'Sporné: žalobce × žalovaný, zahajuje se vždy žalobou, zásady dispoziční, projednací a formální pravdy, funkce reparační. Nesporné (ZŘS): účastníci nejsou odpůrci, lze zahájit i bez návrhu, zásady oficiality, vyhledávací a materiální pravdy, funkce preventivní (např. dědictví, osvojení, zápis do OR).' },
     { q: 'Vyjmenuj zásady sporného řízení.', a: 'Rovnost účastníků, dispoziční, projednací, volné hodnocení důkazů, veřejnost, ústnost a přímost, jednotnost řízení, rychlost a hospodárnost, formální (procesní) pravda.' },
-    { q: 'Co je předběžné opatření?', a: 'Rozhodnutí zajišťovacího řízení, kterým soud dočasně upraví poměry účastníků do rozhodnutí ve věci samé, hrozí-li poškození práv. Soud rozhodne do 7 dnů bez slyšení účastníků, usnesením; navrhovatel skládá jistotu 10 000 Kč (mezi podnikateli 50 000 Kč).' },
-    { q: 'Jaké druhy příslušnosti rozlišujeme?', a: 'Věcnou (který soud rozhoduje v 1. stupni – zpravidla okresní, krajský jen v případech § 9 odst. 2 OSŘ) a místní: obecnou (bydliště/sídlo žalovaného), na výběr (např. místo újmy) a výlučnou (taxativně, např. poslední společné bydliště manželů).' },
+    { q: 'Co je předběžné opatření?', a: 'Dočasná úprava poměrů nebo ochrana před ohrožením výkonu rozhodnutí. Podle OSŘ soud rozhoduje bezodkladně, nejpozději do 7 dnů. Při vážném ohrožení dítěte rozhoduje bezodkladně a překročení 24 hodin odůvodní. Pro jinou potřebnou zatímní úpravu poměrů dítěte slouží prozatímní rozhodnutí do tří měsíců.' },
+    { q: 'Jaké druhy příslušnosti rozlišujeme?', a: 'Věcnou (stupeň soudu) a místní (který soud daného stupně). Místní může být obecná podle žalovaného, na výběr nebo výlučná, například podle polohy sporného pozemku. Rozvod rodičů společného nezletilého dítěte zpravidla řeší obecný soud dítěte.' },
     { q: 'Jaké jsou podmínky řízení?', a: 'Pravomoc a příslušnost soudu, způsobilost být účastníkem (příp. zastoupení), aktivní a pasivní legitimace, podaná žaloba a zaplacený poplatek, neexistence překážky věci rozhodnuté (res iudicata) a věci zahájené (litispendence).' },
     { q: 'Co musí obsahovat žaloba?', a: 'Obecné náležitosti podání (soud, kdo ji činí, věc, co sleduje, podpis, datum) a dále přesné označení účastníků, vylíčení rozhodných skutečností s označením důkazů a žalobní petit (§ 79 OSŘ).' },
     { q: 'Jaké druhy žalob znáš?', a: 'Na plnění (dát, konat, zdržet se, strpět – např. zaplacení, vydání věci), určovací (existence práva či vztahu – např. neplatnost smlouvy), statusové (rozvod, určení otcovství) a právotvorné (zrušení podílového spoluvlastnictví). Negatorní žaloba směřuje ke zdržení se rušení.' },
