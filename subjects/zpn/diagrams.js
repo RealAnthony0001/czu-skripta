@@ -324,14 +324,14 @@ const ZPN = (() => {
     box(10, 192, 120, 40, 'fW', 'Řemeslné', 'příloha č. 1') + box(140, 192, 120, 40, 'fW', 'Vázané', 'příloha č. 2') + box(280, 192, 120, 40, 'fD', 'Volné', 'příloha č. 4') +
     text(135, 249, 'je třeba odborná způsobilost', 'c sm tW') + text(340, 249, 'bez odborné způsobilosti', 'c sm tD') +
     rows(610, 180, ['příloha č. 3', 'odborná způsobilost a povolení úřadu;', 'je-li třeba stanovisko jiného orgánu,', 'má na ně zpravidla 30 dnů'], 'c sm') + text(610, 249, 'např. taxislužba, zbraně, ostraha', 'c sm mu'));
-  const zalozeniVznik = () => svg(760, 210,
-    line(20, 80, 740, 80, 'ln', 'end') +
-    line(80, 68, 80, 92, 'lD') + box(15, 14, 160, 46, 'fD', 'ZALOŽENÍ', 'společenská smlouva') +
-    rect(80, 76, 400, 8, 'fW') + text(290, 66, 'do 6 měsíců podat návrh na zápis', 'c sm bd') +
-    line(480, 68, 480, 92, 'lA') + box(405, 14, 150, 46, 'fA', 'VZNIK', 'zápis do OR') +
-    text(80, 118, 'kapitálová společnost: veřejná listina', 'sm') + text(80, 136, '(notářský zápis); jeden zakladatel =', 'sm') + text(80, 154, 'zakladatelská listina', 'sm') +
-    text(480, 118, 'společnost je PO od zápisu;', 'sm') + text(480, 136, 'do té doby jen smluvní vztah', 'sm') + text(480, 154, 'mezi zakladateli', 'sm') +
-    text(20, 196, 'Návrh nepodán do 6 měsíců → stejné účinky jako odstoupení od smlouvy. Zánik: zrušení (s likvidací / bez) → výmaz z OR.', 'sm mu'));
+  const zalozeniVznik = () => svg(760, 226,
+    line(20, 84, 740, 84, 'ln', 'end') +
+    line(95, 62, 95, 96, 'lD') + box(15, 14, 160, 48, 'fD', 'ZALOŽENÍ', 'společenská smlouva') +
+    rect(96, 79, 383, 10, 'fW') + text(288, 70, 'do 6 měsíců podat návrh na zápis', 'c sm bd') +
+    line(480, 62, 480, 96, 'lA') + box(405, 14, 150, 48, 'fA', 'VZNIK', 'zápis do rejstříku') +
+    rows(95, 118, ['s.r.o. a a.s.: notářský zápis;', 'jediný zakladatel sepíše', 'zakladatelskou listinu']) +
+    rows(480, 118, ['teprve teď je společnost osobou;', 'do té doby jde jen o smluvní vztah', 'mezi zakladateli']) +
+    rows(20, 190, ['Návrh nepodaný do 6 měsíců má stejné účinky jako odstoupení od smlouvy, neurčí-li smlouva jinou lhůtu.', 'Konec probíhá obráceně: zrušení (s likvidací, nebo bez ní) → výmaz z rejstříku = zánik.'], 'sm mu'));
   const zivnostUrady = () => svg(760, 240,
     box(10, 14, 260, 52, 'fA', 'Ministerstvo průmyslu a obchodu', 'působnost Živnostenského úřadu ČR') +
     box(10, 98, 260, 52, 'fW', 'Krajský živnostenský úřad', 'řídí, koordinuje, kontroluje') +
@@ -342,14 +342,16 @@ const ZPN = (() => {
     rows(288, 120, ['rozhoduje o odvolání proti obecním úřadům;', 'může nařídit kontrolu']) +
     rows(288, 196, ['přijímá ohlášení a zapisuje do rejstříku; jako centrální', 'registrační místo přijímá i přihlášky k dani, sociálnímu', 'a zdravotnímu pojištění']));
   const formyPodnikani = () => {
-    const R = [['OSVČ', 'ne', 'celým svým majetkem', '—'], ['v.o.s.', 'ano', 'všichni společníci neomezeně', 'není stanoven'], ['k.s.', 'ano', 'komplementáři neomezeně, komanditisté do nesplaceného vkladu', 'není stanoven'], ['s.r.o.', 'ano', 'společnost majetkem, společníci omezeně', 'vklad min. 1 Kč'], ['a.s.', 'ano', 'společnost svým majetkem', '2 000 000 Kč / 80 000 EUR'], ['družstvo', 'ano', 'družstvo svým majetkem', 'není stanoven']];
-    let o = text(20, 20, 'FORMA', 'sm bd mu') + text(110, 20, 'PO', 'sm bd mu') + text(150, 20, 'RUČENÍ ZA DLUHY', 'sm bd mu') + text(560, 20, 'MIN. ZÁKLADNÍ KAPITÁL', 'sm bd mu');
-    R.forEach(([f, po, r, k], i) => {
-      const y = 30 + i * 38, c = i < 3 ? 'fA' : 'fD';
-      o += box(20, y, 80, 30, c, f) + text(118, y + 20, po, 'c sm') + text(150, y + 20, r, 'sm') + text(560, y + 20, k, 'sm bd');
+    const all = 'celým svým majetkem';
+    const R = [['OSVČ', 'ne', all, ['společníky nemá'], '—'], ['v.o.s.', 'ano', all, ['ano, každý celým svým majetkem'], 'není stanoven'], ['k.s.', 'ano', all, ['komplementář celým svým majetkem,', 'komanditista do nesplaceného vkladu,', 'příp. do sjednané komanditní sumy'], 'není stanoven'], ['s.r.o.', 'ano', all, ['společně do výše vkladů, které ještě', 'nejsou podle rejstříku splacené'], 'vklad aspoň 1 Kč'], ['a.s.', 'ano', all, ['ne'], '2 000 000 Kč / 80 000 €'], ['družstvo', 'ano', all, ['ne'], 'není stanoven']];
+    let o = text(20, 34, 'FORMA', 'sm bd mu') + rows(128, 18, ['PRÁV.', 'OSOBA'], 'c sm bd mu', 16) + rows(165, 18, ['ZA DLUHY', 'ODPOVÍDÁ'], 'sm bd mu', 16) + rows(325, 18, ['RUČÍ NAVÍC', 'SPOLEČNÍCI?'], 'sm bd mu', 16) + rows(585, 18, ['MINIMÁLNÍ', 'ZÁKLADNÍ KAPITÁL'], 'sm bd mu', 16);
+    let y = 44;
+    R.forEach(([f, po, r, s, k], i) => {
+      const h = Math.max(34, s.length * 16 + 6), m = y + h / 2 + 4;
+      o += box(20, y, 84, h, i < 3 ? 'fA' : 'fD', f) + text(128, m, po, 'c sm') + text(165, m, r, 'sm') + rows(325, m - (s.length - 1) * 8, s, 'sm', 16) + text(585, m, k, 'sm bd');
+      y += h + 8;
     });
-    o += text(20, 266, 'Osobní společnosti a OSVČ (červeně): ručí se osobně. Kapitálové (modře): za dluhy ručí společnost svým majetkem.', 'sm');
-    return svg(760, 278, o);
+    return svg(760, y + 26, o + text(20, y + 14, 'Červeně: za dluhy jde i osobní majetek člověka. Modře: riskuje se hlavně to, co je vložené ve firmě.', 'sm'));
   };
 
   // ---- Pracovní právo ----

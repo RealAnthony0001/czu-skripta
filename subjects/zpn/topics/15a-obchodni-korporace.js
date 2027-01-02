@@ -25,7 +25,7 @@ registerTopic({
   sections: [
     { title: 'Právní formy podnikání', blocks: [
       { t: 'p', x: 'Volba formy je hlavně rozhodnutí o riziku. Živnostník začne rychle a levně, ale za dluhy odpovídá vším, co má. Společnost s ručením omezeným osobní majetek chrání lépe, zato přináší více formalit. Osobní společnosti stojí na důvěře mezi společníky, kteří za dluhy ručí sami, kapitálové na vloženém majetku. Při srovnávání si proto všímej tří věcí: kdo ručí, kolik je třeba vložit a kdo rozhoduje.' },
-      { t: 'svg', title: 'Formy podnikání v ČR', x: ZPN.formyPodnikani(), cap: 'Každý řádek je jedna forma: zda je právnickou osobou, kdo ručí za dluhy a jaký je minimální základní kapitál. Červeně OSVČ a osobní společnosti (ručí se osobně), modře kapitálové společnosti a družstvo (ručí společnost svým majetkem).' },
+      { t: 'svg', title: 'Formy podnikání v ČR', x: ZPN.formyPodnikani(), cap: 'Čti po řádcích. Každá společnost odpovídá za své dluhy celým majetkem, formy se liší tím, zda vedle ní ručí i společníci. Ručení společníka s.r.o. skončí, jakmile jsou všechny vklady splacené a zapsané v rejstříku.' },
       { t: 'table', head: ['Forma', 'Statutární orgán', 'Nejvyšší orgán', 'Kontrolní orgán', 'Fakultativní orgány'], rows: [
         ['<b>OSVČ</b> (živnostník)', 'podnikatel', 'podnikatel', 'není', 'nejsou'],
         ['<b>v.o.s.</b>', 'každý společník', 'společníci', 'není', 'lze sjednat ve společenské smlouvě'],
@@ -75,7 +75,7 @@ registerTopic({
     ] },
     { title: 'Založení a vznik, zrušení a zánik', blocks: [
       { t: 'p', x: 'Společnost se nerodí v jediném okamžiku. Založením se zakladatelé dohodnou, že ji chtějí a jaká bude, vznikem, tedy zápisem do rejstříku, se z ní stane samostatná osoba. Mezitím ještě neexistuje, takže kdo jejím jménem jedná, zavazuje se zatím sám. Stejná dvojice je i na konci: zrušením se rozhodne, že má skončit, a zaniká teprve výmazem, až jsou vypořádány její dluhy a majetek.' },
-      { t: 'svg', title: 'Založení × vznik obchodní společnosti', x: ZPN.zalozeniVznik(), cap: 'Časová osa: založení (modře) uzavřením společenské smlouvy, oranžový úsek je lhůta 6 měsíců na podání návrhu, vznik (červeně) zápisem do obchodního rejstříku. Pod osou, co platí v každém okamžiku; dole následek zmeškání lhůty a pořadí zrušení a zániku.' },
+      { t: 'svg', title: 'Založení × vznik obchodní společnosti', x: ZPN.zalozeniVznik(), cap: 'Časová osa zleva doprava: založení (modře) je podpis společenské smlouvy, vznik (červeně) zápis do obchodního rejstříku. Oranžově je lhůta 6 měsíců na podání návrhu. Pod osou je, co v daném okamžiku platí.' },
       { t: 'ul', items: [
         '<b>Založení</b> = uzavření <b>společenské smlouvy</b> (nebo zakladatelské listiny) podle obecných pravidel o smlouvách – konsensus všech společníků; podpisy <b>úředně ověřené</b>. U s.r.o. a a.s. forma <b>notářského zápisu</b>.',
         'Před zápisem je založená společnost jen <b>smluvním závazkovým vztahem</b>, který působí mezi stranami a nemá účinky vůči třetím osobám.',
