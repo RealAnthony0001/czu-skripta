@@ -455,24 +455,33 @@ const ZPN = (() => {
     text(570, 124, 'soukromý vztah s cizím prvkem', 'c sm') + text(570, 142, 'MPS určí: 1) příslušný soud (Brusel I bis)', 'c sm') + text(570, 160, '2) rozhodné právo (Řím I / Řím II)', 'c sm') + text(570, 178, '3) uznání a výkon cizího rozhodnutí', 'c sm') +
     text(570, 208, 'ČR: zákon 91/2012 Sb. + nařízení EU', 'c sm mu'));
 
-  const pravoEU = () => svg(760, 246,
-    box(20, 14, 340, 56, 'fA', 'Primární právo', 'SEU · SFEU · Listina základních práv EU · přístupové smlouvy') +
-    line(190, 70, 190, 92, 'ln', 'end') +
-    box(20, 92, 340, 56, 'fW', 'Sekundární právo', 'nařízení · směrnice · rozhodnutí · doporučení, stanoviska') +
-    text(20, 172, 'nařízení = přímo použitelné ve všech státech', 'sm') + text(20, 190, 'směrnice = nutná transpozice do zákona', 'sm') + text(20, 208, 'doporučení, stanoviska = nezávazné', 'sm mu') +
-    text(400, 24, 'ZÁSADY', 'sm bd') +
-    box(400, 34, 160, 40, 'fD', 'přednost') + box(580, 34, 160, 40, 'fD', 'přímý účinek') +
-    box(400, 84, 160, 40, 'b', 'loajalita') + box(580, 84, 160, 40, 'b', 'ekvivalence, efektivita') +
-    text(400, 152, 'přednost: obecní úřad aplikuje nařízení EU', 'sm') + text(400, 170, 'i proti rozpornému českému zákonu', 'sm') +
-    text(400, 194, 'přímý účinek (vertikální): spotřebitel se', 'sm') + text(400, 212, 'dovolá jasné směrnice vůči státu', 'sm') +
-    text(20, 238, 'Soudní ochrana: vnitrostátní soudy aplikují právo EU, Soudní dvůr EU zajišťuje jednotný výklad (předběžná otázka čl. 267).', 'sm mu'));
+  const pravoEU = () => svg(760, 306,
+    card(20, 14, 340, 62, 'fA', 'Primární právo', ['Smlouva o EU · Smlouva o fungování EU', 'Listina základních práv EU · přístupové smlouvy']) +
+    line(190, 76, 190, 104, 'ln', 'end') + text(200, 94, 'z něj vychází', 'sm mu') +
+    card(20, 106, 340, 62, 'fW', 'Sekundární právo', ['nařízení · směrnice · rozhodnutí', 'doporučení a stanoviska']) +
+    rows(20, 192, ['nařízení: platí ve všech státech přímo', 'směrnice: určí cíl, stát ji provede svým předpisem', 'doporučení, stanoviska: nezávazné']) +
+    text(400, 26, 'ZÁSADY', 'sm bd') +
+    box(400, 36, 165, 38, 'fD', 'přednost') + box(575, 36, 165, 38, 'fD', 'přímý účinek') +
+    box(400, 84, 165, 38, 'b', 'loajalita') + box(575, 84, 165, 38, 'b', 'ekvivalence, efektivita') +
+    text(400, 148, 'Přednost:', 'sm bd tD') + rows(400, 165, ['obecní úřad použije nařízení EU', 'i proti rozpornému českému zákonu']) +
+    text(400, 207, 'Přímý účinek směrnice (jen vůči státu):', 'sm bd tD') + rows(400, 224, ['stát ji ve lhůtě neprovedl nebo provedl špatně', 'a ustanovení je bezpodmínečné a dostatečně', 'přesné; soukromý prodejce z ní povinnost nemá']) +
+    line(20, 274, 740, 274, 'ln ds') + text(20, 296, 'Soudní ochrana: české soudy právo EU používají, Soudní dvůr EU drží jednotný výklad (předběžná otázka).', 'sm mu'));
 
   const zalobyEU = () => {
-    const R = [['čl. 267', 'Předběžná otázka', 'národní soud → SDEU', 'soud poslední instance musí'], ['čl. 258–260', 'Nesplnění povinnosti', 'Komise / jiný stát → stát', 'pokuta nebo penále'], ['čl. 263', 'Žaloba na neplatnost', 'státy, EP, Rada, Komise; jednotlivec', 'jen přímo a osobně dotčen'], ['čl. 265', 'Žaloba na nečinnost', 'proti orgánu EU', 'měl povinnost jednat'], ['čl. 268/340', 'Odpovědnost EU za škodu', 'poškozený → EU', 'norma, závažnost, kauzalita']];
-    let o = text(20, 20, 'ČLÁNEK SFEU', 'sm bd mu') + text(130, 20, 'ŘÍZENÍ', 'sm bd mu') + text(360, 20, 'KDO → PROTI KOMU', 'sm bd mu') + text(590, 20, 'POZNÁMKA', 'sm bd mu');
-    R.forEach(([a, h, k, p], i) => { const y = 30 + i * 40; o += box(20, y, 100, 32, i === 0 ? 'fD' : 'b', a) + text(130, y + 21, h, 'sm bd') + text(360, y + 21, k, 'sm') + text(590, y + 21, p, 'sm'); });
-    o += text(20, 246, 'Navíc: státní odpovědnost za porušení práva EU (Francovich, Brasserie) – žaluje se stát u vnitrostátního soudu.', 'sm mu');
-    return svg(760, 256, o);
+    const R = [
+      ['čl. 267', 'Předběžná otázka', ['soud členského státu', '→ Soudní dvůr EU'], ['výklad: zpravidla se musí zeptat soud, proti jehož', 'rozhodnutí už není opravný prostředek', 'neplatnost aktu EU: bez dotazu o ní nesmí', 'rozhodnout žádný soud']],
+      ['čl. 258–260', 'Nesplnění povinnosti', ['Komise nebo jiný stát', '→ členský stát'], ['nevyhoví-li stát rozsudku, hrozí mu', 'pokuta nebo penále']],
+      ['čl. 263', 'Neplatnost aktu', ['státy, orgány EU, člověk', 'nebo firma → orgán EU'], ['člověk nebo firma jen proti aktu, který:', 'a) je jim určen, nebo', 'b) se jich dotýká bezprostředně a osobně, nebo', 'c) je obecný a nelegislativní, dotýká se jich bez-', '&#160;&#160;&#160;&#160;prostředně a nepotřebuje prováděcí opatření', 'lhůta 2 měsíce']],
+      ['čl. 265', 'Nečinnost', ['státy, orgány EU, člověk', 'nebo firma → orgán EU'], ['nejdřív výzva; nezaujme-li orgán do 2 měsíců', 'postoj, jsou další 2 měsíce na žalobu']],
+      ['čl. 268, 340', 'Náhrada škody', ['poškozený → EU'], ['závažné porušení normy, která chrání', 'jednotlivce, a příčinná souvislost']]
+    ];
+    let o = text(20, 20, 'ČLÁNEK SFEU', 'sm bd mu') + text(135, 20, 'ŘÍZENÍ', 'sm bd mu') + text(285, 20, 'KDO → PROTI KOMU', 'sm bd mu') + text(460, 20, 'PODMÍNKY', 'sm bd mu'), y = 30;
+    R.forEach(([a, h, k, p], i) => {
+      const n = Math.max(k.length, p.length), H = Math.max(38, n * 16 + 8), m = c => y + H / 2 + 4 - (c - 1) * 8;
+      o += box(20, y, 100, H, i ? 'b' : 'fD', a) + text(135, m(1), h, 'sm bd') + rows(285, m(k.length), k, 'sm', 16) + rows(460, m(p.length), p, 'sm', 16);
+      y += H + 10;
+    });
+    return svg(760, y + 24, o + text(20, y + 14, 'Poruší-li právo EU stát, třeba neprovede směrnici, žaluje se o škodu stát u vnitrostátního soudu (Francovich).', 'sm mu'));
   };
 
   // ---- Dědictví: pořadí titulů v řízení o pozůstalosti ----
