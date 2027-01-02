@@ -541,5 +541,16 @@ const ZPN = (() => {
     return svg(760, 344, o);
   };
 
-  return { spoluvlVetsiny, skodaPostup, skodaUjma, soustavaSoudu, druhyRizeni, opravneCivil, verejnaSprava, obecKraj, spravniStadia, prezkumSpravni, mpvMps, pravoEU, zalobyEU, poradiTitulu, predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
+  // ---- Trestní řízení: fáze a označení stíhané osoby ----
+  const trestniRizeni = () => {
+    const band = (x1, x2, c, s) => rect(x1, 78, x2 - x1, 40, c) + text((x1 + x2) / 2, 103, s, 'c bd');
+    const ev = (n, x, arr, top = 70) => line(x, top, x, 142, 'lA') + `<circle cx="${x}" cy="152" r="10" class="fA"/>` + text(x, 156.5, n, 'c sm bd') + rows(x, 180, arr, 'c sm', 16);
+    return svg(760, 264,
+      box(20, 12, 320, 46, 'b', 'Přípravné řízení', 'policie, dozoruje státní zástupce') + box(360, 12, 255, 46, 'b', 'Řízení před soudem', 'hlavní líčení, odvolání') + box(635, 12, 105, 46, 'b', 'Výkon trestu') +
+      band(20, 180, 'b', 'PODEZŘELÝ') + band(180, 500, 'fW', 'OBVINĚNÝ') + band(500, 625, 'fE', 'OBŽALOVANÝ') + band(625, 740, 'fA', 'ODSOUZENÝ') +
+      ev(1, 180, ['zahájení trestního', 'stíhání (usnesení)']) + ev(2, 350, ['podání obžaloby,', 'označení se nemění'], 120) + ev(3, 500, ['nařízení', 'hlavního líčení']) + ev(4, 625, ['právní moc', 'odsouzení']) +
+      path('M20,226 v8 H625 v-8') + text(322, 254, 'po celou tu dobu platí presumpce neviny', 'c sm bd'));
+  };
+
+  return { trestniRizeni, spoluvlVetsiny, skodaPostup, skodaUjma, soustavaSoudu, druhyRizeni, opravneCivil, verejnaSprava, obecKraj, spravniStadia, prezkumSpravni, mpvMps, pravoEU, zalobyEU, poradiTitulu, predpokladyDedeni, dedickeTridy, podily, sjmVyporadani, sjmRezimy, zivnostiStrom, zalozeniVznik, zivnostUrady, formyPodnikani, zavislaPrace, pracVztahy, kontrakt, koupeNemovitosti, lawPage, citation, legislativeProcess, publicPrivate, absRel, normDiagram, validityTimeline, powersDiagram, relationDiagram, factsDiagram, defectsDiagram, calendarDiagram, promlceniDiagram, nozBar, rulesOrder };
 })();

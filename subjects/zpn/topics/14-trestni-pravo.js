@@ -137,6 +137,7 @@ registerTopic({
         ['<b>Obžalovaný</b>', 'bylo nařízeno <b>hlavní líčení</b>', 'soud určil termín, kdy bude věc projednávat'],
         ['<b>Odsouzený</b>', 'odsuzující rozhodnutí nabylo <b>právní moci</b>', 'odvolací soud rozsudek potvrdil']
       ] },
+      { t: 'svg', title: 'Jak se v řízení mění označení člověka', x: ZPN.trestniRizeni(), cap: 'Čti zleva doprava. Nahoře jsou fáze řízení, pod nimi to, jak se stíhanému člověku říká. Označení se změní jen v bodech 1, 3 a 4; samotná obžaloba (2) z obviněného obžalovaného neudělá. Skončí-li řízení dřív, třeba zastavením nebo zproštěním, k odsouzení nedojde.' },
       { t: 'tip', x: 'Obviněný se nestává obžalovaným už podáním obžaloby, ale až <b>nařízením hlavního líčení</b>. A odsouzeným není hned po vyhlášení rozsudku, dokud se může odvolat.' },
       { t: 'p', x: '<b>Orgány činné v trestním řízení</b> jsou tři: policejní orgán, státní zástupce a soud. Na druhé straně stojí obviněný, který má právo na obhájce a nemusí vypovídat. <b>Poškozený</b>, kterému trestný čin způsobil újmu, může v trestním řízení žádat její náhradu, a nemusí se tak vždy soudit zvlášť.' }
     ] },
