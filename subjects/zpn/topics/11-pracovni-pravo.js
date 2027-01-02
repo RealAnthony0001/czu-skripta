@@ -8,7 +8,7 @@ registerTopic({
     {w:'OSVČ, „práce na IČO“',x:'Podnikající fyzická osoba; pokud ve skutečnosti vykonává závislou práci, jde o tzv. švarcsystém.'},
     {w:'Esenciální náležitost',x:'Podstatná část smlouvy, bez které smlouva nevznikne (u pracovní smlouvy druh práce, místo, den nástupu).'},
     {w:'Kolektivní smlouva',x:'Dohoda odborů se zaměstnavatelem o podmínkách platných pro zaměstnance; je pramenem pracovního práva.'},
-    {w:'Průměrný výdělek',x:'Průměr mzdy zaměstnance za předchozí čtvrtletí; základ pro odstupné, náhrady a limit odpovědnosti za škodu.'},
+    {w:'Průměrný výdělek', s: 'Skončení',x:'Průměr mzdy zaměstnance za předchozí čtvrtletí; základ pro odstupné, náhrady a limit odpovědnosti za škodu.'},
     {w:'BOZP',x:'Bezpečnost a ochrana zdraví při práci – pravidla, jak předcházet pracovním úrazům a nemocem.'}
   ],
   key: [

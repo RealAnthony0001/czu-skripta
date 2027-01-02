@@ -103,7 +103,7 @@ const parts = b => b.t === 'versus' && b.x ? [b, { t: 'vx', x: b.x }]
   : b.t === 'widget' ? [b.fig && { t: 'svg', x: b.fig, title: b.title, cap: b.figcap }, b.how && { t: 'how', items: b.how }, b.sol && { t: 'sol', x: b.sol }, b].filter(Boolean) : [b];
 const plen = v => typeof v === 'string' ? v.replace(/<[^>]+>/g, '').length : Array.isArray(v) ? v.reduce((a, x) => a + plen(x), 0) : 0;
 // Slovníček na okraji: heslo patří k sekci a bloku, kde se pojem poprvé objeví → [{ v, i, k: sekce, j: blok }].
-// Porovnává se bez diakritiky a velikosti písmen a s volnou koncovkou („skutkový stav“ = „skutkového stavu“); nenalezené heslo jde k první sekci.
+// Porovnává se bez diakritiky a velikosti písmen a s volnou koncovkou („skutkový stav“ = „skutkového stavu“); nenalezené heslo jde k první sekci (v ZPN proto dostane pole s).
 const glossCache = new WeakMap();
 const toWords = s => fold(s.replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ')).match(/[\p{L}\d]+|§/gu) || [];
 const stem = w => w.length < 5 ? w : w.replace(/(?:ovi|emi|ami|ach|ich|ych|eho|emu|ymi|imi|ym|im|em|um|ou|[aeiouy])$/, '');
@@ -111,11 +111,13 @@ const stem = w => w.length < 5 ? w : w.replace(/(?:ovi|emi|ami|ach|ich|ych|eho|e
 function glosses(t, ks) {
   if (!ks && glossCache.has(t)) return glossCache.get(t);
   const text = v => typeof v === 'string' ? v : Array.isArray(v) ? v.map(text).join(' ') : v && typeof v === 'object' ? Object.entries(v).filter(([k]) => k !== 't' && k !== 'fig').map(([, x]) => text(x)).join(' ') : '';
-  const B = t.sections.flatMap((s, k) => ks && !ks.includes(k) ? [] : s.blocks.map((b, j) => ({ k, j, w: toWords((j ? '' : s.title + ' ') + text(b.t === 'svg' ? [b.title, b.cap].filter(Boolean) : b)) })));
+  const B = t.sections.flatMap((s, k) => ks && !ks.includes(k) ? [] : s.blocks.map((b, j) => ({ k, j, w: toWords((j ? '' : s.title + ' ') + text(b.t === 'svg' ? [b.title, b.cap].filter(Boolean) : b)), d: b.t === 'svg' ? toWords(b.x) : [] })));
   const same = (y, x) => y === x || x.length > 2 && y?.startsWith(x) && y.length - x.length < (x.length < 4 ? 3 : 5);
   const out = (t.vocab || []).map((v, i) => {
     const alts = v.w.replace(/<[^>]+>/g, '').split(/[,;×/()=]|\s[–-]\s/).map(a => toWords(a).map(stem)).filter(a => a.length);
-    const at = B.find(b => alts.some(a => b.w.some((_, n) => a.every((x, m) => same(b.w[n + m], x)))));
+    // v.s = ručně určená sekce (začátek názvu); jinak slovní spojení v textu, pak všechna slova v jednom bloku v libovolném pořadí včetně popisků v kresbě
+    const at = v.s ? B.find(b => t.sections[b.k].title.startsWith(v.s)) : B.find(b => alts.some(a => b.w.some((_, n) => a.every((x, m) => same(b.w[n + m], x)))))
+      || B.find(b => alts.some(a => { const w = [...b.w, ...b.d]; return a.every(x => w.some(y => same(y, x))); }));
     return ks && !at ? null : { v, i, k: at?.k ?? 0, j: at?.j ?? 0 };
   }).filter(Boolean);
   if (!ks) glossCache.set(t, out);

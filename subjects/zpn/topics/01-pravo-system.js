@@ -2,7 +2,7 @@ registerTopic({
   id: 'pravo-system', order: 1, sem: [1], icon: '⚖️', title: 'Právo, právní systémy a prameny práva', src: 'podklady', lec: [1], where: 'Přednáška 1',
   summary: 'Význam práva ve společnosti, pojem a historie práva, velké právní systémy, dualismus práva (objektivní × subjektivní, hmotné × procesní, soukromé × veřejné, absolutní × relativní), prameny práva, hierarchie předpisů v ČR a právo EU.',
   vocab: [
-    { w: 'Sb. (Sbírka zákonů)', x: 'Oficiální sbírka, kde se vyhlašují zákony; „zákon č. 89/2012 Sb.“ = zákon číslo 89 z roku 2012.' },
+    { w: 'Sb. (Sbírka zákonů)', s: 'Prameny práva', x: 'Oficiální sbírka, kde se vyhlašují zákony; „zákon č. 89/2012 Sb.“ = zákon číslo 89 z roku 2012.' },
     { w: 'Právní norma', x: 'Pravidlo chování závazné pro všechny adresáty, jehož dodržení vynucuje stát; skládá se z ustanovení předpisů.' },
     { w: 'Subjekt práva', x: 'Ten, kdo může mít práva a povinnosti – člověk nebo právnická osoba.' },
     { w: 'Fyzická (FO) × právnická osoba (PO)', x: 'FO = konkrétní člověk; PO = organizace s vlastní právní subjektivitou (firma, obec, spolek).' },

@@ -11,7 +11,7 @@ registerTopic({
     { w: 'Odúmrť', x: 'Dědictví, které připadne státu, protože nedědí nikdo jiný.' },
     { w: 'Veřejná listina', x: 'U dědění typicky notářský zápis.' },
     { w: 'Výhrada soupisu', x: 'Prohlášení dědice u soudu, díky kterému platí dluhy jen do ceny zděděného majetku.' },
-    { w: 'Pořizovací způsobilost', x: 'Způsobilost platně sepsat závěť; zásadně ji má plně svéprávný člověk.' }
+    { w: 'Pořizovací způsobilost', s: 'Závěť', x: 'Způsobilost platně sepsat závěť; zásadně ji má plně svéprávný člověk.' }
   ],
   key: [
     '<b>Čtyři předpoklady dědění</b>: smrt zůstavitele, pozůstalost, způsobilý dědic a dědický titul. Dědické právo vzniká okamžikem smrti.',

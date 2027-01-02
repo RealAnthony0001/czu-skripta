@@ -6,7 +6,7 @@ registerTopic({
     { w: 'Nárok', x: 'Právo požadovat po někom určité plnění (zaplatit, vydat věc, nahradit škodu).' },
     { w: 'Splatnost', x: 'Den, od kterého lze po dlužníkovi plnění požadovat a od kterého zpravidla běží promlčecí lhůta.' },
     { w: 'Žaloba', x: 'Písemný návrh k soudu, kterým se věřitel domáhá svého práva.' },
-    { w: 'Pravomocné rozhodnutí', x: 'Rozhodnutí soudu, které už nelze řádným opravným prostředkem (odvoláním) napadnout.' },
+    { w: 'Pravomocné rozhodnutí', s: 'Promlčení (§ 609', x: 'Rozhodnutí soudu, které už nelze řádným opravným prostředkem (odvoláním) napadnout.' },
     { w: 'Bezdůvodné obohacení', x: 'Získání prospěchu bez právního důvodu; příjemce ho musí vrátit.' },
     { w: 'Ujednání', x: 'Dohoda stran ve smlouvě (např. o delší či kratší promlčecí lhůtě).' },
     { w: 'Vydržení', x: 'Nabytí vlastnictví dlouhodobou poctivou držbou cizí věci.' }

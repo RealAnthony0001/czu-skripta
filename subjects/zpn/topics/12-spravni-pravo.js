@@ -7,7 +7,7 @@ registerTopic({
     { w: 'Podzákonný', x: 'Vykonávaný na základě a v mezích zákona; veřejná správa nesmí jít nad rámec zákona.' },
     { w: 'Subsidiární předpis', x: 'Obecný předpis (správní řád), který se použije jen tam, kde zvláštní zákon nemá vlastní úpravu.' },
     { w: 'Ex offo', x: 'Z moci úřední – orgán jedná sám, bez návrhu účastníka.' },
-    { w: 'Úřední deska', x: 'Veřejně přístupná deska (i elektronická), kde obec zveřejňuje například oznámení o vyhlášení vyhlášky.' },
+    { w: 'Úřední deska', s: 'Prameny a normy', x: 'Veřejně přístupná deska (i elektronická), kde obec zveřejňuje například oznámení o vyhlášení vyhlášky.' },
     { w: 'Exekuce', x: 'Nucené vymožení povinnosti, kterou povinný nesplnil dobrovolně.' },
     { w: 'Sistace', x: 'Pozastavení výkonu správního aktu.' }
   ],

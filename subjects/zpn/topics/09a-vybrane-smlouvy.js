@@ -3,7 +3,7 @@ registerTopic({
   summary: 'Nominátní smlouvy z NOZ: kupní (vady, vedlejší ujednání, koupě nemovitosti a vklad do katastru), o dílo, nájem (obecný, bytu, prostoru sloužícího podnikání), pacht, darování, směna, půjčka a výpůjčka. Doplněno vzorovými smlouvami a návrhem na vklad.',
   vocab: [
     {w:'Nebezpečí škody',x:'Kdo nese ztrátu, když se věc náhodou zničí. Shoří-li auto po přechodu nebezpečí, kupující ho přesto musí zaplatit.'},
-    {w:'Věc určená jednotlivě × druhově',x:'Tohle konkrétní kolo × deset kilo brambor.'},
+    {w:'Věc určená jednotlivě × druhově', s: 'Kupní smlouva',x:'Tohle konkrétní kolo × deset kilo brambor.'},
     {w:'Zastupitelná × nezuživatelná věc',x:'Dá se nahradit stejnou (peníze, mouka) × používáním se nespotřebuje (kolo, kniha).'},
     {w:'Vada věci',x:'Věc nemá ujednané nebo zákonem stanovené vlastnosti (jakost, množství, provedení) nebo byla dodána jiná věc.'},
     {w:'Záruka za jakost',x:'Dobrovolný slib prodávajícího nebo výrobce nad rámec zákona, že věc bude po určitou dobu v pořádku.'},

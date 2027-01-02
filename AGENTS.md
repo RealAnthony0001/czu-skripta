@@ -75,7 +75,7 @@ registerTopic({
   src: 'podklady',             // 'podklady' = z dodaných materiálů; 'doplneno' = bez podkladů → téma je ZAMČENÉ (SUBJECT.lockDraft)
   lec: [6],                    // čísla přednášek (štítek P6 v menu a na kartě); u více přednášek [6, 9]
   where: 'Přednáška 6 + Cvičení 3',   // volitelné, zdroj
-  vocab: [{ w: 'pojem', x: 'vysvětlení' }],          // slovníček: heslo se ukáže v sekci, kde se pojem poprvé objeví
+  vocab: [{ w: 'pojem', x: 'vysvětlení' }],          // slovníček: heslo se ukáže v sekci, kde se pojem poprvé objeví; když v textu doslova není, urči sekci polem s: 'začátek názvu sekce'
   key: ['<b>…</b> …'],                                // rychlý přehled nahoře přes celou šířku tématu
   sections: [{ title: 'Název sekce', blocks: [ … ] }],
   mistakes: ['…'],                                   // časté chyby

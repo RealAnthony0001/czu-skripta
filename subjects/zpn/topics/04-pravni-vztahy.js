@@ -8,7 +8,7 @@ registerTopic({
     { w: 'Katastr nemovitostí', x: 'Veřejný seznam pozemků a staveb s údaji o vlastnících; vlastnictví převáděné smlouvou se nabývá až zápisem do něj.' },
     { w: 'Veřejný rejstřík', x: 'Veřejně přístupný seznam firem, spolků a nadací (např. obchodní rejstřík); právnická osoba zpravidla vzniká zápisem do něj.' },
     { w: 'Zmocnitel × zmocněnec', x: 'Zmocnitel dává plnou moc; zmocněnec (zástupce) jedná jeho jménem.' },
-    { w: 'Dobrá víra', x: 'Přesvědčení, že jednám správně a bez vědomí o vadě (zákonem je dobrá víra chráněna).' },
+    { w: 'Dobrá víra', s: 'Zastoupení', x: 'Přesvědčení, že jednám správně a bez vědomí o vadě (zákonem je dobrá víra chráněna).' },
     { w: 'Třetí osoba', x: 'Ten, kdo není stranou právního vztahu nebo smlouvy, ale může se jí dotknout.' }
   ],
   key: [

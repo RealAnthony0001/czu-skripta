@@ -6,7 +6,7 @@ registerTopic({
     { w: 'Poměrný × většinový volební systém', x: 'Poměrný: mandáty podle podílu hlasů pro strany; většinový: vyhrává kandidát s nejvíce hlasy v obvodu.' },
     { w: 'Mandát', x: 'Pověření vykonávat funkci (poslance, senátora, zastupitele), které dostanete ve volbách.' },
     { w: 'Ratifikace', x: 'Závěrečné potvrzení mezinárodní smlouvy státem, aby pro něj byla závazná (u nás ji provádí prezident).' },
-    { w: 'Veto', x: 'Právo prezidenta vrátit schválený zákon Parlamentu k novému projednání.' },
+    { w: 'Veto', s: 'Moc výkonná', x: 'Právo prezidenta vrátit schválený zákon Parlamentu k novému projednání.' },
     { w: 'Velezrada', x: 'Nejtěžší jednání proti státu (např. proti jeho svrchovanosti a ústavnímu zřízení).' },
     { w: 'Presumpce neviny', x: 'Každý je považován za nevinného, dokud mu vinu nedokáže pravomocný rozsudek soudu.' },
     { w: 'Zastupitelstvo', x: 'Volený sbor zástupců obce nebo kraje, který o jejich záležitostech rozhoduje.' }

@@ -3,8 +3,8 @@ registerTopic({
   summary: 'Kdy a kdo platí za způsobenou újmu: předpoklady odpovědnosti, nutná obrana a krajní nouze, škoda a nemajetková újma, liberace, zvláštní případy (dítě, zvíře, doprava, hotel), bezdůvodné obohacení, promlčení, odpovědnost státu a přestupky.',
   vocab: [
     {w:'Škůdce × poškozený',x:'Škůdce je ten, kdo újmu způsobil, poškozený ten, kdo ji utrpěl a má nárok na náhradu.'},
-    {w:'Absolutní právo',x:'Právo, které musí respektovat každý: vlastnictví, život, zdraví, čest.'},
-    {w:'Presumpce (domněnka)',x:'Zákon bere něco za dané, dokud se neprokáže opak; u porušení zákona například nedbalost škůdce.'},
+    {w:'Absolutní právo', s: 'Předpoklady vzniku',x:'Právo, které musí respektovat každý: vlastnictví, život, zdraví, čest.'},
+    {w:'Presumpce (domněnka)', s: 'Předpoklady vzniku',x:'Zákon bere něco za dané, dokud se neprokáže opak; u porušení zákona například nedbalost škůdce.'},
     {w:'Důkazní břemeno',x:'Povinnost tvrzenou skutečnost prokázat; kdo ji neunese, spor prohrává.'},
     {w:'Promlčení',x:'Po uplynutí promlčecí lhůty může dlužník odmítnout plnit; soud k tomu přihlédne jen na jeho námitku a právo samo nezaniká.'},
     {w:'Regres (postih)',x:'Právo toho, kdo zaplatil za jiného, žádat zaplacené zpět po skutečném viníkovi.'},
