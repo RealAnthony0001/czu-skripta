@@ -6,19 +6,19 @@ registerTopic({
     { w: 'Paragraf (§)', x: 'Základní číslovaná jednotka zákona; dělí se na odstavce.' },
     { w: 'Odstavec (odst.)', x: 'Číslovaná část paragrafu, zapisuje se v závorce: (1), (2) …' },
     { w: 'Písmeno (písm.)', x: 'Výčet uvnitř odstavce: a), b), c) …' },
-    { w: 'Čl.', x: 'Článek – tak se člení Ústava a Listina (nikoli paragrafy).' },
+    { w: 'Čl.', x: 'Článek – tak se člení Ústava, Listina a novely (nikoli paragrafy).' },
     { w: 'Novela', x: 'Předpis, který mění nebo doplňuje starší předpis; úplné znění je jeho přehledné znění po změnách.' }
   ],
   key: [
     '<b>Citace zákona</b>: číslo / rok vyhlášení, Sb., název – <i>zákon č. 89/2012 Sb., občanský zákoník</i>.',
     '<b>Členění obsahu</b>: číslované <b>paragrafy</b> → <b>odstavce</b> → <b>písmena</b>. Ustanovení se cituje odspodu: <i>§ 5 odst. 1 písm. d) zákona č. 252/1997 Sb.</i>',
-    'Rozsáhlé zákony mají nad paragrafy ještě <b>části, hlavy, díly, oddíly</b> (doplněno); občanský zákoník má 5 částí a 3081 paragrafů.',
-    'Na <b>konci</b> bývá přechodné ustanovení, zrušovací ustanovení a <b>účinnost</b> (OZ: 1. 1. 2014); není-li určena, nastává 15. den po vyhlášení.',
+    'Rozsáhlé zákony mají nad paragrafy ještě <b>části, hlavy, díly, oddíly</b> (doplněno); občanský zákoník má 5 částí a končí § 3081.',
+    'Na <b>konci</b> bývá přechodné ustanovení, zrušovací ustanovení a <b>účinnost</b> (OZ: 1. 1. 2014); není-li určena, nastává nejbližšího 1. ledna nebo 1. července.',
     '<b>Novela</b> je samostatný předpis ve Sbírce, který mění text jiného zákona; aktuální podobu čti v <b>úplném znění</b>.'
   ],
   sections: [
     { title: 'Zákon od hlavičky po podpisy (doplněno)', blocks: [
-      { t: 'p', x: 'Každý zákon se vyhlásí ve Sbírce zákonů a vypadá stejně: nahoře označení, pak text rozdělený do paragrafů, dole závěrečná ustanovení. Jako vzor slouží <b>občanský zákoník</b> (zák. č. 89/2012 Sb.) a jeho § 605–607 o počítání lhůt, které už znáš z tématu o času.' },
+      { t: 'p', x: 'Každý zákon se vyhlásí ve Sbírce zákonů a vypadá stejně: nahoře označení, pak text rozdělený do paragrafů, dole závěrečná ustanovení. Jako vzor slouží <b>občanský zákoník</b> (zák. č. 89/2012 Sb.) a jeho § 605–607 o počítání lhůt, (podrobně v tématu Čas, lhůty, promlčení a prekluze).' },
       { t: 'svg', title: 'Stránka zákona s popisky', x: ZPN.lawPage(), cap: 'Vlevo zjednodušená podoba občanského zákoníku (názvy částí a hlav jsou nahrazeny zástupným [názvem], zvýrazněn je § 605–608), vpravo co která část znamená. Čti shora dolů: označení → úvodní věta → členění → paragrafy → účinnost → podpisy.' },
       { t: 'ul', items: [
         '<b>Označení</b> = číslo / rok + Sb. + název. Číslo je pořadí předpisu v daném roce, proto se při citaci uvádí vždy i rok.',
@@ -40,10 +40,10 @@ registerTopic({
       ] },
       { t: 'def', term: 'Občanský zákoník jako příklad', x: 'Největší zákon soukromého práva, který ukazuje všechny úrovně členění najednou.', items: [
         '5 částí: obecná (§ 1–654), rodinné právo (§ 655–975), absolutní majetková práva (§ 976–1720), relativní majetková práva (§ 1721–3014), společná, přechodná a závěrečná ustanovení (§ 3015–3081)',
-        'celkem <b>3081 paragrafů</b>, účinnost <b>1. 1. 2014</b>',
+        'poslední paragraf je <b>§ 3081</b>, účinnost <b>1. 1. 2014</b>', 'skutečný počet paragrafů je jiný než číslo posledního: novely vkládají nové s písmenem (např. <b>§ 899a</b>), aby se zbytek nemusel přečíslovat',
         'nahradil starý občanský zákoník č. 40/1964 Sb.'
       ] },
-      { t: 'tip', x: 'Ústava a Listina se nečlení na paragrafy, ale na <b>články</b> (<b>čl.</b> 2 odst. 3 Ústavy). Paragraf = zákon, článek = ústavní dokument.' }
+      { t: 'tip', x: 'Ústava a Listina se nečlení na paragrafy, ale na <b>články</b> (<b>čl.</b> 2 odst. 3 Ústavy). Články se používají také v novelách (Čl. I, Čl. II), proto podle samotné zkratky „čl.“ předpis nepoznáš a vždy uveď, odkud je.' }
     ] },
     { title: 'Jak se zákon cituje', blocks: [
       { t: 'p', x: 'Citace slouží k tomu, aby druhý našel přesně totéž pravidlo, které máš na mysli. Musí proto obsahovat dvě věci: ze kterého předpisu pravidlo je a kde v něm stojí. Samotné číslo paragrafu nestačí, protože § 5 má skoro každý zákon. Název předpisu je jen pomůcka, jednoznačné je jeho číslo a rok vyhlášení. Používáš-li jeden zákon opakovaně, můžeš na začátku zavést zkratku a dál psát jen ji.' },
@@ -67,7 +67,7 @@ registerTopic({
       { t: 'ul', items: [
         '<b>Přechodná ustanovení</b>: jak postupovat u vztahů vzniklých před účinností (u OZ společná, přechodná a závěrečná část § 3015–3081).',
         '<b>Zrušovací ustanovení</b>: které starší předpisy se rušejí (OZ nahradil zákon č. 40/1964 Sb.).',
-        '<b>Účinnost</b>: od kdy se zákon uplatňuje (OZ: § 3081, 1. 1. 2014); není-li určena, nastává 15. den po vyhlášení.',
+        '<b>Účinnost</b>: od kdy se zákon uplatňuje (OZ: § 3081, 1. 1. 2014); není-li určena, nastává nejbližšího 1. ledna nebo 1. července po vyhlášení.',
         '<b>Podpisy</b>: prezident, předseda Poslanecké sněmovny a předseda vlády.'
       ] },
       { t: 'flow', title: 'Jak vypadá novela (měnící zákon)', steps: [
@@ -92,10 +92,10 @@ registerTopic({
     'Číst originální znění z roku vyhlášení místo úplného znění platného ke dni události.'
   ],
   qa: [
-    { q: 'Z čeho se skládá zákon a jak se člení?', a: 'Z označení (číslo / rok Sb., název), úvodní věty, vlastního textu rozděleného do číslovaných <b>paragrafů</b> (ty na <b>odstavce</b> a <b>písmena</b>) a závěrečných ustanovení s účinností. Rozsáhlé zákony mají navíc <b>části, hlavy, díly, oddíly</b>. Občanský zákoník má 5 částí a 3081 paragrafů.' },
+    { q: 'Z čeho se skládá zákon a jak se člení?', a: 'Z označení (číslo / rok Sb., název), úvodní věty, vlastního textu rozděleného do číslovaných <b>paragrafů</b> (ty na <b>odstavce</b> a <b>písmena</b>) a závěrečných ustanovení s účinností. Rozsáhlé zákony mají navíc <b>části, hlavy, díly, oddíly</b>. Občanský zákoník má 5 částí a končí § 3081.' },
     { q: 'Jak se správně cituje zákon a jeho ustanovení?', a: 'Zákon: číslo / rok vyhlášení, Sb., název – <i>zákon č. 89/2012 Sb., občanský zákoník</i>. Ustanovení odspodu: <i>§ 5 odst. 1 písm. d) zákona č. 252/1997 Sb., o zemědělství</i>.' },
     { q: 'Rozdíl mezi § a čl.?', a: '§ (paragraf) člení zákony, <b>čl.</b> (článek) Ústavu a Listinu (a články novelizačního zákona). Příklad: čl. 2 odst. 3 Ústavy × § 607 OZ.' },
-    { q: 'Co typicky obsahuje konec zákona?', a: 'Přechodná a zrušovací ustanovení, <b>účinnost</b> (nebo se použije 15. den po vyhlášení) a podpisy prezidenta, předsedy Poslanecké sněmovny a předsedy vlády. U OZ je závěr v části 5 (§ 3015–3081), účinnost od 1. 1. 2014.' },
+    { q: 'Co typicky obsahuje konec zákona?', a: 'Přechodná a zrušovací ustanovení, <b>účinnost</b> (chybí-li, platí nejbližší 1. leden nebo 1. červenec) a podpisy prezidenta, předsedy Poslanecké sněmovny a předsedy vlády. U OZ je závěr v části 5 (§ 3015–3081), účinnost od 1. 1. 2014.' },
     { q: 'Rozeberte § 607 OZ.', a: 'Jedna věta bez odstavců. Hypotéza: poslední den lhůty připadne na sobotu, neděli nebo svátek. Dispozice: posledním dnem lhůty je nejblíže následující pracovní den. Sankce v ustanovení není, jde o pomocné pravidlo počítání lhůty.' },
     { q: 'Jak se liší zákon, novela a úplné znění?', a: 'Zákon je původní předpis; novela je samostatný předpis, který mění nebo doplňuje jiný; úplné znění je přehledné znění zákona po zapracování všech novel (není to nový předpis). K zjištění aktuálního stavu se používá úplné znění.' }
   ]

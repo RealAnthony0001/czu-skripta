@@ -3,7 +3,7 @@ registerTopic({
   summary: 'Pojem a struktura právní normy (hypotéza, dispozice, sankce), druhy norem, působnost, platnost a účinnost, publikace ve Sbírce zákonů, aplikace, analogie a výklad (interpretace).',
   vocab: [
     { w: '§, odst., písm.', x: 'Členění zákona: paragraf (§) → odstavec (odst.) → písmeno (písm.); „§ 10 odst. 2 písm. a)“.' },
-    { w: 'OZ (NOZ)', x: 'Občanský zákoník, zák. č. 89/2012 Sb., hlavní zákon soukromého práva; „nový“ platí od 1. 1. 2014.' },
+    { w: 'OZ (NOZ)', x: 'Občanský zákoník, zák. č. 89/2012 Sb., hlavní zákon soukromého práva; „nový“, protože od 1. 1. 2014 nahradil zákoník z roku 1964.' },
     { w: 'Adresát normy', x: 'Osoba, které je norma určena a kterou zavazuje (zpravidla všichni, nebo jen určitá skupina).' },
     { w: 'Skutkový stav', x: 'Co se v konkrétním případě skutečně stalo; na něj se pak použije právní norma.' },
     { w: 'Újma, škoda', x: 'Škoda = majetková ztráta; újma je širší pojem (i na zdraví, cti, citech).' },
@@ -16,7 +16,7 @@ registerTopic({
     '<b>Struktura</b>: hypotéza (podmínky, adresát, čas, místo) → dispozice (příkaz / zákaz / dovolení / právo) → sankce (následek porušení). Dispozice nemůže chybět.',
     '<b>Kogentní</b> normy se nelze odchýlit (veřejné a procesní právo); <b>dispozitivní</b> lze (soukromé právo).',
     '<b>Čtyři roviny působnosti</b>: věcná, prostorová (místní), osobní (imunita, exempce), časová.',
-    '<b>Platnost</b> = vyhlášení ve Sbírce (norma je součástí právního řádu); <b>účinnost</b> = den, od něhož se podle ní musí řídit (uvedený v předpisu, jinak 15. den po vyhlášení).',
+    '<b>Platnost</b> = vyhlášení ve Sbírce (norma je součástí právního řádu); <b>účinnost</b> = den, od něhož se podle ní musí řídit (uvedený v předpisu, jinak <b>nejbližší 1. leden nebo 1. červenec</b>; u předpisů obcí a krajů 15. den po vyhlášení).',
     'Publikace: <b>Sbírka zákonů a mezinárodních smluv</b> (zák. 222/2016 Sb., elektronická e-sbírka); samospráva: Sbírka právních předpisů ÚSC (35/2021 Sb.); EU: Úřední věstník EU.',
     '<b>Analogie legis</b> (obdobná norma) a <b>analogie iuris</b> (obecné právní principy); vyloučena v trestním právu, připuštěna v soukromém.',
     '<b>Výklad</b>: podle subjektu (legální/autentický – v ČR neexistuje, oficiální, soudní, doktrinální) a podle metody (jazyková, systematická, logická, historická); logické argumenty <i>a contrario, a fortiori, ad absurdum</i>.'
@@ -119,10 +119,14 @@ registerTopic({
     ] },
     { title: 'Platnost, účinnost, publikace', blocks: [
       { t: 'p', x: 'Aby se lidé mohli zákonem řídit, musejí mít možnost se s ním nejdřív seznámit. Proto se předpisy vyhlašují ve Sbírce a mezi vyhlášením a dnem, kdy začnou zavazovat, bývá odstup. Platnost znamená, že předpis už existuje, účinnost, že podle něj vznikají práva a povinnosti. Při řešení případu je rozhodující účinnost – zpravidla se použije předpis účinný v době, kdy k události došlo, i když byl mezitím změněn.' },
+      { t: 'def', term: 'Kdy začíná účinnost (§ 9 zákona č. 222/2016 Sb.)', x: 'Zákony začínají zpravidla zavazovat jen ve dvou dnech v roce: 1. ledna nebo 1. července.', items: ['<b>datum v zákoně chybí</b>: účinnost nastane nejbližšího 1. ledna nebo 1. července po vyhlášení', '<b>dřívější datum</b> lze stanovit jen ve zvlášť výjimečných případech, vyžaduje-li to naléhavý obecný zájem; nejdříve však den po vyhlášení', '<b>účinnost přímo vyhlášením</b> jde stanovit jen v krizi, například u předpisu vydaného v souvislosti s nouzovým stavem', '<b>předpisy obcí a krajů</b> mají vlastní pravidlo: není-li určeno pozdější datum, účinnost nastane počátkem <b>15. dne</b> po vyhlášení (§ 4 zákona č. 35/2021 Sb.)'] },
+      { t: 'p', x: 'Dvě pevná data mají jednoduchý smysl: lidé a firmy nemusejí sledovat změny celý rok, stačí, když se na ně připraví k lednu a k červenci. Při určování účinnosti se proto nejdřív podívej, zda zákon datum sám uvádí. Pokud ne, najdi v kalendáři první z obou dnů, který přijde po vyhlášení.' },
+      { t: 'ex', x: 'Předpisy vyhlášené 1. března, ve kterých datum účinnosti chybí:', items: ['<b>Zákon</b>: platí od 1. března, účinný je od <b>1. července</b> téhož roku. V dubnu se podle něj ještě nikdo řídit nemusí.', '<b>Obecně závazná vyhláška</b>: platí od 1. března, účinná je od <b>16. března</b>.', 'Zákon vyhlášený až v září by byl účinný od <b>1. ledna</b> následujícího roku.'] },
+      { t: 'warn', x: 'Přednáška a semináře uvádějí, že bez určeného data nastává účinnost 15. dnem po vyhlášení. U zákonů to bylo starší pravidlo; dnes platí jen pro předpisy obcí a krajů.' },
       { t: 'svg', title: 'Platnost a účinnost na časové ose', x: ZPN.validityTimeline(), cap: 'Norma platí od vyhlášení ve Sbírce, účinná je až od dne určeného v předpisu (jinak 15. den po vyhlášení). Mezi tím už platí, ale ještě se jí není nutné řídit.' },
-      { t: 'versus', title: 'Platnost × účinnost', x: 'Platnost a účinnost jsou dvě fáze „života“ předpisu. Dnem vyhlášení ve Sbírce se předpis stává platným – existuje, je součástí právního řádu a každý se s ním může seznámit, ale ještě se jím nikdo řídit nemusí. Účinným se stává dnem uvedeným v předpisu, jinak patnáctým dnem po vyhlášení, a teprve od té chvíle zakládá práva a povinnosti a dá se vymáhat. Mezidobí dává lidem i úřadům čas připravit se na změnu. Oba okamžiky mohou splynout, pokud předpis nabývá účinnosti dnem vyhlášení.', cols: [
-        { h: 'Platnost', items: ['nastává dnem vyhlášení (publikace)', 'norma je v právním řádu, lze se seznámit s obsahem', 'zaniká derogací'] },
-        { h: 'Účinnost', items: ['nastává dnem uvedeným v posledním ustanovení, jinak 15. dnem po vyhlášení', 'norma se uplatňuje, je závazná a vynutitelná', 'zaniká zrušením, uplynutím doby'] }
+      { t: 'versus', title: 'Platnost × účinnost', x: 'Platnost a účinnost jsou dvě fáze „života“ předpisu. Dnem vyhlášení ve Sbírce se předpis stává platným – existuje, je součástí právního řádu a každý se s ním může seznámit, ale ještě se jím nikdo řídit nemusí. Účinným se stává dnem uvedeným v předpisu, a když v něm datum chybí, nejbližšího 1. ledna nebo 1. července. Teprve od té chvíle zakládá práva a povinnosti a dá se vymáhat. Mezidobí dává lidem i úřadům čas připravit se na změnu. Oba okamžiky splynou jen výjimečně, například u předpisů vydaných kvůli nouzovému stavu.', cols: [
+        { h: 'Platnost', items: ['nastává dnem vyhlášení (publikace)', 'norma je v právním řádu, lze se seznámit s obsahem', 'zaniká derogací (zrušením předpisu)'] },
+        { h: 'Účinnost', items: ['nastává dnem uvedeným v předpisu (obvykle v posledním ustanovení), jinak nejbližšího 1. 1. nebo 1. 7.', 'norma se uplatňuje, je závazná a vynutitelná', 'zaniká zrušením, uplynutím doby'] }
       ] },
       { t: 'icons', title: 'Kde se publikuje', items: [
         { i: '📚', h: 'Sbírka zákonů a mezinárodních smluv', x: 'e-sbirka.gov.cz; zák. č. 222/2016 Sb., účinnost 1. 1. 2024 (dříve Sb. a Sb. m. s. zvlášť)' },
@@ -132,9 +136,9 @@ registerTopic({
       { t: 'ul', items: [
         '<b>Ve Sbírce zákonů a mezinárodních smluv:</b> ústavní zákony, zákony, zákonná opatření Senátu, nařízení vlády, vyhlášky ministerstev, ústředních správních úřadů a ČNB; mezinárodní smlouvy (vč. oznámení o ukončení platnosti a oprav překladu); nálezy ÚS (stanoví-li zákon), sdělení ÚS, usnesení PS o setrvání na vráceném zákonu / o zákonném opatření Senátu, rozhodnutí o vyhlášení volby prezidenta, rozhodnutí předsedy vlády o vyhlášení nouzového stavu, sdělení ministerstev a ČNB, sdělení MV o opravě chyby.',
         'Dříve pro obce a kraje: <b>věstník kraje</b> (vyhlášky a nařízení kraje) a <b>úřední deska obecního úřadu</b> (vyhlášky a nařízení obce).',
-        'Sbírka se vede <b>pouze elektronicky</b>; citace: číslo / rok + Sb. + název – <i>zákon č. 89/2012 Sb., občanský zákoník</i>; <i>§ 5 odst. 1 písm. d) zákona č. 252/1997 Sb., o zemědělství</i>.',
+        'Závazná je <b>elektronická</b> podoba Sbírky (v listinné se vyhlašuje jen náhradně, když elektronický systém nefunguje); citace: číslo / rok + Sb. + název – <i>zákon č. 89/2012 Sb., občanský zákoník</i>; <i>§ 5 odst. 1 písm. d) zákona č. 252/1997 Sb., o zemědělství</i>.',
         'Předpisy se vydávají v číslovaných částkách (chronologicky v každém roce); předpis nelze přečíslovat, jen zrušit a nahradit.',
-        '<b>Okamžik vyhlášení</b> = okamžik zveřejnění ve Sbírce (dříve datum rozeslání částky).',
+        '<b>Okamžik vyhlášení</b> = okamžik zveřejnění ve Sbírce (dříve datum rozeslání částky). Občanský zákoník byl takto vyhlášen 22. 3. 2012 a účinný je od 1. 1. 2014, lidé tedy měli na přípravu skoro dva roky.',
         '<b>Novela</b> = předpis, který mění nebo doplňuje starší předpis (<b>novelizace</b> = proces změny). <b>Úplné znění</b> = přehledné znění často novelizovaného předpisu po zapracování změn.',
         'Typy aktů ve Sbírce: nový předpis, novela („kterým se mění zákon č. …“), zrušovací předpis, úplné znění.'
       ] },
@@ -178,7 +182,8 @@ registerTopic({
     ] }
   ],
   mistakes: [
-    'Zaměnit <b>platnost</b> a <b>účinnost</b> – platnost nastává vyhlášením, účinnost dnem uvedeným v předpisu (jinak 15. dnem po vyhlášení); účinnost nemůže předcházet vyhlášení.',
+    'Zaměnit <b>platnost</b> a <b>účinnost</b> – platnost nastává vyhlášením, účinnost dnem uvedeným v předpisu (jinak nejbližšího 1. ledna nebo 1. července); účinnost nemůže předcházet vyhlášení.',
+    'Použít u zákona pravidlo 15. dne – to platí jen pro předpisy obcí a krajů.',
     'Hledat všechny tři části normy v jednom ustanovení; dispozice nesmí chybět, sankce a hypotéza ale mohou být skryté nebo v jiném předpisu.',
     'Zaměnit kogentní (kategorické, nelze se odchýlit) a dispozitivní (lze se odchýlit, podpůrné pravidlo) – kogentní = veřejné a procesní právo, dispozitivní = soukromé.',
     'Zaměnit absolutní imunitu (indemnitu – hlasování poslanců, prezident, diplomat) a relativní (souhlas komory ke stíhání) a imunitu s exempcí (jiný orgán rozhoduje).',
@@ -196,7 +201,7 @@ registerTopic({
     { q: 'Rozdíl mezi přikazující, zakazující, opravňující a deklaratorní normou.', a: 'Přikazující ukládá povinnost jednat (užívat přilbu), zakazující ukládá zdržet se (nevyhazovat předměty z vozidla), opravňující dává možnost jednat bez povinnosti (právo na ochranu osobnosti), deklaratorní vyjadřuje principy a cíle (úvodní ustanovení občanského zákoníku).' },
     { q: 'Jaké jsou roviny působnosti právní normy?', a: 'Věcná (jaké případy – lex generalis/specialis), prostorová (celostátní/lokální, exteritorialita), osobní (které osoby – vč. imunity a exempce) a časová (platnost, účinnost, derogace).' },
     { q: 'Co je imunita a exempce? Uveďte příklady.', a: 'Imunita je omezení nebo vyloučení odpovědnosti určitých osob: <b>absolutní</b> (indemnita) – prezident (v době funkce, jen velezrada), diplomat (lze vyhostit jako persona non grata), poslanec/senátor za hlasování; <b>relativní</b> – stíhání poslance/senátora a soudce ÚS podmíněno souhlasem komory (disciplinární odpovědnost). <b>Exempce</b> = vynětí z působnosti obecného orgánu, o jednání rozhoduje jiný orgán (např. přestupky soudců, státních zástupců).' },
-    { q: 'Rozdíl mezi platností a účinností. Kazuistika: Zákon byl vyhlášen 1. března a v textu nemá stanovenu účinnost. Kdy se začne uplatňovat?', a: 'Platnost = vyhlášení ve Sbírce (norma je součástí právního řádu); účinnost = den, od kterého se musí podle normy postupovat (v posledním ustanovení). Není-li účinnost určena, nastane <b>15. dnem po vyhlášení</b> – tedy 16. března. Platnost nastala 1. března.' },
+    { q: 'Rozdíl mezi platností a účinností. Kazuistika: Zákon byl vyhlášen 1. března a v textu nemá stanovenu účinnost. Kdy se začne uplatňovat?', a: 'Platnost = vyhlášení ve Sbírce (norma je součástí právního řádu); účinnost = den, od kterého se musí podle normy postupovat (v posledním ustanovení). Platnost nastala 1. března. Protože zákon účinnost neurčuje, začne se uplatňovat nejbližšího 1. ledna nebo 1. července, tedy <b>1. července téhož roku</b>. Patnáctý den po vyhlášení (16. března) by platil jen u předpisu obce nebo kraje.' },
     { q: 'Kde a jak se publikují právní předpisy v ČR?', a: 'Ve Sbírce zákonů a mezinárodních smluv (zák. č. 222/2016 Sb., elektronicky, e-sbirka.gov.cz): ústavní zákony, zákony, zákonná opatření Senátu, nařízení vlády, vyhlášky ministerstev/ústředních úřadů/ČNB a mezinárodní smlouvy. Předpisy obcí a krajů ve Sbírce právních předpisů ÚSC (zák. č. 35/2021 Sb., od 2022; dříve věstník kraje a úřední deska). Právo EU v Úředním věstníku EU.' },
     { q: 'Co je novela, novelizace a úplné znění?', a: 'Novela je právní předpis, který mění nebo doplňuje starší předpis; novelizace je proces změny; úplné znění je přehledné znění často měněného předpisu s již zapracovanými změnami (není to nový předpis).' },
     { q: 'Jaký je postup při aplikaci práva?', a: '1) zjištění skutkového stavu (dokazováním), 2) zjištění a výklad právních norem (působnost, soulad s ústavou), 3) rozhodnutí ve věci samé v mezích zákona a hospodárně (konstitutivní nebo deklaratorní). Orgán nesmí odmítnout věc rozhodnout, ani když není výslovně upravena.' },
