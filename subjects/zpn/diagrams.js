@@ -115,8 +115,8 @@ const ZPN = (() => {
   // 9) kalendář k příkladu: lhůta 8 dnů od 21. 10. 2024, 28. 10. svátek
   const calendarDiagram = () => {
     const N = NET, x0 = 30, y0 = 78, w = 44, h = 32, first = (new Date(2024, 9, 1).getDay() + 6) % 7; // pondělí = 0
-    let o = N.r(18, 16, 332, 240, 'nv-file', 6) + N.r(18, 16, 332, 34, 'f-A s-A', 6) + N.t(184, 39, 'Říjen 2024', 'nv-lab c t-A');
-    for (let i = 0; i < 6; i++) o += N.r(44 + i * 56, 8, 6, 18, 'nv-body', 3);
+    let o = N.r(18, 16, 332, 240, 'nv-file', 6) + N.r(18, 16, 332, 34, 'f-A s-A', 6) + N.t(184, 41, 'Říjen 2024', 'nv-lab c t-A');
+    for (let i = 0; i < 6; i++) o += N.r(44 + i * 56, 8, 6, 14, 'nv-body', 3);
     o += ['Po', 'Út', 'St', 'Čt', 'Pá', 'So', 'Ne'].map((d, i) => N.t(x0 + i * w + w / 2, y0 - 8, d, 'nv-sub c')).join('');
     for (let d = 1; d <= 31; d++) {
       const k = first + d - 1, x = x0 + (k % 7) * w, y = y0 + Math.floor(k / 7) * h;
