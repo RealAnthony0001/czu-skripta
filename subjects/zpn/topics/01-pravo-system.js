@@ -18,9 +18,9 @@ registerTopic({
     '<b>Soukromé právo</b> = rovnost a autonomie vůle, převážně dispozitivní normy („co není zakázáno, je dovoleno“); <b>veřejné právo</b> = nadřazenost veřejné moci, převážně kogentní normy („státní orgán jen to, co zákon dovolí“).',
     '<b>Absolutní právo</b> působí <i>erga omnes</i> (vůči všem – vlastnictví), <b>relativní</b> <i>inter partes</i> (jen mezi stranami – pohledávka ze smlouvy).',
     '<b>Čtyři základní prameny práva</b>: normativní právní akty, soudní precedenty, normativní smlouvy, právní obyčeje. V ČR převažují normativní právní akty.',
-    '<b>Hierarchie</b>: ústavní pořádek &gt; mezinárodní smlouvy (čl. 10 Ústavy) &gt; zákon (a zákonné opatření Senátu) &gt; nařízení vlády &gt; vyhlášky ministerstev a ČNB &gt; předpisy samosprávy. Norma nižší síly nesmí odporovat vyšší; měnit/rušit ji může jen norma stejné nebo vyšší síly.',
+    '<b>Hierarchie</b>: ústavní pořádek &gt; zákony a zákonná opatření Senátu &gt; podzákonné předpisy (nařízení vlády, vyhlášky ministerstev a ČNB, nařízení obcí a krajů). <b>Obecně závazná vyhláška</b> musí být v souladu se zákonem, ministerské vyhlášce ale podřízena není. <b>Mezinárodní smlouva</b> podle čl. 10 Ústavy se při rozporu použije místo zákona. Norma nižší síly nesmí odporovat vyšší; měnit/rušit ji může jen norma stejné nebo vyšší síly.',
     'Absolutně závazné prameny v ČR: normativní právní akty, normativní smlouvy (vč. mezinárodních) a nálezy Ústavního soudu.',
-    'Právo EU: primární (zakládací smlouvy) a sekundární (nařízení, směrnice, rozhodnutí); vyhlašuje se v Úředním věstníku EU.'
+    'Právo EU: primární (zakládací smlouvy) a sekundární (nařízení, směrnice, rozhodnutí); obecně závazné akty se vyhlašují v Úředním věstníku EU, rozhodnutí určené konkrétnímu adresátovi se mu oznamuje.'
   ],
   sections: [
     { title: 'Co je právo a jaký má význam ve společnosti (doplněno)', blocks: [
@@ -121,7 +121,7 @@ registerTopic({
       ] },
       { t: 'def', term: 'Nález Ústavního soudu', x: 'Rozhodnutí nejvyššího orgánu ochrany ústavnosti.', items: ['dotváří formální soustavu pramenů', 'např. zruší zákon nebo jeho ustanovení v rozporu s ústavním pořádkem ke dni určenému v nálezu'] },
       { t: 'icons', title: 'Znaky normativního právního aktu', items: [
-        { i: '🖋️', h: 'Forma', x: 'záměrná činnost orgánu s legislativní pravomocí, legislativní procedura zakončená publikací; jen takový akt je platný a účinný' },
+        { i: '🖋️', h: 'Forma', x: 'záměrná činnost orgánu s legislativní pravomocí, legislativní procedura zakončená publikací; teprve vyhlášením se předpis stává platným (zavazovat začne až účinností, viz téma Právní normy)' },
         { i: '📏', h: 'Normativita', x: 'obsahuje pravidla chování' },
         { i: '🔭', h: 'Abstraktnost', x: 'obecná pravidla pro typově určené situace, ne práva a povinnosti konkrétních osob' },
         { i: '👥', h: 'Obecná závaznost', x: 'zavazuje všechny osoby v působnosti orgánu, který akt vydal' }
@@ -129,23 +129,25 @@ registerTopic({
       { t: 'tip', x: 'Normativní právní akty, normativní smlouvy (vč. mezinárodních) a nálezy Ústavního soudu patří mezi <b>absolutně závazné prameny práva</b> v ČR.' }
     ] },
     { title: 'Právní řád ČR a hierarchie předpisů', blocks: [
-      { t: 'p', x: 'Jednotlivé zákony, vyhlášky a nařízení nestojí vedle sebe na stejné úrovni – vytvářejí přehlednou pyramidu podle právní síly, takže předpis nižší síly nesmí odporovat předpisu vyšší síly.' },
-      { t: 'def', term: 'Právní řád ČR', x: 'Souhrn všech platných a účinných pramenů práva na území státu.', items: ['tvoří ho všechny právní předpisy ČR a v nich obsažené právní normy', 'právní předpis = soubor norem vydaný státem uznanou formou'] },
+      { t: 'p', x: 'Jednotlivé zákony, vyhlášky a nařízení nestojí vedle sebe na stejné úrovni – tvoří pyramidu podle právní síly. Nahoře je ústavní pořádek, pod ním zákony a dole podzákonné předpisy, které zákony jen provádějí. Předpis nižší síly nesmí odporovat předpisu vyšší síly: ministr proto vyhláškou nemůže zavést povinnost, kterou zákon nezná.' },
+      { t: 'def', term: 'Právní řád ČR', x: 'Souhrn všech platných pramenů práva na území státu.', items: ['předpis do něj patří už od vyhlášení, i když ještě není účinný', 'tvoří ho všechny právní předpisy ČR a v nich obsažené právní normy', 'právní předpis = soubor norem vydaný státem uznanou formou'] },
       { t: 'p', x: 'Předpisy se liší podle <b>stupně právní síly</b>, <b>orgánu, který je vydal</b>, a <b>formy</b>.' },
       { t: 'pyramid', title: 'Hierarchie předpisů (nahoře nejvyšší síla)', levels: [
         { h: 'Ústavní pořádek', x: 'Ústava, Listina, ústavní zákony – Parlament, kvalifikovaná většina' },
-        { h: 'Mezinárodní smlouvy', x: 'vyhlášené, souhlas Parlamentu; při rozporu se zákonem se použije smlouva (čl. 10 Ústavy)' },
-        { h: 'Zákony', x: 'a zákonná opatření Senátu (když PS nevykonává pravomoci) – schvaluje PS' },
-        { h: 'Nařízení vlády', x: 'k provedení zákona, generální zmocnění v Ústavě' },
-        { h: 'Vyhlášky ministerstev a ČNB', x: 'jen na základě výslovného zákonného zmocnění' },
-        { h: 'Předpisy územní samosprávy', x: 'OZV (samostatná působnost = původní); nařízení obcí a krajů (přenesená = odvozená)' }
+        { h: 'Zákony a zákonná opatření Senátu', x: 'zákony přijímá Parlament; zákonné opatření nahrazuje zákon v neodkladné věci, když je Poslanecká sněmovna rozpuštěná' },
+        { h: 'Podzákonné předpisy', x: 'nařízení vlády (k provedení zákona, zmocnění přímo v čl. 78 Ústavy); vyhlášky ministerstev a ČNB a nařízení obcí a krajů (jen s výslovným zmocněním v zákoně)' }
       ] },
+      { t: 'p', x: 'Dva druhy předpisů do jednoduché pyramidy nezapadají. <b>Obecně závazná vyhláška (OZV)</b> je vlastní předpis obce nebo kraje o jejich záležitostech, třeba o nočním klidu nebo popelnicích. Musí být v souladu se zákonem, ale není „pod“ vyhláškou ministerstva, protože obec tu rozhoduje v samostatné působnosti přímo z Ústavy (čl. 104). <b>Mezinárodní smlouva</b>, k jejíž ratifikaci dal souhlas Parlament a která byla vyhlášena, má před zákonem <b>aplikační přednost</b> (čl. 10 Ústavy): říká-li něco jiného než zákon, použije se smlouva. Zákon se tím neruší, jen se v daném případě nepoužije.' },
+      { t: 'p', x: '<b>Zákonné opatření Senátu</b> (čl. 33 Ústavy) je pojistka pro dobu, kdy je Poslanecká sněmovna rozpuštěná a není, kdo by přijal zákon. Senát ho může přijmout jen na návrh vlády a jen ve věci, která nesnese odkladu. Nesmí jím měnit Ústavu, volební zákon, státní rozpočet, státní závěrečný účet ani rozhodovat o mezinárodních smlouvách podle čl. 10. Nová Sněmovna ho musí schválit na své první schůzi, jinak přestane platit.' },
+      { t: 'warn', x: 'V přehledech z přednášky najdeš i jednu řadu „mezinárodní smlouvy → zákony → nařízení vlády → vyhlášky → předpisy samosprávy“. Ber ji jen jako pomůcku: smlouva má <b>přednost při použití</b>, není to vyšší patro pyramidy, a OZV se poměřuje se <b>zákonem</b>, ne s vyhláškou ministerstva.' },
       { t: 'versus', title: 'Původní × odvozené akty', x: 'Původní (primární) předpisy vydávají orgány, které mají normotvornou pravomoc přímo z Ústavy a mohou věc upravit samy od sebe – Parlament zákonem nebo zastupitelstvo obce obecně závaznou vyhláškou. Odvozené (sekundární) předpisy vydávají orgány výkonné moci a státní správy proto, aby podrobněji provedly předpis vyšší síly – například nařízení vlády k provedení zákona nebo vyhláška ministerstva na základě zmocnění v zákoně. Odvozený předpis proto nesmí jít nad rámec ani proti předpisu, ze kterého vychází.', cols: [
-        { h: 'Původní (primární)', items: ['Ústava a ústavní zákony, zákony, zákonná opatření Senátu, OZV obcí a krajů', 'Vydávají orgány s původní normotvornou pravomocí (Parlament, zastupitelstva)', 'Nejvyšší stupeň síly ve své oblasti'] },
+        { h: 'Původní (primární)', items: ['Ústava a ústavní zákony, zákony, zákonná opatření Senátu, OZV obcí a krajů', 'Vydávají orgány s původní normotvornou pravomocí (Parlament, zastupitelstva)', 'Mají různou sílu: OZV je původní, a přesto stojí pod zákonem'] },
         { h: 'Odvozené (sekundární)', items: ['Akty výkonných orgánů a státní správy', 'Nižší síla, nesmí odporovat aktům, z nichž jsou odvozeny', 'Podrobněji upravují to, co v zásadě upravují primární akty'] }
       ] },
       { t: 'p', x: 'Podle síly se normy dělí na <b>ústavní, zákonné a podzákonné</b>.' },
       { t: 'law', ref: 'Zásady právní síly', x: 'Norma nižší právní síly nesmí odporovat normě vyšší síly. Normu lze měnit nebo rušit jen normou stejné nebo vyšší síly. Kolize: <i>lex superior</i> (vyšší síla má přednost), <i>lex specialis</i> (zvláštní před obecnou), <i>lex posterior</i> (pozdější před dřívější).' },
+      { t: 'p', x: 'Kolize znamená, že na jeden případ dopadají dvě pravidla a každé říká něco jiného. Ptej se postupně: <b>Je jedno z nich silnější?</b> Pak platí to. Jsou-li stejně silná: <b>Je jedno zvláštní, tedy psané přímo pro tuto skupinu případů?</b> Přednost má zvláštní. Není-li ani to: <b>Které je novější?</b> Použije se novější.' },
+      { t: 'ex', x: 'Tři kolize a jejich řešení:', items: ['<b>Lex superior</b>: vyhláška obce zakazuje něco, co zákon výslovně dovoluje – přednost má zákon.', '<b>Lex specialis</b>: náhradu škody upravuje občanský zákoník i zákoník práce – způsobí-li škodu zaměstnanec při práci, použije se zákoník práce, protože je zvláštní.', '<b>Lex posterior</b>: dva stejně silné obecné zákony si odporují – použije se ten pozdější.'] },
       { t: 'warn', x: 'Pozor: zákon <b>není</b> totéž co právní předpis. Právní předpis je širší pojem (zákony, nařízení, vyhlášky…). Zákon je jen jeden z druhů předpisů.' }
     ] },
     { title: 'Mezinárodní právo a právo EU', blocks: [
@@ -160,11 +162,11 @@ registerTopic({
         { h: 'Sekundární', x: 'akty vydané na základě smluv', kids: [
           { h: 'Nařízení', x: 'obecně závazné, přímo použitelné ve všech státech' },
           { h: 'Směrnice', x: 'závazná co do cíle; státy ji musí transponovat do vnitrostátního práva' },
-          { h: 'Rozhodnutí', x: 'závazné pro adresáty' },
+          { h: 'Rozhodnutí', x: 'závazné v celém rozsahu; uvádí-li adresáty, zavazuje jen je' },
           { h: 'Doporučení a stanoviska', x: 'nezávazná' }
         ] }
       ] } },
-      { t: 'ex', x: 'Vyhlašování: právo EU (nařízení, směrnice, rozhodnutí) se vyhlašuje v <b>Úředním věstníku Evropské unie</b> (eur-lex.europa.eu). Mezinárodní smlouva sjednaná současně EU a ČR se ve Sbírce vyhlašuje odkazem na částku Úředního věstníku.' },
+      { t: 'p', x: 'Aby se každý mohl s pravidly EU seznámit, vyhlašují se v <b>Úředním věstníku Evropské unie</b> (eur-lex.europa.eu). Patří tam zejména všechna nařízení, směrnice určené všem členským státům a rozhodnutí, která nemají konkrétního adresáta. Týká-li se rozhodnutí jen určité firmy nebo státu, například když Komise uloží jedné firmě pokutu, stačí jim ho oznámit a účinné je tímto oznámením. Mezinárodní smlouva sjednaná současně EU a ČR se ve Sbírce vyhlašuje odkazem na částku Úředního věstníku.' },
       { t: 'tip', x: 'Přednost: právo EU má při kolizi aplikační přednost před vnitrostátním právem; ČR se na EU podílí přenosem některých pravomocí podle čl. 10a Ústavy (souhlas 3/5 všech poslanců a 3/5 přítomných senátorů).' }
     ] }
   ],
@@ -188,10 +190,12 @@ registerTopic({
     { q: 'Jaké jsou základní prameny práva?', a: 'Normativní právní akty (právní předpisy), soudní precedenty, normativní smlouvy a právní obyčeje. V ČR převažují normativní právní akty; doplňují je normativní smlouvy (kolektivní, mezinárodní) a nálezy Ústavního soudu; obyčej jen výjimečně (obchodní zvyklosti).' },
     { q: 'Co je soudní precedent a má v ČR význam jako pramen práva?', a: 'Je to rozhodnutí soudu, které poprvé řeší dosud neupravenou situaci a stává se závazným pro budoucí stejné případy. Typické pro angloamerické právo a mezinárodní právo. V ČR formálně není pramenem práva; ustálená judikatura ovlivňuje rozhodování, ale zavazuje jen v konkrétní věci (výjimkou jsou závazné nálezy Ústavního soudu).' },
     { q: 'Které smlouvy jsou pramenem práva?', a: 'Jen normativní smlouvy, tj. takové, které regulují skupinu případů stejného druhu: kolektivní smlouvy uzavřené mezi zaměstnavateli a odbory a mezinárodní smlouvy převzaté do vnitrostátního práva.' },
-    { q: 'Vyjmenujte předpisy v hierarchii od nejvyšší právní síly.', a: 'Ústavní pořádek (Ústava, Listina, ústavní zákony) → mezinárodní smlouvy podle čl. 10 Ústavy → zákony a zákonná opatření Senátu → nařízení vlády → vyhlášky ministerstev a ČNB → předpisy územní samosprávy (OZV, nařízení obcí a krajů). Nižší norma nesmí odporovat vyšší.' },
-    { q: 'Kazuistika: Obec vydala obecně závaznou vyhlášku, která odporuje zákonu. Jak se to posoudí?', a: 'Vyhláška má nižší právní sílu než zákon, proto mu nesmí odporovat. Rozporný předpis nelze použít; o jeho zrušení může rozhodnout Ústavní soud (zákony a jiné předpisy v rozporu s Ústavou nebo zákonem) a stát nad obcemi vykonává dozor.' },
+    { q: 'Vyjmenujte předpisy v hierarchii od nejvyšší právní síly.', a: 'Ústavní pořádek (Ústava, Listina, ústavní zákony) → zákony a zákonná opatření Senátu → podzákonné předpisy (nařízení vlády, vyhlášky ministerstev a ČNB, nařízení obcí a krajů). Nižší norma nesmí odporovat vyšší. Zvlášť stojí <b>OZV</b> obcí a krajů: je původním předpisem samosprávy a musí odpovídat zákonu. <b>Mezinárodní smlouva</b> podle čl. 10 Ústavy má před zákonem aplikační přednost – použije se místo něj, ale neruší ho.' },
+    { q: 'Dvě normy si odporují. Podle čeho poznáte, která se použije?', a: 'Podle tří pravidel v tomto pořadí: <b>lex superior</b> (silnější předpis má přednost před slabším), <b>lex specialis</b> (zvláštní před obecným, např. zákoník práce před občanským zákoníkem u škody způsobené zaměstnancem) a <b>lex posterior</b> (novější před starším).' },
+    { q: 'Kdy může Senát přijmout zákonné opatření?', a: 'Jen po rozpuštění Poslanecké sněmovny, na návrh vlády a ve věci, která nesnese odkladu a jinak by vyžadovala zákon. Nelze jím upravit Ústavu, státní rozpočet, závěrečný účet, volební zákon ani smlouvy podle čl. 10. Nová Sněmovna ho musí schválit na první schůzi, jinak pozbývá další platnosti (čl. 33 Ústavy).' },
+    { q: 'Kazuistika: Obec vydala obecně závaznou vyhlášku, která odporuje zákonu. Jak se to posoudí?', a: 'Vyhláška má nižší právní sílu než zákon, proto mu nesmí odporovat. Ministerstvo vnitra vyzve obec k nápravě, a když ji obec nezjedná do 60 dnů, pozastaví účinnost vyhlášky (§ 123 zákona o obcích). Zrušit ji může Ústavní soud. Soud, který řeší konkrétní spor, rozpornou vyhlášku nepoužije (čl. 95 Ústavy).' },
     { q: 'Rozdíl mezi primárními a sekundárními (odvozenými) normativními akty?', a: 'Primární (původní) vydávají orgány s původní normotvornou pravomocí (Parlament, zastupitelstva samosprávy) – Ústava, ústavní zákony, zákony, zákonná opatření Senátu, OZV. Sekundární (odvozené) vydávají výkonné orgány a státní správa (nařízení vlády, vyhlášky ministerstev a ČNB, nařízení obcí a krajů v přenesené působnosti) na základě zákona a v jeho mezích, mají nižší sílu.' },
     { q: 'Co je právní obyčej a kdy je pramenem práva?', a: 'Pravidlo chování vzniklé dlouhodobou tradicí a všeobecnou akceptací, historicky nejstarší pramen. Pramenem práva je, jen když ho stát uzná, státní orgány ho aplikují na konkrétní případy a porušení následuje sankce. V ČR se uplatňuje výjimečně (obchodní zvyklosti).' },
-    { q: 'Jaké je právo EU a jak se člení?', a: 'EU stanoví rámcová pravidla a členské státy musí svůj právní řád sladit s normami EU. Primární právo = zakládací smlouvy; sekundární = nařízení (přímo použitelné), směrnice (závazné co do cíle, transpozice), rozhodnutí. Vyhlašuje se v Úředním věstníku EU.' }
+    { q: 'Jaké je právo EU a jak se člení?', a: 'EU stanoví rámcová pravidla a členské státy musí svůj právní řád sladit s normami EU. Primární právo = zakládací smlouvy; sekundární = nařízení (přímo použitelné), směrnice (závazné co do cíle, transpozice), rozhodnutí (závazné v celém rozsahu, uvádí-li adresáty, jen pro ně). Obecné akty se vyhlašují v Úředním věstníku EU, adresná rozhodnutí se oznamují adresátům.' }
   ]
 });
