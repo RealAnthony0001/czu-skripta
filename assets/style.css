@@ -101,9 +101,8 @@ article .hero p{font-family:var(--reading-font)}
 .notice{color:var(--warn);font-size:14px;margin:12px 0 0}
 
 /* ── článek: text a okraj ───────────────────────────────── */
-/* --measure = šířka řádku výkladu (65–85 znaků); pevná šířka z nastavení čtení zúží i celý článek (text + okraj 330 px) */
-article{--measure:min(var(--reading-width,41em),100%);font:var(--reading-size)/var(--reading-leading) var(--reading-font);overflow-wrap:anywhere}
-html:not(.full-width) article{max-width:calc(var(--reading-width) + 330px)}
+/* jeden sloupec uprostřed, všechny bloky stejně široké (řádek 75–85 znaků); užší šířku volí nastavení čtení */
+article{max-width:var(--reading-width,45em);margin-inline:auto;font:var(--reading-size)/var(--reading-leading) var(--reading-font);overflow-wrap:anywhere}
 article section{margin:0 0 34px}
 article section>h3,.qa-card>h3{position:relative;margin:0 0 14px;padding:0 0 5px;border-bottom:1.5px solid var(--text);font:600 23px/1.2 var(--sans);font-stretch:85%;color:var(--text);cursor:pointer;user-select:none}
 .qa-card>h3{cursor:default}
@@ -112,13 +111,13 @@ article section.fold>*:not(h3){display:none}article section.fold{margin-bottom:1
 article p{margin:0 0 10px;text-wrap:pretty}
 article ul,article ol{margin:0 0 10px;padding-left:22px}article li{margin:3px 0}article li::marker{color:var(--muted)}
 
-/* rychlý přehled (t.key): jádro tématu přes celou šířku, dva sloupce čtené shora dolů */
+/* rychlý přehled (t.key): jádro tématu pod hlavičkou */
 article section.key{margin:0 0 30px;padding:11px 0 0;border-top:3px solid var(--accent)}
 article section.key>h3{margin:0 0 6px;padding:0;border:0;font-size:18px;cursor:default;user-select:auto}
-.key ul{list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);columns:2 400px;column-gap:48px}
+.key ul{list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);}
 .key li{margin:0;padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid;text-wrap:pretty}
 /* okruhy ke zkoušce: osnova jako očíslovaný rychlý přehled, části okruhu nadřazené vloženým sekcím */
-.key ol{counter-reset:o;list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);columns:2 400px;column-gap:48px}
+.key ol{counter-reset:o;list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);}
 .key ol li{counter-increment:o;position:relative;padding-left:30px}.key ol li::before{content:counter(o);position:absolute;left:0;font:500 14px/24px var(--mono);color:var(--accent)}
 .okh{margin:44px 0 10px;padding-top:9px;border-top:3px solid var(--text)}
 .okh span{font:12px var(--mono);color:var(--accent)}.okh h3{margin:1px 0 0;font-size:26px;line-height:1.2}
@@ -130,30 +129,14 @@ article p.oks{margin:0 0 14px;font:13.5px/1.5 var(--sans);color:var(--muted);max
 .okl{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;margin:0 0 18px;padding:10px 0;border-top:3px solid var(--accent);border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
 .okl b{font-size:17px}.okl span{color:var(--muted);font-size:14px}.okl b::after{content:" →";color:var(--accent)}.okl:hover b{color:var(--accent)}
 
-/* ── sazba sekce (fitSections v app.js): řádky přes celou šířku, nebo dva sloupce ─ */
-.sb{display:flex;flex-direction:column;gap:26px}
-.rw{display:grid;column-gap:40px;align-items:start}
-.cl{display:flex;flex-direction:column;gap:16px;min-width:0}
-.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 32px}
+/* ── sazba sekce: bloky pod sebou v pořadí zdroje ─ */
+.sb{display:flex;flex-direction:column;gap:20px}
 .bk{min-width:0;display:flow-root;container-type:inline-size}
-.measuring .sb{display:block}.measuring .bk{width:var(--bw)}.measuring :is(.bk,.bk *){text-wrap:wrap}
-.measuring .fig svg{display:none}.measuring .fig>.dg::before{content:"";display:block;aspect-ratio:var(--ar);max-width:var(--mx)}
 .bk>:first-child{margin-top:0}.bk>:last-child{margin-bottom:0}
-.bk>:is(p,ul,ol,.vx,.how,.cap){max-width:var(--measure)}
-.bk>.box{max-width:calc(var(--measure) + 34px)}
-.cl>.bk>:is(ul,ol,.box){max-width:none}
-@container (min-width:900px){ /* dlouhý text přes celou šířku se láme do dvou sloupců */
-  .long>:is(p,ul,ol,.vx,.box){max-width:none;columns:2;column-gap:40px}
-  .long li{break-inside:avoid}.long>.box .lb{column-span:all}
-}
 
-/* heslo slovníčku vedle místa, kde se pojem poprvé objeví; bez okraje (mobil) v řádku textu */
-.k-gl{font:14.5px/1.5 var(--sans);border-top:1px solid var(--line);padding-top:6px}
-.cl>.k-gl+.k-gl{margin-top:-6px}
-.k-gl dl{margin:0;text-wrap:pretty}.k-gl dt{font-weight:600}.k-gl dd{margin:0;color:var(--muted)}
-.sb>.k-gl :is(dt,dd){display:inline}.sb>.k-gl+.k-gl{margin-top:-18px}
-:is(.sb,.cl)>.k-gl:not(.k-gl+.k-gl)::before,.full>.k-gl::before,.strip::before{content:"Slovníček";display:block;font:600 13px/1.4 var(--sans);color:var(--accent)}
-.strip::before{grid-column:1/-1;margin-bottom:-12px}.full>.k-gl{max-width:var(--measure)}
+/* heslo slovníčku: tichá odsazená poznámka hned pod blokem, kde se pojem poprvé objeví */
+.k-gl{font:14.5px/1.5 var(--sans);padding-left:22px;margin-top:-8px}
+.k-gl dl{margin:0;text-wrap:pretty}.k-gl :is(dt,dd){display:inline;margin:0}.k-gl dt{font-weight:600}.k-gl dt::after{content:" –"}.k-gl dd{color:var(--muted)}
 
 /* ── bloky: podbarvená je jen definice a Pozor ──────────── */
 /* barva = druh informace: modrá definice, jantar pozor, růžová příklad, olivová zákon */
@@ -174,7 +157,7 @@ article p.oks{margin:0 0 14px;font:13.5px/1.5 var(--sans);color:var(--muted);max
 .sem-exs{display:grid;gap:14px;margin-top:10px;max-width:760px}
 .sem-exs .exgo{margin-left:auto;color:var(--accent);font-weight:500;text-decoration:none}.sem-exs .exgo:hover{text-decoration:underline}
 /* časté chyby */
-.mist ul{list-style:none;padding:0;columns:2 400px;column-gap:40px}.mist li{position:relative;padding-left:24px;margin:0 0 8px;break-inside:avoid;text-wrap:pretty}
+.mist ul{list-style:none;padding:0;}.mist li{position:relative;padding-left:24px;margin:0 0 8px;break-inside:avoid;text-wrap:pretty}
 .mist li::before{content:"✕";position:absolute;left:0;top:1px;color:var(--bad);font:600 14px var(--sans)}
 
 /* ── tabulky: kompaktní mřížka 4A·1 pro všechny předměty ── */
@@ -184,7 +167,7 @@ th{font-weight:600;border-bottom:1px solid var(--line2);white-space:nowrap}
 td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first-child{font-weight:600}
 .tbl{overflow-x:auto;overflow-wrap:break-word;width:fit-content;max-width:100%;border:1px solid var(--line2);border-radius:2px;background:var(--panel)}
 .tbl table{border-collapse:separate;border-spacing:0;width:auto;font:14.5px/1.42 var(--sans);font-variant-numeric:tabular-nums}
-.st>.tbl:not(.bin),.st>.tbl:not(.bin) table{width:100%} /* skoro plná šířka → dorovnat na pravou hranu */
+.tbl.st,.tbl.st table{width:100%} /* skoro plná šířka → dorovnat na pravou hranu */
 .tbl :is(th,td){padding:5px 11px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .tbl tr>:last-child{border-right:0}
 .tbl tbody tr:last-child td{border-bottom:0}
@@ -200,12 +183,12 @@ td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first
 .bits i{font:600 12.5px/1 var(--mono);font-style:normal;width:19px;height:23px;display:grid;place-items:center;border:1px solid var(--line2);border-radius:2px;color:var(--text);background:var(--panel)}
 .bits i.s{background:color-mix(in oklch,var(--def) 32%,var(--panel));border-color:var(--def)}.bits i.gap{width:5px;border:0;background:none}
 
-/* ── obrázky: kresba a popisek vedle ní, v úzkém sloupci pod ní ─ */
-figure.fig{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:flex-start;margin:0;font:14px/1.5 var(--sans)}
-figure.fig>.dg{flex:0 0 min(100%,var(--mx,100%));min-width:0}
+/* ── obrázky: kresba a pod ní popisek ─ */
+figure.fig{margin:0;font:14px/1.5 var(--sans)}
+@media(min-width:1300px){.fig>.dg{--w:max(100%,min(var(--need,0px),930px));width:var(--w);margin-left:calc((100% - var(--w))/2)}} /* kresba s drobným písmem smí přesáhnout do volných okrajů */
 .fig svg{min-width:var(--mn,0)} /* na mobilu písmo kresby aspoň 9 px, širší kresba se posouvá do strany */
 figcaption,.cap{font:14px/1.5 var(--sans);color:var(--muted);margin:0}
-figcaption{flex:1 1 230px;max-width:80ch;text-wrap:pretty}figcaption b{color:var(--text)}
+figcaption{margin-top:8px;text-wrap:pretty}figcaption b{color:var(--text)}
 .fn{font:600 12.5px var(--mono);color:var(--accent);margin-right:8px;white-space:nowrap}
 .bk>.cap{margin-top:8px}
 .dg{overflow-x:auto}
@@ -215,7 +198,7 @@ figure.fig>.dg{background:linear-gradient(to left,var(--bg) 50%,transparent) rig
 /* ── přehledy: uspořádání podle šířky sloupce, ve kterém stojí ─ */
 /* --c2 … --c6 = počet sloupců podle počtu položek (cols v app.js) */
 .vt{font:600 15px/1.4 var(--sans);color:var(--text);margin:0 0 8px}
-/* postup: svisle s čísly na lince; na celou šířku vodorovně */
+/* postup: svisle s čísly na lince */
 .flow,.tl,.brs,.icons,.nums,.tree,.cmp,.pyr{font:15px/1.5 var(--sans)}
 .fs{position:relative;padding:0 0 12px 40px;min-width:0}.fs:last-child{padding-bottom:0}
 .fs .no{position:absolute;top:0;left:0;width:26px;height:26px;border-radius:999px;background:var(--bg);border:1.5px solid var(--accent);display:grid;place-items:center;font:600 12px var(--mono);color:var(--accent);z-index:1}
@@ -224,16 +207,6 @@ figure.fig>.dg{background:linear-gradient(to left,var(--bg) 50%,transparent) rig
 /* časová osa */
 .ti{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:0 16px;padding:7px 0;border-top:1px solid var(--line)}
 .ti .w{font-weight:600;color:var(--accent)}.ti p{grid-column:2;margin:0;font-size:14.5px;color:var(--muted)}
-@container (min-width:700px){
-  .flow{display:grid;grid-template-columns:repeat(var(--c4),minmax(0,1fr));row-gap:18px}
-  .fs,.fs:last-child{padding:34px 20px 0 0}
-  .fs:not(:last-child)::before{left:26px;right:0;top:13px;bottom:auto;border-left:0;border-top:1px solid var(--line2)}
-  .fs b:not(.mx *){line-height:1.4}
-  .tl{display:grid;grid-template-columns:repeat(var(--c4),minmax(0,1fr));row-gap:14px}
-  .ti{display:block;position:relative;padding:12px 18px 0 0;border-top:1px solid var(--line2)}.ti b:not(.mx *){display:block}
-  .ti::before{content:"";position:absolute;left:0;top:-5px;width:9px;height:9px;background:var(--bg);border:2px solid var(--accent);border-radius:999px}
-}
-@container (min-width:1000px){.flow,.tl{grid-template-columns:repeat(var(--c6),minmax(0,1fr))}}
 /* čísla a ikony */
 .icons,.nums{display:grid;gap:0 24px}
 .ic{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 8px;align-content:start;border-top:1px solid var(--line);padding:8px 0 9px}
@@ -242,7 +215,6 @@ figure.fig>.dg{background:linear-gradient(to left,var(--bg) 50%,transparent) rig
 .nm{display:flex;flex-direction:column;border-top:1px solid var(--line2);padding-top:6px}
 .nm b{font:600 26px/1.15 var(--sans);font-stretch:85%;color:var(--text)}.nm em{font-weight:500;font-size:13.5px;color:var(--accent);font-style:normal}.nm span{font-size:14.5px;line-height:1.45;color:var(--muted)}
 @container (min-width:440px){.icons{grid-template-columns:repeat(var(--c2),minmax(0,1fr))}.nums{grid-template-columns:repeat(var(--c3),minmax(0,1fr))}}
-@container (min-width:760px){.icons,.nums{grid-template-columns:repeat(var(--c4),minmax(0,1fr))}}
 /* pyramida */
 .pyr{display:flex;flex-direction:column;align-items:center;gap:2px}
 .pl{background:color-mix(in oklch,var(--accent) calc(var(--a)*32%),var(--panel));padding:6px 14px;text-align:center;min-width:220px}
@@ -253,14 +225,12 @@ figure.fig>.dg{background:linear-gradient(to left,var(--bg) 50%,transparent) rig
 .brs .tn{padding-bottom:6px;border-bottom:1px solid var(--line2)}.brs dl{margin:0}
 .brs dl>div{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:0 16px;padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid}
 .brs dl>div:last-child{border:0}.brs dt{font-weight:600}.brs dd{margin:0}.brs dt:only-child{grid-column:1/-1}
-@container (min-width:900px){.brs dl{columns:2;column-gap:40px}}
 @container (max-width:440px){.brs dl>div,.ti{grid-template-columns:minmax(0,1fr)}.ti p{grid-column:1}}
 .tcols{display:grid;grid-template-columns:minmax(0,1fr);gap:16px 28px;margin-top:6px;padding-top:10px;border-top:1px solid var(--line2)}
 .tcol{position:relative;min-width:0}.tcol::before{content:"";position:absolute;left:0;top:-11px;height:11px;border-left:1px solid var(--line2)}
 .tk{margin-left:2px}.tc{position:relative;padding:3px 0 0 16px;border-left:1px solid var(--line2)}.tc::before{content:"";position:absolute;left:0;top:14px;width:12px;border-top:1px solid var(--line2)}
 .tc:last-child{border-left-color:transparent}.tc:last-child::after{content:"";position:absolute;left:-1px;top:0;height:15px;border-left:1px solid var(--line2)}
 @container (min-width:480px){.tcols{grid-template-columns:repeat(var(--c2),minmax(0,1fr))}}
-@container (min-width:860px){.tcols{grid-template-columns:repeat(var(--c4),minmax(0,1fr))}}
 /* srovnání (versus v app.js) */
 .cmp .cr{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));column-gap:24px;padding:6px 0;border-top:1px solid var(--line)}
 .cmp.lab .cr{grid-template-columns:minmax(0,7.5em) repeat(var(--n),minmax(0,1fr))}
@@ -290,9 +260,8 @@ svg [data-act]{cursor:pointer}
 
 /* ── otázky a kartičky ──────────────────────────────────── */
 .qa-card{margin:0 0 18px;font:15px/1.5 var(--sans)}
-@container (min-width:900px){.qas:has(>:nth-child(2)){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;align-items:start}}
 .row{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 12px}
-details.qa{border-bottom:1px solid var(--line)}.qas>:first-child>details.qa:first-of-type{border-top:1px solid var(--line2)}@container (min-width:900px){.qas>div>details.qa:first-of-type{border-top:1px solid var(--line2)}}
+details.qa{border-bottom:1px solid var(--line)}details.qa:first-of-type{border-top:1px solid var(--line2)}
 details.qa summary{cursor:pointer;padding:7px 0;font-weight:600;list-style:none;display:flex;gap:12px;line-height:1.45}
 details.qa summary::-webkit-details-marker{display:none}
 details.qa summary:hover{color:var(--accent)}
@@ -615,7 +584,7 @@ body:not(:has(main.topic)) .focus-option{display:none}
 #focus-reading{accent-color:var(--accent);width:18px;height:18px}
 .focus-reading body:has(main.topic) .layout{grid-template-columns:minmax(0,1fr)}
 .focus-reading body:has(main.topic) :is(nav.side,.top .burger,.top .week,.top .ver,.top #q,.top #sbtn){display:none}
-.focus-reading main.topic,.focus-reading main.topic article{margin-inline:auto}
+.focus-reading main.topic{margin-inline:auto}
 
 /* Kontrast diagramů. Obrys pod písmem oddělí popisek i od křížící se hrany. */
 .dg{--dvs:#a1adbb;--line2:var(--dvs)}

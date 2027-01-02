@@ -101,7 +101,6 @@ function block(b, no = '') {
 // Složené bloky se pro sazbu rozpadnou: srovnání + „Srozumitelně“, widget = obrázek + návod + řešení + samotný prvek.
 const parts = b => b.t === 'versus' && b.x ? [b, { t: 'vx', x: b.x }]
   : b.t === 'widget' ? [b.fig && { t: 'svg', x: b.fig, title: b.title, cap: b.figcap }, b.how && { t: 'how', items: b.how }, b.sol && { t: 'sol', x: b.sol }, b].filter(Boolean) : [b];
-const plen = v => typeof v === 'string' ? v.replace(/<[^>]+>/g, '').length : Array.isArray(v) ? v.reduce((a, x) => a + plen(x), 0) : 0;
 // Slovníček na okraji: heslo patří k sekci a bloku, kde se pojem poprvé objeví → [{ v, i, k: sekce, j: blok }].
 // Porovnává se bez diakritiky a velikosti písmen a s volnou koncovkou („skutkový stav“ = „skutkového stavu“); nenalezené heslo jde k první sekci (v ZPN proto dostane pole s).
 const glossCache = new WeakMap();
@@ -128,110 +127,28 @@ function glosses(t, ks) {
 function sectionHTML(t, k, gs = glosses(t)) {
   const i = topics.indexOf(t), s = t.sections[k], all = t.sections.slice(0, k).flatMap(x => x.blocks).flatMap(parts);
   let fig = all.filter(b => b.t === 'svg').length, ex = all.filter(b => b.t === 'ex').length;
-  const one = b => `<div class="bk k-${b.t}${plen(b.x) + plen(b.items) > (/^[uo]l$/.test(b.t) ? 300 : 620) ? ' long' : ''}" data-k="${b.t === 'tree' && flatTree(b.root) ? 'brs' : b.t}">${block(b, b.t === 'svg' ? `${i}.${++fig}` : b.t === 'ex' ? `${i}.${++ex}` : '')}</div>`;
-  const gl = j => gs.filter(g => g.k === k && g.j === j).map(g => `<aside class="bk k-gl" data-k="gl" id="${t.id}-g${g.i}" aria-label="Slovníček"><dl><dt>${g.v.w}</dt> <dd>${g.v.x}</dd></dl></aside>`).join('');
+  const one = b => `<div class="bk k-${b.t}">${block(b, b.t === 'svg' ? `${i}.${++fig}` : b.t === 'ex' ? `${i}.${++ex}` : '')}</div>`;
+  const gl = j => gs.filter(g => g.k === k && g.j === j).map(g => `<aside class="bk k-gl" id="${t.id}-g${g.i}" aria-label="Slovníček"><dl><dt>${g.v.w}</dt> <dd>${g.v.x}</dd></dl></aside>`).join('');
   return `<section class="sec" id="${sid(t, k)}"><h3><span class="sn">${i}.${k + 1}</span>${s.title}</h3><div class="sb">${s.blocks.map((b, j) => parts(b).map(one).join('') + gl(j)).join('')}</div></section>`;
 }
-// Oživí vložené sekce: mezery, vzorce, interaktivní prvky a nakonec rozvržení.
+// Oživí vložené sekce: mezery, vzorce, interaktivní prvky a velikost kreseb.
 function mountSections(root) {
   spaceArticle(root);
   if (SUBJECT.math && typeof MATH !== 'undefined') MATH.typeset(root);
   root.querySelectorAll('.wg:empty').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
-  fitSections(root);
+  fitFigures(root);
 }
 
-// ── sazba sekcí na široké obrazovce ──────────────────────
-// Bloky zůstávají v pořadí zdroje. Sazba je rozdělí do řádků: blok přes celou šířku, nebo dva sloupce (levý se čte první).
-// Poznámky (tip, warn, heslo slovníčku) smějí stát na okraji vedle bloků svého řádku, takže konec sekce nikdy nepřetečou.
-// Výšky se změří pro každou použitelnou šířku sloupce a dynamické programování vybere řádky s nejmenší výškou a prázdnem vpravo.
-const FIT = { min: 760, gap: 40, v: 16, ratios: [0.5, 0.42, 0.58, 0.34] };
-const NOTE = new Set(['tip', 'warn', 'gl']), PROSE = new Set(['p', 'vx', 'def', 'ex', 'sol']);
-const MINW = { ul: 330, ol: 330, law: 330, how: 330, tip: 240, warn: 240, gl: 240, versus: 380, table: 300, grid: 300, icons: 250, nums: 250, flow: 300, timeline: 300, pyramid: 400, brs: 380, tree: 600, widget: 1e9 };
-function fitRows(M, W, sizes) { // M = změřené bloky [{ k, m: { šířka: { h, w, bad } } }] → řádky [{ l: [i…], r: [i…], a, b }]
-  const n = M.length, { v } = FIT, best = Array(n + 1).fill(Infinity), pick = Array(n), A = W * 0.9;
-  best[n] = 0;
-  const tall = e => e > 240 ? (e - 240) * 1.5 : 0;
-  const col = (ix, w) => { let h = M[ix[0]].k === 'gl' ? 20 - v : -v, hole = 0; for (const i of ix) { const x = M[i].m[w]; if (x.bad) return null; h += x.h + v; hole += x.h * Math.max(0, w - x.w); } return { h, hole }; };
-  for (let i = n - 1; i >= 0; i--) {
-    const put = (k, c, row) => { if (c + best[k] < best[i]) { best[i] = c + best[k]; pick[i] = { ...row, k }; } };
-    { const x = M[i].m[W]; put(i + 1, x.h + 26 + x.h * (W - x.w) / A + (x.w < W * 0.66 ? tall(x.h) : 0) + (NOTE.has(M[i].k) ? 30 : 0) + (x.bad ? 400 : 0), { l: [i], r: [] }); }
-    for (let k = i + 1; k <= n && M[k - 1].k === 'gl' && M[i].k === 'gl'; k++) { // pás hesel přes celou šířku
-      const ix = Array.from({ length: k - i }, (_, j) => i + j), w = sizes.third, rows = Math.ceil(ix.length / 3);
-      if (ix.length > 1) put(k, rows * Math.max(...ix.map(j => M[j].m[w].h)) + 90 + (3 * rows - ix.length) * 25, { l: ix, r: [], strip: 1 });
-    }
-    for (let k = i + 2; k <= Math.min(n, i + 9); k++) {
-      if (M[k - 1].k === 'widget' || M[i].k === 'widget') break;
-      const run = Array.from({ length: k - i }, (_, j) => i + j), tries = [];
-      for (let c = 1; c < run.length; c++) tries.push([run.slice(0, c), run.slice(c)]);
-      const main = run.filter(j => !NOTE.has(M[j].k)), notes = run.filter(j => NOTE.has(M[j].k));
-      if (main.length > 1 && notes.length && !NOTE.has(M[i].k) && main.at(-1) > notes[0]) tries.push([main, notes, 1]);
-      for (const [l, r, pulled] of tries) for (const [a, b] of sizes.pairs) {
-        if (l.length > 5 || r.length > 7) continue;
-        const L = col(l, a), R = L && col(r, b); if (!R) continue;
-        const H = Math.max(L.h, R.h);
-        let c = H + 26 + ((H - R.h) * b + R.hole) / A + tall(H - R.h) + 0.35 * ((H - L.h) * a + L.hole) / A + 0.6 * tall(H - L.h);
-        if (run.length > 2) c += Math.max(0, H - 480) * 0.6 + (run.length - 2) * 10; // krátké řádky: oko se nemá vracet o celou obrazovku
-        if (NOTE.has(M[i].k)) c += 60;
-        for (const j of l) if (NOTE.has(M[j].k)) c += M[j].k === 'gl' ? 45 : 15; // poznámky patří vpravo
-        if (M[i].k === 'vx') c += 120; // „Srozumitelně“ drží u svého srovnání: pod ním, nebo přímo vedle něj
-        if (M[r[0]].k === 'vx' && l.length > 1) c += 150;
-        if (pulled) { let y = 0; for (const j of r) { let top = -v; for (const q of l) if (q < j) top += M[q].m[a].h + v; c += Math.max(0, Math.abs(top - y) - 90) * 0.25; y += M[j].m[b].h + v; } }
-        put(k, c, { l, r, a, b });
-      }
-    }
+// Sekce se čte jedním sloupcem shora dolů v pořadí zdroje. Kresbám se jen jednou nastaví nejmenší šířka podle jejich písma
+// (na počítači aspoň 11 px, na mobilu 9 px a posun do strany) a skoro plně široké tabulky se dorovnají na pravou hranu.
+function fitFigures(root) {
+  for (const svg of root.querySelectorAll('.fig svg')) {
+    const vb = svg.viewBox.baseVal.width, ts = [...svg.querySelectorAll('text')]; if (!vb || !ts.length) continue;
+    const need = Math.ceil(11.1 / Math.min(...ts.map(x => parseFloat(getComputedStyle(x).fontSize))) * vb);
+    if (parseFloat(svg.style.maxWidth) < need) svg.style.maxWidth = need + 'px';
+    svg.style.setProperty('--mn', Math.round(need * 9 / 11.1) + 'px'); svg.parentElement.style.setProperty('--need', need + 'px');
   }
-  const out = []; for (let i = 0; i < n; i = pick[i].k) out.push(pick[i]);
-  return { rows: out, cost: best[0] };
-}
-function fitSections(root = $('#main')) {
-  const sbs = [...root.querySelectorAll('.sb')].filter(x => x.offsetParent); if (!sbs.length) return;
-  const act = document.activeElement, keep = [...root.querySelectorAll('.sec>h3,.bk')].find(e => e.getBoundingClientRect().bottom > 60), y0 = keep?.getBoundingClientRect().top;
-  for (const sb of sbs) sb.replaceChildren(...(sb._bks ||= [...sb.children]));
-  const W = Math.floor(sbs[0].clientWidth), fs = parseFloat(getComputedStyle(sbs[0]).fontSize) || 16;
-  const bks = sbs.flatMap(sb => sb._bks);
-  // nejmenší písmo v kresbě má mít aspoň 11 px: odtud nejmenší šířka obrázku
-  for (const bk of bks) if (bk.dataset.k === 'svg' && bk._need == null) {
-    const svg = bk.querySelector('svg'), vb = svg?.viewBox.baseVal.width || 0, ts = [...bk.querySelectorAll('text')], f = Math.min(...ts.map(x => parseFloat(getComputedStyle(x).fontSize)));
-    bk._need = ts.length && vb ? Math.ceil(11.1 / f * vb) : 0;
-    const mw = parseFloat(svg?.style.maxWidth); if (mw && mw < bk._need) svg.style.maxWidth = bk._need + 'px';
-    if (vb) { const d = svg.parentElement.style; d.setProperty('--ar', vb / svg.viewBox.baseVal.height); d.setProperty('--mx', svg.style.maxWidth || '9999px'); if (bk._need) d.setProperty('--mn', Math.round(bk._need * 9 / 11.1) + 'px'); } // při měření kresbu zastoupí prázdný rám (rychlejší)
-  }
-  if (W >= FIT.min) {
-    const g = FIT.gap, side = Math.round(Math.max(260, W * 0.26)), pairs = FIT.ratios.flatMap(r => { const a = Math.round((W - g) * r); return r === 0.34 ? [[a, W - g - a], [W - g - a, a]] : [[a, W - g - a]]; });
-    pairs.push([W - g - side, side]);
-    const third = Math.floor((W - 2 * 32) / 3), ws = [...new Set([W, third, ...pairs.flat()])];
-    root.classList.add('measuring');
-    for (const w of ws) {
-      root.style.setProperty('--bw', w + 'px');
-      for (const bk of bks) {
-        const k = bk.dataset.k, el = bk.querySelector(':scope>:is(.tbl,figure)') || bk.lastElementChild, r = bk.getBoundingClientRect().height;
-        let cw = el.getBoundingClientRect().width;
-        if (k === 'svg') { const d = el.firstElementChild, x = d.getBoundingClientRect(), x0 = bk.getBoundingClientRect().left; cw = Math.max(x.left + Math.min(x.width, parseFloat(d.style.getPropertyValue('--mx')) || 1e4), el.lastElementChild.getBoundingClientRect().right) - x0; }
-        let need = MINW[k] || 0; if (PROSE.has(k)) need = Math.min(W, 25 * fs);
-        const scroller = bk.querySelector('.tbl,.dg,.mdisp');
-        (bk._m ||= {})[w] = { h: r, w: Math.min(cw, w), bad: w < need && w < W || k === 'svg' && w < Math.min(W, bk._need) || !!scroller && scroller.scrollWidth > scroller.clientWidth + 1 };
-      }
-    }
-    root.classList.remove('measuring'); root.style.removeProperty('--bw');
-    for (const sb of sbs) {
-      if (!sb._bks.length) continue;
-      // hesla slovníčku stojí u prvního výskytu, nebo společně blízko začátku či na konci sekce – podle toho, kde je vedle textu místo
-      const gl = sb._bks.filter(b => b.dataset.k === 'gl'), rest = sb._bks.filter(b => b.dataset.k !== 'gl');
-      const { bks: order, rows } = (gl.length && rest.length ? [sb._bks, ...[1, 2, rest.length].map(n => [...rest.slice(0, n), ...gl, ...rest.slice(n)])] : [sb._bks])
-        .map((bks, n) => { const f = fitRows(bks.map(bk => ({ k: bk.dataset.k, m: bk._m })), W, { pairs, third }); return { bks, rows: f.rows, cost: f.cost + (n && 25) }; })
-        .reduce((a, b) => b.cost < a.cost ? b : a);
-      sb.replaceChildren(...rows.map(row => {
-        const el = (c, ix, w) => { const d = document.createElement('div'); d.className = c; for (const i of ix) { const bk = order[i]; bk.classList.toggle('st', bk._m[w].w > w * 0.68); d.append(bk); } return d; };
-        if (row.strip) return el('strip', row.l, third);
-        if (!row.r.length) return el('full', row.l, W);
-        const d = document.createElement('div'); d.className = 'rw'; d.style.gridTemplateColumns = `minmax(0,${row.a}fr) minmax(0,${row.b}fr)`;
-        d.append(el('cl', row.l, row.a), el('cl', row.r, row.b)); return d;
-      }));
-      for (const bk of sb._bks) delete bk._m;
-    }
-  }
-  if (keep && y0 < 60 && scrollY) { const d = keep.getBoundingClientRect().top - y0; if (Math.abs(d) > 1) scrollBy({ top: d, behavior: 'instant' }); }
-  if (act !== document.activeElement && act?.isConnected) act.focus({ preventScroll: true });
+  for (const x of root.querySelectorAll('.bk>.tbl:not(.bin)')) x.classList.toggle('st', x.offsetWidth > x.parentElement.clientWidth * 0.68);
 }
 // štítky přednášek (t.lec): odstín podle čísla, světlost podle motivu (CSS .lec.p)
 const lecPills = (t, long) => semPills(t) + (t.lec || []).map(n => `<span class="lec p" title="Přednáška ${n}" style="--lh:${Math.round(n * 137.5 % 360)}">${long ? 'Přednáška ' : 'P'}${n}</span>`).join('');
@@ -275,11 +192,10 @@ function readMin(t) {
   return min;
 }
 const fmtMin = m => m < 60 ? `${m}\u00a0min` : `${Math.floor(m / 60)}\u00a0h${m % 60 ? `\u00a0${m % 60}\u00a0min` : ''}`;
-const half = a => a.length > 3 ? [a.slice(0, Math.ceil(a.length / 2)), a.slice(Math.ceil(a.length / 2))] : [a];
 const qaCard = (qa, id, sn) => `<div class="qa-card" id="${id}"><h3>${sn}Otázky k procvičení</h3>
     <div class="row"><button data-fc="start" class="on">Zkoušet kartičkami</button><button data-qa="open">Zobrazit odpovědi</button><button data-qa="close">Skrýt</button></div>
     <div id="fc"></div>
-    <div class="qas">${half(qa).map(c => `<div>${c.map(q => `<details class="qa"><summary>${q.q}</summary><div class="a">${q.a}</div></details>`).join('')}</div>`).join('')}</div></div>`;
+    <div class="qas">${qa.map(q => `<details class="qa"><summary>${q.q}</summary><div class="a">${q.a}</div></details>`).join('')}</div></div>`;
 const pager = (prev, next) => `<nav class="pager">${prev ? `<a href="#/${prev.id}"><span>← předchozí</span>${prev.title}</a>` : '<span></span>'}${next ? `<a class="nx" href="#/${next.id}"><span>další →</span>${next.title}</a>` : ''}</nav>`;
 function topicHTML(t, i) {
   const src = t.src === 'doplneno' ? '<span class="badge sup" title="K tématu nebyly podklady – ověř v zákoně">doplněno mimo podklady</span>' : '<span class="badge src">z podkladů</span>';
@@ -539,7 +455,3 @@ addEventListener('DOMContentLoaded', () => {
   route();
 });
 addEventListener('hashchange', route);
-// nové rozvržení po změně šířky, nastavení čtení a po načtení písma
-{ let w = 0, q = 0; const refit = () => { cancelAnimationFrame(q); q = requestAnimationFrame(() => fitSections()); };
-  addEventListener('DOMContentLoaded', () => new ResizeObserver(([e]) => { const x = Math.round(e.contentRect.width); if (w && x !== w) refit(); w = x; }).observe($('#main')));
-  addEventListener('reading', refit); document.fonts.addEventListener('loadingdone', refit); }
