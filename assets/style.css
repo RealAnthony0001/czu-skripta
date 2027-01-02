@@ -117,6 +117,17 @@ article section.key{margin:0 0 30px;padding:11px 0 0;border-top:3px solid var(--
 article section.key>h3{margin:0 0 6px;padding:0;border:0;font-size:18px;cursor:default;user-select:auto}
 .key ul{list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);columns:2 400px;column-gap:48px}
 .key li{margin:0;padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid;text-wrap:pretty}
+/* okruhy ke zkoušce: osnova jako očíslovaný rychlý přehled, části okruhu nadřazené vloženým sekcím */
+.key ol{counter-reset:o;list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);columns:2 400px;column-gap:48px}
+.key ol li{counter-increment:o;position:relative;padding-left:30px}.key ol li::before{content:counter(o);position:absolute;left:0;font:500 14px/24px var(--mono);color:var(--accent)}
+.okh{margin:44px 0 10px;padding-top:9px;border-top:3px solid var(--text)}
+.okh span{font:12px var(--mono);color:var(--accent)}.okh h3{margin:1px 0 0;font-size:26px;line-height:1.2}
+.okr .okp section{margin-bottom:26px}.okr .okp section>h3{font-size:20px;border-bottom:1px solid var(--line2)}.okr .okp section>h3 .sn{top:5px}
+article p.oks{margin:0 0 14px;font:13.5px/1.5 var(--sans);color:var(--muted);max-width:none}.oks a,.okr-rest a,.meta a{color:var(--text);text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}.oks a:hover,.okr-rest a:hover,.meta a:hover{color:var(--accent)}
+.okr-rest{margin:6px 0 0;font:15px/1.6 var(--sans);max-width:80ch}
+.toc a.tp{color:var(--text)!important;margin-top:5px}
+.okl{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;margin:0 0 18px;padding:10px 0;border-top:3px solid var(--accent);border-bottom:1px solid var(--line);text-decoration:none;color:inherit}
+.okl b{font-size:17px}.okl span{color:var(--muted);font-size:14px}.okl b::after{content:" →";color:var(--accent)}.okl:hover b{color:var(--accent)}
 
 /* ── sazba sekce (fitSections v app.js): řádky přes celou šířku, nebo dva sloupce ─ */
 .sb{display:flex;flex-direction:column;gap:26px}

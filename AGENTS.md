@@ -25,6 +25,8 @@ docs/README.cs.md       česká verze README.md – při změně upravuj obě z�
 docs/screenshots/       snímky stránek pro README.md (webp, šířka 1800 px)
 tools/dgshot.sh         vyrenderuje vybrané diagramy předmětu v obou motivech (`tools/dgshot.sh upp UPP /tmp/out hddDiagram …`, SHOT = cesta ke zkompilovanému shot.swift)
 tools/shot.swift        render HTML → PNG (WebKit) pro kontrolu diagramů a stránek (`SHOT_W`/`SHOT_H` = okno, `SHOT_DELAY` v s, `stránka.html#/id` = téma)
+subjects/<předmět>/okruhy.js     okruhy ke zkoušce (volitelné, má ZPN): window.OKRUHY jen odkazuje na sekce a otázky témat
+tools/okruhy.js         kontrola odkazů v okruhy.js (`node tools/okruhy.js zpn`)
 tools/vyklad.js         audit výkladu: próza, definice, obrázky a příklady na téma (`node tools/vyklad.js`; s id předmětu vypíše i výukové sekce s méně než 100 znaky v odstavcích p, bez započítání délky vzorců)
 tools/ppt2txt.py        textová extrakce starých .ppt (bez závislostí)
 ```
@@ -82,6 +84,8 @@ registerTopic({
 ```
 
 Záložky (volitelné): `window.SUBJECT.groups = [{ id, name, short, icon }]` a v tématu `group: 'id'` rozdělí menu i přehled na záložky; téma bez `group` je vidět ve všech (vzor: `ang`).
+
+Okruhy ke zkoušce (volitelné): `subjects/<předmět>/okruhy.js` s `window.OKRUHY = [{ id, title, plan, parts: [{ h, from, see }], qa }]` a jeho `<script>` před `topics/*.js` zapne stránky `#/okruhy` a `#/okruh/<id>`. `plan` = 5–6 kroků osnovy ústní odpovědi, `from` = `[id tématu, začátek názvu sekce]`, sekce se vloží celá, `see` = jen odkaz, `qa` = `{ id tématu: [začátky otázek] }`. **Text se do okruhů nekopíruje**, chybějící látku doplň do tématu. Po přejmenování, přidání nebo smazání sekce či otázky v ZPN spusť `node tools/okruhy.js`.
 
 Filtr podle cvičení (volitelné): `window.SUBJECT.sems = [{ n, h, all? }]` a v tématu `sem: [n, …]` přidá do přehledu a menu tlačítka „Vše / C1 … Cn“ (pamatuje se v localStorage) a štítky C1… na kartách; `all: true` = cvičení zahrnuje všechna témata s nějakým `sem` (např. zápočtový test). Vzor: `zpn` (cvičení podle sylabu v tématu „O předmětu“).
 
