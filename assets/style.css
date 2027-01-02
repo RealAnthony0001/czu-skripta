@@ -1,28 +1,52 @@
-/* ČZU Skripta – „učebnice s okrajem“ (převzato z cvut-skripta). Tokeny a pravidla viz DESIGN.md (zdroj pravdy). */
+/* ČZU Skripta – motiv „Učebnice“ (tmavá a světlá tištěná kniha na stole). Tokeny a pravidla viz DESIGN.md (zdroj pravdy). */
 @import url(fonts/fonts.css);
 
 /* ── tokeny ─────────────────────────────────────────────── */
-:root{
-  --bg:oklch(0.095 0.006 250);--panel:oklch(0.135 0.007 250);--panel2:oklch(0.18 0.008 250);
-  --line:oklch(0.27 0.008 250);--line2:oklch(0.62 0.012 250);--text:oklch(0.93 0.004 250);--muted:oklch(0.81 0.01 250);
-  --accent:oklch(0.82 0.105 33);--on:oklch(0.16 0.02 33);
-  --def:oklch(0.82 0.095 240);--law:oklch(0.86 0.12 100);--tip:oklch(0.86 0.01 250);--warn:oklch(0.80 0.14 72);
-  --bad:oklch(0.81 0.115 18);--ex:oklch(0.82 0.12 350);--ok:oklch(0.81 0.13 155);
-  --tint:16%;
+:root,[data-theme=book-dark]{
+  --desk:#211c17;
+  --desk-glow:#312921;
+  --desk-edge:#171310;
+  --bg:#2f2923;--panel:#383129;--panel2:#2e2821;--card:#3f372e;
+  --line:#554b3e;--line2:#8d7e6b;--text:#ece2d0;--muted:#cbbda7;
+  --accent:#e89b74;--on:#241a13;
+  --def:#93c0e2;--law:#d6c680;--tip:#e0d5c1;--warn:#e6b466;
+  --bad:#ec9b94;--ex:#e4a2c0;--ok:#96d0a8;
+  --tint:18%;
+  --paper-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cpath d='M0 8h160M0 24h160M0 40h160M0 56h160M0 72h160M0 88h160M0 104h160M0 120h160M0 136h160M0 152h160' stroke='%23f5ead6' stroke-opacity='.022' stroke-width='.7'/%3E%3Cpath d='M0 16h160M0 48h160M0 80h160M0 112h160M0 144h160' stroke='%23110c07' stroke-opacity='.05' stroke-width='.6'/%3E%3Cg fill='%23f5ead6' fill-opacity='.032'%3E%3Ccircle cx='17' cy='11' r='.65'/%3E%3Ccircle cx='63' cy='29' r='.55'/%3E%3Ccircle cx='121' cy='19' r='.6'/%3E%3Ccircle cx='149' cy='53' r='.7'/%3E%3Ccircle cx='39' cy='67' r='.6'/%3E%3Ccircle cx='88' cy='77' r='.55'/%3E%3Ccircle cx='11' cy='103' r='.65'/%3E%3Ccircle cx='74' cy='119' r='.55'/%3E%3Ccircle cx='137' cy='97' r='.6'/%3E%3Ccircle cx='52' cy='143' r='.7'/%3E%3Ccircle cx='106' cy='149' r='.6'/%3E%3Ccircle cx='155' cy='131' r='.55'/%3E%3C/g%3E%3Cg fill='%230d0905' fill-opacity='.06'%3E%3Ccircle cx='28' cy='37' r='.6'/%3E%3Ccircle cx='97' cy='43' r='.7'/%3E%3Ccircle cx='141' cy='73' r='.55'/%3E%3Ccircle cx='61' cy='93' r='.65'/%3E%3Ccircle cx='115' cy='125' r='.6'/%3E%3Ccircle cx='23' cy='135' r='.55'/%3E%3C/g%3E%3C/svg%3E");
+  --desk-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M0 10h120M0 34h120M0 58h120M0 82h120M0 106h120' stroke='%23000' stroke-opacity='.045' stroke-width='1'/%3E%3Cpath d='M0 22h120M0 70h120M0 94h120' stroke='%23f0dec4' stroke-opacity='.018' stroke-width='.7'/%3E%3C/svg%3E");
+  --bar-bg:#2a241d;--side-bg:#2f2821;--side-edge:#4a4035;
+  --sheet-border:#594e40;--sheet-hi:rgba(255,244,224,.06);
+  --spine-sh:rgba(12,8,4,.34);--spine-hi:rgba(255,238,210,.055);
+  --edge1:#2e2821;--edge1l:#4e4437;--edge2:#27221c;--edge2l:#443b30;--edge3:#211d18;
+  --sh-book:0 20px 46px -18px rgba(8,5,2,.65),0 6px 16px -4px rgba(8,5,2,.38);
+  --sh-book-m:0 8px 20px -10px rgba(8,5,2,.55);
+  --sh-card:0 4px 12px -5px rgba(8,5,2,.5),0 1px 0 rgba(255,244,224,.04) inset;
+  --sh-bar:0 2px 10px -2px rgba(8,5,2,.55);
   --serif:"Literata","Noto Sans","Noto Sans Math",Georgia,serif;--sans:"Noto Sans","Noto Sans Math",ui-sans-serif,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono","Noto Sans Math",ui-monospace,SFMono-Regular,Menlo,monospace;
   --reading-size:17px;--reading-leading:1.6;--reading-font:var(--serif);
-  --r:3px;--top:48px;--ease:cubic-bezier(.2,.7,.3,1);
+  --r:2px;--top:48px;--ease:cubic-bezier(.2,.7,.3,1);
   color-scheme:dark}
-:is([data-theme=light],[data-theme=sepia]){
-  --bg:oklch(0.975 0.003 250);--panel:oklch(0.995 0.001 250);--panel2:oklch(0.95 0.005 250);
-  --line:oklch(0.89 0.006 250);--line2:oklch(0.72 0.01 250);--text:oklch(0.22 0.012 250);--muted:oklch(0.47 0.014 250);
-  --accent:oklch(0.54 0.19 32);--on:oklch(0.99 0.005 32);
-  --def:oklch(0.50 0.13 245);--law:oklch(0.52 0.10 100);--tip:oklch(0.35 0.012 250);--warn:oklch(0.52 0.13 62);
-  --bad:oklch(0.52 0.19 22);--ex:oklch(0.52 0.16 350);--ok:oklch(0.50 0.12 155);
-  --tint:12%;color-scheme:light}
-[data-theme=sepia]{
-  --bg:#f6efdf;--panel:#fff9ed;--panel2:#eee4ce;--line:#ded1b9;--line2:#ae9e85;
-  --text:#382b20;--muted:#6b5947;--accent:#a53e23;--warn:#865010;--law:#706014}
+[data-theme=book-light]{
+  --desk:#d7ccba;
+  --desk-glow:#e5dccb;
+  --desk-edge:#c3b59d;
+  --bg:#efe5d0;--panel:#f8f1e2;--panel2:#ede3ce;--card:#fcf7ec;
+  --line:#d2c3a7;--line2:#8d7b60;--text:#291f16;--muted:#5a4b3c;
+  --accent:#8c2c16;--on:#fbf6ea;
+  --def:#154a75;--law:#54460e;--tip:#362a20;--warn:#754004;
+  --bad:#891922;--ex:#7b1f4c;--ok:#135730;
+  --tint:13%;
+  --paper-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'%3E%3Cpath d='M0 8h160M0 24h160M0 40h160M0 56h160M0 72h160M0 88h160M0 104h160M0 120h160M0 136h160M0 152h160' stroke='%23684c28' stroke-opacity='.028' stroke-width='.7'/%3E%3Cpath d='M0 16h160M0 48h160M0 80h160M0 112h160M0 144h160' stroke='%23ffffff' stroke-opacity='.18' stroke-width='.6'/%3E%3Cg fill='%235a4122' fill-opacity='.038'%3E%3Ccircle cx='17' cy='11' r='.65'/%3E%3Ccircle cx='63' cy='29' r='.55'/%3E%3Ccircle cx='121' cy='19' r='.6'/%3E%3Ccircle cx='149' cy='53' r='.7'/%3E%3Ccircle cx='39' cy='67' r='.6'/%3E%3Ccircle cx='88' cy='77' r='.55'/%3E%3Ccircle cx='11' cy='103' r='.65'/%3E%3Ccircle cx='74' cy='119' r='.55'/%3E%3Ccircle cx='137' cy='97' r='.6'/%3E%3Ccircle cx='52' cy='143' r='.7'/%3E%3Ccircle cx='106' cy='149' r='.6'/%3E%3Ccircle cx='155' cy='131' r='.55'/%3E%3C/g%3E%3Cg fill='%23fffaf0' fill-opacity='.25'%3E%3Ccircle cx='28' cy='37' r='.6'/%3E%3Ccircle cx='97' cy='43' r='.7'/%3E%3Ccircle cx='141' cy='73' r='.55'/%3E%3Ccircle cx='61' cy='93' r='.65'/%3E%3Ccircle cx='115' cy='125' r='.6'/%3E%3Ccircle cx='23' cy='135' r='.55'/%3E%3C/g%3E%3C/svg%3E");
+  --desk-tex:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cpath d='M0 10h120M0 34h120M0 58h120M0 82h120M0 106h120' stroke='%235a4122' stroke-opacity='.032' stroke-width='1'/%3E%3Cpath d='M0 22h120M0 70h120M0 94h120' stroke='%23ffffff' stroke-opacity='.1' stroke-width='.7'/%3E%3C/svg%3E");
+  --bar-bg:#ebe0ca;--side-bg:#f1e7d3;--side-edge:#cbbba0;
+  --sheet-border:#c9b89c;--sheet-hi:rgba(255,253,245,.85);
+  --spine-sh:rgba(76,54,28,.16);--spine-hi:rgba(255,253,246,.55);
+  --edge1:#eee3ce;--edge1l:#c8b698;--edge2:#e5d8c0;--edge2l:#beaa8c;--edge3:#dbccb0;
+  --sh-book:0 20px 44px -18px rgba(56,38,18,.34),0 6px 14px -4px rgba(56,38,18,.14);
+  --sh-book-m:0 8px 18px -10px rgba(56,38,18,.26);
+  --sh-card:0 3px 10px -4px rgba(56,38,18,.22),0 1px 0 rgba(255,253,246,.8) inset;
+  --sh-bar:0 2px 10px -2px rgba(56,38,18,.18);
+  color-scheme:light}
 /* tinty se míchají v oklab: oklch by odstín stočilo k modré barvě panelu a výplně diagramů by splynuly */
 :root,[data-theme]{
   --accent-s:color-mix(in oklab,var(--accent) var(--tint),var(--panel));--def-s:color-mix(in oklab,var(--def) var(--tint),var(--panel));
@@ -33,7 +57,7 @@
 /* ── základ ─────────────────────────────────────────────── */
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 16px);-webkit-text-size-adjust:100%}
-body{margin:0;font:14.5px/1.55 var(--sans);background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+body{margin:0;font:14.5px/1.55 var(--sans);background-color:var(--desk);background-image:var(--desk-tex),radial-gradient(ellipse 110% 80% at 50% 0%,var(--desk-glow) 0%,var(--desk) 55%,var(--desk-edge) 100%);color:var(--text);-webkit-font-smoothing:antialiased;min-height:100vh}
 a{color:var(--accent);text-underline-offset:2px;text-decoration-thickness:1px}
 b,strong{font-weight:600}
 ::selection{background:color-mix(in oklch,var(--accent) 35%,transparent)}
@@ -46,31 +70,51 @@ sub,sup{line-height:0}
 
 /* tlačítka: sekundární výchozí, .on = primární */
 button,.btn{font:500 13px/1.3 var(--sans);cursor:pointer;border:1px solid var(--line2);background:transparent;color:var(--text);padding:5px 11px;min-height:28px;border-radius:var(--r);text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:color .12s var(--ease),border-color .12s var(--ease),background-color .12s var(--ease)}
-button:hover,.btn:hover{border-color:var(--accent);color:var(--accent)}
-button:active,.btn:active{background:var(--panel)}
+button:hover,.btn:hover{border-color:var(--accent);color:var(--accent);background:color-mix(in oklab,var(--accent) 8%,transparent)}
+button:active,.btn:active{background:var(--panel2)}
 button.on{background:var(--accent);color:var(--on);border-color:var(--accent)}button.on:hover{color:var(--on);background:color-mix(in oklch,var(--accent) 88%,var(--text))}
 button:disabled{opacity:.4;cursor:default;border-color:var(--line2);color:var(--text)}
 button.lnk{border:0;background:none;padding:0;min-height:24px;color:var(--muted);font:inherit}button.lnk:hover{color:var(--accent)}button.lnk.on{background:none;color:var(--ok)}
 input,select{font-family:inherit}
 
-/* ── horní lišta ─────────────────────────────────────────── */
-.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:0 20px;height:var(--top);background:var(--bg);border-bottom:1px solid var(--line)}
+/* ── horní lišta: záhlaví svázané knihy ─────────────────── */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;padding:0 20px;height:var(--top);background-color:var(--bar-bg);background-image:var(--paper-tex);border-bottom:1px solid var(--side-edge);box-shadow:var(--sh-bar),inset 0 -1px 0 var(--sheet-hi)}
 .top h1{font:500 14px/1.2 var(--sans);margin:0;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:0}
 .top h1 a{text-decoration:none;color:var(--muted)}.top h1 a:hover{color:var(--text)}.top h1 a:last-of-type{color:var(--text);font-weight:600}
 .top .code{font:12px var(--mono);color:var(--muted);margin-left:10px}
 .top h1 .ver{display:block;font:10.5px/1.2 var(--mono);color:var(--muted);margin-top:1px;font-weight:400}
 .top button,.top #q,.top .week{height:30px}
-.top #q{flex:0 1 300px;min-width:0;padding:0 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);color:var(--text);font-size:13px}
-[data-theme=dark] .top #q{border-color:var(--line2)}
+.top #q{flex:0 1 300px;min-width:0;padding:0 10px;border:1px solid var(--line2);border-radius:var(--r);background:var(--panel);color:var(--text);font-size:13px;box-shadow:inset 0 1px 2px rgba(0,0,0,.14)}
 .top #q::placeholder{color:var(--muted)}.top #q:focus{outline:none;border-color:var(--accent)}
 .top #sbtn{display:none}
-.top .week{display:inline-flex;align-items:center;flex:none;font:600 11.5px var(--mono);padding:2px 8px;background:var(--accent);color:var(--on);border-radius:var(--r);white-space:nowrap}
+.top .week{display:inline-flex;align-items:center;flex:none;font:600 11.5px var(--mono);padding:2px 9px;background:var(--accent);color:var(--on);border-radius:2px;white-space:nowrap;box-shadow:inset 0 -1px 0 rgba(0,0,0,.18),0 1px 2px rgba(0,0,0,.22)}
 .burger{display:none}
 
-/* ── rozvržení: strom navigace | text ──────────── */
-.layout{display:grid;grid-template-columns:256px minmax(0,1fr)}
-main{padding:22px 32px 72px 60px;min-width:0;width:100%;container-type:inline-size}
-nav.side{position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100dvh - var(--top));display:flex;flex-direction:column;border-right:1px solid var(--line);font-size:13.5px;background:var(--bg)}
+/* ── rozvržení: předsádka s obsahem | list knihy na stole ─ */
+.layout{display:grid;grid-template-columns:256px minmax(0,1fr);align-items:start}
+main{min-width:0;width:100%;container-type:inline-size}
+.layout>main,.home{
+  background-color:var(--panel);
+  background-image:var(--paper-tex),linear-gradient(to right,var(--spine-sh) 0,var(--spine-hi) 14px,transparent 34px,transparent calc(100% - 26px),var(--spine-sh) 100%);
+  border:1px solid var(--sheet-border);
+  border-radius:2px 4px 4px 2px;
+  box-shadow:
+    inset 1px 0 0 var(--sheet-hi),
+    inset 0 1px 0 var(--sheet-hi),
+    1px 0 0 var(--edge1l),
+    4px 1px 0 var(--edge1),
+    5px 2px 0 var(--edge1l),
+    8px 3px 0 var(--edge2),
+    9px 4px 0 var(--edge2l),
+    12px 5px 0 var(--edge3),
+    var(--sh-book)}
+.layout>main{
+  width:calc(100% - 48px);
+  max-width:calc(var(--reading-width,45em) + 132px);
+  margin:22px auto 52px;
+  padding:36px 56px 60px 76px}
+.layout>main:not(.topic){max-width:calc(765px + 132px)}
+nav.side{position:sticky;top:var(--top);height:calc(100vh - var(--top));height:calc(100dvh - var(--top));display:flex;flex-direction:column;border-right:1px solid var(--side-edge);font-size:13.5px;background-color:var(--side-bg);background-image:var(--paper-tex),linear-gradient(to left,var(--spine-sh) 0,transparent 14px);box-shadow:2px 0 14px -6px rgba(0,0,0,.3)}
 .shead{flex:none;padding:14px 0 8px}
 .snav{position:relative;flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:0 0 calc(28px + env(safe-area-inset-bottom))}
 nav.side a{display:flex;gap:8px;align-items:baseline;padding:3px 14px 3px 18px;text-decoration:none;color:var(--text);line-height:1.4}
@@ -100,21 +144,21 @@ article .hero p{font-family:var(--reading-font)}
 .stats{display:none}
 .notice{color:var(--warn);font-size:14px;margin:12px 0 0}
 
-/* ── článek: text a okraj ───────────────────────────────── */
-/* jeden sloupec uprostřed, všechny bloky stejně široké (řádek 75–85 znaků); užší šířku volí nastavení čtení */
+/* ── článek: text a okraj na listu papíru ──────────────── */
+/* jeden sloupec uprostřed listu, všechny bloky stejně široké (řádek 75–85 znaků); užší šířku volí nastavení čtení */
 article{max-width:var(--reading-width,45em);margin-inline:auto;font:var(--reading-size)/var(--reading-leading) var(--reading-font);overflow-wrap:anywhere}
 /* přehledy (témata, okruhy, Anki, kvízy, hledání v předmětu) mají stejně široký sloupec jako článek při výchozím písmu */
 .layout>main:not(.topic)>*{max-width:765px;margin-inline:auto}
 article section{margin:0 0 34px}
-article section>h3,.qa-card>h3{position:relative;margin:0 0 14px;padding:0 0 5px;border-bottom:1.5px solid var(--text);font:600 23px/1.2 var(--sans);font-stretch:85%;color:var(--text);cursor:pointer;user-select:none}
+article section>h3,.qa-card>h3{position:relative;margin:0 0 14px;padding:0 0 6px;border-bottom:3px double var(--line2);font:600 23px/1.2 var(--sans);font-stretch:85%;color:var(--text);cursor:pointer;user-select:none}
 .qa-card>h3{cursor:default}
 article h3 .sn{position:absolute;right:100%;margin-right:14px;top:8px;font:500 13px var(--mono);color:var(--accent);white-space:nowrap;font-stretch:100%}
 article section.fold>*:not(h3){display:none}article section.fold{margin-bottom:12px}article section.fold>h3{color:var(--muted)}
 article p{margin:0 0 10px;text-wrap:pretty}
 article ul,article ol{margin:0 0 10px;padding-left:22px}article li{margin:3px 0}article li::marker{color:var(--muted)}
 
-/* rychlý přehled (t.key): jádro tématu pod hlavičkou */
-article section.key{margin:0 0 30px;padding:11px 0 0;border-top:3px solid var(--accent)}
+/* rychlý přehled (t.key): rámeček shrnutí kapitoly */
+article section.key{margin:0 0 30px;padding:12px 18px 8px;border-top:3px double var(--accent);border-bottom:1px solid var(--line2);background:color-mix(in oklab,var(--panel2) 55%,var(--panel))}
 article section.key>h3{margin:0 0 6px;padding:0;border:0;font-size:18px;cursor:default;user-select:auto}
 .key ul{list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);}
 .key li{margin:0;padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid;text-wrap:pretty}
@@ -144,16 +188,16 @@ article p.oks{margin:0 0 14px;font:13.5px/1.5 var(--sans);color:var(--muted);max
 /* barva = druh informace: modrá definice, jantar pozor, růžová příklad, olivová zákon */
 .box .lb,.how .lb,.vx .lb{display:block;font:600 13px/1.4 var(--sans);margin:0 0 3px}
 .box p{margin:0 0 6px}.box ul{margin:2px 0 0;padding-left:20px}.box :is(p,ul):last-child{margin-bottom:0}
-.box.def{background:var(--def-s);padding:11px 17px 12px;border-radius:var(--r)}
+.box.def{background:color-mix(in oklab,var(--def) 16%,var(--panel));padding:11px 17px 12px;border-block:1px solid color-mix(in oklab,var(--def) 48%,transparent);border-radius:0}
 .box.def .lb{font:600 1.1em/1.35 var(--reading-font)}
-.box.def .lb::before{content:"Definice";display:block;font:600 13px/1.4 var(--sans);color:var(--def)}
-.box.law{padding-left:17px;border-left:1px solid var(--law)}.box.law .lb{color:var(--law)}
-.box.ex{border-top:1px solid var(--line2);padding-top:8px}
+.box.def .lb::before{content:"Definice";display:block;font:600 12.5px/1.4 var(--sans);color:var(--def)}
+.box.law{padding:2px 0 2px 17px;border-left:3px double var(--law)}.box.law .lb{color:var(--law)}
+.box.ex{border-top:1px solid var(--line2);border-bottom:1px solid var(--line);padding:9px 0 10px}
 .box.ex .lb{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;color:var(--ex)}
 .box.ex .exsrc{color:var(--muted);font-weight:500;padding-left:8px;border-left:1px solid var(--line2)}
 .box:is(.tip,.warn){font:15px/1.55 var(--sans)}
-.box.tip{border-top:1.5px solid var(--text);padding-top:8px}.box.tip .lb::before{content:"★ ";color:var(--accent)}
-.box.warn{background:var(--warn-s);padding:9px 14px 11px;border-radius:var(--r)}.box.warn .lb{color:var(--warn)}.box.warn .lb::before{content:"▲ "}
+.box.tip{border-top:3px double var(--line2);padding-top:9px}.box.tip .lb::before{content:"★ ";color:var(--accent)}
+.box.warn{background:color-mix(in oklab,var(--warn) 16%,var(--panel));padding:9px 14px 11px;border-block:1px solid color-mix(in oklab,var(--warn) 50%,transparent);border-radius:0}.box.warn .lb{color:var(--warn)}.box.warn .lb::before{content:"▲ "}
 .vx .lb,.how .lb{color:var(--muted)}
 .how{font:15px/1.55 var(--sans)}.how ul{margin:0;padding-left:18px}
 .sem-exs{display:grid;gap:14px;margin-top:10px;max-width:760px}
@@ -167,7 +211,7 @@ table{border-collapse:collapse;width:100%;font:13.5px/1.45 var(--sans);font-vari
 th,td{padding:5px 12px 5px 8px;text-align:left;vertical-align:top}
 th{font-weight:600;border-bottom:1px solid var(--line2);white-space:nowrap}
 td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first-child{font-weight:600}
-.tbl{overflow-x:auto;overflow-wrap:break-word;width:fit-content;max-width:100%;border:1px solid var(--line2);border-radius:2px;background:var(--panel)}
+.tbl{overflow-x:auto;overflow-wrap:break-word;width:fit-content;max-width:100%;border:1px solid var(--line2);border-radius:2px;background:var(--card);box-shadow:0 1px 0 var(--sheet-hi) inset}
 .tbl table{border-collapse:separate;border-spacing:0;width:auto;font:14.5px/1.42 var(--sans);font-variant-numeric:tabular-nums}
 .tbl.st,.tbl.st table{width:100%} /* skoro plná šířka → dorovnat na pravou hranu */
 .tbl :is(th,td){padding:5px 11px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -187,7 +231,7 @@ td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first
 
 /* ── obrázky: kresba a pod ní popisek ─ */
 figure.fig{margin:0;font:14px/1.5 var(--sans)}
-@media(min-width:1300px){.fig>.dg{--w:max(100%,min(var(--need,0px),930px));width:var(--w);margin-left:calc((100% - var(--w))/2)}} /* kresba s drobným písmem smí přesáhnout do volných okrajů */
+@media(min-width:1300px){.fig>.dg{--w:max(100%,min(var(--need,0px),calc(100% + 76px)));width:var(--w);margin-left:calc((100% - var(--w))/2)}} /* širší kresba smí využít okraj listu, ale nevypadne na stůl */
 .fig svg{min-width:var(--mn,0)} /* na mobilu písmo kresby aspoň 9 px, širší kresba se posouvá do strany */
 figcaption,.cap{font:14px/1.5 var(--sans);color:var(--muted);margin:0}
 figcaption{margin-top:8px;text-wrap:pretty}figcaption b{color:var(--text)}
@@ -195,7 +239,7 @@ figcaption{margin-top:8px;text-wrap:pretty}figcaption b{color:var(--text)}
 .bk>.cap{margin-top:8px}
 .dg{overflow-x:auto}
 /* kresba širší než obrazovka: stín u pravého okraje ukazuje, že jde posunout; na konci posunu zmizí */
-figure.fig>.dg{background:linear-gradient(to left,var(--bg) 50%,transparent) right/40px 100% no-repeat local,linear-gradient(to left,color-mix(in oklch,var(--text) 38%,transparent),transparent) right/16px 100% no-repeat scroll}
+figure.fig>.dg{background:linear-gradient(to left,var(--panel) 50%,transparent) right/40px 100% no-repeat local,linear-gradient(to left,color-mix(in oklch,var(--text) 32%,transparent),transparent) right/16px 100% no-repeat scroll}
 
 /* ── přehledy: uspořádání podle šířky sloupce, ve kterém stojí ─ */
 /* --c2 … --c6 = počet sloupců podle počtu položek (cols v app.js) */
@@ -270,16 +314,16 @@ details.qa summary:hover{color:var(--accent)}
 details.qa summary::before{content:"+";font:500 15px/1.3 var(--mono);color:var(--muted);flex:none;width:12px}
 details.qa[open] summary::before{content:"–";color:var(--accent)}
 details.qa .a{padding:0 0 10px 24px;font:var(--reading-size)/var(--reading-leading) var(--reading-font);max-width:calc(41em + 24px)}
-.fc{border-top:1.5px solid var(--text);border-bottom:1px solid var(--line);padding:14px 0 16px;margin:10px 0 16px}
+.fc{background-color:var(--card);background-image:var(--paper-tex);border:1px solid var(--line2);border-top:2.5px solid var(--accent);padding:16px 20px 18px;margin:12px 0 18px;border-radius:2px;box-shadow:var(--sh-card)}
 .fc .cnt{font:12px var(--mono);color:var(--muted);margin-bottom:8px;display:flex;justify-content:space-between}
 .fc .q{font:600 20px/1.35 var(--sans);font-stretch:90%;margin-bottom:14px}
-.fc .a{font:var(--reading-size)/var(--reading-leading) var(--reading-font);max-width:41em;margin:0 0 14px;padding-left:16px;border-left:1.5px solid var(--ok)}
+.fc .a{font:var(--reading-size)/var(--reading-leading) var(--reading-font);max-width:41em;margin:0 0 14px;padding-left:16px;border-left:2px solid var(--ok)}
 .fc .yes{border-color:var(--ok);color:var(--ok)}.fc .no{border-color:var(--bad);color:var(--bad)}
 .fc .yes::before{content:"✔"}.fc .no::before{content:"✘"}
-.pager{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px;border-top:1.5px solid var(--text);padding-top:12px;font:15px/1.4 var(--sans)}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px;border-top:3px double var(--line2);padding-top:12px;font:15px/1.4 var(--sans)}
 .pager a{text-decoration:none;color:var(--text);font-weight:600}.pager a:hover{color:var(--accent)}
 .pager a span{display:block;font:400 12.5px var(--sans);color:var(--muted)}.pager .nx{text-align:right}
-.qz-opts{display:grid;gap:6px;margin-bottom:12px}.qz-o{text-align:left;justify-content:flex-start;display:flex;gap:12px;padding:9px 12px;font-size:14.5px;font-weight:400}.qz-o b{font-family:var(--mono);color:var(--accent)}
+.qz-opts{display:grid;gap:6px;margin-bottom:12px}.qz-o{text-align:left;justify-content:flex-start;display:flex;gap:12px;padding:9px 12px;font-size:14.5px;font-weight:400;background:var(--panel);border-color:var(--line2)}.qz-o b{font-family:var(--mono);color:var(--accent)}
 .qz-o.ok{border-color:var(--ok);background:var(--ok-s)}.qz-o.bad{border-color:var(--bad);background:var(--bad-s)}.qz-o:disabled{opacity:1;color:var(--text)}
 
 /* ── rejstříky témat a předmětů ─────────────────────────── */
@@ -300,19 +344,21 @@ details.qa .a{padding:0 0 10px 24px;font:var(--reading-size)/var(--reading-leadi
 .tcard .wip{color:var(--warn)}
 .tcard .vbadge{font:600 11px var(--mono);color:var(--def)}
 /* rejstřík předmětu: jeden sloupec, čísla vlevo, počty vpravo */
-/* kořenový rozcestník: kód předmětu místo emoji */
-.home{margin:0 auto;padding:14px 32px 80px}
+/* kořenový rozcestník: otevřený obsah učebnice se svazky předmětů */
+.home{max-width:1040px;width:calc(100% - 48px);margin:24px auto 64px;padding:28px 40px 44px}
 /* rozcestník: řazení předmětů – textové odkazy, vybraný podtržený, šipka = směr */
-.sortbar{font:12.5px var(--sans);color:var(--muted);margin:0 0 10px;display:flex;align-items:center;gap:6px}
+.sortbar{font:12.5px var(--sans);color:var(--muted);margin:0 0 12px;display:flex;align-items:center;gap:6px}
 .sortbar button.lnk{font:inherit}.sortbar button.lnk.sel{color:var(--text);text-decoration:underline;text-underline-offset:3px}.sortbar button.lnk.sel::after{content:attr(data-dir);margin-left:3px;font-size:11px;color:var(--muted)}
-/* rozcestník: karta předmětu = kód | název + popis | počet témat; barva a vzor pozadí podle předmětu */
-.grid.tlist.subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px;border-top:0}
-.subjects .tcard{--h:250;--sc:oklch(0.82 0.11 var(--h));
-  grid-template-columns:58px minmax(0,1fr)!important;gap:0 12px!important;padding:6px 122px 6px 12px!important;align-items:baseline;
-  background:color-mix(in oklch,var(--sc) 7%,var(--bg));overflow:hidden;border:1px solid color-mix(in oklch,var(--sc) 38%,transparent)!important;border-left:3px solid var(--sc)!important;border-radius:var(--r);transition:border-color .15s var(--ease),background-color .15s var(--ease)}
-.subjects .tcard:hover{border-color:var(--sc)!important;background-color:color-mix(in oklch,var(--sc) 13%,var(--bg))}
+/* rozcestník: karta předmětu = svazek/štítkový list na papíře (hřbet vlevo, kód | název + popis | kresba) */
+.grid.tlist.subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;border-top:0}
+.subjects .tcard{--h:250;--sc:oklch(0.76 0.095 var(--h));
+  grid-template-columns:68px minmax(0,1fr)!important;gap:1px 12px!important;padding:10px 122px 10px 14px!important;align-items:baseline;
+  background-color:color-mix(in oklab,var(--sc) 8%,var(--card));background-image:var(--paper-tex);
+  overflow:hidden;border:1px solid color-mix(in oklab,var(--sc) 36%,var(--line))!important;border-left:5px solid var(--sc)!important;border-radius:2px 3px 3px 2px;
+  box-shadow:var(--sh-card);transition:border-color .15s var(--ease),background-color .15s var(--ease),transform .15s var(--ease)}
+.subjects .tcard:hover{border-color:var(--sc)!important;background-color:color-mix(in oklab,var(--sc) 14%,var(--card))}
 .subjects .tcard:hover b{color:var(--sc)!important}
-:is([data-theme=light],[data-theme=sepia]) .subjects .tcard{--sc:oklch(0.55 0.15 var(--h))}
+[data-theme=book-light] .subjects .tcard{--sc:oklch(0.46 0.14 var(--h));background-color:color-mix(in oklab,var(--sc) 6%,var(--card))}
 .subjects .tcard .n{display:none}
 .subjects .tcard .lecs{grid-column:1;grid-row:1;justify-content:flex-start;padding-top:0}
 .subjects .tcard .lec{border:0;background:none;padding:0;font:600 12.5px var(--mono);color:var(--sc)}
@@ -350,7 +396,7 @@ mark{background:color-mix(in oklch,var(--accent) 30%,transparent);color:var(--te
 
 .wgl{font:600 12.5px var(--sans);color:var(--accent);margin:0 0 6px}.wgl::before{content:"▸ "}
 /* ── interaktivní bloky (assets/wg.js, <předmět>/wg.js) ─── */
-.qw{border:1px solid var(--line);background:var(--panel);outline:none;border-radius:var(--r)}.qw:focus-visible{border-color:var(--accent)}
+.qw{border:1px solid var(--line2);background:var(--card);outline:none;border-radius:var(--r);box-shadow:var(--sh-card)}.qw:focus-visible{border-color:var(--accent)}
 .qw .lbl{font:600 12px var(--sans);color:var(--muted)}
 .qw-top,.qw-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.qw-top{padding:8px 12px;border-bottom:1px solid var(--line)}
 .qw-top .sp{flex:1}
@@ -431,13 +477,13 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 
 
 /* ── abstraktní diagramy (DG, vše mimo svg.nv): silnější hrany a obrysy (styl z cvut-skripta) ─ */
-:root{--dvs:oklch(0.52 0.012 250)}:is([data-theme=light],[data-theme=sepia]){--dvs:oklch(0.58 0.012 250)}
+:root,[data-theme=book-dark]{--dvs:#a59782}[data-theme=book-light]{--dvs:#665847}
 .dg svg:not(.nv) circle{stroke-width:2}.dg svg:not(.nv) rect.b,.dg svg:not(.nv) rect.fA,.dg svg:not(.nv) rect.fD,.dg svg:not(.nv) rect.fW,.dg svg:not(.nv) rect.fE{stroke-width:1.4}.dg svg:not(.nv) .b{stroke:var(--dvs)}
 .dg svg:not(.nv) .ln{stroke:var(--dvs);stroke-width:2;stroke-linecap:round}.dg svg:not(.nv) .lA,.dg svg:not(.nv) .lD,.dg svg:not(.nv) .lW{stroke-width:2.3;stroke-linecap:round}
 
 /* ── realistické ilustrace (assets/dg-net.js, NET – převzato z cvut-skripta) ─ */
-:root{--dvb:oklch(0.29 0.008 250);--dvf:oklch(0.215 0.008 250);--dvs:oklch(0.52 0.012 250);--dvo:oklch(0.12 0.006 250);--scr:oklch(0.14 0.012 250);--scrt:oklch(0.86 0.06 160)}
-:is([data-theme=light],[data-theme=sepia]){--dvb:oklch(0.93 0.004 250);--dvf:oklch(0.80 0.006 250);--dvs:oklch(0.58 0.012 250);--dvo:oklch(0.30 0.01 250);--scr:oklch(0.22 0.014 250);--scrt:oklch(0.90 0.06 160)}
+:root,[data-theme=book-dark]{--dvb:#473e34;--dvf:#3a322a;--dvs:#a59782;--dvo:#231d17;--scr:#23201b;--scrt:#a8dec0}
+[data-theme=book-light]{--dvb:#e8dec9;--dvf:#d3c5aa;--dvs:#665847;--dvo:#3f3326;--scr:#2d251d;--scrt:#c8ecd7}
 .dg svg.nv{font:13px var(--sans)}
 .nv .nv-ar{fill:none;stroke-linecap:round;stroke-linejoin:round}.nv .nv-ds{stroke-dasharray:6 5}
 .nv .nv-cab-o{fill:none;stroke:var(--dvo);stroke-width:7.5;stroke-linecap:round;stroke-linejoin:round}.nv .nv-cab{fill:none;stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round}
@@ -468,7 +514,7 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 .nv .nv-gbg{fill:none;stroke:var(--line);stroke-width:7;stroke-linecap:round}.nv .nv-gv{fill:none;stroke-width:7;stroke-linecap:round}
 .nv .nv-ok{fill:var(--ok)}.nv .nv-no{fill:var(--bad)}.nv text.nv-mkt{font:700 12px var(--sans);fill:var(--bg);text-anchor:middle}
 .nv .nv-hl{stroke:var(--warn);stroke-width:2;opacity:.55}
-.nv .nv-pcb{fill:oklch(0.27 0.04 160);stroke:var(--dvs)}:is([data-theme=light],[data-theme=sepia]) .nv .nv-pcb{fill:oklch(0.86 0.05 160)}
+.nv .nv-pcb{fill:#334a3c;stroke:var(--dvs)}[data-theme=book-light] .nv .nv-pcb{fill:#cadbc8}
 .nv .nv-trace{fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .nv .nv-blue{fill:var(--def)}.nv text.nv-on{fill:var(--bg);font:600 14px var(--sans)}
 .nv .nv-plat{fill:var(--panel2);stroke:var(--dvs)}.nv .nv-arm{stroke:var(--dvs);stroke-width:4;stroke-linecap:round}
@@ -489,8 +535,8 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 
 /* ── navíc v ČZU Skriptech ──────────────────────────────── */
 /* štítky přednášek P1… (t.lec): odstín podle čísla (--lh), světlost podle motivu */
-:root{--lcl:0.82}:is([data-theme=light],[data-theme=sepia]){--lcl:0.50}
-.lec.p{--lc:oklch(var(--lcl) 0.12 var(--lh,250))}
+:root,[data-theme=book-dark]{--lcl:0.78}[data-theme=book-light]{--lcl:0.46}
+.lec.p{--lc:oklch(var(--lcl) 0.105 var(--lh,250))}
 .grid.tlist .tcard .lecs .lec{font-size:10.5px;padding:0 4px}
 /* zdroj tématu v meta řádku: z podkladů / doplněno, odkud (where) */
 .badge.src{color:var(--muted)}.badge.where{color:var(--text)}
@@ -499,8 +545,8 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
 /* odkaz na repozitář a týden semestru v liště */
 .top .repo{padding:4px 8px}
 
-[data-theme=dark] :is(.gtabs small,.sfilt button small){opacity:1}
-[data-theme=dark] ::selection{background:var(--accent);color:var(--on)}
+[data-theme=book-dark] :is(.gtabs small,.sfilt button small){opacity:1}
+[data-theme=book-dark] ::selection{background:var(--accent);color:var(--on)}
 
 /* ── responzivita ───────────────────────────────────────── */
 @media(max-width:860px){
@@ -508,18 +554,24 @@ button.qw-ib.m.on{background:var(--warn-s);color:var(--warn);border-color:var(--
   .layout{grid-template-columns:1fr}
   nav.side{position:fixed;z-index:15;left:0;top:var(--top);bottom:0;height:auto;width:300px;max-width:88vw;transform:translateX(-100%);transition:transform .16s var(--ease);border-right:1px solid var(--line2)}
   body.nav nav.side{transform:none}
-  main{padding:20px 16px 72px}
+  .layout>main,.home{
+    width:calc(100% - 12px);
+    max-width:none;
+    margin:8px 6px 28px;
+    padding:18px 14px 36px;
+    background-image:var(--paper-tex),linear-gradient(to right,var(--spine-sh) 0,transparent 12px,transparent calc(100% - 10px),var(--spine-sh) 100%);
+    box-shadow:inset 1px 0 0 var(--sheet-hi),1px 0 0 var(--edge1l),3px 1px 0 var(--edge1),var(--sh-book-m)}
+  .layout>main:not(.topic){max-width:none}
   article h3 .sn{position:static;margin:0 8px 0 0;vertical-align:2px}
   .hero h2{font-size:28px}
   .grid.tlist.subjects{grid-template-columns:minmax(0,1fr)}
-  .subjects .tcard{grid-template-columns:58px minmax(0,1fr)!important}.subjects .tcard span.s{grid-column:2;white-space:normal}
+  .subjects .tcard{grid-template-columns:68px minmax(0,1fr)!important}.subjects .tcard span.s{grid-column:2;white-space:normal}
   .top{gap:6px;padding:0 8px}.top .week,.top .code,.top h1 .ver-date{display:none}
   .top button{flex:none;padding:4px 8px}
   .top #sbtn{display:inline-flex;font-size:24px;line-height:1;min-width:34px;justify-content:center;padding:0 6px}
   .top #q{display:none;position:absolute;left:8px;right:8px;top:8px;height:32px;flex:none;z-index:2}body.srch .top #q{display:block}
   .top h1{font-size:13px}
   .gtabs.big{flex-wrap:wrap}.gtabs.big button{flex:1 1 auto;padding:6px 10px}
-  .home{padding:10px 16px 64px}
 }
 @media(max-width:700px){
   main{overflow-wrap:anywhere}main table{overflow-wrap:break-word}.qw-t{white-space:normal}
@@ -580,13 +632,16 @@ body:not(:has(main.topic)) .focus-option{display:none}
 .focus-reading main.topic{margin-inline:auto}
 
 /* Kontrast diagramů. Obrys pod písmem oddělí popisek i od křížící se hrany. */
-.dg{--dvs:#a1adbb;--line2:var(--dvs)}
-:is([data-theme=light],[data-theme=sepia]) .dg{ /* výplně boxů: tinta vlastní barvy, na kterou odkazují popisky */
-  --accent-s:color-mix(in oklab,#d8472a 17%,var(--panel));--def-s:color-mix(in oklab,#1f78c8 17%,var(--panel));
-  --warn-s:color-mix(in oklab,#e08a00 22%,var(--panel));--ex-s:color-mix(in oklab,#c43a8c 17%,var(--panel));--ok-s:color-mix(in oklab,#189a55 17%,var(--panel))}
-:is([data-theme=light],[data-theme=sepia]) :is(.dg,figcaption,.k-widget>.cap){
-  --muted:#414754;--accent:#852612;--def:#074779;--warn:#703d00;--ex:#802052;
-  --ok:#075229;--bad:#8b1526;--law:#564600;--dvs:#555f69;--line2:var(--dvs)}
+.dg{--dvs:#a59782;--line2:var(--dvs)}
+[data-theme=book-dark] .dg{
+  --accent-s:color-mix(in oklab,#e89b74 20%,var(--panel));--def-s:color-mix(in oklab,#66a6d8 20%,var(--panel));
+  --warn-s:color-mix(in oklab,#e09f42 22%,var(--panel));--ex-s:color-mix(in oklab,#d879a5 20%,var(--panel));--ok-s:color-mix(in oklab,#62ba82 20%,var(--panel))}
+[data-theme=book-light] .dg{ /* výplně boxů: tinta vlastní barvy, na kterou odkazují popisky */
+  --accent-s:color-mix(in oklab,#c94426 17%,var(--panel));--def-s:color-mix(in oklab,#1f72b8 17%,var(--panel));
+  --warn-s:color-mix(in oklab,#d98200 21%,var(--panel));--ex-s:color-mix(in oklab,#b8347f 17%,var(--panel));--ok-s:color-mix(in oklab,#169250 17%,var(--panel))}
+[data-theme=book-light] :is(.dg,figcaption,.k-widget>.cap){
+  --muted:#473b2f;--accent:#7d2110;--def:#0c3f6a;--warn:#663600;--ex:#731946;
+  --ok:#0c4d28;--bad:#801220;--law:#4e3e08;--dvs:#574a3c;--line2:var(--dvs)}
 .dg svg text{paint-order:stroke fill;stroke:var(--panel);stroke-width:3px;stroke-linejoin:round}
 .dg svg text:is(.nv-st,.nv-chipt){stroke:var(--scr)}
 .dg svg text.nv-st.hi{fill:#ffd68b}
@@ -596,3 +651,27 @@ body:not(:has(main.topic)) .focus-option{display:none}
 .dg svg text.rgb-label{fill:white;stroke:black}
 .dg svg text.print-label{fill:black;stroke:white}
 .dg svg text.nv-st tspan.t-O{fill:#8debb7}
+
+/* ── tisk: čistý bílý papír bez stolu, textur a stínů ──── */
+@media print{
+  :root,[data-theme]{
+    --desk:#fff;--bg:#fff;--panel:#fff;--panel2:#f4f4f4;--card:#fff;
+    --line:#ccc;--line2:#777;--text:#111;--muted:#444;
+    --accent:#7a1f10;--on:#fff;--def:#0c3f6a;--law:#443908;--tip:#222;
+    --warn:#663800;--bad:#801220;--ex:#701a44;--ok:#0e4f2a;
+    --paper-tex:none;--desk-tex:none;--dvb:#eee;--dvf:#ddd;--dvs:#555;--dvo:#333;
+    --scr:#222;--scrt:#d5f5e2;color-scheme:light}
+  body{background:#fff!important;color:#111!important;min-height:0}
+  .top,nav.side,#options,#reading,.burger,.pager,[data-done],.qa-card>.row,.wgl,.wg{display:none!important}
+  .layout{display:block}
+  .layout>main,.home{
+    width:auto!important;max-width:none!important;margin:0!important;padding:0!important;
+    border:0!important;box-shadow:none!important;background:#fff!important;border-radius:0!important}
+  .layout>main:not(.topic)>*,article{max-width:none!important}
+  article h3 .sn{position:static;margin:0 8px 0 0}
+  .box,.fig,.tbl,.fc,.qz-o{break-inside:avoid;box-shadow:none!important;background-image:none!important}
+  h2,h3,.okh{break-after:avoid}
+  .dg svg text{stroke:#fff!important}
+  figure.fig>.dg{background:none!important;overflow:visible}
+  @page{margin:16mm 14mm}
+}

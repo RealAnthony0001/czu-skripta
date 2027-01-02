@@ -9,7 +9,7 @@ TODO.md                 rozpracované a plánované úkoly (plán překreslení 
 DESIGN.md               design systém (tokeny, typografie, rozvržení, komponenty) – zdroj pravdy pro vzhled
 assets/search.js        společné hledání na rozcestníku a v předmětech, načíst před app.js
 assets/app.js           společný engine (vykreslení témat, hledání, kartičky)
-assets/style.css        styly (tmavý/světlý motiv přes CSS proměnné); vzhled řídí DESIGN.md
+assets/style.css        styly (dva skeumorfní motivy Učebnice: tmavý/světlý přes CSS proměnné); vzhled řídí DESIGN.md
 assets/fonts/           self-hostované Noto Sans + Noto Sans Math / Literata / JetBrains Mono (OFL) / Latin Modern Roman + Math (GUST), woff2 + fonts.css
 assets/dg.js            SVG helpery pro diagramy (DG)
 assets/dg-net.js        realistické ilustrace (NET, z cvut-skripta): počítače, deska, čipy, RAM, disk, AP, okna, soubory, osoby, telefon …; styly .nv-* v style.css
