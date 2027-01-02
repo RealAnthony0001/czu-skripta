@@ -17,8 +17,8 @@ window.OKRUHY = [
     plan: ['Vymez právní normu a její čtyři znaky.', 'Na jedné větě zákona ukaž hypotézu, dispozici a sankci.', 'Rozliš kogentní a dispozitivní normy – kdy se lze odchýlit.', 'Vysvětli platnost a účinnost; řekni, kde a v jaké formě se předpisy vyhlašují.', 'Přidej působnost normy a co dělat, když přímé pravidlo chybí (analogie).', 'Zakonči zásadami, na kterých stojí soukromé právo.'],
     parts: [
       { h: 'Pojem, struktura a druhy norem', from: [['pravni-normy', 'Pojem, mody'], ['pravni-normy', 'Struktura právní normy'], ['pravni-normy', 'Druhy právních norem'], ['pravni-normy', 'Působnost']] },
-      { h: 'Publikace a forma právních předpisů', from: [['jak-vypada-zakon', 'Členění'], ['jak-vypada-zakon', 'Jak se zákon cituje']], see: [['jak-vypada-zakon', 'Zákon od hlavičky'], ['ustavni-pravo', 'Moc zákonodárná']] },
-      { h: 'Platnost a účinnost právní normy', from: [['pravni-normy', 'Platnost, účinnost'], ['pravni-normy', 'Aplikace, analogie']] },
+      { h: 'Publikace, forma, platnost a účinnost předpisů', from: [['pravni-normy', 'Platnost, účinnost'], ['jak-vypada-zakon', 'Členění'], ['jak-vypada-zakon', 'Jak se zákon cituje']], see: [['jak-vypada-zakon', 'Zákon od hlavičky'], ['ustavni-pravo', 'Moc zákonodárná']] },
+      { h: 'Použití normy v praxi', from: [['pravni-normy', 'Aplikace, analogie']] },
       { h: 'Zásady soukromého práva', from: [['obcanske-pravo', 'Zásady soukromého práva']], see: [['smlouvy', 'Zásady smluvního práva']] }
     ],
     qa: { 'pravni-normy': ['Co je právní norma', 'Popište strukturu', 'Určete hypotézu, dispozici a sankci: „Kdo', 'Rozdíl mezi kogentní', 'Jaké jsou roviny', 'Rozdíl mezi platností', 'Kde a jak se publikují', 'Kazuistika: Pro vzniklou'], 'obcanske-pravo': ['Jaké jsou základní zásady NOZ'] } },
@@ -29,7 +29,7 @@ window.OKRUHY = [
       { h: 'Principy', from: [['obcanske-pravo', 'Zásady soukromého práva']] },
       { h: 'Nové pojmy', from: [['obcanske-pravo', 'Nové pojmy NOZ']] }
     ],
-    qa: { 'obcanske-pravo': ['Co je NOZ', 'Jaké jsou cíle', 'Jak je NOZ strukturován', 'Které předpisy', 'Jaké jsou základní zásady', 'Co říká § 4'] } },
+    qa: { 'obcanske-pravo': ['Co je NOZ', 'Jaké jsou cíle', 'Jak je NOZ strukturován', 'Které předpisy', 'Jaké jsou základní zásady', 'Co říká § 4', 'Pepa má na pozemku'] } },
   { id: '4', title: 'Osoby v právním smyslu',
     plan: ['Rozděl osoby na fyzické a právnické.', 'Odliš právní osobnost (mít práva) od svéprávnosti (sám jednat).', 'U člověka popiš vznik, omezení svéprávnosti a zánik včetně prohlášení za mrtvého.', 'U právnické osoby popiš založení × vznik, přeměnu a zrušení × zánik.', 'Vysvětli, kdo jedná za koho: statutární orgán, zástupce, prokurista, opatrovník.'],
     parts: [
@@ -41,7 +41,7 @@ window.OKRUHY = [
   { id: '5', title: 'Právní skutečnosti',
     plan: ['Definuj právní skutečnost: okolnost, se kterou právo spojuje následek.', 'Rozděl ji podle vůle a podle souladu s právem na čtyři druhy.', 'U právního jednání vysvětli náležitosti vůle a formu.', 'Rozliš zdánlivé, absolutně neplatné a relativně neplatné jednání.', 'Přejdi k času: doba × lhůta a jak se lhůta počítá.', 'Zakonči rozdílem promlčení (jen na námitku) a prekluze (právo zaniká).'],
     parts: [
-      { h: 'Rozlišení a typy', from: [['pravni-vztahy', 'Právní skutečnosti'], ['pravni-jednani', 'Pojem, náležitosti'], ['pravni-jednani', 'Druhy právních jednání'], ['pravni-jednani', 'Zdánlivé'], ['pravni-jednani', 'Neplatnost'], ['pravni-jednani', 'Následky neplatnosti']], see: [['pravni-jednani', 'Forma a výklad']] },
+      { h: 'Rozlišení a typy', from: [['pravni-vztahy', 'Právní skutečnosti'], ['pravni-jednani', 'Pojem, náležitosti'], ['pravni-jednani', 'Druhy právních jednání'], ['pravni-jednani', 'Forma a výklad'], ['pravni-jednani', 'Zdánlivé'], ['pravni-jednani', 'Neplatnost'], ['pravni-jednani', 'Následky neplatnosti']] },
       { h: 'Čas v právu a jeho význam', from: [['cas-promlceni', 'Čas jako právní událost'], ['cas-promlceni', 'Počítání času'], ['cas-promlceni', 'Právní domněnky'], ['cas-promlceni', 'Promlčení (§ 609'], ['cas-promlceni', 'Prekluze'], ['cas-promlceni', 'Promlčení × prekluze']] }
     ],
     qa: { 'pravni-vztahy': ['Rozdělte právní skutečnosti'], 'pravni-jednani': ['Definujte právní jednání', 'Jaké náležitosti', 'Kdy jde o zdánlivé', 'Porovnejte absolutní', 'Jaký je rozdíl mezi konverzí'], 'cas-promlceni': ['Co je doba', 'Jak se podle OZ počítá', 'Rozlište vyvratitelnou', 'Co je promlčení', 'Jak dlouhá je', 'Čím se liší promlčení', 'Pepa dluží Frantovi'] } },
@@ -53,7 +53,7 @@ window.OKRUHY = [
       { h: 'Spoluvlastnictví', from: [['obcanske-pravo', 'Spoluvlastnictví']] },
       { h: 'Ochrana vlastnického práva', from: [['obcanske-pravo', 'Ochrana vlastnictví']] }
     ],
-    qa: { 'obcanske-pravo': ['Jak se rozhoduje ve spoluvlastnictví', 'Mají spoluvlastníci', 'Jak lze omezit', 'Pepovi někdo zadržuje', 'Komu pomůže publiciánská', 'Pepa má na pozemku'] } },
+    qa: { 'obcanske-pravo': ['Jak se rozhoduje ve spoluvlastnictví', 'Mají spoluvlastníci', 'Jak lze omezit', 'Pepovi někdo zadržuje', 'Komu pomůže publiciánská'] } },
   { id: '7', title: 'Společné jmění manželů',
     plan: ['Definuj SJM: jmění manželů bez podílů, které vzniká a zaniká s manželstvím.', 'Řekni, co do něj patří a co ne.', 'Vysvětli, které dluhy jsou společné a na co dosáhne věřitel.', 'Popiš režimy: zákonný, smluvený, založený soudem.', 'Projdi vypořádání: dohoda, soud, po třech letech domněnka zákona.', 'Spočítej krátký příklad.'],
     parts: [
@@ -65,7 +65,8 @@ window.OKRUHY = [
   { id: '8', title: 'Vlastnictví',
     plan: ['Vymez vlastnictví a rozliš převod (z vůle) a přechod (bez vůle).', 'Řekni, kdy se stanu vlastníkem: movitá věc × nemovitost v katastru.', 'Přidej další způsoby: vydržení, přírůstek, nález.', 'Přejdi ke smlouvám jako nejčastějšímu důvodu nabytí a k relativním právům z nich.', 'Porovnej kupní smlouvu, dílo, nájem, darování.', 'Zakonči vedlejšími ujednáními: koho které chrání.'],
     parts: [
-      { h: 'Nabytí vlastnického práva', from: [['obcanske-pravo', 'Nabytí a zánik vlastnictví'], ['obcanske-pravo', 'Držba'], ['vybrane-smlouvy', 'Koupě nemovitosti']], see: [['obcanske-pravo', 'Věcná práva a vlastnické']] },
+      { h: 'Pojem a obsah vlastnictví', from: [['obcanske-pravo', 'Věcná práva a vlastnické']] },
+      { h: 'Nabytí vlastnického práva', from: [['obcanske-pravo', 'Nabytí a zánik vlastnictví'], ['obcanske-pravo', 'Držba'], ['vybrane-smlouvy', 'Koupě nemovitosti']] },
       { h: 'Relativní majetková práva', from: [['smlouvy', 'Závazkové právo a závazek']] },
       { h: 'Smluvní typy', from: [['vybrane-smlouvy', 'Kupní smlouva: základ'], ['vybrane-smlouvy', 'Vady a záruka'], ['vybrane-smlouvy', 'Smlouva o dílo'], ['vybrane-smlouvy', 'Nájem a pacht'], ['vybrane-smlouvy', 'Nájem bytu'], ['vybrane-smlouvy', 'Darování, směna']] },
       { h: 'Vedlejší ujednání v kupní smlouvě', from: [['vybrane-smlouvy', 'Vedlejší ujednání']] }
@@ -94,7 +95,8 @@ window.OKRUHY = [
       { h: 'Závazek a jeho vznik', from: [['smlouvy', 'Závazkové právo a závazek']], see: [['smlouvy', 'Uzavření smlouvy']] },
       { h: 'Zásady', from: [['smlouvy', 'Zásady smluvního práva']] },
       { h: 'Změna', from: [['smlouvy', 'Změny závazku']] },
-      { h: 'Zánik', from: [['smlouvy', 'Zánik závazku'], ['smlouvy', 'Zajištění a utvrzení dluhu']] }
+      { h: 'Zánik', from: [['smlouvy', 'Zánik závazku']] },
+      { h: 'Zajištění dluhu', from: [['smlouvy', 'Zajištění a utvrzení dluhu']] }
     ],
     qa: { 'smlouvy': ['Rozdíl mezi absolutními', 'Co je závazek', 'Vyjmenujte základní zásady', 'Jak lze závazek změnit', 'Proč lze věřitele', 'Jak zanikne', 'Jaké podmínky musí splnit', 'Co je prodlení', 'Čím se liší zajišťovací', 'Smluvní pokuta'] } },
   { id: '12', title: 'Smlouvy',
@@ -113,9 +115,9 @@ window.OKRUHY = [
       { h: 'Náhrada majetkové a nemajetkové újmy', from: [['odpovednost', 'Škoda, újma'], ['odpovednost', 'Náhrada při újmě']] },
       { h: 'Okolnosti vylučující protiprávnost', from: [['odpovednost', 'Okolnosti vylučující']] }
     ],
-    qa: { 'odpovednost': ['Jaké jsou předpoklady', 'Rozlište skutečnou', 'Co je nemajetková', 'Porovnejte nutnou', 'Co je liberace', 'Čím se liší objektivní', 'Šestiletý Tomáš', 'Co je obecná prevenční'] } },
+    qa: { 'odpovednost': ['Jaké jsou předpoklady', 'Rozlište skutečnou', 'Co je nemajetková', 'Porovnejte nutnou', 'Co je liberace', 'Čím se liší objektivní', 'Pepa najal', 'Co je obecná prevenční'] } },
   { id: '14', title: 'Způsob a rozsah náhrady škody',
-    plan: ['Řekni způsob: uvedení do předešlého stavu, nebo peníze.', 'Řekni rozsah: skutečná škoda a ušlý zisk; u nemajetkové újmy jen kde to dovolí zákon.', 'V soukromém právu rozliš smluvní a mimosmluvní odpovědnost.', 'Ve veřejném právu vysvětli odpovědnost státu podle zákona č. 82/1998 Sb.', 'Uveď zvláštní případy, například provoz vozidla, zvíře a vadný výrobek.', 'Odliš bezdůvodné obohacení a zakonči promlčecími lhůtami 3, 10 a 15 let.'],
+    plan: ['Řekni způsob: uvedení do předešlého stavu, nebo peníze.', 'Řekni rozsah: skutečná škoda a ušlý zisk; u nemajetkové újmy jen kde to dovolí zákon.', 'V soukromém právu rozliš smluvní a mimosmluvní odpovědnost.', 'Ve veřejném právu vysvětli odpovědnost státu podle zákona č. 82/1998 Sb.', 'Uveď zvláštní případy, například provoz vozidla, zvíře a škodu způsobenou dítětem.', 'Odliš bezdůvodné obohacení a zakonči promlčecími lhůtami 3, 10 a 15 let.'],
     parts: [
       { h: 'Způsob a rozsah', from: [['odpovednost', 'Škoda, újma']], see: [['odpovednost', 'Náhrada při újmě']] },
       { h: 'Náhrada škody ve veřejném právu', from: [['odpovednost', 'Náhrada škody ve veřejném']], see: [['odpovednost', 'Trestání ve veřejném']] },
@@ -124,5 +126,5 @@ window.OKRUHY = [
       { h: 'Bezdůvodné obohacení', from: [['odpovednost', 'Bezdůvodné obohacení']] },
       { h: 'Promlčení u náhrady škody', from: [['odpovednost', 'Promlčení náhrady']], see: [['cas-promlceni', 'Promlčení (§ 609']] }
     ],
-    qa: { 'odpovednost': ['Jaký je způsob', 'Které zvláštní', 'Smluvní × mimosmluvní', 'Co je bezdůvodné', 'Eva omylem', 'Kdy se promlčí', 'Jak odpovídá stát', 'Pepa najal'] } }
+    qa: { 'odpovednost': ['Jaký je způsob', 'Které zvláštní', 'Smluvní × mimosmluvní', 'Co je bezdůvodné', 'Eva omylem', 'Kdy se promlčí', 'Jak odpovídá stát', 'Šestiletý Tomáš'] } }
 ];
