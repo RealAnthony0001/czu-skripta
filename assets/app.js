@@ -101,13 +101,32 @@ function block(b, no = '') {
 const parts = b => b.t === 'versus' && b.x ? [b, { t: 'vx', x: b.x }]
   : b.t === 'widget' ? [b.fig && { t: 'svg', x: b.fig, title: b.title, cap: b.figcap }, b.how && { t: 'how', items: b.how }, b.sol && { t: 'sol', x: b.sol }, b].filter(Boolean) : [b];
 const plen = v => typeof v === 'string' ? v.replace(/<[^>]+>/g, '').length : Array.isArray(v) ? v.reduce((a, x) => a + plen(x), 0) : 0;
+// Slovníček na okraji: heslo patří k sekci a bloku, kde se pojem poprvé objeví → [{ v, i, k: sekce, j: blok }].
+// Porovnává se bez diakritiky a velikosti písmen a s volnou koncovkou („skutkový stav“ = „skutkového stavu“); nenalezené heslo jde k první sekci.
+const glossCache = new WeakMap();
+const toWords = s => fold(s.replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ')).match(/[\p{L}\d]+|§/gu) || [];
+const stem = w => w.length < 5 ? w : w.replace(/(?:ovi|emi|ami|ach|ich|ych|eho|emu|ymi|imi|ym|im|em|um|ou|[aeiouy])$/, '');
+function glosses(t) {
+  if (glossCache.has(t)) return glossCache.get(t);
+  const text = v => typeof v === 'string' ? v : Array.isArray(v) ? v.map(text).join(' ') : v && typeof v === 'object' ? Object.entries(v).filter(([k]) => k !== 't' && k !== 'fig').map(([, x]) => text(x)).join(' ') : '';
+  const B = t.sections.flatMap((s, k) => s.blocks.map((b, j) => ({ k, j, w: toWords((j ? '' : s.title + ' ') + text(b.t === 'svg' ? [b.title, b.cap].filter(Boolean) : b)) })));
+  const same = (y, x) => y === x || x.length > 2 && y?.startsWith(x) && y.length - x.length < (x.length < 4 ? 3 : 5);
+  const out = (t.vocab || []).map((v, i) => {
+    const alts = v.w.replace(/<[^>]+>/g, '').split(/[,;×/()=]|\s[–-]\s/).map(a => toWords(a).map(stem)).filter(a => a.length);
+    const at = B.find(b => alts.some(a => b.w.some((_, n) => a.every((x, m) => same(b.w[n + m], x)))));
+    return { v, i, k: at?.k ?? 0, j: at?.j ?? 0 };
+  });
+  glossCache.set(t, out);
+  return out;
+}
 // Sekce k tématu t jako samostatné HTML (používá ho téma i stránky okruhů, které skládají sekce z různých témat).
 // Čísla sekce, obrázků a příkladů patří zdrojovému tématu. Po vložení do stránky zavolej mountSections(kořen).
 function sectionHTML(t, k) {
   const i = topics.indexOf(t), s = t.sections[k], all = t.sections.slice(0, k).flatMap(x => x.blocks).flatMap(parts);
   let fig = all.filter(b => b.t === 'svg').length, ex = all.filter(b => b.t === 'ex').length;
-  const one = b => `<div class="bk k-${b.t}${plen(b.x) + plen(b.items) > 620 ? ' long' : ''}" data-k="${b.t === 'tree' && flatTree(b.root) ? 'brs' : b.t}">${block(b, b.t === 'svg' ? `${i}.${++fig}` : b.t === 'ex' ? `${i}.${++ex}` : '')}</div>`;
-  return `<section class="sec" id="${sid(t, k)}"><h3><span class="sn">${i}.${k + 1}</span>${s.title}</h3><div class="sb">${s.blocks.flatMap(parts).map(one).join('')}</div></section>`;
+  const one = b => `<div class="bk k-${b.t}${plen(b.x) + plen(b.items) > (/^[uo]l$/.test(b.t) ? 300 : 620) ? ' long' : ''}" data-k="${b.t === 'tree' && flatTree(b.root) ? 'brs' : b.t}">${block(b, b.t === 'svg' ? `${i}.${++fig}` : b.t === 'ex' ? `${i}.${++ex}` : '')}</div>`;
+  const gl = j => glosses(t).filter(g => g.k === k && g.j === j).map(g => `<aside class="bk k-gl" data-k="gl" id="${t.id}-g${g.i}" aria-label="Slovníček"><dl><dt>${g.v.w}</dt> <dd>${g.v.x}</dd></dl></aside>`).join('');
+  return `<section class="sec" id="${sid(t, k)}"><h3><span class="sn">${i}.${k + 1}</span>${s.title}</h3><div class="sb">${s.blocks.map((b, j) => parts(b).map(one).join('') + gl(j)).join('')}</div></section>`;
 }
 // Oživí vložené sekce: mezery, vzorce, interaktivní prvky a nakonec rozvržení.
 function mountSections(root) {
@@ -128,13 +147,13 @@ function fitRows(M, W, sizes) { // M = změřené bloky [{ k, m: { šířka: { h
   const n = M.length, { v } = FIT, best = Array(n + 1).fill(Infinity), pick = Array(n), A = W * 0.9;
   best[n] = 0;
   const tall = e => e > 240 ? (e - 240) * 1.5 : 0;
-  const col = (ix, w) => { let h = -v, hole = 0; for (const i of ix) { const x = M[i].m[w]; if (x.bad) return null; h += x.h + v; hole += x.h * Math.max(0, w - x.w); } return { h, hole }; };
+  const col = (ix, w) => { let h = M[ix[0]].k === 'gl' ? 20 - v : -v, hole = 0; for (const i of ix) { const x = M[i].m[w]; if (x.bad) return null; h += x.h + v; hole += x.h * Math.max(0, w - x.w); } return { h, hole }; };
   for (let i = n - 1; i >= 0; i--) {
     const put = (k, c, row) => { if (c + best[k] < best[i]) { best[i] = c + best[k]; pick[i] = { ...row, k }; } };
     { const x = M[i].m[W]; put(i + 1, x.h + 26 + x.h * (W - x.w) / A + (x.w < W * 0.66 ? tall(x.h) : 0) + (NOTE.has(M[i].k) ? 30 : 0) + (x.bad ? 400 : 0), { l: [i], r: [] }); }
     for (let k = i + 1; k <= n && M[k - 1].k === 'gl' && M[i].k === 'gl'; k++) { // pás hesel přes celou šířku
       const ix = Array.from({ length: k - i }, (_, j) => i + j), w = sizes.third, rows = Math.ceil(ix.length / 3);
-      if (ix.length > 1) put(k, rows * Math.max(...ix.map(j => M[j].m[w].h)) + 50 + (3 * rows - ix.length) * 25, { l: ix, r: [], strip: 1 });
+      if (ix.length > 1) put(k, rows * Math.max(...ix.map(j => M[j].m[w].h)) + 90 + (3 * rows - ix.length) * 25, { l: ix, r: [], strip: 1 });
     }
     for (let k = i + 2; k <= Math.min(n, i + 9); k++) {
       if (M[k - 1].k === 'widget' || M[i].k === 'widget') break;
@@ -149,14 +168,16 @@ function fitRows(M, W, sizes) { // M = změřené bloky [{ k, m: { šířka: { h
         let c = H + 26 + ((H - R.h) * b + R.hole) / A + tall(H - R.h) + 0.35 * ((H - L.h) * a + L.hole) / A + 0.6 * tall(H - L.h);
         if (run.length > 2) c += Math.max(0, H - 480) * 0.6 + (run.length - 2) * 10; // krátké řádky: oko se nemá vracet o celou obrazovku
         if (NOTE.has(M[i].k)) c += 60;
-        if (M[i].k === 'vx') c += 25;
+        for (const j of l) if (NOTE.has(M[j].k)) c += M[j].k === 'gl' ? 45 : 15; // poznámky patří vpravo
+        if (M[i].k === 'vx') c += 120; // „Srozumitelně“ drží u svého srovnání: pod ním, nebo přímo vedle něj
+        if (M[r[0]].k === 'vx' && l.length > 1) c += 150;
         if (pulled) { let y = 0; for (const j of r) { let top = -v; for (const q of l) if (q < j) top += M[q].m[a].h + v; c += Math.max(0, Math.abs(top - y) - 90) * 0.25; y += M[j].m[b].h + v; } }
         put(k, c, { l, r, a, b });
       }
     }
   }
   const out = []; for (let i = 0; i < n; i = pick[i].k) out.push(pick[i]);
-  return out;
+  return { rows: out, cost: best[0] };
 }
 function fitSections(root = $('#main')) {
   const sbs = [...root.querySelectorAll('.sb')].filter(x => x.offsetParent); if (!sbs.length) return;
@@ -189,10 +210,14 @@ function fitSections(root = $('#main')) {
     }
     root.classList.remove('measuring'); root.style.removeProperty('--bw');
     for (const sb of sbs) {
-      const M = sb._bks.map(bk => ({ k: bk.dataset.k, m: bk._m }));
-      if (!M.length) continue;
-      sb.replaceChildren(...fitRows(M, W, { pairs, third }).map(row => {
-        const el = (c, ix, w) => { const d = document.createElement('div'); d.className = c; for (const i of ix) { const bk = sb._bks[i]; bk.classList.toggle('st', bk._m[w].w > w * 0.68); d.append(bk); } return d; };
+      if (!sb._bks.length) continue;
+      // hesla slovníčku stojí u prvního výskytu, nebo společně blízko začátku či na konci sekce – podle toho, kde je vedle textu místo
+      const gl = sb._bks.filter(b => b.dataset.k === 'gl'), rest = sb._bks.filter(b => b.dataset.k !== 'gl');
+      const { bks: order, rows } = (gl.length && rest.length ? [sb._bks, ...[1, 2, rest.length].map(n => [...rest.slice(0, n), ...gl, ...rest.slice(n)])] : [sb._bks])
+        .map((bks, n) => { const f = fitRows(bks.map(bk => ({ k: bk.dataset.k, m: bk._m })), W, { pairs, third }); return { bks, rows: f.rows, cost: f.cost + (n && 25) }; })
+        .reduce((a, b) => b.cost < a.cost ? b : a);
+      sb.replaceChildren(...rows.map(row => {
+        const el = (c, ix, w) => { const d = document.createElement('div'); d.className = c; for (const i of ix) { const bk = order[i]; bk.classList.toggle('st', bk._m[w].w > w * 0.68); d.append(bk); } return d; };
         if (row.strip) return el('strip', row.l, third);
         if (!row.r.length) return el('full', row.l, W);
         const d = document.createElement('div'); d.className = 'rw'; d.style.gridTemplateColumns = `minmax(0,${row.a}fr) minmax(0,${row.b}fr)`;
@@ -254,7 +279,6 @@ function topicHTML(t, i) {
   <header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> <span>§ ${i}</span></div><h2>${t.title}</h2>${t.summary ? `<p>${t.summary}</p>` : ''}
     <div class="meta">${semPills(t)}${t.where ? `<span class="badge where">${t.where}</span>` : ''}<span>${t.sections.length} sekcí · ${(t.qa || []).length} otázek · <span title="Odhad doby čtení (200 slov/min + 15 s na diagram, bez otázek)">~${readMin(t)}\u00a0min čtení</span></span>${src}<button class="lnk${done.has(t.id) ? ' on' : ''}" data-done aria-pressed="${done.has(t.id)}">${done.has(t.id) ? '☑ naučeno' : '☐ označit jako naučené'}</button></div></header>
   ${t.key?.length ? `<section class="key" id="${t.id}-key"><h3>Rychlý přehled</h3><ul>${t.key.map(x => `<li>${x}</li>`).join('')}</ul></section>` : ''}
-  ${t.vocab?.length ? `<aside class="mn vocab" id="${t.id}-vocab"><div class="mh">Slovníček</div><dl>${t.vocab.map(v => `<div><dt>${v.w}</dt><dd>${v.x}</dd></div>`).join('')}</dl></aside>` : ''}
   ${t.sections.map((s, k) => sectionHTML(t, k)).join('')}
   ${t.mistakes?.length ? `<section class="mist" id="${t.id}-mist"><h3><span class="sn">${i}.!</span>Časté chyby</h3><ul>${t.mistakes.map(m => `<li>${m}</li>`).join('')}</ul></section>` : ''}
   <div class="qa-card" id="${t.id}-qa"><h3><span class="sn">${i}.Q</span>Otázky k procvičení</h3>
@@ -309,7 +333,7 @@ function findHits(q) {
   return topics.filter(t => !locked(t)).map(t => ({ t, parts: [
     ...t.sections.flatMap((s, k) => s.blocks.map(b => [s.title, strip(flat(b)), sid(t, k)])),
     ...(t.key || []).map(x => ['Rychlý přehled', strip(x), t.id + '-key']),
-    ...(t.vocab || []).map(v => ['Slovníček', strip(v.w + ' ' + v.x), t.id + '-vocab']),
+    ...(t.vocab || []).map((v, i) => ['Slovníček', strip(v.w + ' ' + v.x), `${t.id}-g${i}`]),
     ['Časté chyby', strip(flat(t.mistakes || [])), ''],
     ...(t.qa || []).map(x => ['Otázky', strip(x.q + ' ' + x.a), ''])
   ].filter(([, x]) => x && ok(x)) })).filter(h => h.parts.length || ok(strip(h.t.title))).map(h => ({ ...h, tm: ok(strip(h.t.title)) })).sort((a, b) => b.tm - a.tm || b.parts.length - a.parts.length); // nejdřív téma s dotazem v názvu, pak podle počtu nálezů
@@ -427,7 +451,7 @@ function route() {
   if (i >= 0) { // zvýraznění aktuální sekce v obsahu
     const links = $$('.toc a');
     spy = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && links.forEach(a => a.classList.toggle('act', a.dataset.go === e.target.id))), { rootMargin: '-60px 0px -70% 0px' });
-    $$('article section, .qa-card, .vocab').forEach(s => spy.observe(s));
+    $$('article section, .qa-card').forEach(s => spy.observe(s));
   }
 }
 document.addEventListener('click', e => {

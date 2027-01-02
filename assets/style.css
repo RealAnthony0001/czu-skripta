@@ -117,9 +117,6 @@ article section.key>h3{margin:0 0 6px;padding:0;border:0;font-size:18px;cursor:d
 .key ul{list-style:none;margin:0;padding:0;font:16px/1.5 var(--sans);columns:2 400px;column-gap:48px}
 .key li{margin:0;padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid;text-wrap:pretty}
 
-.vocab{margin:0 0 30px;font:14.5px/1.5 var(--sans)}.vocab .mh{font-weight:600;color:var(--muted)}
-.vocab dl{margin:0;columns:3 260px;column-gap:40px}.vocab dl>div{break-inside:avoid;padding:4px 0}.vocab dt{font-weight:600}.vocab dd{margin:0;color:var(--muted)}
-
 /* ── sazba sekce (fitSections v app.js): řádky přes celou šířku, nebo dva sloupce ─ */
 .sb{display:flex;flex-direction:column;gap:26px}
 .rw{display:grid;column-gap:40px;align-items:start}
@@ -136,6 +133,14 @@ article section.key>h3{margin:0 0 6px;padding:0;border:0;font-size:18px;cursor:d
   .long>:is(p,ul,ol,.vx,.box){max-width:none;columns:2;column-gap:40px}
   .long li{break-inside:avoid}.long>.box .lb{column-span:all}
 }
+
+/* heslo slovníčku vedle místa, kde se pojem poprvé objeví; bez okraje (mobil) v řádku textu */
+.k-gl{font:14.5px/1.5 var(--sans);border-top:1px solid var(--line);padding-top:6px}
+.cl>.k-gl+.k-gl{margin-top:-6px}
+.k-gl dl{margin:0;text-wrap:pretty}.k-gl dt{font-weight:600}.k-gl dd{margin:0;color:var(--muted)}
+.sb>.k-gl :is(dt,dd){display:inline}.sb>.k-gl+.k-gl{margin-top:-18px}
+:is(.sb,.cl)>.k-gl:not(.k-gl+.k-gl)::before,.full>.k-gl::before,.strip::before{content:"Slovníček";display:block;font:600 13px/1.4 var(--sans);color:var(--accent)}
+.strip::before{grid-column:1/-1;margin-bottom:-12px}.full>.k-gl{max-width:var(--measure)}
 
 /* ── bloky: podbarvená je jen definice a Pozor ──────────── */
 /* barva = druh informace: modrá definice, jantar pozor, růžová příklad, olivová zákon */
@@ -183,7 +188,7 @@ td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first
 .bits i.s{background:color-mix(in oklch,var(--def) 32%,var(--panel));border-color:var(--def)}.bits i.gap{width:5px;border:0;background:none}
 
 /* ── obrázky: kresba a popisek vedle ní, v úzkém sloupci pod ní ─ */
-figure.fig{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:flex-end;margin:0;font:14px/1.5 var(--sans)}
+figure.fig{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:flex-start;margin:0;font:14px/1.5 var(--sans)}
 figure.fig>.dg{flex:1 1 560px;max-width:100%;min-width:0}
 figure.fig:has(svg[style*=max-width])>.dg{flex:0 1 auto;width:100%}
 figcaption,.cap{font:14px/1.5 var(--sans);color:var(--muted);margin:0}
