@@ -214,27 +214,27 @@ const ZPN = (() => {
       N.sheet(622, 14, 80, 66, { hi: 'D', sign: ['D', 'D'] }) + lab(662, 'Smlouva', 'uzavřena (§ 1725)');
     o += N.num(44, 18, 1, 'M') + N.num(242, 18, 2, 'W') + N.num(438, 18, 3, 'A') + N.num(606, 18, 4, 'D') +
       N.arrow(140, 50, 246, 50) + N.arrow(322, 50, 446, 50) + N.arrow(506, 50, 612, 50);
-    o += N.flow('M470,138 V152 H120 V176', 'M', { w: 1.5 }) + N.flow('M360,152 V176', 'M', { w: 1.5 }) + N.flow('M470,152 H620 V176', 'M', { w: 1.5 }) + N.t(480, 146, 'jak může přijetí vypadat', 'nv-sub') +
-      N.r(20, 178, 200, 54, 'f-E s-E', 4) + N.t(120, 200, 'S dodatkem, výhradou', 'nv-lab c') + N.t(120, 218, '= odmítnutí + nová nabídka', 'nv-sub c') +
-      N.r(250, 178, 220, 54, 'nv-fld', 4) + N.t(360, 200, 'S nepodstatnou odchylkou', 'nv-lab c') + N.t(360, 218, 'platí, pokud oferent neodmítne', 'nv-sub c') +
-      N.r(500, 178, 240, 54, 'nv-fld', 4) + N.t(620, 200, 'Konkludentně (§ 1744)', 'nv-lab c') + N.t(620, 218, 'plněním podle nabídky', 'nv-sub c') +
-      N.t(380, 260, 'Zvláštní způsoby: dražba (příklep, § 1771) · veřejná soutěž (§ 1772) · veřejná nabídka (§ 1780)', 'nv-sub c');
-    return N.svg(760, 272, o);
+    o += N.flow('M470,122 V152 H120 V176', 'M', { w: 1.5 }) + N.flow('M360,152 V176', 'M', { w: 1.5 }) + N.flow('M470,152 H620 V176', 'M', { w: 1.5 }) + N.t(480, 144, 'jak může přijetí vypadat', 'nv-sub') +
+      N.r(20, 178, 200, 72, 'f-E s-E', 4) + N.t(120, 202, 'S dodatkem, výhradou', 'nv-lab c') + N.lines(120, 220, ['odmítnutí a nová nabídka,', 'smlouva zatím nevznikla'], 'nv-sub c', 16) +
+      N.r(244, 178, 232, 72, 'nv-fld', 4) + N.t(360, 202, 'S nepodstatnou odchylkou', 'nv-lab c') + N.lines(360, 220, ['platí, když ji navrhovatel předem', 'nevyloučil a hned neodmítne'], 'nv-sub c', 16) +
+      N.r(500, 178, 240, 72, 'nv-fld', 4) + N.t(620, 202, 'Chováním (§ 1744)', 'nv-lab c') + N.lines(620, 220, ['konkludentně: adresát', 'podle nabídky začne plnit'], 'nv-sub c', 16) +
+      N.t(380, 276, 'Zvláštní způsoby: dražba (příklep, § 1771) · veřejná soutěž (§ 1772) · veřejná nabídka (§ 1780)', 'nv-sub c');
+    return wide(N.svg(760, 288, o));
   };
 
   // 15) koupě nemovitosti krok za krokem
   const koupeNemovitosti = () => {
     const N = NET, st = [
-      ['M', 'Prověření', ['výpis z katastru', 'zástava, břemena,', 'plomba, nájemce']],
-      ['W', 'Smlouva', ['písemná forma', 'podpisy na jedné', 'listině, ověřené']],
-      ['E', 'Úschova', ['cena do úschovy', 'advokát/notář/banka', 'podle smlouvy']],
-      ['A', 'Návrh', ['formulář KÚ', 'poplatek 2 000 Kč', 'i datovou schránkou']],
-      ['A', 'Rozhodnutí', ['KÚ povolí vklad', 'účinky zpětně ke', 'dni podání návrhu']],
-      ['D', 'Vlastník', ['kupující je', 'vlastníkem', 'cena se uvolní']]
+      ['M', 'Prověření', ['výpis z katastru:', 'zástava, břemena,', 'plomba; nájemce']],
+      ['W', 'Smlouva', ['písemná, podpisy', 'na jedné listině', 'úředně ověřené']],
+      ['E', 'Úschova', ['cena je u advokáta,', 'notáře nebo banky', 'podle smlouvy']],
+      ['A', 'Návrh', ['poplatek 2 000 Kč,', 'el. formulářem', '1 600 Kč']],
+      ['A', 'Vklad', ['povolí ho katastr,', 'až po 20 dnech']],
+      ['D', 'Vlastník', ['kupující; prodáva-', 'jícímu se uvolní', 'cena z úschovy']]
     ];
     const ico = [
       cx => N.sheet(cx - 26, 12, 50, 64, { title: 'LV' }) + N.c(cx + 18, 60, 10, 'nv-ar s-D') + N.flow(`M${cx + 25},${67} l9,9`, 'D', { w: 3, end: false }),
-      cx => N.sheet(cx - 36, 12, 72, 66, { hi: 'W', sign: ['W', 'W'] }),
+      cx => N.sheet(cx - 30, 12, 60, 66, { hi: 'W', sign: ['W', 'W'] }),
       cx => N.r(cx - 30, 20, 60, 54, 'nv-body', 4) + N.r(cx - 24, 26, 48, 42, 'nv-face', 3) + N.c(cx, 47, 12, 'nv-body') + N.c(cx, 47, 3.5, 'm-E') + N.r(cx - 26, 74, 10, 5, 'nv-body', 1) + N.r(cx + 16, 74, 10, 5, 'nv-body', 1),
       cx => N.sheet(cx - 26, 12, 52, 64, { title: 'návrh', hi: 'A' }),
       cx => N.sheet(cx - 30, 12, 52, 64, {}) + N.stamp(cx + 14, 58, 'KÚ', 'A', 18),
@@ -246,7 +246,9 @@ const ZPN = (() => {
       o += ico[i](cx) + N.num(cx - 36, 100, i + 1, c) + N.t(cx - 20, 105, h, 'nv-lab') + N.lines(cx, 126, d, 'nv-sub c', 16);
       if (i < st.length - 1) o += N.arrow(cx + 38, 46, cx + 84, 46);
     });
-    return N.svg(760, 200, o + N.t(380, 190, 'Vlastnictví nemovitosti vzniká až zápisem (vkladem) do katastru – ne podpisem smlouvy.', 'nv-lab c'));
+    // účinky vkladu se vracejí k okamžiku doručení návrhu
+    o += N.flow('M559,154 V182 H436 V170', 'A', { w: 1.5 }) + N.t(497, 200, 'účinky zpětně k okamžiku doručení návrhu (§ 10)', 'nv-sub c');
+    return wide(N.svg(760, 232, o + N.t(380, 224, 'Vlastníkem se kupující stává až vkladem do katastru, ne podpisem smlouvy.', 'nv-lab c')));
   };
 
   // ---- Dědictví ----
