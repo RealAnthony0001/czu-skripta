@@ -49,9 +49,9 @@ registerTopic({
         { h: 'Zaměstnavatel', items: ['právnická osoba', 'fyzická osoba', 'zaměstnává FO v pracovněprávním vztahu'] },
         { h: 'Zaměstnanec', items: ['<b>pouze fyzická osoba</b>', 'vykonává závislou práci osobně'] }
       ] },
-      { t: 'svg', title: 'Znaky a podmínky závislé práce', x: ZPN.zavislaPrace(), cap: 'Uprostřed pojem závislé práce. Vlevo modře tři znaky podle § 2 odst. 1, vpravo oranžově čtyři podmínky výkonu podle § 2 odst. 2; teprve všechny dohromady tvoří závislou práci. Dole: závislou práci lze konat jen v základním pracovněprávním vztahu.' },
+      { t: 'svg', title: 'Znaky a podmínky závislé práce', x: ZPN.zavislaPrace(), cap: 'Vlevo modře čtyři znaky, podle kterých závislou práci poznáš; musí být splněny všechny. Šipky doprava ukazují, co z toho plyne: podmínky, za kterých ji zaměstnanec vykonává (oranžově).' },
       { t: 'warn', x: '<b>Švarcsystém</b>: kurýr má živnostenský list a vystavuje faktury, ale jezdí v určené směny, podle pokynů a pod značkou firmy. Ve skutečnosti koná závislou práci a tu lze konat jen v základním pracovněprávním vztahu (§ 3). „Práce na IČO“ je pak nelegální. Skutečný podnikatel, který pracuje samostatně a vlastním jménem, pod zákoník práce nespadá.' },
-      { t: 'svg', title: 'Základní pracovněprávní vztahy', x: ZPN.pracVztahy(), cap: 'Strom § 3 ZP: základní pracovněprávní vztahy jsou pracovní poměr (vzniká pracovní smlouvou nebo jmenováním, § 33) a právní vztahy z dohod o pracích konaných mimo pracovní poměr – dohoda o provedení práce (DPP) a dohoda o pracovní činnosti (DPČ).' }
+      { t: 'svg', title: 'Základní pracovněprávní vztahy', x: ZPN.pracVztahy(), cap: 'Čti shora dolů. Základní vztahy jsou dva: pracovní poměr, který vzniká smlouvou nebo jmenováním (oranžově), a dohody o pracích konaných mimo něj (růžově), tedy DPP a DPČ.' }
     ] },
     { title: 'Vznik pracovního poměru a pracovní smlouva', blocks: [
       { t: 'p', x: 'Pracovní poměr vzniká nejčastěji <b>pracovní smlouvou</b>. U některých vedoucích míst, hlavně ve státní správě a u ředitelů veřejných institucí, vzniká <b>jmenováním</b> (§ 33 ZP). Smlouva nemusí být dlouhá, ale tři věci v ní chybět nesmějí: co budeš dělat, kde a odkdy. Všechno ostatní, například mzdu, dovolenou nebo pracovní dobu, může určit zákon, mzdový výměr nebo informace, kterou ti zaměstnavatel předá.' },

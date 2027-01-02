@@ -353,22 +353,20 @@ const ZPN = (() => {
   };
 
   // ---- Pracovní právo ----
-  const zavislaPrace = () => svg(760, 262,
-    box(300, 92, 160, 60, 'fD', 'ZÁVISLÁ PRÁCE', '§ 2 zákoníku práce') +
-    text(10, 22, 'ZNAKY (§ 2 odst. 1)', 'sm bd tD') +
-    box(10, 32, 250, 40, 'b', 'nadřízenost × podřízenost') + box(10, 82, 250, 40, 'b', 'výlučně osobně', 'jménem zaměstnavatele') + box(10, 132, 250, 40, 'b', 'podle pokynů zaměstnavatele') +
-    line(260, 52, 300, 110, 'ln', 'end') + line(260, 102, 300, 122, 'ln', 'end') + line(260, 152, 300, 134, 'ln', 'end') +
-    text(750, 22, 'PODMÍNKY (§ 2 odst. 2)', 'e sm bd tW') +
-    box(500, 32, 250, 40, 'b', 'za mzdu, plat, odměnu') + box(500, 82, 250, 40, 'b', 'na náklady zaměstnavatele', 'a na jeho odpovědnost') + box(500, 132, 250, 40, 'b', 'v pracovní době', 'nebo jinak dohodnuté') + box(500, 182, 250, 40, 'b', 'na pracovišti zaměstnavatele', 'nebo dohodnutém místě') +
-    line(500, 52, 460, 110, 'ln', 'end') + line(500, 102, 460, 120, 'ln', 'end') + line(500, 152, 460, 132, 'ln', 'end') + line(500, 202, 460, 144, 'ln', 'end') +
-    text(380, 238, 'jen v základním pracovněprávním vztahu (§ 3)', 'c sm bd') + text(380, 256, 'práce „na IČO“ (švarcsystém) není pracovněprávní vztah', 'c sm tA'));
-  const pracVztahy = () => svg(760, 196,
+  const zavislaPrace = () => {
+    const L = ['nadřízený × podřízený', 'jménem zaměstnavatele', 'podle pokynů zaměstnavatele', 'zaměstnanec pracuje osobně'], P = ['za mzdu, plat nebo odměnu', 'na náklady a odpovědnost zaměstnavatele', 'v pracovní době', 'na pracovišti nebo dohodnutém místě'];
+    let o = text(10, 22, '4 ZNAKY (§ 2 odst. 1)', 'sm bd tD') + text(750, 22, 'PODMÍNKY VÝKONU (§ 2 odst. 2)', 'e sm bd tW') + box(294, 92, 150, 60, 'fA', 'ZÁVISLÁ PRÁCE', '§ 2 zákoníku práce');
+    L.forEach((s, i) => { o += rect(10, 32 + i * 48, 220, 38, 'fD') + text(120, 55 + i * 48, s, 'c sm bd') + line(230, 51 + i * 48, 292, 104 + i * 12, 'ln', 'end'); });
+    P.forEach((s, i) => { o += rect(484, 32 + i * 48, 266, 38, 'fW') + text(617, 55 + i * 48, s, 'c sm bd') + line(444, 104 + i * 12, 482, 51 + i * 48, 'ln', 'end'); });
+    return svg(760, 268, o + text(369, 178, 'z toho plyne →', 'c sm mu') + text(380, 244, 'Lze ji konat jen v základním pracovněprávním vztahu (§ 3).', 'c sm bd') + text(380, 262, 'Táž práce „na IČO“ je švarcsystém, tedy nelegální práce.', 'c sm tA'));
+  };
+  const pracVztahy = () => svg(760, 216,
     box(250, 12, 260, 46, 'fD', 'Základní pracovněprávní vztahy', '§ 3 ZP') +
-    line(380, 58, 380, 72, 'ln') + line(190, 72, 570, 72, 'ln') + line(190, 72, 190, 86, 'ln', 'end') + line(570, 72, 570, 86, 'ln', 'end') +
-    box(80, 86, 220, 46, 'b', 'Pracovní poměr', 'vzniká (§ 33):') + box(440, 86, 260, 46, 'b', 'Dohody o pracích mimo PP', '') +
-    box(20, 146, 150, 40, 'fW', 'pracovní smlouvou') + box(190, 146, 120, 40, 'fW', 'jmenováním') +
-    box(420, 146, 140, 40, 'fE', 'DPP', 'provedení práce') + box(580, 146, 140, 40, 'fE', 'DPČ', 'pracovní činnosti') +
-    line(150, 132, 95, 146, 'ln', 'end') + line(230, 132, 250, 146, 'ln', 'end') + line(530, 132, 490, 146, 'ln', 'end') + line(610, 132, 650, 146, 'ln', 'end'));
+    line(380, 58, 380, 72, 'ln') + line(190, 72, 570, 72, 'ln') + line(190, 72, 190, 92, 'ln', 'end') + line(570, 72, 570, 92, 'ln', 'end') +
+    box(80, 94, 220, 46, 'b', 'Pracovní poměr', 'vzniká (§ 33):') + box(440, 94, 260, 46, 'b', 'Dohody o pracích', 'mimo pracovní poměr') +
+    box(20, 168, 160, 40, 'fW', 'pracovní smlouvou') + box(200, 168, 130, 40, 'fW', 'jmenováním') +
+    box(420, 168, 140, 40, 'fE', 'DPP', 'o provedení práce') + box(580, 168, 140, 40, 'fE', 'DPČ', 'o pracovní činnosti') +
+    line(140, 140, 105, 166, 'ln', 'end') + line(240, 140, 262, 166, 'ln', 'end') + line(530, 140, 495, 166, 'ln', 'end') + line(610, 140, 645, 166, 'ln', 'end'));
 
   // soustava soudů: budovy soudů po stupních, šipky = opravné prostředky
   const soustavaSoudu = () => {
