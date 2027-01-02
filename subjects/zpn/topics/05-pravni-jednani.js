@@ -53,7 +53,7 @@ registerTopic({
     { title: 'Druhy právních jednání', blocks: [
       { t: 'p', x: 'Dělení odpovídá na praktické otázky. Stačí k výsledku vůle jednoho, nebo se musí shodnout víc osob? Nastanou účinky za života, nebo až po smrti? Dostane druhá strana něco na oplátku? Odpovědi rozhodují o tom, jaká pravidla se použijí: závěť lze kdykoli změnit, protože je jednostranná, kdežto smlouvu jedna strana sama měnit nemůže. Jedno jednání přitom patří do každého dělení zvlášť.' },
       { t: 'tree', title: 'Druhy podle tří hledisek', root: { h: 'Druhy právních jednání', kids: [
-        { h: 'Počet stran', x: 'dvou- a vícestranné vznikají <b>konsenzem</b> (smlouva)', kids: [
+        { h: 'Počet stran', x: 'dvou- a vícestranné vznikají konsenzem (smlouva)', kids: [
           { h: 'Jednostranné', x: 'výpověď, závěť, vydědění' },
           { h: 'Dvoustranné', x: 'smlouva' },
           { h: 'Vícestranné', x: 'smlouva' }
