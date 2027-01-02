@@ -1,6 +1,6 @@
 registerTopic({
   id: 'rodinne-pravo', order: 12, icon: '👨‍👩‍👧', title: 'Rodinné právo', src: 'podklady', lec: [7], where: 'Přednáška 7 – rodinné právo (OZ § 655–975)',
-  summary: 'Předmět, zásady a prameny rodinného práva; manželství (vznik, překážky, neplatnost, práva a povinnosti, zánik a rozvod); společné jmění manželů a jeho vypořádání; rodiče a děti, rodičovská odpovědnost, výchova po rozvodu, vyživovací povinnost; registrované partnerství; rodinný závod a podnikání manželů; novela účinná od 1. 1. 2026.',
+  summary: 'Předmět, zásady a prameny rodinného práva; manželství (vznik, překážky, neplatnost, práva a povinnosti, zánik a rozvod); společné jmění manželů a jeho vypořádání; rodiče a děti, rodičovská odpovědnost, výchova po rozvodu, vyživovací povinnost; partnerství; rodinný závod a podnikání manželů. Výklad odpovídá stavu po novele účinné od 1. 1. 2026.',
   vocab: [
     { w: 'SJM', x: 'Společné jmění manželů – to, co manželům náleží, má majetkovou hodnotu a není vyloučeno z právních poměrů; patří do něj i dluhy.' },
     { w: 'PM (právní moc)', x: 'Okamžik, kdy rozhodnutí soudu nabude konečné závaznosti a nelze ho napadnout řádným opravným prostředkem.' },
@@ -15,11 +15,11 @@ registerTopic({
     '<b>Rodinné právo</b>: část druhá OZ (§ 655–975); vztahy mezi manžely, partnery, rodiči a dětmi, jinými příbuznými a v náhradní rodinné výchově.',
     '<b>Manželství</b> = trvalý svazek muže a ženy; vzniká <b>souhlasným a úplným projevem vůle</b> svéprávného muže a ženy při sňatečném obřadu (občanský / církevní) za přítomnosti <b>2 svědků</b>.',
     '<b>Překážky</b>: věk (18, od 16 se přivolením soudu), nedostatek plné svéprávnosti, trvající manželství či partnerství, příbuzenství a adopce, poručenství, pěstounství, svěření do péče.',
-    '<b>Zánik manželství</b>: smrt, prohlášení za mrtvého, rozvod. Předpoklad rozvodu: <b>vážný rozvrat</b>. Nesporný rozvod: manželství ≥ 1 rok, odděleně ≥ 6 měsíců, druhý se připojí, dohody o majetku, bydlení a dětech.',
+    '<b>Zánik manželství</b>: smrt, prohlášení za mrtvého, rozvod. Podmínka rozvodu: <b>hluboký, trvalý a nenapravitelný rozvrat</b>. <b>Smluvený rozvod</b>: shoda obou, manželství ≥ 1 rok, písemná dohoda o majetku a bydlení s ověřenými podpisy, soudem schválená dohoda o dětech.',
     '<b>SJM</b>: režim zákonný / smluvený / založený rozhodnutím soudu; vzniká sňatkem, končí zánikem manželství. Nepatří do něj osobní věci, dary, dědictví, odkazy a náhrady za výlučný majetek.',
     '<b>Vypořádání SJM</b>: dohodou nebo soudem do <b>3 let</b> od PM rozsudku o rozvodu; pak <b>nevyvratitelná domněnka § 741</b>; při smrti soud v dědickém řízení.',
     '<b>Rodičovská odpovědnost</b> náleží oběma rodičům, vzniká narozením, zaniká svéprávností; <b>vyživovací povinnost</b> není její součástí a na zletilosti nezávisí.',
-    '<b>Novela 268/2025 Sb.</b> (od 1. 1. 2026): místo sporného a nesporného rozvodu <b>smluvený rozvod</b>, ruší se podmínka 6 měsíců odděleného soužití, péče o dítě bez kategorií výlučná/společná/střídavá, zákaz tělesných trestů.'
+    '<b>Od 1. 1. 2026</b> (zák. č. 268/2025 Sb.) už neexistuje sporný a nesporný rozvod, podmínka 6 měsíců odděleného života ani dělení péče na výlučnou, střídavou a společnou. Soud určuje <b>rozsah péče</b>.'
   ],
   sections: [
     { title: 'Předmět, zásady a prameny rodinného práva', blocks: [
@@ -83,13 +83,18 @@ registerTopic({
       ] }
     ] },
     { title: 'Zánik manželství a rozvod', blocks: [
-      { t: 'p', x: 'Manželství má být trvalé, ale zákon nikoho nenutí zůstat ve vztahu, který už nefunguje. Podmínkou rozvodu je hluboký, trvalý a nenapravitelný rozvrat, ne vina jednoho z manželů. Nejdůležitější jsou přitom otázky, které zůstanou po rozvodu: péče o děti, majetek a bydlení. Na nich záleží, jak bude řízení probíhat. Pozor na to, že se úprava rozvodu od 1. 1. 2026 mění – viz sekce o novele.' },
-      { t: 'ul', items: ['Manželství zaniká: <b>smrtí</b>, <b>prohlášením za mrtvého</b>, <b>rozvodem</b>.', 'Předpokladem rozvodu je <b>vážný rozvrat</b> mezi manžely, který má za následek, že manželství nemůže plnit své základní funkce a společenský účel.'] },
-      { t: 'versus', title: 'Nesporný × sporný rozvod (úprava do 31. 12. 2025)', x: 'Rozdíl je v tom, zda se manželé na rozvodu shodnou. Při nesporném rozvodu oba souhlasí a předloží soudu dohody o majetku, bydlení, výživě a dětech; soud pak příčiny rozvratu nezkoumá do hloubky. Při sporném rozvodu jeden z manželů nesouhlasí a soud manželství rozvést nemusí – např. pokud by tomu bránily vážné důvody (nemoc, postižené dítě); žijí-li ale manželé odděleně 3 roky, soud je zpravidla rozvede. Pepa a Marie, kteří jsou svoji dva roky, sedm měsíců žijí odděleně a na všem se dohodli, by se podle této úpravy rozvedli nesporně.', cols: [
-        { h: 'Nesporný', items: ['manželství trvalo nejméně <b>1 rok</b>', 'manželé spolu nežijí nejméně <b>6 měsíců</b>', 'druhý manžel se k návrhu připojí', 'dohoda o vypořádání majetku, o bydlení a případné výživě', 'soudem schválená dohoda o poměrech nezletilých dětí'] },
-        { h: 'Sporný', items: ['jeden z manželů nesouhlasí', 'soud nemusí rozvést, jsou-li vážné důvody (nemoc, postižené dítě)', 'nežijí-li spolu <b>3 roky</b>, soud je zpravidla rozvede'] }
+      { t: 'p', x: 'Manželství má být trvalé, ale zákon nikoho nenutí zůstat ve vztahu, který už nefunguje. Soud proto nehledá viníka. Ptá se jen na to, jestli je manželství opravdu v troskách a jestli je postaráno o děti. Od 1. 1. 2026 záleží hlavně na tom, zda se manželé dohodnou: kdo přinese soudu hotové dohody, rozvede se rychleji a bez vysvětlování, proč se vztah rozpadl.' },
+      { t: 'ul', items: ['Manželství zaniká <b>smrtí</b>, <b>prohlášením za mrtvého</b> a <b>rozvodem</b>.', 'Rozvést manželství může jen <b>soud</b>, na návrh jednoho nebo obou manželů.'] },
+      { t: 'def', term: 'Rozvrat manželství (§ 755)', x: 'Jediná podmínka rozvodu: soužití manželů je hluboce, trvale a nenapravitelně rozvráceno a nelze čekat, že se obnoví.', items: ['<b>hluboce</b>: nejde o běžnou hádku, ale o rozpad vztahu', '<b>trvale</b>: stav neodezní za pár týdnů', '<b>nenapravitelně</b>: aspoň jeden z manželů už společný život obnovit nechce'] },
+      { t: 'def', term: 'Smluvený rozvod (§ 757)', x: 'Rozvod, na kterém se manželé shodnou. Soud pak rozvrat ani jeho příčiny nezkoumá. Musí být splněno vše:', items: ['návrh podají <b>společně</b>, nebo se druhý k návrhu <b>připojí</b>, a oba shodně tvrdí, že je manželství rozvráceno a chtějí se rozvést', 'manželství ke dni zahájení řízení trvalo aspoň <b>1 rok</b>', 'mají <b>písemnou dohodu</b> o majetku, bydlení a případném výživném, s úředně ověřenými podpisy', 'mají-li nezletilé děti, dohodli se i o nich a <b>soud tuto dohodu schválil</b>'] },
+      { t: 'versus', title: 'Smluvený rozvod × rozvod bez dohody', x: 'Oba způsoby vedou ke stejnému výsledku, liší se cesta. Při smluveném rozvodu zákon vezme shodné tvrzení manželů jako důkaz, že je manželství rozvráceno. Bez dohody musí soud rozvrat zjistit sám. I pak ale zkoumá jeho příčiny jen tehdy, když se druhý manžel brání, že rozpad nezavinil a rozvod by mu způsobil zvlášť závažnou újmu. Takovou obranu prolomí tři roky odděleného života. V obou případech platí, že soud manželství nerozvede, dokud není rozhodnuto o nezletilých dětech.', cols: [
+        { h: 'Smluvený (§ 757)', items: ['Shoda: oba chtějí rozvod', 'Rozvrat: soud ho nezkoumá', 'Majetek a bydlení: dohoda je podmínkou', 'Trvání manželství: aspoň 1 rok'] },
+        { h: 'Bez dohody (§ 755–756)', items: ['Shoda: stačí návrh jednoho', 'Rozvrat: soud ho zjišťuje', 'Majetek a bydlení: mohou se řešit až po rozvodu', 'Trvání manželství: nerozhoduje'] }
       ] },
-      { t: 'warn', x: 'Dnes (2026) už platí <b>novela 268/2025 Sb.</b> (účinná od 1. 1. 2026): rozlišení nesporného a sporného rozvodu se <b>ruší</b>, zavádí se <b>smluvený rozvod</b> a ruší se podmínka šesti měsíců odděleného soužití. Podrobnosti v sekci o novele na konci tématu.' }
+      { t: 'p', x: '<b>Kdy soud nerozvede, přestože je manželství rozvráceno</b> (§ 755 odst. 2): když je rozvod ze zvláštních důvodů proti zájmu nezletilého dítěte, nebo když by způsobil zvlášť závažnou újmu manželovi, který se na rozvratu převážně nepodílel, a mimořádné okolnosti mluví pro zachování manželství. Druhý důvod už neplatí, nežijí-li manželé spolu aspoň tři roky. Zájem dítěte tato lhůta nepřekoná.' },
+      { t: 'ex', x: 'Pepa a Marie jsou svoji pět let a shodli se, že se rozvedou. Žijí ještě ve společném bytě. Sepíšou dohodu o majetku a bydlení, nechají ověřit podpisy a dohodnou se, kdy bude syn u koho. Návrh mohou podat hned. Soud nejdřív schválí dohodu o synovi a pak je rozvede, aniž by se ptal na důvody. Kdyby Marie s rozvodem nesouhlasila, mohl by Pepa podat návrh sám a soud by zjišťoval, zda je manželství opravdu rozvráceno.' },
+      { t: 'p', x: 'Má-li pár nezletilé dítě, řízení o rozvodu a o dítěti se zásadně <b>spojují do jednoho</b>. Soud je může oddělit, není-li spojení vhodné. Osobní výslech manželů lze vynechat, je-li z podání jasné, že se shodnou.' },
+      { t: 'warn', x: 'Přednáška učí úpravu platnou do 31. 12. 2025: <b>nesporný</b> rozvod (s podmínkou 6 měsíců odděleného života) a <b>sporný</b> rozvod. Srovnání najdeš v poslední sekci.' }
     ] },
     { title: 'Společné jmění manželů (SJM)', blocks: [
       { t: 'p', x: 'Uzavřením manželství nevznikají jen osobní práva a povinnosti, ale také zvláštní majetkové společenství obou manželů. Zákon určuje, co do společného jmění spadá automaticky a jak si ho manželé nebo soud mohou upravit jinak.' },
@@ -114,14 +119,10 @@ registerTopic({
         { h: 'Mateřství', items: ['matkou je žena, která dítě porodila', '„Mater semper certa est.“'] },
         { h: 'Otcovství', items: ['„Pater incertus.“', 'otcem je manžel matky', 'souhlasné prohlášení rodičů', 'určení otcovství soudním rozhodnutím'] }
       ] },
-      { t: 'def', term: 'Rodičovská odpovědnost', x: 'Náleží <b>oběma rodičům</b>; soud ji může omezit nebo zrušit. Vzniká <b>narozením</b> dítěte, zaniká jeho <b>svéprávností</b>. Zahrnuje:', items: ['péči o dítě, o jeho zdraví a jeho tělesný, citový, rozumový a mravní vývoj', 'ochranu dítěte a udržování osobního styku s ním', 'zajišťování výchovy a vzdělání, určení místa bydliště', 'zastupování dítěte a spravování jeho jmění'] },
+      { t: 'def', term: 'Rodičovská odpovědnost', x: 'Náleží <b>oběma rodičům</b>; soud ji může pozastavit, omezit, nebo jí rodiče zbavit. Vzniká <b>narozením</b> dítěte, zaniká jeho <b>svéprávností</b>. Zahrnuje:', items: ['péči o dítě, o jeho zdraví a jeho tělesný, citový, rozumový a mravní vývoj', 'ochranu dítěte a udržování styku s ním, osobního i na dálku (telefon, video)', 'výchovu a vzdělání, a to <b>bez tělesných trestů</b> a ponižování (§ 884)', 'určení místa bydliště', 'zastupování dítěte a spravování jeho jmění'] },
       { t: 'p', x: 'Vzájemná práva a povinnosti rodičů a dětí zahrnují také <b>určení jména a příjmení</b>. <b>Změny</b> rodičovské odpovědnosti: soud ji může <b>pozastavit</b>, <b>omezit</b> nebo rodiče odpovědnosti <b>úplně zbavit</b> (např. dítě v dětském domově) – vyživovací povinnost rodiče i pak trvá.' },
-      { t: 'table', head: ['Výchova po rozvodu (úprava do 2025)', 'Kdy'], rows: [
-        ['<b>Výchova jednoho z rodičů</b>', 'oba rodiče neprojevují stejnou schopnost zajistit řádnou výchovu, o výchovu nejeví zájem, nebo se tak dohodnou'],
-        ['<b>Střídavá výchova</b>', 'dítě je v přesně vymezených obdobích střídavě u jednoho a druhého rodiče; připadá v úvahu, když dítě nemusí měnit obvyklé prostředí (školu, kroužky, přátele)'],
-        ['<b>Společná výchova</b>', 'není účelné svěřit dítě jen jednomu rodiči (např. zvláštní péče kvůli nemoci, zavedený režim – jeden rodič škola, druhý koníčky); podmínkou je dohoda obou rodičů i dítěte']
-      ] },
-      { t: 'warn', x: 'Novela 268/2025 Sb. od 1. 1. 2026 <b>upouští od formálního rozlišení výlučné, společné a střídavé péče</b>; soud rozhoduje o rozsahu péče každého z rodičů podle okolností případu.' }
+      { t: 'p', x: '<b>Péče o dítě po rozvodu</b> (§ 907). Rozvodem rodičovská odpovědnost nekončí, oba jsou dál rodiči. Přednost má jejich <b>dohoda</b>: mohou si rozdělit čas, nebo se shodnout, že dítě zůstane v péči obou bez přesného rozpisu. Když se nedohodnou, soud určí, <b>v jakém rozsahu</b> bude o dítě pečovat každý z nich. Řídí se zájmem dítěte: jeho vztahy, potřebami a schopnostmi rodičů. Dřívější „typy“ péče (výlučná, střídavá, společná) už zákon nerozlišuje.' },
+      { t: 'ex', x: 'Syn chodí do školy u otcova bydliště a matka pracuje na směny. Soud může určit, že syn bude u otce devět dnů ze čtrnácti a u matky pět. Dříve by rozhodoval, zda jde o péči střídavou, nebo výlučnou. Dnes stačí určit rozsah.' }
     ] },
     { title: 'Vyživovací povinnost', blocks: [
       { t: 'p', x: 'Rodina je první, kdo má pomoci člověku, který se sám neuživí. Vyživovací povinnost proto vzniká ze zákona, bez jakékoli dohody. Její rozsah vychází ze dvou stran: z potřeb toho, kdo výživné dostává, a z možností toho, kdo ho platí. U dětí je měřítko přísnější, mají právo na stejnou životní úroveň jako rodiče. Povinnost nekončí osmnáctými narozeninami, ale ve chvíli, kdy se dítě dokáže živit samo.' },
@@ -167,17 +168,18 @@ registerTopic({
       ] },
       { t: 'ex', x: 'Pepa podniká jako OSVČ a se souhlasem Marie použil k podnikání peníze ze SJM na nákup dodávky. Na Pepu je prohlášen konkurz. Dohodu o vypořádání SJM už s Marií sám platně uzavřít nemůže – oprávnění má insolvenční správce – a dodávka jako část SJM použitá k podnikání se souhlasem manželky spadne do majetkové podstaty.' }
     ] },
-    { title: 'Novela rodinného práva od 1. 1. 2026 (zák. č. 268/2025 Sb.)', blocks: [
-      { t: 'p', x: 'Novela vychází ze zkušenosti, že dlouhý a konfliktní rozvod nejvíc poškozuje děti. Místo toho, aby soud zkoumal, proč se manželství rozpadlo, podporuje dohodu a spojuje související řízení do jednoho. U každé změny si všímej, co platilo předtím a jaký problém měla změna odstranit. Pro řešení příkladu je rozhodující i datum – starší případy se mohou posuzovat podle dřívější úpravy.' },
-      { t: 'table', head: ['Oblast', 'Co se mění'], rows: [
-        ['<b>Rozvod</b>', 'ruší se rozlišení sporného a nesporného rozvodu; nový <b>smluvený rozvod</b> – dohodnou-li se manželé na rozvodu a na poměrech nezletilých dětí, soud <b>nezkoumá příčiny rozvratu</b>; řízení o rozvodu a o poměrech k dítěti se spojují do jednoho; ruší se povinné <b>6 měsíců odděleného soužití</b>; při dohodě se nevyžaduje osobní výslech manželů'],
-        ['<b>Péče o dítě</b>', 'upouští se od rozlišování výlučné, společné a střídavé péče; soud určí <b>rozsah péče</b> každého rodiče podle okolností případu'],
-        ['<b>Rodičovská odpovědnost</b>', 'zpřesněná definice; lze ji omezit či pozastavit i tehdy, ohrožuje-li citový či psychický vývoj dítěte; rozšiřuje se <b>styk</b> s dítětem i na <b>nepřímý styk</b> (elektronická komunikace, právo na informace)'],
-        ['<b>Výživné</b>', 'soud více přihlíží k <b>potenciálním příjmům</b> povinného (schopnosti, kvalifikace, pracovní možnosti); umožněno <b>postoupení pohledávky na výživné</b>'],
-        ['<b>Procesní změny</b>', 'kratší lhůty, <b>prozatímní rozhodnutí</b> o péči, sjednocení pravidel spojování řízení; možnost omezit rodičovskou odpovědnost při riziku pro dítě (domácí násilí)'],
-        ['<b>Výchova</b>', 'výslovný <b>zákaz tělesného trestání</b> a výchovných prostředků, které dítě ponižují nebo mu působí tělesné či duševní utrpení']
-      ] },
-      { t: 'tip', x: 'Smysl novely: posun k <b>individualizaci rozhodování</b> a k <b>nejlepšímu zájmu dítěte</b> místo rigidních kategorií a formalismu.' }
+    { title: 'Co platilo do 31. 12. 2025', blocks: [
+      { t: 'p', x: 'Přednáška vznikla před novelou (zák. č. 268/2025 Sb.), a proto v ní najdeš pravidla, která už neplatí. U zkoušky se vyplatí znát obojí: dnešní úpravu i to, co se změnilo. Smyslem novely bylo ulehčit dětem. Místo dokazování, kdo za rozpad manželství může, podporuje dohodu rodičů a místo nálepek pro péči řeší, kolik času dítě u každého z nich stráví.' },
+      { t: 'table', head: ['Otázka', 'Přednáška (do 31. 12. 2025)', 'Dnes'], rows: [
+        ['Druhy rozvodu', 'nesporný × sporný', 'smluvený rozvod × rozvod bez dohody'],
+        ['Oddělené soužití', 'u nesporného rozvodu aspoň 6 měsíců', 'nevyžaduje se; manželství musí jen trvat aspoň rok'],
+        ['Řízení o dětech', 'samostatné, před rozvodem', 'zásadně spojené s rozvodem'],
+        ['Péče o dítě', 'výchova jednoho rodiče, střídavá (dítě se v přesných obdobích střídá), společná (oba najednou, dohoda rodičů)', 'rozsah péče každého rodiče, nebo dohoda na péči obou bez rozpisu; starší rozhodnutí platí dál'],
+        ['Styk s dítětem', 'osobní', 'i nepřímý (telefon, video) a právo na informace'],
+        ['Tělesné tresty', 'výslovně zakázány nebyly', 'zakázány'],
+        ['Výše výživného', 'skutečné příjmy a schopnosti', 'soud víc přihlíží k tomu, kolik by rodič <b>mohl</b> vydělávat'],
+        ['Dlužné výživné', 'postoupení zákon výslovně neupravoval', 'splatnou pohledávku přiznanou soudem lze za úplatu postoupit (§ 921a)']
+      ] }
     ] }
   ],
   mistakes: [
@@ -186,7 +188,7 @@ registerTopic({
     'Do SJM patří i <b>dluhy</b> a <b>zisk z výlučného majetku</b>; dary, dědictví a odkazy nabyté jedním manželem do SJM nepatří.',
     'Po 3 letech od právní moci rozvodu nastupuje <b>nevyvratitelná</b> domněnka § 741 – movité věci tomu, kdo je užíval, ostatní věci do podílového spoluvlastnictví po ½.',
     'Vyživovací povinnost <b>není součástí</b> rodičovské odpovědnosti a nekončí zletilostí; trvá i u rodiče zbaveného rodičovské odpovědnosti.',
-    'Od 1. 1. 2026 už neplatí dělení na sporný a nesporný rozvod ani podmínka 6 měsíců odděleného soužití (novela 268/2025 Sb.).',
+    'Od 1. 1. 2026 už neplatí dělení na sporný a nesporný rozvod ani podmínka 6 měsíců odděleného života. Podmínka, že manželství trvalo aspoň <b>rok</b>, u smluveného rozvodu zůstala.',
     'Do registrovaného partnerství nelze vstoupit před 18. rokem; alespoň jeden partner musí být občanem ČR.',
     'Rodinný závod se nepoužije na manžele, kteří pracují oba – na ně se použije manželské majetkové právo.'
   ],
@@ -196,8 +198,10 @@ registerTopic({
     { q: 'Jaké jsou podmínky vzniku manželství?', a: 'Souhlasný a úplný projev vůle svéprávného muže a ženy při sňatečném obřadu – občanském (před orgánem veřejné moci) nebo církevním – za přítomnosti dvou svéprávných svědků. Projev vůle může učinit i zmocněnec.' },
     { q: 'Jaké jsou zákonné překážky manželství?', a: 'Nedostatek věku (18 let, od 16 s přivolením soudu), nedostatek plné svéprávnosti, trvající manželství či partnerství, příbuzenství a adopce, poručenství, pěstounství a svěření do péče.' },
     { q: 'Kdy je manželství neplatné a od kdy?', a: 'Vzniklo-li přes zákonnou překážku (vadný projev vůle – nátlak, omyl; vada osoby – věk, svéprávnost; vztah snoubenců – příbuzenství, poručenství). Je platné, dokud soud rozsudkem nerozhodne; neplatnost nastává právní mocí rozsudku.' },
-    { q: 'Jak zaniká manželství a co je předpokladem rozvodu?', a: 'Smrtí, prohlášením za mrtvého a rozvodem. Předpokladem rozvodu je vážný rozvrat, kvůli kterému manželství nemůže plnit své funkce a společenský účel.' },
-    { q: 'Jaké byly podmínky nesporného rozvodu?', a: 'Manželství trvalo nejméně rok, manželé spolu nežijí nejméně 6 měsíců, druhý se k návrhu připojí, předloží dohodu o vypořádání majetku, o bydlení a výživě a soudem schválenou dohodu o poměrech nezletilých dětí. Od 1. 1. 2026 nahrazen smluveným rozvodem.' },
+    { q: 'Jak zaniká manželství a co je předpokladem rozvodu?', a: 'Smrtí, prohlášením za mrtvého a rozvodem. Podmínkou rozvodu je hluboký, trvalý a nenapravitelný rozvrat soužití, jehož obnovení nelze čekat (§ 755).' },
+    { q: 'Jaké jsou podmínky smluveného rozvodu?', a: 'Společný návrh nebo připojení druhého manžela, shodné tvrzení o rozvratu a o vůli se rozvést, manželství trvající aspoň rok, písemná dohoda o majetku, bydlení a případném výživném s ověřenými podpisy a soudem schválená dohoda o nezletilých dětech (§ 757). Dřívější nesporný rozvod navíc vyžadoval 6 měsíců odděleného života.' },
+    { q: 'Kdy soud manželství nerozvede, i když je rozvrácené?', a: 'Je-li to ze zvláštních důvodů proti zájmu nezletilého dítěte, nebo by rozvod zvlášť závažně poškodil manžela, který se na rozvratu převážně nepodílel, a mimořádné okolnosti mluví pro zachování manželství. Druhý důvod odpadá po 3 letech odděleného života (§ 755).' },
+    { q: 'Jak se rozhoduje o péči o dítě po rozvodu?', a: 'Přednost má dohoda rodičů; mohou ponechat dítě v péči obou bez určení rozsahu. Jinak soud určí rozsah péče každého rodiče podle zájmu dítěte (§ 907). Dělení na výlučnou, střídavou a společnou péči od 1. 1. 2026 neplatí.' },
     { q: 'Co tvoří SJM a co do něj nepatří?', a: 'Patří: majetek (věci, pohledávky, majetková práva), dluhy, příjmy obou manželů ze závislé činnosti a zisk z výlučného majetku. Nepatří: věci k osobní potřebě, dary, dědictví a odkazy nabyté jen jedním, co nabyl jeden v souvislosti s výlučným vlastnictvím a náhrada za jeho výlučný majetek.' },
     { q: 'Jaké jsou režimy SJM?', a: 'Zákonný (vzniká sňatkem), smluvený a založený rozhodnutím soudu – zrušení SJM, zúžení SJM, režim oddělených jmění.' },
     { q: 'Jak lze vypořádat SJM?', a: 'a) dohodou do 3 let od PM rozsudku o rozvodu; b) rozhodnutím soudu na návrh jednoho z manželů do 3 let; c) po 3 letech uplatněním zákonné domněnky § 741; d) rozhodnutím soudu v dědickém řízení při smrti manžela.' },
@@ -207,6 +211,6 @@ registerTopic({
     { q: 'Jak vzniká registrované partnerství a kdo do něj nemůže vstoupit?', a: 'Souhlasným prohlášením dvou osob stejného pohlaví osobně před matričním úřadem; aspoň jedna musí být občanem ČR. Nemůže vstoupit příbuzný v přímé linii nebo sourozenec, osoba mladší 18 let, bez svéprávnosti nebo v trvajícím manželství či partnerství.' },
     { q: 'Co je rodinný závod a kdo jsou jeho členové?', a: 'Obchodní jmění sloužící podnikání, které vlastní člen rodiny a na jehož provozu se trvalou prací podílejí členové širší rodiny bez společenské či pracovní smlouvy (§ 700–707). Členy jsou společně pracující manželé (aspoň jeden), příbuzní do 3. stupně a sešvagření do 2. stupně.' },
     { q: 'Co se stane se SJM při konkurzu na jednoho z manželů?', a: 'Oprávnění uzavřít dohodu o vypořádání SJM nebo navrhnout vypořádání soudem přechází na insolvenčního správce; dohody dlužníka po prohlášení konkurzu jsou neplatné. Část SJM použitá se souhlasem manžela k podnikání spadá do majetkové podstaty. Za trvání účinků konkurzu nevznikne nové SJM.' },
-    { q: 'Co přinesla novela 268/2025 Sb.?', a: 'Od 1. 1. 2026: smluvený rozvod místo sporného a nesporného (soud nezkoumá příčiny rozvratu, ruší se 6 měsíců odloučení), spojení řízení o rozvodu a o dětech, rozsah péče místo kategorií výlučná/společná/střídavá, nepřímý styk, přihlížení k potenciálním příjmům u výživného, postoupení pohledávky na výživné, prozatímní rozhodnutí a výslovný zákaz tělesných trestů.' }
+    { q: 'Co se v rodinném právu změnilo od 1. 1. 2026?', a: 'Smluvený rozvod místo nesporného, bez 6 měsíců odděleného života; spojené řízení o rozvodu a dětech; rozsah péče místo typů péče; nepřímý styk s dítětem; větší váha možných příjmů u výživného a postoupení splatného výživného; výslovný zákaz tělesných trestů (zák. č. 268/2025 Sb.).' }
   ]
 });
