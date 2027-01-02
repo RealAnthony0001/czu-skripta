@@ -208,6 +208,8 @@ figcaption{flex:1 1 230px;max-width:80ch;text-wrap:pretty}figcaption b{color:var
 .fn{font:600 12.5px var(--mono);color:var(--accent);margin-right:8px;white-space:nowrap}
 .bk>.cap{margin-top:8px}
 .dg{overflow-x:auto}
+/* kresba širší než obrazovka: stín u pravého okraje ukazuje, že jde posunout; na konci posunu zmizí */
+figure.fig>.dg{background:linear-gradient(to left,var(--bg) 50%,transparent) right/40px 100% no-repeat local,linear-gradient(to left,color-mix(in oklch,var(--text) 38%,transparent),transparent) right/16px 100% no-repeat scroll}
 
 /* ── přehledy: uspořádání podle šířky sloupce, ve kterém stojí ─ */
 /* --c2 … --c6 = počet sloupců podle počtu položek (cols v app.js) */

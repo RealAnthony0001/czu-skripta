@@ -82,7 +82,7 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 
 ## Diagramy
 
-- Obecné diagramy: `assets/dg.js` (DG) a třídy `.dg` v `style.css`; bez rámu a pozadí, číslovaný popisek vedle kresby, v úzkém sloupci pod ní. Nejmenší písmo kresby má na obrazovce aspoň 11 px: podle něj sazba určí nejmenší šířku a případně zvětší `max-width`. Na mobilu se kresba nezmenší pod 9 px písma, ale posouvá se do strany
+- Obecné diagramy: `assets/dg.js` (DG) a třídy `.dg` v `style.css`; bez rámu a pozadí, číslovaný popisek vedle kresby, v úzkém sloupci pod ní. Nejmenší písmo kresby má na obrazovce aspoň 11 px: podle něj sazba určí nejmenší šířku a případně zvětší `max-width`. Na mobilu se kresba nezmenší pod 9 px písma, ale posouvá se do strany (stín u pravého okraje ukazuje, že kresba pokračuje)
 - Ve všech třech motivech mají popisky SVG kontrast alespoň 7:1 vůči obrysu pod písmem (WCAG 2.2, 1.4.6). U významových čar a obrysů kontroluj alespoň 3:1 vůči sousední ploše (1.4.11). Barvy ukázek RGB a CMY zůstávají pevné.
 - `max-width` z `DG.svg(w, h, body, max)` platí – malé diagramy (strukturogramy) se nenafukují na šířku sloupce
 - Abstraktní diagramy mají sjednocené silnější čáry (`.dg svg:not(.nv)`: hrany 2 px barvou `--dvs`, barevné 2.3 px, obrysy 1.4 px, kružnice 2 px)
