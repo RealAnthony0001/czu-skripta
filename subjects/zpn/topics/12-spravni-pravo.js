@@ -13,12 +13,11 @@ registerTopic({
   ],
   key: [
     '<b>Veřejná správa</b> = správa veřejných záležitostí ve veřejném zájmu, součást <b>výkonné moci</b>; tvoří ji <b>státní správa</b> a <b>samospráva</b>. Je <b>podzákonná</b>: orgán smí jen to, co mu dovolí zákon.',
-    '<b>Správní právo</b> = odvětví <b>veřejného práva</b> upravující vztahy vznikající při výkonu veřejné správy. Znaky: ochrana veřejného zájmu, <b>nerovné postavení</b> subjektů, správní donucení, obsah určen úřední mocí.',
     'Samospráva: <b>územní</b> (obce, kraje), <b>zájmová</b> (svazy, společenstva), <b>profesní</b> (komory). Obec a kraj mají působnost <b>samostatnou</b> a <b>přenesenou</b> (výkon státní správy).',
     '<b>Obec</b> (128/2000 Sb.): zastupitelstvo, rada (lichý počet 5–11), starosta; <b>kraj</b> (129/2000 Sb.): zastupitelstvo (max. 65), rada (9 / 11), hejtman, krajský úřad. ČR má <b>13 krajů + hl. m. Praha</b>.',
     'Obecní vyhláška platí vyhlášením ve <b>Sbírce právních předpisů územních samosprávných celků a některých správních úřadů</b>. Účinná je zpravidla <b>15. den po vyhlášení</b>.',
     '<b>Správní řád – zákon č. 500/2004 Sb.</b> je obecný a <b>subsidiární</b> předpis. Stádia: zahájení → podklady → rozhodnutí → přezkoumání → výkon.',
-    'Rozhodnutí: výrok, odůvodnění (nemusí být, vyhoví-li se všem), poučení – <b>odvolání do 15 dnů</b>. <b>Autoremedura</b> (§ 87): orgán sám plně vyhoví odvolání.',
+    'Rozhodnutí: výrok, odůvodnění (nemusí být, vyhoví-li se všem), poučení – <b>odvolání zpravidla do 15 dnů od oznámení</b>. <b>Autoremedura</b> (§ 87): orgán sám plně vyhoví odvolání.',
     '<b>Opravné prostředky</b> podává účastník (řádné: odvolání, rozklad, odpor; mimořádné: obnova na návrh); <b>dozorčí</b> uplatňuje orgán ex offo (přezkumné řízení, obnova z moci úřední).',
     '<b>Správní exekuce</b> na nepeněžité plnění: nařídit do <b>5 let</b>, provést do <b>10 let</b>; donucovací pokuty až <b>100 000 Kč</b>; exekuční výzva → exekuční příkaz.'
   ],
@@ -166,19 +165,32 @@ registerTopic({
         { h: 'Obecné', items: ['správní řád – zákon č. <b>500/2004 Sb.</b>', 'subsidiární – na vše, co zvláštní předpis neupravuje'] },
         { h: 'Zvláštní', items: ['velký počet zvláštních předpisů', 'zpravidla upravují i hmotné vztahy (vodohospodářské, celní zákony)'] }
       ] },
-      { t: 'p', x: '<b>Základní zásady správního řízení</b> (podle slajdu): zákonnost; součinnost správního orgánu s dalšími subjekty; <b>materiální (objektivní) pravda</b>; aktivní účast účastníků; rovnost účastníků; rychlost a hospodárnost; volné hodnocení důkazů; <b>dvojinstančnost</b>; jednotnost řízení; <b>oficialita</b> modifikovaná zásadou dispoziční; <b>písemnost</b> modifikovaná ústností; <b>neveřejnost</b> modifikovaná veřejností.' },
-      { t: 'tip', x: 'Porovnej se soudním řízením: ve sporném civilním řízení platí <b>formální</b> pravda a <b>veřejnost</b>, ve správním řízení <b>materiální</b> pravda a zásadně <b>neveřejnost</b> a <b>písemnost</b>.' },
-      { t: 'def', term: 'Účastníci správního řízení', x: 'Osoby, které mají v řízení postavení účastníka:', items: [
-        'o jejichž právech, právem chráněných zájmech nebo povinnostech má být jednáno',
-        'jejichž práva, chráněné zájmy nebo povinnosti mohou být rozhodnutím dotčeny',
-        'které tvrdí, že se jich rozhodnutí může dotknout (dokud se neprokáže opak)',
-        'kterým postavení účastníka přiznává zvláštní předpis (např. stavební zákon)',
-        'účastníkem může být FO, PO i subjekt veřejné správy (obec v řízení o umístění stavby)'
+      { t: 'ul', items: [
+        '<b>Zákonnost</b> znamená, že úřad smí jednat jen v mezích zákona a k účelu, pro který dostal pravomoc.',
+        '<b>Materiální pravda</b> vyžaduje zjistit stav věci bez důvodných pochybností v rozsahu potřebném pro rozhodnutí. Při <b>volném hodnocení důkazů</b> úřad zvažuje každý důkaz i souvislosti mezi nimi.',
+        '<b>Oficialita</b> znamená, že úřad vede řízení sám. Někdy ho i sám zahájí, jindy musí počkat na žádost (dispoziční zásada).',
+        '<b>Součinnost a rovnost</b> znamenají, že úřady spolupracují a všichni účastníci mají stejnou možnost navrhovat důkazy a vyjádřit se k podkladům.',
+        '<b>Rychlost a hospodárnost</b> ukládají úřadu postupovat bez průtahů a zbytečných nákladů.',
+        '<b>Písemnost a neveřejnost</b> jsou pravidlem. Úřad může nařídit ústní jednání, ani to obvykle není veřejné.',
+        '<b>Dvojinstančnost</b> umožňuje zpravidla požádat odvoláním vyšší úřad o nové posouzení. Oba stupně tvoří jeden celek (jednotnost řízení).'
+      ] },
+      { t: 'def', term: 'Účastníci správního řízení (§ 27–28)', x: 'Účastenství dává člověku, firmě nebo třeba obci právo ovlivnit průběh řízení.', items: [
+        'U žádosti jde o žadatele a ty, na které se rozhodnutí musí vztahovat kvůli společným právům nebo povinnostem.',
+        'V řízení z moci úřední jde o osoby, o jejichž právech nebo povinnostech úřad rozhoduje.',
+        'V obou případech také o osoby, jejichž práv nebo povinností se může rozhodnutí <b>přímo</b> dotknout, a osoby určené zvláštním zákonem.',
+        'V pochybnostech úřad jedná jako s účastníkem i s tím, kdo své účastenství tvrdí, dokud se neprokáže opak.'
       ] }
     ] },
     { title: 'Stádia správního řízení', blocks: [
-      { t: 'p', x: 'Správní řízení je cesta od podnětu k rozhodnutí o něčích právech, například o stavebním povolení. Kroky mají pevné pořadí, aby účastník věděl, kdy se může vyjádřit, kdy předložit důkazy a kdy se bránit. Úřad musí zjistit skutečný stav věci a rozhodnutí odůvodnit. Poslední stádia jsou podmíněná: k přezkoumání dojde, jen když se někdo odvolá, a k výkonu, jen když povinný nesplní dobrovolně.' },
+      { t: 'p', x: 'Řízení může začít žádostí nebo z moci úřední. Úřad pak shromáždí podklady a rozhodne. Přezkum ani nucený výkon nenásledují automaticky. Záleží na tom, zda se někdo brání, zda zasáhne dozorčí orgán a zda vůbec zbývá nějaká nesplněná povinnost.' },
       { t: 'svg', title: 'Pět stádií správního řízení', x: ZPN.spravniStadia(), cap: 'Řízení postupuje zleva doprava: zahájení, zjišťování podkladů, vydání rozhodnutí (modře), přezkoumání opravnými či dozorčími prostředky (oranžově) a výkon rozhodnutí (červeně). Popisky pod boxy upozorňují na pravidla k jednotlivým stádiím; poslední dvě stádia nastat nemusí.' },
+      { t: 'ex', x: 'Jana chce před kavárnu na obecní chodník postavit několik stolků.', items: [
+        '<b>Zahájení.</b> Řízení začíná dnem, kdy příslušný obecní úřad dostane její žádost o povolení zvláštního užívání místní komunikace.',
+        '<b>Podklady.</b> Z žádosti není jasná šířka průchodu. Úřad vyzve Janu k doplnění a Jana dodá plánek.',
+        '<b>Rozhodnutí.</b> Úřad dá Janě možnost vyjádřit se k podkladům. Žádost pak zamítne, vysvětlí, proč by úzký průchod ohrozil chodce, a poučí ji o odvolání.',
+        '<b>Přezkum.</b> Jana do 15 dnů od doručení podá u téhož úřadu odvolání. Namítá, že úřad přehlédl rozměry v plánku. Jestliže jí sám nevyhoví, věc předá krajskému úřadu.',
+        '<b>Výkon.</b> Samotné zamítnutí Janě nic neukládá. Vymáhat by bylo možné až samostatnou vykonatelnou povinnost, třeba odstranit nepovolenou zahrádku, pokud by ji Jana včas neodstranila.'
+      ] },
       { t: 'table', head: ['Způsob zahájení', 'Zásada', 'Příklad'], rows: [
         ['<b>Na návrh účastníka</b>', 'dispoziční', 'žádost o přijetí na školu'],
         ['<b>Z podnětu správního orgánu</b>', 'oficiality', 'zastavení provozu restaurace, nařízení nezbytných úprav'],
@@ -186,8 +198,9 @@ registerTopic({
       ] },
       { t: 'ul', items: [
         'Návrh musí obsahovat náležitosti dle správního řádu (údaje o osobě, věci a co účastník požaduje). Pro posouzení podání <b>není rozhodující forma, ale obsah</b> (kdo je činí, čeho se týká, co navrhuje).',
-        'Nemá-li podání náležitosti, řízení se <b>přeruší</b> a účastník se vyzve k odstranění nedostatků; orgán je povinen mu pomoci.'
+        'Úřad pomůže žadateli odstranit vady žádosti na místě nebo ho vyzve k opravě v přiměřené lhůtě a poučí ho o následcích.'
       ] },
+      { t: 'warn', x: 'Přednáška spojuje vady žádosti s automatickým přerušením řízení. Podle § 45 a § 64 správního řádu úřad při výzvě řízení přerušit může.' },
       { t: 'table', head: ['Zajištění průběhu a účelu řízení', 'Obsah'], rows: [
         ['<b>Ústní jednání</b>', 'není pravidlem; orgán pozve všechny účastníky a sepíše protokol; někdy spojeno s místním šetřením'],
         ['<b>Nahlížení do spisu</b>', 'právo účastníků'],
@@ -200,7 +213,7 @@ registerTopic({
         '<b>formální náležitosti</b>: označení orgánu, datum, příslušnost aj.',
         '<b>výrok</b>',
         '<b>odůvodnění</b> – nemusí být, vyhovuje-li se plně všem účastníkům',
-        '<b>poučení o opravném prostředku</b> – <b>odvolací lhůta 15 dnů</b>'
+        '<b>poučení o opravném prostředku</b> – <b>odvolací lhůta zpravidla 15 dnů od oznámení</b>'
       ] }
     ] },
     { title: 'Přezkoumání: opravné a dozorčí prostředky', blocks: [
@@ -211,12 +224,12 @@ registerTopic({
         { h: 'Dozorčí prostředky', items: ['úkon orgánu <b>ex offo</b>', 'účastník může podat jen <b>podnět</b>', 'přezkumné řízení, obnova řízení zahájená orgánem'] }
       ] },
       { t: 'table', head: ['Řádný prostředek', 'Proti čemu'], rows: [
-        ['<b>Odvolání</b>', 'proti správnímu rozhodnutí (15 dnů)'],
-        ['<b>Odpor</b>', 'proti platebnímu příkazu'],
+        ['<b>Odvolání</b>', 'proti správnímu rozhodnutí zpravidla do 15 dnů od oznámení (§ 83)'],
+        ['<b>Odpor</b>', 'proti písemnému příkazu (§ 150), který může uložit i nepeněžitou povinnost. Podává se u vydávajícího úřadu do <b>8 dnů od oznámení</b>. Včasný přípustný odpor příkaz ruší a řízení pokračuje'],
         ['<b>Rozklad</b>', 'rozhodoval-li v 1. stupni <b>ústřední orgán</b> (např. územní odbor ministerstva zemědělství → o rozkladu rozhoduje ministr)'],
         ['<b>Námitky</b>', 'proti exekuci (jednotlivým exekučním úkonům)']
       ] },
-      { t: 'p', x: '<b>Mimořádné prostředky</b> podle slajdu: <b>obnova řízení</b>, <b>přezkoumání rozhodnutí mimo odvolací řízení</b> a <b>přezkoumání rozhodnutí soudem</b>.' },
+      { t: 'warn', x: 'Přednáška zužuje odpor na platební příkaz a mezi mimořádné opravné prostředky řadí i přezkumné řízení a soudní přezkum. První je dozor z moci úřední, druhý je samostatná soudní ochrana.' },
       { t: 'def', term: 'Autoremedura (§ 87 správního řádu)', x: 'Orgán, který rozhodnutí vydal, ho může sám změnit nebo zrušit, jestliže:', items: [
         'tím <b>plně vyhoví odvolání</b>',
         'a nikomu z účastníků tím nevznikne újma (ledaže všichni vysloví souhlas)',
@@ -257,9 +270,9 @@ registerTopic({
     { title: 'Lhůty a soudní přezkum (doplněno)', blocks: [
       { t: 'p', x: 'Lhůty chrání občana před tím, aby úřad rozhodoval donekonečna, a soudní přezkum před tím, aby úřad měl poslední slovo. Obrana má pevné pořadí: nejdřív se využijí prostředky uvnitř veřejné správy, tedy hlavně odvolání, a teprve potom se lze obrátit na nezávislý soud. Ten zpravidla nerozhoduje místo úřadu, ale nezákonné rozhodnutí zruší a věc mu vrátí.' },
       { t: 'ul', items: [
-        'Správní orgán vydá rozhodnutí <b>bez zbytečného odkladu</b>, nejpozději do <b>30 dnů</b> od zahájení řízení, ve zvlášť složitých případech do <b>60 dnů</b> (§ 71 správního řádu).',
+        'Úřad má rozhodnout <b>bez zbytečného odkladu</b>. Pokud to nejde, základem je <b>30 dnů od zahájení</b>. Ze zákonných důvodů, třeba pro zvláštní složitost, se přičte až 30 dnů. Navíc se počítá potřebná doba pro dožádání (pomoc jiného úřadu), znalecký posudek nebo doručování do ciziny (§ 71 správního řádu).',
         'Proti nečinnosti orgánu se lze bránit žádostí o <b>opatření proti nečinnosti</b> u nadřízeného orgánu (§ 80).',
-        'Po vyčerpání řádných opravných prostředků lze rozhodnutí napadnout <b>žalobou ve správním soudnictví</b> (soudní řád správní, zákon č. 150/2002 Sb.) u krajského soudu do <b>2 měsíců</b> od doručení; proti rozhodnutí krajského soudu <b>kasační stížnost</b> k Nejvyššímu správnímu soudu.'
+        'Po vyčerpání řádných opravných prostředků lze rozhodnutí napadnout <b>žalobou ve správním soudnictví</b> (soudní řád správní, zákon č. 150/2002 Sb.) u krajského soudu zpravidla do <b>2 měsíců</b> od oznámení rozhodnutí; proti rozhodnutí krajského soudu <b>kasační stížnost</b> k Nejvyššímu správnímu soudu zpravidla do <b>2 týdnů</b> od doručení soudního rozhodnutí.'
       ] },
       { t: 'warn', x: 'Tato sekce není ze slajdů přednášky; čísla ověř v zákoně nebo u vyučujícího.' }
     ] }
@@ -288,9 +301,9 @@ registerTopic({
     { q: 'Co jsou záruky zákonnosti ve veřejné správě?', a: 'Právní prostředky k zajištění dodržování práva: kontrola VS (soudy, NKÚ, správní orgány, podněty, stížnosti a petice občanů), zrušení, změna a sistace aktů, odpovědnost za porušení povinností a za škodu z nezákonného rozhodnutí, přímé donucení.' },
     { q: 'Jaké jsou znaky správního řízení?', a: 'Týká se konkrétní věci a individuálně určených osob, je upraveno správním řádem a zvláštními zákony a jeho výsledkem je správní rozhodnutí – individuální správní akt.' },
     { q: 'Jaký je vztah správního řádu ke zvláštním předpisům?', a: 'Správní řád (500/2004 Sb.) je obecný a subsidiární: použije se na všechny otázky, které zvláštní předpisy (např. vodohospodářské, celní zákony) neupravují.' },
-    { q: 'Kdo je účastníkem správního řízení?', a: 'Osoby, o jejichž právech či povinnostech se jedná; osoby, jejichž práva mohou být rozhodnutím dotčena; osoby, které to tvrdí (do prokázání opaku); a osoby, kterým postavení přiznává zvláštní předpis. Může jím být FO, PO i subjekt VS (obec).' },
+    { q: 'Kdo je účastníkem správního řízení?', a: 'Žadatel a osoby se společnými právy či povinnostmi, na které se rozhodnutí musí vztahovat. Při zahájení z moci úřední ten, o jehož právech či povinnostech se rozhoduje. Dále osoby potenciálně přímo dotčené na právech či povinnostech a osoby podle zvláštního zákona. V pochybnostech stačí tvrzení o účastenství do prokázání opaku.' },
     { q: 'Jaká jsou stádia správního řízení?', a: '1. zahájení (na návrh / z moci úřední / oběma způsoby), 2. zjišťování podkladů a zajištění průběhu, 3. vydání rozhodnutí, 4. přezkoumání (opravné a dozorčí prostředky), 5. výkon rozhodnutí.' },
-    { q: 'Co obsahuje správní rozhodnutí?', a: 'Formální náležitosti (orgán, datum, příslušnost), výrok, odůvodnění (lze vynechat, vyhovuje-li se plně všem účastníkům) a poučení o opravném prostředku – odvolání do 15 dnů.' },
+    { q: 'Co obsahuje správní rozhodnutí?', a: 'Formální náležitosti (orgán, datum, příslušnost), výrok, odůvodnění (lze vynechat, vyhovuje-li se plně všem účastníkům) a poučení o opravném prostředku – odvolání zpravidla do 15 dnů od oznámení.' },
     { q: 'Jaký je rozdíl mezi opravnými a dozorčími prostředky?', a: 'Opravné podává účastník (řádné proti nepravomocnému: odvolání, rozklad, odpor; mimořádné proti pravomocnému: obnova na návrh). Dozorčí uplatňuje orgán z moci úřední (přezkumné řízení, obnova z moci úřední); účastník dává jen podnět.' },
     { q: 'Co je autoremedura?', a: 'Podle § 87 správního řádu může orgán, který rozhodnutí vydal, sám rozhodnutí změnit nebo zrušit, jestliže tím plně vyhoví odvolání a nikomu nevznikne újma (ledaže všichni souhlasí). Proti novému rozhodnutí lze podat odvolání.' },
     { q: 'Jak probíhá exekuce na nepeněžité plnění?', a: 'Exekuční titul → exekuční výzva (usnesení s náhradní lhůtou, bez odvolání) → exekuční příkaz (usnesení, nařizuje exekuci a její způsob) → provedení náhradním výkonem, přímým vynucením nebo donucovacími pokutami (až 100 000 Kč). Nařídit do 5 let, provést do 10 let od uplynutí lhůty k plnění.' },
