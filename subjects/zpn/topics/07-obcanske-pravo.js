@@ -8,20 +8,19 @@ registerTopic({
     {w:'Platnost × účinnost',x:'Zákon je platný, když je vyhlášen; účinný (závazný) je až od data stanoveného v něm, zde od 1. 1. 2014.'},
     {w:'Fyzická a právnická osoba',x:'Fyzická osoba (FO) je člověk, právnická osoba (PO) je organizace s vlastní právní subjektivitou (firma, spolek, obec).'},
     {w:'Svéprávnost',x:'Způsobilost osoby sama svými úkony nabývat práva a brát na sebe povinnosti; plná od 18 let.'},
-    {w:'Věc movitá × nemovitá',x:'Nemovitá je pozemek, stavba a právo stavby (zapisují se do katastru); movitá je vše ostatní (auto, kolo, telefon).'},
+    {w:'Věc movitá × nemovitá',x:'Nemovitý je pozemek (i se stavbou, která je zpravidla jeho součástí), podzemní stavba se samostatným účelem a věcná práva k nim, třeba právo stavby; movité je vše ostatní (auto, kolo, telefon).'},
     {w:'Dispozitivní × kogentní norma',x:'Dispozitivní pravidlo platí jen tehdy, když se strany nedohodnou jinak; kogentní platí vždy a odchýlit se nelze.'},
     {w:'Erga omnes',x:'„Vůči všem“ – absolutní práva (vlastnictví) musí respektovat každý.'},
-    {w:'Vklad × záznam',x:'Vklad je zápis práva do katastru na návrh z vůle vlastníka (poplatek); záznam se provádí u přechodu práva ze zákona či z rozhodnutí.'}
+    {w:'Vklad × záznam',x:'Vkladem se do katastru zapisuje vlastnictví, zástava nebo věcné břemeno, ať vzniklo smlouvou, děděním, nebo rozsudkem; záznamem jen správa majetku státu, obcí a krajů.'}
   ],
   key: [
-    '<b>NOZ = zákon č. 89/2012 Sb., účinnost 1. 1. 2014</b>, nahradil OZ 40/1964 Sb.; 3081 paragrafů, 5 částí. Současně přijaty <b>90/2012 Sb.</b> (o obchodních korporacích) a <b>91/2012 Sb.</b> (o mezinárodním právu soukromém).',
+    '<b>NOZ = zákon č. 89/2012 Sb., účinnost 1. 1. 2014</b>, nahradil OZ 40/1964 Sb.; 5 částí, končí § 3081. Současně přijaty <b>90/2012 Sb.</b> (o obchodních korporacích) a <b>91/2012 Sb.</b> (o mezinárodním právu soukromém).',
     '<b>Struktura:</b> 1. obecná část (§ 1–654), 2. rodinné právo (§ 655–975), 3. absolutní majetková práva (§ 976–1720 – věcná práva + dědictví), 4. relativní majetková práva (§ 1721–3014), 5. společná, přechodná a závěrečná (§ 3015–3081).',
     '<b>Zásady:</b> autonomie vůle (§ 1 odst. 2 – dispozitivnost), poctivost a dobrá víra (§ 6–7), zákaz zneužití práva (§ 8), ochrana slabší strany, právní jistota, ochrana osobnosti, pacta sunt servanda, zákaz těžit z vlastního bezpráví.',
     '<b>§ 4:</b> každý svéprávný má rozum <b>průměrného člověka</b> a schopnost jej užívat s běžnou péčí. <b>§ 5:</b> kdo se hlásí k odbornému výkonu, jedná s <b>odbornou péčí</b>.',
-    '<b>Nové pojmy:</b> rozhrady, přivlastnění, přestavek, právo stavby, služebnost, beneficient, svěřenský fond, obmyšlený, závdavek (není záloha), výprosa, pacht, výměnek, odvážné smlouvy.',
-    '<b>Věcná práva</b> (§ 976 an.) působí proti všem (erga omnes), nepromlčují se a jejich výčet určuje jen zákon. <b>Vlastnictví</b> (§ 1011) je nejsilnější z nich; omezuje ho zákon (sousedská práva, imise, vyvlastnění za náhradu) – <b>vlastnictví zavazuje</b>.',
-    '<b>Nabytí</b>: originární × derivativní; <b>převod</b> (z vůle vlastníka, vklad do katastru 2 000 Kč) × <b>přechod</b> (dědění, rozhodnutí, záznam zdarma). <b>Vydržení</b>: movitá 3 roky, nemovitá 10 let (mimořádné 6 / 20); opuštění movité věci 3 roky, nemovité 10.',
-    '<b>Věcná práva k věci cizí</b>: právo stavby, věcná břemena (služebnost × reálné břemeno), zástavní právo, zadržovací právo. <b>Držba</b> = faktická moc + vůle vykonávat právo pro sebe (řádná, poctivá, pravá – domněnka).',
+    '<b>Věcná práva</b> (§ 976 an.) působí proti všem (erga omnes) a jejich výčet určuje jen zákon. <b>Vlastnictví</b> (§ 1011) je nejsilnější z nich a nepromlčuje se; omezuje ho zákon (sousedská práva, imise, vyvlastnění za náhradu) – <b>vlastnictví zavazuje</b>.',
+    '<b>Nabytí</b>: originární × derivativní; <b>převod</b> (z vůle vlastníka) × <b>přechod</b> (dědění, rozhodnutí). Nemovitost se při převodu nabývá <b>vkladem</b> do katastru, jednotlivě určená movitá věc už účinností smlouvy. <b>Vydržení</b>: movitá 3 roky, nemovitá 10 let (mimořádné 6 / 20).',
+    '<b>Věcná práva k věci cizí</b>: právo stavby, věcná břemena (služebnost × reálné břemeno), zástavní právo, zadržovací právo. <b>Držba</b> = výkon práva pro sebe (má se za to, že je řádná, poctivá a pravá).',
     '<b>Ochrana vlastnictví</b>: vlastnická (reivindikační) žaloba o vydání věci (§ 1040), zápůrčí o zdržení se rušení (§ 1042), publiciánská (§ 1044), určovací (§ 80 o. s. ř.).'
   ],
   sections: [
@@ -30,13 +29,13 @@ registerTopic({
       { t: 'nums', title: 'NOZ v číslech', items: [
         { n: '89/2012', u: 'Sb.', x: 'zákon č. 89/2012 Sb. – nový občanský zákoník' },
         { n: '1. 1. 2014', u: '', x: 'účinnost (přijat byl už v roce 2012)' },
-        { n: '3081', u: 'paragrafů', x: 'rozsah zákona' },
+        { n: '§ 3081', u: '', x: 'poslední paragraf (novely vkládají i čísla s písmeny, třeba § 899a)' },
         { n: '5', u: 'částí', x: 'struktura NOZ' },
         { n: '90/2012', u: 'Sb.', x: 'zákon o obchodních korporacích (přijat současně)' },
         { n: '91/2012', u: 'Sb.', x: 'zákon o mezinárodním právu soukromém (přijat současně)' }
       ] },
       { t: 'timeline', title: 'Od starých kodexů k NOZ', items: [
-        { when: '1937', h: 'Občanský zákoník z roku 1937', x: 'tradice – zejména terminologie a systematika' },
+        { when: '1937', h: 'Vládní návrh občanského zákoníku', x: 'nikdy nezačal platit, ale nový zákoník z něj převzal hodně pojmů a uspořádání' },
         { when: '40/1964 Sb.', h: 'Dosavadní občanský zákoník', x: 'nahrazen NOZ' },
         { when: '2012', h: 'Přijetí 89/2012, 90/2012, 91/2012 Sb.', x: 'NOZ + zákon o obchodních korporacích + MPS' },
         { when: '1. 1. 2014', h: 'Účinnost NOZ', x: 'zrušeny OZ, obchodní zákoník, zákon o rodině aj. (§ 3080)' }
@@ -44,7 +43,7 @@ registerTopic({
       { t: 'ul', items: [
         '<b>Cíle:</b> modernizovat, sjednotit a zpřehlednit soukromé právo (občanské, rodinné i obchodní právo v jednom kodexu).',
         'Posílit <b>smluvní autonomii</b> a <b>ochranu slabší strany</b>.',
-        'Reflektovat hodnoty (lidská důstojnost, osobnost) a navázat na tradice (OZ 1937).'
+        'Reflektovat hodnoty (lidská důstojnost, osobnost) a navázat na tradici (vládní návrh zákoníku z roku 1937).'
       ] },
       { t: 'tree', title: 'Struktura NOZ (5 částí)', root: { h: 'NOZ – 89/2012 Sb.', x: '§ 1–3081', kids: [
         { h: '1. Obecná část', x: '§ 1–654: základní ustanovení, osoby, právní jednání, zastoupení, věci, čas, promlčení' },
@@ -108,11 +107,11 @@ registerTopic({
       { t: 'icons', title: 'Nemovitosti a sousedství', items: [
         { i: '🧱', h: 'Rozhrady', x: 'ploty, zdi, meze, strouhy na hranici pozemků' },
         { i: '🪹', h: 'Přivlastnění', x: 'nabytí věci, která nikomu nepatří (opuštěná), dovoluje-li to zákon' },
-        { i: '🏠', h: 'Přestavek', x: 'stavba přesahuje malou částí na cizí pozemek' },
-        { i: '🏗️', h: 'Právo stavby', x: 'právo mít na cizím pozemku stavbu (i postavit); je to nemovitá věc, stavba nemusí existovat při zřízení' },
-        { i: '🚪', h: 'Služebnost', x: '(věcné břemeno) vlastník zatížené věci něco strpí nebo se zdrží: okap, pastva, voda, sítě, cesta' }
+        { i: '🏠', h: 'Přestavek', x: 'trvalá stavba na vlastním pozemku přesahuje malou částí na malou část sousedova pozemku' },
+        { i: '🏗️', h: 'Právo stavby', x: 'právo mít na cizím pozemku stavbu (i teprve ji postavit), nejdéle na 99 let; samo je nemovitou věcí' },
+        { i: '🚪', h: 'Služebnost', x: '(věcné břemeno) vlastník zatížené věci něco strpí nebo se něčeho zdrží: okap, pastva, voda, sítě, cesta' }
       ] },
-      { t: 'tree', title: 'Svěřenský fond', root: { h: 'Svěřenský fond', x: 'trvale vyčleněný majetek bez vlastníka, spravovaný správcem k určitému účelu', kids: [
+      { t: 'tree', title: 'Svěřenský fond', root: { h: 'Svěřenský fond', x: 'majetek vyčleněný zakladatelem k určitému účelu; nepatří zakladateli, správci ani příjemci a spravuje ho svěřenský správce', kids: [
         { h: 'Beneficient', x: 'ten, v jehož prospěch je majetek spravován' },
         { h: 'Obmyšlený', x: 'možný příjemce plnění z fondu' }
       ] } },
@@ -120,18 +119,18 @@ registerTopic({
         { i: '🔐', h: 'Závdavek', x: 'potvrzuje uzavření smlouvy, jistota splnění závazku' },
         { i: '🎁', h: 'Odvolání daru pro nouzi', x: 'dárce v nouzi může žádat vrácení nebo náhradu v penězích' },
         { i: '🙏', h: 'Výprosa', x: 'bezplatné a bezúčelné přenechání věci k užívání na neurčitou dobu' },
-        { i: '🌾', h: 'Pacht', x: 'dočasné užívání věci za pachtovné nebo za část výnosu' },
+        { i: '🌾', h: 'Pacht', x: 'dočasné užívání <b>i požívání</b> věci: pachtýř sklízí a prodává úrodu, platí pachtovné nebo část výnosu' },
         { i: '👵', h: 'Výměnek', x: 'práva vyhrazená vlastníkem nemovitosti při prodeji (užívání části, péče)' },
         { i: '🎲', h: 'Odvážné smlouvy', x: 'prospěch / neprospěch závisí na nejisté události (pojištění, sázka)' }
       ] },
-      { t: 'versus', title: 'Závdavek × záloha', x: 'Obojí je peněžní částka předaná při uzavírání smlouvy, ale s jiným účelem. Záloha je jen dřívější zaplacení části ceny – platba „na účet“ budoucího plnění, která nic nezajišťuje. Závdavek navíc potvrzuje, že smlouva byla uzavřena, a slouží jako jistota jejího splnění: když strana, která závdavek dala, smlouvu nesplní, může si ho druhá strana ponechat. Záloha tedy jen platí, závdavek i motivuje ke splnění.', cols: [
+      { t: 'versus', title: 'Závdavek × záloha', x: 'Obojí je peněžní částka předaná při uzavírání smlouvy, ale s jiným účelem. Záloha je jen dřívější zaplacení části ceny – platba „na účet“ budoucího plnění, která nic nezajišťuje. Závdavek navíc potvrzuje, že smlouva byla uzavřena, a slouží jako jistota jejího splnění: když smlouvu nesplní ten, kdo závdavek dal, druhá strana si ho může nechat. Nesplní-li příjemce, může po něm druhý chtít dvojnásobek, nebo splnění smlouvy (§ 1808). Závdavek musí být odevzdán nejpozději při uzavření smlouvy.', cols: [
         { h: 'Závdavek', items: ['Potvrzuje uzavření smlouvy', 'Je jistotou, že závazek bude splněn'] },
         { h: 'Záloha', items: ['Předčasné plnění části ceny', 'Platba na účet ceny, není zajištění'] }
-      ] },
+      ] }
     ] },
     { title: 'Věcná práva a vlastnické právo', blocks: [
       { t: 'p', x: 'Na rozdíl od smluv, které zavazují jen konkrétní smluvní strany, dávají věcná práva přímou moc nad určitou věcí a musí je respektovat úplně každý. Nejsilnějším a nejúplnějším věcným právem je vlastnické právo.' },
-      { t: 'def', term: 'Věcná práva (absolutní majetková práva)', x: 'Práva k věci, která dávají úplné nebo částečné právní panství nad určitou věcí.', items: ['úprava v OZ (§ 976–1720); předmětem je věc (hmotná, nehmotná i věcná práva, pokud to jejich povaha připouští), určená individuálně', 'působí <b>proti všem</b> (erga omnes) – ostatní se musí zdržet zásahu nebo strpět výkon práva', 'které právo k majetku je absolutní, určuje jen zákon (taxativní výčet)', 'nepromlčují se; rozhoduje osud věci, nikoli osoby, která k ní právo má'] },
+      { t: 'def', term: 'Věcná práva (absolutní majetková práva)', x: 'Práva k věci, která dávají úplné nebo částečné právní panství nad určitou věcí.', items: ['úprava v OZ (§ 976–1720); předmětem je věc (hmotná, nehmotná i věcná práva, pokud to jejich povaha připouští), určená individuálně', 'působí <b>proti všem</b> (erga omnes) – ostatní se musí zdržet zásahu nebo strpět výkon práva', 'které právo k majetku je absolutní, určuje jen zákon (taxativní výčet)', 'vážou se na věc: zástava nebo věcné břemeno zavazuje i dalšího vlastníka'] },
       { t: 'tree', title: 'Struktura věcných práv v OZ', root: { h: 'Věcná práva', x: '§ 976 an.', kids: [
         { h: 'Obecná ustanovení', x: '§ 976–986' },
         { h: 'Držba', x: '§ 987–1010' },
@@ -146,12 +145,13 @@ registerTopic({
         { h: 'Správa cizího majetku', x: '§ 1400–1474' }
       ] } },
       { t: 'p', x: 'Věc a její třídění (hmotná × nehmotná, movitá × nemovitá, součást × příslušenství) je v tématu <b>Právní vztahy, subjekty a objekty</b>.' },
+      { t: 'warn', x: 'Přednáška říká, že se věcná práva nepromlčují. Platí to o <b>vlastnictví</b> (§ 614). Věcné břemeno se promlčet může: brání-li povinný vlastník ve výkonu a oprávněný se tři roky neozve (§ 633).' },
       { t: 'law', ref: 'Čl. 11 Listiny', x: '„Každý má právo vlastnit majetek. Vlastnické právo všech vlastníků má stejný zákonný obsah a ochranu. Dědění se zaručuje.“ Vyvlastnění nebo nucené omezení vlastnického práva je možné ve veřejném zájmu, na základě zákona a za náhradu. Vlastnictví zavazuje – nesmí být zneužito na újmu práv druhých ani v rozporu se zákonem chráněnými obecnými zájmy.' },
       { t: 'def', term: 'Vlastnické právo (§ 1011)', x: 'Přímé a výlučné právní panství individuálně určené osoby nad konkrétní věcí – nejsilnější a nejrozsáhlejší věcné právo.', items: ['vlastnictvím osoby je vše, co jí patří – věci hmotné i nehmotné, pokud to jejich povaha připouští', 'vlastník může se svým vlastnictvím v mezích právního řádu libovolně nakládat a vyloučit jiné osoby', 'všichni ostatní jsou povinni vlastníka nerušit'] },
       { t: 'table', head: ['Druh', 'Obsah'], rows: [
         ['Výlučné', 'všechna práva vykonává jeden vlastník'],
         ['Podílové spoluvlastnictví', 'více vlastníků, podíl se určuje zlomkem či procentem; správa společné věci se rozhoduje většinou podle velikosti podílů; zrušení dohodou nebo rozhodnutím soudu; předkupní právo mezi spoluvlastníky je značně omezeno; zvláštní úprava bytového spoluvlastnictví a společenství vlastníků jednotek'],
-        ['Společné jmění manželů', 'jediné bezpodílové spoluvlastnictví; vzniká uzavřením manželství a končí jeho zánikem']
+        ['Společné jmění manželů', 'manželé v něm nemají předem dané podíly; vzniká zpravidla uzavřením manželství a končí jeho zánikem, smlouvou nebo rozhodnutím soudu ho lze upravit či zrušit i dřív (téma Rodinné právo)']
       ] },
       { t: 'tip', x: 'Vlastnictví = právo k věci (věc ti patří), absolutní. Pohledávka z kupní smlouvy je naopak relativní – působí jen vůči prodávajícímu. Proto se vlastnictví hájí vůči komukoli, pohledávka jen vůči dlužníkovi.' }
     ] },
@@ -162,49 +162,46 @@ registerTopic({
         '<b>Ze zákona:</b> jen ve veřejném zájmu, který nelze uspokojit jinak, na nezbytnou dobu a v nezbytné míře, za <b>plnou náhradu</b> odpovídající míře dotčení (zpravidla v penězích, lze i jinak, ujednají-li strany). Ve stavu nouze či naléhavého veřejného zájmu lze vlastníkovu věc použít, nelze-li cíle dosáhnout jinak.',
         '<b>Vlastnictví zavazuje:</b> zákaz zneužití práva, zákaz rozporu se zákonem chráněnými obecnými zájmy, zákaz obtěžování jiného nad míru přiměřenou poměrům a činů, jejichž hlavním účelem je jiného obtěžovat či poškodit (generální klauzule).'
       ] },
+      { t: 'p', x: 'Všechno, co k tobě proniká od souseda, označuje zákon slovem <b>imise</b>: hluk, kouř, pach, stín i zatoulané slepice. Snášet musíš jen to, co je v daném místě běžné. Kokrhání na vesnici ano, každonoční disko v řadovém domku ne. Aby ses mohl bránit, musí být obtěžování nepřiměřené místním poměrům a zároveň podstatně omezovat obvyklé užívání tvého pozemku.' },
       { t: 'table', head: ['Sousedské omezení', 'Pravidlo'], rows: [
-        ['<b>Imise</b>', 'vlastník se zdrží všeho, co působí, že odpad, voda, kouř, prach, plyn, pach, světlo, stín, hluk, otřesy (i zvířata) vnikají na sousední pozemek v míře nepřiměřené místním poměrům a podstatně omezují obvyklé užívání. Přímo přivádět imise je zakázáno bez ohledu na míru. U úředně schváleného provozu má soused jen nárok na náhradu újmy v penězích'],
+        ['<b>Imise</b> (§ 1013)', 'vlastník nesmí obtěžovat souseda nad míru přiměřenou místním poměrům. Přímo přivádět imise, třeba svést okap na jeho zahradu, nesmí vůbec, nemá-li k tomu zvláštní právo. Ruší-li úředně schválený provoz, má soused jen právo na peněžní náhradu; překročí-li provoz povolený rozsah, může žádat i zdržení'],
         ['Cizí věc na pozemku', 'vlastník pozemku ji bez zbytečného odkladu vydá vlastníku nebo mu umožní ji vyhledat a odnést; vlastník smí stíhat na cizím pozemku zvíře nebo roj včel; vletí-li roj do cizího obsazeného úlu, nabývá vlastník úlu roj bez náhrady. Škodu způsobenou věcí, zvířetem či rojem může vlastník pozemku požadovat'],
         ['Plody ze sousedního pozemku', 'plody spadlé na zem ze stromů a keřů na sousední pozemek náleží jeho vlastníku (ne na veřejný statek)'],
-        ['Ohrožení stavby nebo pozemku', 'nelze zbavit sousedovu stavbu opory zbouráním vlastní zdi ani dělat výkopy vyvolávající sesuv. Soused se může domáhat, aby se vlastník zdržel sázení stromů v těsné blízkosti hranice; není-li jinak, platí vzdálenost <b>3 m</b> u stromů dorůstajících obvykle výšky přes 3 m a <b>1,5 m</b> u ostatních'],
+        ['Ohrožení stavby nebo pozemku', 'nelze zbavit sousedovu stavbu opory zbouráním vlastní zdi ani dělat výkopy vyvolávající sesuv. Má-li soused rozumný důvod, může chtít, aby vlastník nesázel stromy těsně u hranice nebo je odstranil'],
+        ['Vzdálenost stromů (§ 1017)', '<b>3 m</b> u stromů obvykle vyšších než 3 m, <b>1,5 m</b> u ostatních, neurčuje-li předpis nebo místní zvyklost jinak; neplatí pro les, sad, rozhradu a chráněný strom'],
         ['Vstup na pozemek', 'vlastník umožní sousedovi vstup v době, rozsahu a způsobem nezbytným k údržbě nebo hospodaření, nelze-li cíle dosáhnout jinak; soused nahradí újmu'],
         ['Rozhrady', 'ploty, zdi, meze apod. mezi sousedními pozemky se považují za společné; společnou zeď každý užívá na své straně do poloviny tloušťky a nesmí ji ohrozit'],
-        ['Nezbytná cesta', 'nemá-li nemovitost dostatečné spojení s veřejnou cestou, může vlastník žádat, aby mu soused za náhradu povolil cestu přes svůj pozemek; soud ji povolí v rozsahu nezbytném s co nejmenším zatížením souseda, i jako služebnost']
+        ['Nezbytná cesta', 'nemá-li nemovitost dostatečné spojení s veřejnou cestou, může vlastník žádat, aby mu soused za náhradu povolil cestu přes svůj pozemek; soud ji povolí jen v potřebném rozsahu a s co nejmenší zátěží souseda, i jako služebnost. Pouhé pohodlí nestačí (§ 1032)']
       ] }
     ] },
     { title: 'Nabytí a zánik vlastnictví', blocks: [
       { t: 'p', x: 'Vlastnické právo k věci lze nabýt různými právními způsoby – klíčové je rozlišit, zda vzniká nově a nezávisle na komkoli dřívějším (originárně), nebo zda přechází od předchozího vlastníka (derivativně), a v jakém okamžiku k nabytí dochází.' },
-      { t: 'versus', title: 'Originární × derivativní nabytí', x: 'Rozdíl je v tom, odkud nabyvatel své právo má. Při originárním (původním) nabytí vlastnictví vzniká poprvé nebo nezávisle na předchůdci – třeba když vyrobíte novou věc nebo ji někdo zkonfiskuje, protože nikdo jiný ji dříve nevlastnil. Při derivativním (odvozeném) nabytí své právo odvozujete od předchozího vlastníka: koupíte kolo, zdědíte dům.', cols: [
+      { t: 'versus', title: 'Originární × derivativní nabytí', x: 'Rozdíl je v tom, odkud nabyvatel své právo má. Při originárním (původním) nabytí nezáleží na tom, jestli a komu věc patřila dřív: vyrobíš novou věc, přivlastníš si věc, která nikomu nepatří, nebo ji vydržíš. Patří sem i zabavení věci státem, protože stát své právo neodvozuje od vůle dosavadního vlastníka. Při derivativním (odvozeném) nabytí získáš jen takové právo, jaké měl předchůdce: koupíš kolo, zdědíš dům.', cols: [
         { h: 'Originární (původní)', items: ['právo vzniká poprvé nebo nezávisle na předchůdci', 'nově vyrobená věc, zkonfiskovaná věc', 'přivlastnění, přírůstek, vydržení'] },
         { h: 'Derivativní (odvozené)', items: ['nabyvatel odvozuje právo od předchůdce', 'kupní či darovací smlouva, dědění', 'převod × přechod'] }
       ] },
-      { t: 'table', head: ['', 'Převod', 'Přechod'], rows: [
-        ['Podstata', 'nabytí na základě <b>projevu vůle vlastníka</b>', 'nabytí na základě jiných skutečností (dědění, příklep v dražbě, rozhodnutí orgánu)'],
-        ['Příklad', 'kupní či darovací smlouva', 'dědictví, rozhodnutí soudu'],
-        ['Nemovitost v katastru', '<b>vklad</b> vlastnického práva, poplatek 2 000 Kč', '<b>záznam</b>, zdarma']
+      { t: 'versus', title: 'Převod × přechod', x: 'V obou případech vlastníka vystřídá někdo další. Rozdíl je v tom, zda to vlastník chtěl. Do katastru se v obou případech zapisuje <b>vkladem</b>. Při koupi bytu se kupující stane vlastníkem teprve vkladem, a to zpětně k okamžiku, kdy úřad dostal návrh. Při dědění vlastnictví přešlo už smrtí a vklad ho jen zapíše. Za návrh na vklad se platí 2 000 Kč, při podání na elektronickém formuláři o 20 % méně.', cols: [
+        { h: 'Převod', items: ['Důvod: vlastník <b>chce</b> věc předat', 'Příklad: koupě, darování', 'Nemovitost: vlastnictví vznikne vkladem'] },
+        { h: 'Přechod', items: ['Důvod: jiná skutečnost než vůle vlastníka', 'Příklad: smrt, příklep v dražbě, rozhodnutí soudu', 'Nemovitost: vklad zapíše změnu, která už nastala'] }
       ] },
+      { t: 'warn', x: 'Přednáška uvádí u přechodu „záznam zdarma“. Podle dnešního katastrálního zákona se vlastnictví zapisuje vkladem vždy; záznam slouží jen pro správu majetku státu, obcí a krajů (§ 11 a § 19).' },
       { t: 'tree', title: 'Nabývací tituly (právní skutečnosti, z jejichž účinků se nabývá)', root: { h: 'Nabytí vlastnictví', kids: [
         { h: 'Smlouva', kids: [
-          { h: 'Movitá věc', x: 'převzetím věci, účinností smlouvy' },
-          { h: 'Nemovitá věc', x: 'účinnost smlouvy + vklad do katastru (účinky zpětně ke dni podání návrhu)' }
+          { h: 'Movitá věc', x: 'jednotlivě určená (tohle kolo) účinností smlouvy; druhově určená (10 kg jablek) až oddělením od ostatních' },
+          { h: 'Nemovitá věc', x: 'smlouva + vklad do katastru (účinky zpětně k podání návrhu)' }
         ] },
         { h: 'Dědictví', x: 'okamžikem smrti zůstavitele' },
-        { h: 'Rozhodnutí orgánu veřejné moci', x: 'dnem určeným v rozhodnutí, jinak dnem právní moci (nutná právní moc a vykonatelnost)' },
+        { h: 'Rozhodnutí orgánu veřejné moci', x: 'dnem určeným v rozhodnutí, jinak dnem právní moci (§ 1114)' },
         { h: 'Jiné skutečnosti stanovené zákonem', kids: [
           { h: 'Přivlastnění a nález' }, { h: 'Přírůstek', x: 'přirozený, umělý, smíšený' }, { h: 'Vydržení' }, { h: 'Nabytí od neoprávněného' }
         ] }
       ] } },
-      { t: 'p', x: '<b>Přivlastnění a nález:</b> věc, která nikomu nepatří, si může každý přivlastnit (zásada okupační volnosti), nebrání-li tomu zákon nebo právo jiného. Movitá věc opuštěná vlastníkem nikomu nepatří; opuštěná nemovitost připadá státu. Nalezenou věc je třeba vrátit vlastníkovi nebo odevzdat obci; nálezné činí 1/10 ceny.' },
-      { t: 'nums', title: 'Opuštění a vydržení', items: [
-        { n: '3', u: 'roky', x: 'nevykonává-li vlastník právo k movité věci, má se za to, že ji opustil; vydržení movité věci' },
-        { n: '10', u: 'let', x: 'opuštění a vydržení nemovité věci' },
-        { n: '6 / 20', u: 'let', x: 'mimořádné vydržení (bez prokázání řádné a poctivé držby) – movitá / nemovitá' },
-        { n: '1', u: 'rok', x: 'držba se přeruší, není-li vykonávána' }
-      ] },
-      { t: 'ul', items: [
-        'Movitá věc zjevně nepatrné hodnoty zanechaná na místě přístupném veřejnosti se považuje za opuštěnou bez dalšího.',
-        '<b>Vydržení:</b> drží-li poctivý držitel právo nepřetržitě po stanovenou dobu, vydrží je a věc nabude do vlastnictví; do doby se započte i řádná a poctivá držba předchůdce.'
-      ] },
+      { t: 'ex', x: 'V pondělí podepíšeš smlouvu o koupi konkrétního kola z bazaru, vyzvedneš si ho v pátek. Vlastníkem jsi už od pondělí, pokud sis s prodávajícím nedomluvil něco jiného. Přednáška sice uvádí převzetí věci, zákon ale spojuje převod s účinností smlouvy (§ 1099).' },
+      { t: 'p', x: '<b>Přivlastnění a nález:</b> věc, která nikomu nepatří, si může každý přivlastnit, nebrání-li tomu zákon nebo právo jiného. Opuštěná movitá věc nepatří nikomu, opuštěná nemovitost připadá státu. <b>Ztracená věc není opuštěná:</b> vlastníkem zůstává ten, kdo ji ztratil, a nálezce ji musí vrátit nebo nález oznámit obci. Náleží mu nálezné, zpravidla desetina ceny. Nepřihlásí-li se vlastník, stane se nálezce po třech letech od vyhlášení nálezu vlastníkem (§ 1057).' },
+      { t: 'p', x: '<b>Přírůstek:</b> k tvé věci něco přibude a patří ti to s ní – jablka na stromě, hříbě tvé klisny, dům postavený na tvém pozemku. <b>Nabytí od neoprávněného (doplněno):</b> prodávající vlastníkem nebyl, přesto se jím staneš ty, pokud jsi byl v dobré víře a koupil jsi například v běžném obchodě nebo od někoho, komu vlastník věc svěřil (§ 1109). U věci ztracené nebo ukradené zákon chrání spíš původního vlastníka.' },
+      { t: 'def', term: 'Vydržení (§ 1089–1095)', x: 'Nabytí vlastnictví dlouhou, nepřerušenou a poctivou držbou.', items: ['držitel je poctivý, držba je <b>pravá</b> a opírá se o právní důvod, který by stačil, kdyby převodce byl vlastníkem', 'movitá věc <b>3 roky</b>, nemovitá <b>10 let</b>; započte se i poctivá a řádná držba předchůdce', 'držba se přeruší, když ji držitel nevykonává <b>déle než rok</b>', '<b>mimořádné vydržení</b> po dvojnásobné době (6 / 20 let): právní důvod se už neprokazuje, prokázaný nepoctivý úmysl ho ale vylučuje'] },
+      { t: 'ex', x: 'Karel koupil louku a prodávající mu ukázal i pruh, který podle katastru patří sousedovi. Karel ho v dobré víře deset let kosil. Když se omyl při měření ukáže, je Karel vlastníkem pruhu: vydržel ho. Kdyby od začátku věděl, že pruh jeho není, nevydržel by nic.' },
+      { t: 'p', x: 'S vydržením se pletou lhůty pro <b>opuštění</b>. Nevykonává-li vlastník své právo k movité věci tři roky nebo k nemovité deset let, má se za to, že ji opustil. Věc nepatrné hodnoty odložená na veřejném místě, třeba plechovka na lavičce, se za opuštěnou považuje hned.' },
       { t: 'tree', title: 'Zánik vlastnictví', root: { h: 'Zánik vlastnického práva', kids: [
         { h: 'Absolutní', x: 'vlastnictví zaniká a nikdo jiný ho nenabývá', kids: [
           { h: 'Z vůle vlastníka', x: 'opuštění věci, spotřebování, zničení' },
@@ -212,13 +209,13 @@ registerTopic({
         ] },
         { h: 'Relativní', x: 'právo nabývá jiný subjekt', kids: [
           { h: 'Z vůle vlastníka', x: 'smlouva (prodej)' },
-          { h: 'Nezávisle na vůli', x: 'smrt (dědění), vydržení, rozhodnutí státního orgánu, ztráta věci' }
+          { h: 'Nezávisle na vůli', x: 'smrt (dědění), vydržení jinou osobou, rozhodnutí státního orgánu' }
         ] }
       ] } }
     ] },
     { title: 'Držba', blocks: [
       { t: 'p', x: 'Držba je něco jiného než vlastnictví. Vlastnictví je právo, držba skutečnost: kdo s věcí zachází jako se svou. Obvykle je vlastník i držitelem, ale zloděj je držitelem také, jen vlastníkem není. Nájemce naopak věc sice má u sebe, ale ví, že je cizí, a proto ji jako vlastník nedrží. Rozlišovat to má smysl, protože právo pokojný stav chrání a poctivému držiteli dovolí stát se po určité době vlastníkem.' },
-      { t: 'def', term: 'Držba', x: 'Faktická vláda nad věcí, kterou držitel ovládá a má vůli být jejím vlastníkem.', items: ['dva prvky: faktická moc nad věcí + vůle vykonávat právo pro sebe', 'držitelem je ten, kdo vykonává právo pro sebe', 'objektem je právo, které lze právním jednáním převést a které připouští trvalý nebo opakovaný výkon; osobní právo předmětem držby ani vydržení není'] },
+      { t: 'def', term: 'Držba', x: 'Faktický výkon práva pro sebe (§ 987).', items: ['dva prvky: faktická moc + vůle vykonávat právo pro sebe', 'držitel vlastnického práva zachází s věcí jako s vlastní', 'držet lze i jiné právo, například služebnost cesty', 'objektem je právo, které lze převést na jiného a které připouští trvalý nebo opakovaný výkon; osobní právo předmětem držby ani vydržení není'] },
       { t: 'table', head: ['Znak držby', 'Obsah'], rows: [
         ['<b>Řádná</b>', 'zakládá se na platném právním důvodu; kdo se ujme držby bezprostředně bez rušení cizí držby, z vůle předchozího držitele nebo na základě výroku orgánu veřejné moci'],
         ['<b>Poctivá</b>', 'držitel má z přesvědčivého důvodu za to, že mu právo náleží; nepoctivě drží ten, kdo ví nebo musí z okolností zjevně vědět, že mu právo nenáleží'],
@@ -289,24 +286,25 @@ registerTopic({
     'Zaměnit § 4 (průměrný člověk, běžná péče) a § 5 (odborná péče při výkonu povolání).',
     'Zaměnit <b>držbu</b> a <b>vlastnictví</b>; <b>detentora</b> (drží pro jiného) a držitele (drží pro sebe).',
     'Zaměnit <b>vlastnickou (vindikační)</b> žalobu (vydání věci) a <b>negatorní</b> (zdržení se rušení jinak než zadržením).',
+    'Myslet si, že při dědění stačí „záznam“ nebo že movitou věc nabudeš až převzetím. Vlastnictví se do katastru píše vkladem a u konkrétní movité věci rozhoduje účinnost smlouvy.',
     'Myslet si, že právo stavby = stavba: je to <b>právo</b> mít na cizím pozemku stavbu (a samo je nemovitou věcí).'
   ],
   qa: [
-    { q: 'Co je NOZ a kdy nabyl účinnosti?', a: 'Zákon č. 89/2012 Sb., občanský zákoník, účinný od <b>1. 1. 2014</b>; nahradil občanský zákoník 40/1964 Sb. a obchodní zákoník. Sjednotil soukromé právo (občanské, rodinné, obchodní) a navázal na tradici (OZ 1937).' },
+    { q: 'Co je NOZ a kdy nabyl účinnosti?', a: 'Zákon č. 89/2012 Sb., občanský zákoník, účinný od <b>1. 1. 2014</b>; nahradil občanský zákoník 40/1964 Sb. a obchodní zákoník. Sjednotil soukromé právo (občanské, rodinné, obchodní) a navázal na tradici (vládní návrh zákoníku z roku 1937).' },
     { q: 'Jaké jsou cíle nového občanského zákoníku?', a: 'Kodifikace a sjednocení soukromého práva, posílení smluvní autonomie, ochrana slabší strany (spotřebitelé, nezletilí, osoby se sníženou způsobilostí), ochrana lidské důstojnosti a osobnosti, návrat k tradičním principům a terminologii.' },
-    { q: 'Jak je NOZ strukturován?', a: 'Pět částí: obecná (§ 1–654), rodinné právo (§ 655–975), absolutní majetková práva (§ 976–1720, tj. věcná práva a dědictví), relativní majetková práva (§ 1721–3014), společná, přechodná a závěrečná ustanovení (§ 3015–3081). Celkem 3081 paragrafů.' },
+    { q: 'Jak je NOZ strukturován?', a: 'Pět částí: obecná (§ 1–654), rodinné právo (§ 655–975), absolutní majetková práva (§ 976–1720, tj. věcná práva a dědictví), relativní majetková práva (§ 1721–3014), společná, přechodná a závěrečná ustanovení (§ 3015–3081). Zákon končí § 3081.' },
     { q: 'Které předpisy byly přijaty současně s NOZ a které zrušeny?', a: 'Přijaty: 89/2012 (NOZ), 90/2012 (zákon o obchodních korporacích), 91/2012 (o mezinárodním právu soukromém). Zrušeny např. občanský zákoník 40/1964, obchodní zákoník 513/1991, zákon o rodině 94/1963, zákon o vlastnictví bytů, o sdružování občanů, o o.p.s.' },
     { q: 'Jaké jsou základní zásady NOZ?', a: 'Autonomie vůle (smluvní svoboda) a dispozitivnost, poctivost a dobrá víra, zákaz zneužití práva, ochrana dobrých mravů a veřejného pořádku, ochrana slabší strany, právní jistota, ochrana osobnosti, pacta sunt servanda, nikdo nesmí těžit z vlastního bezpráví.' },
     { q: 'Co říká § 4 a § 5 NOZ?', a: '§ 4: každá svéprávná osoba má rozum průměrného člověka i schopnost jej užívat s běžnou péčí a opatrností – lze to od ní očekávat. § 5: kdo se přihlásí k odbornému výkonu (profesi), dává najevo, že jedná se znalostí a pečlivostí, která je s povoláním spojena (odborná péče, významné pro náhradu škody).' },
-    { q: 'Jaký je rozdíl mezi závdavkem a zálohou?', a: 'Závdavek potvrzuje uzavření smlouvy a je jistotou, že závazek bude splněn (nesplní-li ten, kdo jej dal, ztrácí ho; nesplní-li příjemce, vrací dvojnásobek). Záloha je předem poskytnutá část plnění (ceny) – není to zajištění.' },
-    { q: 'Vysvětlete pojmy beneficient a obmyšlený.', a: 'Svěřenský fond: majetek je trvale vyčleněn a spravuje jej správce k určitému účelu. Beneficient je osoba, v jejíž prospěch je majetek spravován; obmyšlený je možný příjemce plnění z fondu.' },
-    { q: 'Co je vlastnictví a jak se nabývá?', a: 'Vlastnictví (§ 1011) je přímé a výlučné právní panství nad věcí, nejsilnější věcné právo; vlastník s věcí v mezích práva libovolně nakládá a vylučuje ostatní. Nabytí <b>originární</b> (přivlastnění, nález, přírůstek, vydržení, nová věc) nebo <b>derivativní</b> (smlouva, dědění, rozhodnutí orgánu). U nemovitosti vkladem do katastru (smlouva) nebo záznamem (přechod); u movité převzetím.' },
+    { q: 'Jaký je rozdíl mezi závdavkem a zálohou?', a: 'Závdavek potvrzuje uzavření smlouvy a je jistotou, že závazek bude splněn. Nesplní-li ten, kdo ho dal, druhá strana si ho může ponechat; nesplní-li příjemce, lze po něm chtít dvojnásobek, nebo splnění dluhu, a není-li už možné, náhradu škody. Záloha je předem poskytnutá část plnění (ceny) – není to zajištění.' },
+    { q: 'Vysvětlete pojmy beneficient a obmyšlený.', a: 'Svěřenský fond: majetek je vyčleněn k určitému účelu, i jen na omezenou dobu, a spravuje ho svěřenský správce. Beneficient je osoba, v jejíž prospěch je majetek spravován; obmyšlený je možný příjemce plnění z fondu.' },
+    { q: 'Co je vlastnictví a jak se nabývá?', a: 'Vlastnictví (§ 1011) je přímé a výlučné právní panství nad věcí, nejsilnější věcné právo; vlastník s věcí v mezích práva libovolně nakládá a vylučuje ostatní. Nabytí <b>originární</b> (přivlastnění, nález, přírůstek, vydržení, nová věc) nebo <b>derivativní</b> (smlouva, dědění). Smlouvou se nemovitost nabývá vkladem do katastru, jednotlivě určená movitá věc už účinností smlouvy, neujednají-li si strany něco jiného.' },
     { q: 'Vyjmenujte věcná práva k věci cizí a stručně je charakterizujte.', a: 'Právo stavby (stavba na cizím pozemku, je nemovitost), věcná břemena (služebnost – vlastník trpí nebo se zdržuje; reálné břemeno – vlastník aktivně plní), zástavní právo (zajištění dluhu, uspokojení z výtěžku zástavy) a zadržovací právo (zadržení cizí movité věci k zajištění dluhu).' },
-    { q: 'Čím se liší držba od vlastnictví a držitel od detentora?', a: 'Držba je faktická vláda nad věcí s vůlí být jejím vlastníkem (faktická moc + vůle vykonávat právo pro sebe); vlastnictví je právo. Má se za to, že držba je řádná, poctivá a pravá. Detentor (nájemce, vypůjčitel) drží věc pro jiného, <i>(doplněno)</i> a proto nevydrží. Řádná poctivá držba po 3 / 10 letech vede k vydržení.' },
+    { q: 'Čím se liší držba od vlastnictví a držitel od detentora?', a: 'Držba je faktický výkon práva pro sebe (faktická moc + vůle mít věc jako vlastní); vlastnictví je právo. Má se za to, že držba je řádná, poctivá a pravá. Detentor (nájemce, vypůjčitel) drží věc pro jiného, <i>(doplněno)</i> a proto nevydrží. Poctivá a pravá držba s právním důvodem vede po 3 / 10 letech k vydržení.' },
     { q: 'Pepovi někdo zadržuje jeho jízdní kolo a Pepovu sousedovi zasahuje do pozemku sousední stavba. Jakou žalobou se budou bránit?', a: 'Při neprávě zadržované věci vlastnickou (reivindikační) žalobou – o vydání kola. Při zásahu stavby, imisí a podobně zápůrčí (negatorní) žalobou – o zdržení se rušení a odstranění následků.' },
-    { q: 'Jaké jsou lhůty pro vydržení a opuštění věci?', a: 'Vydržení: nepřetržitá poctivá držba 3 roky (movitá) / 10 let (nemovitá); mimořádné vydržení 6 / 20 let. Držba se přeruší, není-li vykonávána 1 rok. Opuštění: vlastník nevykonává právo k movité věci 3 roky, k nemovité 10 let – má se za to, že ji opustil.' },
-    { q: 'Rozdíl mezi převodem a přechodem vlastnického práva.', a: '<b>Převod</b> = nabytí z vůle vlastníka (kupní, darovací smlouva), do katastru se zapisuje vklad (2 000 Kč). <b>Přechod</b> = nabytí na základě jiných skutečností (dědění, příklep v dražbě, rozhodnutí orgánu), do katastru se provede záznam zdarma.' },
-    { q: 'Jak lze omezit vlastnické právo a co je imise?', a: 'Se souhlasem vlastníka (přenechání věci, věcné břemeno) nebo ze zákona – ve veřejném zájmu, jen na nezbytnou dobu a v nezbytné míře, za plnou náhradu. Imise jsou odpad, kouř, prach, pach, hluk, otřesy apod. vnikající na sousední pozemek v míře nepřiměřené místním poměrům.' },
-    { q: 'Pepa má na pozemku souseda přestavek. Co to znamená a jak se s tím naloží?', a: 'Přestavek je stavba, která malou částí přesahuje na cizí pozemek. Zákon umožňuje stavbu neodstraňovat (ochrana před zbouráním) – rozhoduje se podle dobré víry stavebníka, toho, zda vlastník pozemku včas namítal, a podle přiměřené náhrady vlastníku pozemku. (doplněno; podmínky si ověřte přímo v zákoně)' }
+    { q: 'Jaké jsou lhůty a podmínky pro vydržení? A kdy se má věc za opuštěnou?', a: 'Řádné vydržení: poctivá, pravá a nepřerušená držba s právním důvodem po 3 roky (movitá) nebo 10 let (nemovitá). Mimořádné: 6 / 20 let, právní důvod se neprokazuje, ale nesmí být prokázán nepoctivý úmysl. Držbu přeruší nevykonávání delší než rok. Opuštění se předpokládá, když vlastník právo nevykonává 3 roky u movité a 10 let u nemovité věci.' },
+    { q: 'Rozdíl mezi převodem a přechodem vlastnického práva.', a: '<b>Převod</b> = nabytí z vůle vlastníka (kupní, darovací smlouva). <b>Přechod</b> = nabytí na základě jiné skutečnosti (dědění, příklep v dražbě, rozhodnutí orgánu). Do katastru se obojí zapisuje vkladem: při převodu teprve vkladem vlastnictví vznikne, při dědění vklad jen zapíše změnu, která nastala smrtí.' },
+    { q: 'Jak lze omezit vlastnické právo a co je imise?', a: 'Se souhlasem vlastníka (přenechání věci, věcné břemeno) nebo ze zákona – ve veřejném zájmu, jen na nezbytnou dobu a v nezbytné míře, za plnou náhradu. Imise jsou odpad, kouř, prach, pach, hluk, otřesy apod. vnikající na sousední pozemek. Zakázané jsou, jsou-li nepřiměřené místním poměrům a podstatně omezují obvyklé užívání; přímo je přivádět nelze bez zvláštního práva vůbec.' },
+    { q: 'Pepa má na pozemku souseda přestavek. Co to znamená a jak se s tím naloží?', a: 'Pepa postavil trvalou stavbu na svém pozemku a ta malou částí přesahuje na malou část sousedova pozemku. Stavěl-li v dobré víře, stane se zastavěná část pozemku ze zákona jeho a sousedovi za ni zaplatí obvyklou cenu (§ 1087). Bez dobré víry to neplatí. Jiný případ je celá stavba na cizím pozemku: ta připadá vlastníkovi pozemku a soud může nařídit její odstranění (§ 1084–1085). <i>(doplněno)</i>' }
   ]
 });
