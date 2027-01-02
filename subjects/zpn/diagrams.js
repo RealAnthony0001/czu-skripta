@@ -76,9 +76,9 @@ const ZPN = (() => {
   // 6) právní vztah: předpoklady (norma, skutečnost) + prvky (subjekty, objekt, obsah) na kupní smlouvě
   const relationDiagram = () => {
     const N = NET;
-    let o = N.t(100, 22, '2 PŘEDPOKLADY', 'nv-tg c t-M') +
+    let o = N.t(100, 22, '2 PŘEDPOKLADY', 'nv-lab c') +
       N.sheet(64, 34, 72, 68, { title: '§' }) + N.t(100, 122, 'Právní norma', 'nv-lab c') + N.t(100, 138, 'např. občanský zákoník', 'nv-sub c') +
-      N.sheet(64, 160, 72, 66, { sign: ['D'] }) + N.t(100, 246, 'Právní skutečnost', 'nv-lab c') + N.t(100, 262, 'např. kupní smlouva', 'nv-sub c') +
+      N.sheet(64, 156, 72, 66, { sign: ['D'] }) + N.t(100, 242, 'Právní skutečnost', 'nv-lab c') + N.t(100, 258, 'kupní smlouva', 'nv-sub c') + N.t(100, 274, '+ vklad do katastru', 'nv-sub c') +
       N.arrow(146, 70, 246, 104) + N.arrow(146, 192, 246, 160);
     o += N.region(252, 12, 494, 270, 'M') + N.t(499, 36, 'PRÁVNÍ VZTAH – 3 prvky', 'nv-lab c') +
       N.person(320, 52, 'D', 'Subjekt', 'prodávající') + N.person(678, 52, 'D', 'Subjekt', 'kupující') +
@@ -87,7 +87,7 @@ const ZPN = (() => {
       N.t(499, 150, 'OBSAH: práva a povinnosti', 'nv-lab c t-A') +
       N.flow('M320,146 L452,214', 'M', { dash: 1, end: false, w: 1.5 }) + N.flow('M678,146 L546,214', 'M', { dash: 1, end: false, w: 1.5 }) +
       N.house(459, 168, 80, 'E') + N.t(499, 272, 'Objekt – nemovitost', 'nv-lab c t-E');
-    return N.svg(760, 290, o);
+    return wide(N.svg(760, 290, o));
   };
 
   // 7) právní skutečnosti jako matice vůle × soulad s právem
@@ -96,7 +96,7 @@ const ZPN = (() => {
     text(20, 96, 'Závislé na vůli', 'bd') + text(20, 114, '(subjektivní)', 'sm mu') +
     text(20, 196, 'Nezávislé na vůli', 'bd') + text(20, 214, '(objektivní)', 'sm mu') +
     box(200, 60, 260, 80, 'fD', 'Právní jednání', 'smlouva, výpověď, závěť') + box(470, 60, 260, 80, 'fA', 'Protiprávní jednání', 'trestný čin, přestupek, porušení smlouvy') +
-    box(200, 160, 260, 80, 'fD', 'Právní událost', 'narození, smrt, uplynutí času') + box(470, 160, 260, 80, 'fA', 'Protiprávní stav', 'živelní pohroma, pracovní úraz') +
+    box(200, 160, 260, 80, 'fD', 'Právní událost', 'narození, smrt, uplynutí času') + box(470, 160, 260, 80, 'fA', 'Protiprávní stav', 'vytopený byt, pracovní úraz') +
     text(465, 272, '+ konstitutivní rozhodnutí soudu či jiného orgánu (zakládá, mění, ruší vztah)', 'c sm mu'));
 
   // 8) zdánlivé × neplatné × platné jednání – rozhodovací postup

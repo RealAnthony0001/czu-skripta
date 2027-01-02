@@ -37,7 +37,7 @@ registerTopic({
           { h: 'Obsah', x: 'práva a povinnosti (vzájemně podmíněné)' }
         ] }
       ] } },
-      { t: 'svg', title: 'Právní vztah na příkladu převodu nemovitosti', x: ZPN.relationDiagram(), cap: 'Dva předpoklady (právní norma, právní skutečnost) a tři prvky vztahu: prodávající a kupující jsou subjekty, nemovitost je objekt a obsahem je povinnost převést vlastnictví a zaplatit cenu.' },
+      { t: 'svg', title: 'Právní vztah na příkladu převodu nemovitosti', x: ZPN.relationDiagram(), cap: 'Vlevo jsou dva předpoklady: norma a právní skutečnost, tady kupní smlouva a vklad do katastru. Z nich vznikne právní vztah vpravo a ten má tři prvky. Prodávající a kupující jsou subjekty, nemovitost je objekt a obsahem je povinnost převést vlastnictví a zaplatit cenu.' },
       { t: 'icons', title: 'Obsah vztahu: právo (oprávnění) + povinnost', items: [
         { i: '🎁', h: 'Dát' },
         { i: '🔨', h: 'Konat' },
@@ -50,7 +50,7 @@ registerTopic({
     { title: 'Právní skutečnosti a jejich členění', blocks: [
       { t: 'p', x: 'Samotný zákon nikomu konkrétní právo nedá, musí se něco stát. Právní skutečnost je právě taková událost, se kterou norma spojuje následek: podpis smlouvy, narození, škoda, uplynutí času. Třídí se podle dvou otázek – závisela na vůli člověka a byla v souladu s právem? Z odpovědi plynou různé následky: z dovoleného jednání vznikají práva a povinnosti, které si strany zvolily, z protiprávního povinnost nést následky.' },
       { t: 'def', term: 'Právní skutečnost', x: 'Okolnost právně významná – právní norma s ní spojuje vznik, změnu nebo zánik právního vztahu.', items: ['tj. subjektivních práv a právních povinností'] },
-      { t: 'svg', title: 'Právní skutečnosti: vůle × soulad s právem', x: ZPN.factsDiagram(), cap: 'Dvě osy – závislost na vůli a soulad s právem – dávají čtyři druhy právních skutečností (právní jednání, protiprávní jednání, právní událost, protiprávní stav); zvláštní je konstitutivní rozhodnutí.' },
+      { t: 'svg', title: 'Právní skutečnosti: vůle × soulad s právem', x: ZPN.factsDiagram(), cap: 'Řádek říká, zda skutečnost závisela na vůli člověka, sloupec, zda je v souladu s právem. Průsečík dává jeden ze čtyř druhů. Zvláštní skupinou je konstitutivní rozhodnutí soudu nebo úřadu.' },
       { t: 'tree', title: 'Čtyři druhy + konstitutivní rozhodnutí', root: { h: 'Právní skutečnosti', kids: [
         { h: 'Závislé na vůli (subjektivní)', kids: [
           { h: 'Právní jednání', x: 'projev vůle v souladu s právem + individuální právní akty; smlouva, výpověď, závěť, odvolání' },
