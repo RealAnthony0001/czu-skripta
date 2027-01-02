@@ -252,15 +252,17 @@ registerTopic({
       { t: 'p', x: 'Majetkové spory nemusí vždy rozhodovat jen státní soud – strany se mohou dohodnout, že spor svěří nezávislým rozhodcům. Rozhodčí řízení bývá rychlejší a neveřejné, ale má svá zákonná omezení.' },
       { t: 'def', term: 'Rozhodčí řízení (arbitráž)', x: 'Mimosoudní způsob řešení <b>majetkových sporů</b> nezávislými a nestrannými rozhodci jako alternativa civilního procesu.', items: [
         'upraveno zákonem č. <b>216/1994 Sb.</b>, o rozhodčím řízení a o výkonu rozhodčích nálezů (účinnost 1. 1. 1995)',
-        'je <b>neveřejné</b>, rychlé, často levnější; <b>jednoinstanční</b> a méně formální',
-        'rozhodčí nález nabývá doručením stranám <b>právní moci a vykonatelnosti</b>; přezkum jen, je-li sjednán v rozhodčí doložce',
+        'je <b>neveřejné</b>, zpravidla jednoinstanční a může být rychlejší než řízení před soudem',
+        'strany mohou sjednat přezkum jinými rozhodci. O přezkum pak lze požádat zpravidla do 30 dnů od doručení nálezu (§ 27)',
+        'účinky pravomocného rozsudku má doručený nález, který už nelze takto přezkoumat nebo u něhož lhůta k žádosti marně uplynula (§ 28). Pro nucený výkon musí uplynout i lhůta k plnění',
         'od <b>1. 12. 2016</b> nelze uzavřít platnou rozhodčí smlouvu ve sporech ze smluv <b>se spotřebitelem</b>'
       ] },
       { t: 'versus', title: 'Rozhodčí doložka × smlouva o rozhodci', x: 'Obě jsou druhem rozhodčí smlouvy, kterou strany vyjímají spor z pravomoci obecných soudů. Rozhodčí doložka je součástí hlavní smlouvy a strany ji sjednávají dopředu „pro případ sporu“. Smlouvu o rozhodci uzavírají samostatně až ve chvíli, kdy spor už vznikl. V obou případech je platná jen v písemné formě. Dva podnikatelé tak mohou rozhodčí doložku vložit rovnou do kupní smlouvy, nebo se na rozhodce dohodnout až po sporu o vady zboží.', cols: [
         { h: 'Rozhodčí doložka', items: ['součást hlavní smlouvy', 'sjednává se předem, pro budoucí spory', 'stálý rozhodčí soud nebo rozhodci ad hoc'] },
         { h: 'Smlouva o rozhodci', items: ['samostatná smlouva', 'uzavírá se po vzniku sporu', 'obojí jen <b>písemně</b>'] }
       ] },
-      { t: 'p', x: 'Poplatek za rozhodčí řízení u tuzemských sporů s předmětem do 50 000 000 Kč činí podle slajdů <b>5 % z hodnoty sporu</b>, minimálně <b>11 000 Kč</b>; na seznamu rozhodců jsou odborníci z práva a ekonomiky.' }
+      { t: 'ex', x: 'Rozhodčí soud při Hospodářské komoře ČR a Agrární komoře ČR účtuje u tuzemských sporů do 100 milionů Kč <b>5 % hodnoty sporu, nejméně 15 000 Kč</b>. U sporu o 120 000 Kč vychází 5 % na 6 000 Kč, zaplatí se tedy minimum 15 000 Kč.' },
+      { t: 'warn', x: 'Přednáška uvádí starší minimum 11 000 Kč a hranici 50 milionů Kč. Také samotné doručení nálezu ještě nezaručuje možnost okamžitě vymáhat plnění.' }
     ] },
     { title: 'Terminologie po rekodifikaci', blocks: [
       { t: 'p', x: 'Nový občanský zákoník změnil řadu zavedených slov, ale ve starších učebnicích, rozsudcích i v běžné řeči se s dřívějšími výrazy dál setkáš. U většiny dvojic se změnil hlavně název, význam zůstal podobný. Tabulku používej jako slovníček a v odpovědích se drž nových pojmů.' },
@@ -307,7 +309,7 @@ registerTopic({
     { q: 'Jak se podává odvolání a jak může odvolací soud rozhodnout?', a: 'Zpravidla do 15 dnů od doručení, prostřednictvím soudu 1. stupně; včasné přípustné odvolání oprávněné osoby zpravidla brání právní moci. Odvolací soud odvolání odmítne (opožděné), rozhodnutí potvrdí, změní, nebo zruší a vrátí soudu 1. stupně, který je vázán jeho názorem.' },
     { q: 'Kdy lze podat dovolání?', a: 'Zpravidla do dvou měsíců od doručení rozhodnutí odvolacího soudu. Musí záviset na právní otázce řešené odchylně od praxe Nejvyššího soudu, dosud neřešené, rozhodované rozdílně nebo vyžadující jiné posouzení. Platí výluky § 238 a zpravidla povinné zastoupení podle § 241.' },
     { q: 'Kdo dnes provádí výkon rozhodnutí?', a: 'U běžného vykonatelného peněžitého dluhu lze navrhnout soudní výkon nebo podat návrh zvolenému exekutorovi. Exekuci nařizuje soud a pověřuje exekutora. Ten volí způsob provedení.' },
-    { q: 'Jaké jsou výhody rozhodčího řízení?', a: 'Je neveřejné, rychlé, levnější, jednoinstanční a méně formální; rozhodčí nález je doručením pravomocný a vykonatelný; strany si vybírají rozhodce. Rozhodčí smlouva musí být písemná; se spotřebitelem ji od 1. 12. 2016 nelze platně uzavřít.' },
+    { q: 'Jaké jsou výhody rozhodčího řízení?', a: 'Je neveřejné, strany si mohou vybrat rozhodce a řízení může být rychlejší. Nižší cena není zaručena. Před výkonem nálezu zkontroluj, zda ještě připadá v úvahu sjednaný přezkum jinými rozhodci a zda uplynula lhůta k plnění.' },
     { q: 'Rozsudek na 120 000 Kč byl oběma stranám doručen v pondělí 1. 3. 2027. Nikdo se neodvolal. Jára má zaplatit do tří dnů od právní moci. Kdy lze dluh vymáhat?', a: 'Odvolací lhůta běží od 2. do 16. března. Právní moc nastane 17. března. Třetí den k zaplacení vychází na sobotu 20. března, takže lhůta skončí v pondělí 22. března (§ 57 OSŘ). Nezaplatí-li Jára, rozsudek je vykonatelný od <b>23. 3. 2027</b>.' }
   ]
 });
