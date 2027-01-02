@@ -40,7 +40,7 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 - V tmavém motivu kontroluj kontrast běžného textu včetně štítků a popisků alespoň 7:1 (WCAG 2.2, 1.4.6).
 - Sépie používá krémové pozadí `#f6efdf`, text `#382b20` a světlé diagramy. Tlačítko motivu střídá grafit, světlý motiv a sépii. Volba je společná pro celý web.
 - Light: bg `oklch(0.975 0.003 250)`, panel `0.995`, panel2 `0.95`, text `0.22`, muted `0.47`, line `0.89`, line2 `0.72`, accent `oklch(0.54 0.19 32)`
-- Tinty `--*-s` jsou barva míchaná do `--panel` (neprůhledné – v diagramech nesmí prosvítat hrany)
+- Tinty `--*-s` jsou barva míchaná do `--panel` v prostoru oklab (oklch by odstín stočilo k modré). V diagramech ve světlém motivu a sépii jsou sytější (17–22 %), aby šly rozeznat červená, modrá, oranžová a růžová výplň, na které odkazují popisky; (neprůhledné – v diagramech nesmí prosvítat hrany)
 - Štítky přednášek `P1…` (`.lec.p`): odstín podle čísla přednášky (`--lh`), světlost a chroma podle motivu (`--lcl`: 0.82 tmavý / 0.50 světlý a sépie, chroma 0.12) – čitelné v obou režimech
 - Názvy proměnných (`--panel`, `--line2`, `--accent-s` …) zůstávají kvůli widgetům a diagramům předmětů.
 

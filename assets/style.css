@@ -17,17 +17,18 @@
   --bg:oklch(0.975 0.003 250);--panel:oklch(0.995 0.001 250);--panel2:oklch(0.95 0.005 250);
   --line:oklch(0.89 0.006 250);--line2:oklch(0.72 0.01 250);--text:oklch(0.22 0.012 250);--muted:oklch(0.47 0.014 250);
   --accent:oklch(0.54 0.19 32);--on:oklch(0.99 0.005 32);
-  --def:oklch(0.50 0.13 245);--law:oklch(0.52 0.10 100);--tip:oklch(0.35 0.012 250);--warn:oklch(0.56 0.13 62);
+  --def:oklch(0.50 0.13 245);--law:oklch(0.52 0.10 100);--tip:oklch(0.35 0.012 250);--warn:oklch(0.52 0.13 62);
   --bad:oklch(0.52 0.19 22);--ex:oklch(0.52 0.16 350);--ok:oklch(0.50 0.12 155);
   --tint:12%;color-scheme:light}
 [data-theme=sepia]{
   --bg:#f6efdf;--panel:#fff9ed;--panel2:#eee4ce;--line:#ded1b9;--line2:#ae9e85;
   --text:#382b20;--muted:#6b5947;--accent:#a53e23;--warn:#865010;--law:#706014}
+/* tinty se míchají v oklab: oklch by odstín stočilo k modré barvě panelu a výplně diagramů by splynuly */
 :root,[data-theme]{
-  --accent-s:color-mix(in oklch,var(--accent) var(--tint),var(--panel));--def-s:color-mix(in oklch,var(--def) var(--tint),var(--panel));
-  --law-s:color-mix(in oklch,var(--law) var(--tint),var(--panel));--tip-s:color-mix(in oklch,var(--tip) 8%,var(--panel));
-  --warn-s:color-mix(in oklch,var(--warn) var(--tint),var(--panel));--bad-s:color-mix(in oklch,var(--bad) var(--tint),var(--panel));
-  --ex-s:color-mix(in oklch,var(--ex) var(--tint),var(--panel));--ok-s:color-mix(in oklch,var(--ok) var(--tint),var(--panel))}
+  --accent-s:color-mix(in oklab,var(--accent) var(--tint),var(--panel));--def-s:color-mix(in oklab,var(--def) var(--tint),var(--panel));
+  --law-s:color-mix(in oklab,var(--law) var(--tint),var(--panel));--tip-s:color-mix(in oklab,var(--tip) 8%,var(--panel));
+  --warn-s:color-mix(in oklab,var(--warn) var(--tint),var(--panel));--bad-s:color-mix(in oklab,var(--bad) var(--tint),var(--panel));
+  --ex-s:color-mix(in oklab,var(--ex) var(--tint),var(--panel));--ok-s:color-mix(in oklab,var(--ok) var(--tint),var(--panel))}
 
 /* ── základ ─────────────────────────────────────────────── */
 *{box-sizing:border-box}
@@ -601,6 +602,9 @@ body:not(:has(main.topic)) .focus-option{display:none}
 
 /* Kontrast diagramů. Obrys pod písmem oddělí popisek i od křížící se hrany. */
 .dg{--dvs:#a1adbb;--line2:var(--dvs)}
+:is([data-theme=light],[data-theme=sepia]) .dg{ /* výplně boxů: tinta vlastní barvy, na kterou odkazují popisky */
+  --accent-s:color-mix(in oklab,#d8472a 17%,var(--panel));--def-s:color-mix(in oklab,#1f78c8 17%,var(--panel));
+  --warn-s:color-mix(in oklab,#e08a00 22%,var(--panel));--ex-s:color-mix(in oklab,#c43a8c 17%,var(--panel));--ok-s:color-mix(in oklab,#189a55 17%,var(--panel))}
 :is([data-theme=light],[data-theme=sepia]) :is(.dg,figcaption,.k-widget>.cap){
   --muted:#414754;--accent:#852612;--def:#074779;--warn:#703d00;--ex:#802052;
   --ok:#075229;--bad:#8b1526;--law:#564600;--dvs:#555f69;--line2:var(--dvs)}
