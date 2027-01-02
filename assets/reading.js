@@ -13,7 +13,7 @@
   root.dataset.theme = themes.includes(saved) ? saved : 'dark';
 
   const fullWidth = 78; // Poslední poloha za pevnými šířkami 48–76 ch.
-  const defaults = { size: 16, leading: 1.6, layoutWidth: fullWidth, font: 'serif' };
+  const defaults = { size: 17, leading: 1.6, layoutWidth: fullWidth, font: 'serif' };
   const options = { ...defaults, ...read('reading') };
   // Původní nastavení ukládalo šířku i při pouhé změně písma.
   // Pevnou šířku použij jen po volbě v novém rozvržení.
@@ -32,8 +32,10 @@
     root.style.setProperty('--reading-size', options.size + 'px');
     root.style.setProperty('--reading-leading', options.leading);
     root.classList.toggle('full-width', options.layoutWidth === fullWidth);
-    root.style.setProperty('--reading-width', options.layoutWidth === fullWidth ? '100%' : options.layoutWidth + 'ch');
+    if (options.layoutWidth === fullWidth) root.style.removeProperty('--reading-width');
+    else root.style.setProperty('--reading-width', options.layoutWidth + 'ch');
     root.style.setProperty('--reading-font', 'var(--' + options.font + ')');
+    dispatchEvent(new Event('reading')); // app.js přeměří sazbu
   }
   apply();
   root.classList.toggle('focus-reading', read('focusReading') === true);

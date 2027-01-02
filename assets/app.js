@@ -29,9 +29,11 @@ const gTabs = big => GROUPS ? `<div class="gtabs${big ? ' big' : ''}">${GROUPS.m
 // tělo rámečku: x = úvodní věta, volitelně items = odrážky (definice, příklady, upozornění)
 const boxBody = b => (b.items?.length ? `${b.x ? `<p class="lead">${b.x}</p>` : ''}<ul>${b.items.map(i => `<li>${i}</li>`).join('')}</ul>` : b.x);
 const WGB = [];
-// popisek obrázku pod ním: „Obr. 15.3 Název. Popis“ (číslo dopočítá CSS čítač)
-const wide = x => +(/viewBox="0 0 (\d+)/.exec(x || '')?.[1] || 0) >= 900 ? ' wide' : '';
-const figcap = (h, c) => h || c ? `<figcaption><span class="fn"></span>${h ? `<b>${h}.</b> ` : ''}${c || ''}</figcaption>` : '<figcaption><span class="fn"></span></figcaption>';
+// obrázek s popiskem „Obr. 15.3 Název. Popis“; číslo no dopočítá sectionHTML podle zdrojového tématu
+const figure = (x, h, c, no) => `<figure class="fig"><div class="dg">${x}</div><figcaption><span class="fn">Obr. ${no}</span>${h ? `<b>${h}.</b> ` : ''}${c || ''}</figcaption></figure>`;
+const vt = b => b.title ? `<div class="vt">${b.title}</div>` : '';
+// počty sloupců mřížky podle počtu položek n (žádná osamocená položka na konci): nejvýš 2, 3, 4 a 6 sloupců
+const cols = n => [2, 3, 4, 6].map(m => `--c${m}:${Math.ceil(n / Math.ceil(n / m))}`).join(';');
 const LBL = { tip: 'Zapamatuj si', warn: 'Pozor', ex: 'Příklad' };
 // tabulka hodnot; sloupce s binárními čísly se kreslí jako bitové buňky (jako v diagramech).
 // Sloupec je binární, když ≥ 75 % jeho buněk tvoří jen 0/1 (aspoň 2 číslice, mezery = skupiny) a hlavička zmiňuje „bin“/„kód“,
@@ -50,58 +52,164 @@ function grid(b) {
   const bin = cols.map((c, j) => c.all && (c.hint || cols.some((d, k) => d.all && d.hint && b.head[k] === b.head[j])));
   const sg = b.rows.some(r => r.some(c => /^[−-]\s?\d/.test(v(c))));
   const cell = (c, j) => !bin[j] ? c : isBin(v(c)) ? bits(v(c), sg) : String(c ?? '').replace(/\b[01]{4,}\b/g, m => bits(m, sg));
-  const mono = b.head.map((h, j) => { const cs = b.rows.map(r => v(r[j])).filter(c => c && !/^[—–-]$/.test(c)); return !bin[j] && cs.length && cs.filter(isCode).length >= cs.length * 0.6; });
+  const mono = b.head.map((h, j) => { const cs = b.rows.map(r => v(r[j])).filter(c => c && !/^[—–-]$/.test(c)); return !bin[j] && cs.length && !cs.some(c => c.includes('$')) && cs.filter(isCode).length >= cs.length * 0.6; });
   return `<div class="tbl${bin.some(Boolean) ? ' bin' : ''}"><table><thead><tr>${b.head.map(h => `<th scope="col">${/^[a-z]$/.test(h) ? `<span class="variable">${h}</span>` : h}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map((c, j) => `<td${mono[j] ? ' class="mo"' : ''}>${cell(c, j)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
-// srovnání A × B jako „zrcadlo“: dva sloupce proti sobě kolem středového pruhu.
-// Stejný počet bodů → páry po řádcích; začínají-li oba body stejným „Hledisko:“, jde hledisko doprostřed.
-// Znak × v hlavičce jen u nadpisu s „×“ (nebo bez nadpisu). Jiný počet bodů → sloupce nezávisle (bez falešného párování). Tři a více sloupců → sloupce vedle sebe.
+// Srovnání: tabulka zarovnaná doleva. Stejný počet bodů → řádky; začínají-li body v řádku stejným „Hledisko:“, jde hledisko do prvního sloupce.
+// Jiný počet bodů → sloupce nezávisle (bez falešného párování). Vysvětlení b.x („Srozumitelně“) je samostatný blok hned za tabulkou.
 const vsLab = s => { const m = /^([^:<>]{2,24}):\s+/.exec(s); return m ? [m[1], s.slice(m[0].length)] : ['', s]; };
 function versus(b) {
-  const top = b.title ? `<div class="vt">${b.title}</div>` : '', x = b.x ? `<div class="vx"><span class="lb">Srozumitelně</span>${b.x}</div>` : '';
-  if (b.cols.length !== 2) return `<div class="vz">${top}<div class="vsb" style="--n:${b.cols.length}">${b.cols.map((c, k) => `<div class="vcol c${k}"><div class="vh">${c.h}</div><ul>${c.items.map(i => `<li>${i}</li>`).join('')}</ul></div>`).join('')}</div>${x}</div>`;
-  const [L, R] = b.cols, pair = L.items.length === R.items.length;
-  let o = `<div class="vmh l c0">${L.h}</div><div class="vms x">${!b.title || b.title.includes('×') ? '×' : ''}</div><div class="vmh c1">${R.h}</div>`, lab = false;
-  if (pair) L.items.forEach((a, i) => {
-    const [ka, ta] = vsLab(a), [kb, tb] = vsLab(R.items[i]), k = ka && ka === kb;
-    if (k) lab = true;
-    o += `<div class="l">${k ? ta : a}</div><div class="vms">${k ? ka : ''}</div><div>${k ? tb : R.items[i]}</div>`;
-  });
-  else o += `<ul class="l">${L.items.map(i => `<li>${i}</li>`).join('')}</ul><div class="vms"></div><ul>${R.items.map(i => `<li>${i}</li>`).join('')}</ul>`;
-  return `<div class="vz">${top}<div class="vm${pair ? '' : ' free'}${lab ? ' lab' : ''}">${o}</div>${x}</div>`;
+  const n = b.cols.length, C = b.cols, same = C.every(c => c.items.length === C[0].items.length);
+  if (!same) return `${vt(b)}<div class="cmp free" style="--n:${n}">${C.map(c => `<div><div class="vh">${c.h}</div><ul>${c.items.map(i => `<li>${i}</li>`).join('')}</ul></div>`).join('')}</div>`;
+  const rows = C[0].items.map((_, i) => {
+    const q = C.map(c => vsLab(c.items[i])), k = q[0][0] && q.every(y => y[0] === q[0][0]) ? q[0][0] : '';
+    return { k, c: C.map((c, m) => k ? q[m][1] : c.items[i]) };
+  }), lab = rows.some(r => r.k);
+  return `${vt(b)}<div class="cmp${lab ? ' lab' : ''}" role="table" style="--n:${n}"><div class="cr hd" role="row">${lab ? '<div class="ck" role="columnheader"></div>' : ''}${C.map(c => `<div class="vh" role="columnheader">${c.h}</div>`).join('')}</div>${rows.map(r => `<div class="cr" role="row">${lab ? `<div class="ck" role="rowheader">${r.k}</div>` : ''}${r.c.map(x => `<div role="cell">${x}</div>`).join('')}</div>`).join('')}</div>`;
 }
-function block(b) {
+const flatTree = r => r.kids?.length && !r.kids.some(k => k.kids?.length);
+// Blok → HTML. no = číslo obrázku nebo příkladu.
+function block(b, no = '') {
   switch (b.t) {
     case 'p': return `<p>${b.x}</p>`;
     case 'ul': case 'ol': return `<${b.t}>${b.items.map(i => `<li>${i}</li>`).join('')}</${b.t}>`;
-    case 'flow': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="flow">${b.steps.map((s, k) => `<div class="fs"><span class="no">${num(k + 1)}</span><b>${s.h}</b>${s.x ? `<p>${s.x}</p>` : ''}</div>`).join('')}</div></div>`;
-    case 'pyramid': { const n = b.levels.length; return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="pyr">${b.levels.map((l, k) => `<div class="pl" style="width:${n > 1 ? 48 + 52 * k / (n - 1) : 100}%;--a:${(1 - k / (n + 1)).toFixed(2)}"><b>${l.h}</b>${l.x ? `<span>${l.x}</span>` : ''}</div>`).join('')}</div></div>`; }
-    case 'tree': { // kořen nahoře, větve 1. úrovně vedle sebe ve sloupcích, hlubší úrovně pod nimi
-      const box = (x, d) => `<div class="tn d${Math.min(d, 3)}"><b>${x.h}</b>${x.x ? `<span>${x.x}</span>` : ''}</div>`;
+    case 'flow': return `${vt(b)}<div class="flow" style="${cols(b.steps.length)}">${b.steps.map((s, k) => `<div class="fs"><span class="no">${k + 1}</span><b>${s.h}</b>${s.x ? `<p>${s.x}</p>` : ''}</div>`).join('')}</div>`;
+    case 'pyramid': { const n = b.levels.length; return `${vt(b)}<div class="pyr">${b.levels.map((l, k) => `<div class="pl" style="width:${n > 1 ? 48 + 52 * k / (n - 1) : 100}%;--a:${(1 - k / (n + 1)).toFixed(2)}"><b>${l.h}</b>${l.x ? `<span>${l.x}</span>` : ''}</div>`).join('')}</div>`; }
+    case 'tree': { // kořen nahoře; ploché větve = seznam pojem – vysvětlení, jinak větve 1. úrovně vedle sebe a hlubší úrovně pod nimi
+      const box = (x, d) => `<div class="tn d${Math.min(d, 3)}"><b>${x.h}</b>${x.x ? `<span>${x.x}</span>` : ''}</div>`, r = b.root;
+      if (flatTree(r)) return `${vt(b)}<div class="brs">${box(r, 0)}<dl>${r.kids.map(k => `<div><dt>${k.h}</dt>${k.x ? `<dd>${k.x}</dd>` : ''}</div>`).join('')}</dl></div>`;
       const nd = (x, d) => box(x, d) + (x.kids?.length ? `<div class="tk">${x.kids.map(c => `<div class="tc">${nd(c, d + 1)}</div>`).join('')}</div>` : '');
-      const r = b.root, body = r.kids?.length ? `${box(r, 0)}<div class="tcols" style="--n:${Math.min(r.kids.length, 4)}">${r.kids.map(c => `<div class="tcol">${nd(c, 1)}</div>`).join('')}</div>` : box(r, 0);
-      return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="tree">${body}</div></div>`; }
-    case 'timeline': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="tl">${b.items.map(i => `<div class="ti"><div class="w">${i.when}</div><b>${i.h}</b>${i.x ? `<p>${i.x}</p>` : ''}</div>`).join('')}</div></div>`;
-    case 'nums': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="nums">${b.items.map(i => `<div class="nm"><b>${i.n}</b>${i.u ? `<em>${i.u}</em>` : ''}<span>${i.x}</span></div>`).join('')}</div></div>`;
-    case 'icons': return `<div class="vz">${b.title ? `<div class="vt">${b.title}</div>` : ''}<div class="icons">${b.items.map(i => `<div class="ic"><div class="ico">${i.i}</div><b>${i.h}</b>${i.x ? `<span>${i.x}</span>` : ''}</div>`).join('')}</div></div>`;
+      return `${vt(b)}<div class="tree">${box(r, 0)}${r.kids?.length ? `<div class="tcols" style="${cols(r.kids.length)}">${r.kids.map(c => `<div class="tcol">${nd(c, 1)}</div>`).join('')}</div>` : ''}</div>`; }
+    case 'timeline': return `${vt(b)}<div class="tl" style="${cols(b.items.length)}">${b.items.map(i => `<div class="ti"><div class="w">${i.when}</div><b>${i.h}</b>${i.x ? `<p>${i.x}</p>` : ''}</div>`).join('')}</div>`;
+    case 'nums': return `${vt(b)}<div class="nums" style="${cols(b.items.length)}">${b.items.map(i => `<div class="nm"><b>${i.n}</b>${i.u ? `<em>${i.u}</em>` : ''}<span>${i.x}</span></div>`).join('')}</div>`;
+    case 'icons': return `${vt(b)}<div class="icons" style="${cols(b.items.length)}">${b.items.map(i => `<div class="ic"><div class="ico" aria-hidden="true">${i.i}</div><b>${i.h}</b>${i.x ? `<span>${i.x}</span>` : ''}</div>`).join('')}</div>`;
     case 'versus': return versus(b);
+    case 'vx': return `<div class="vx"><span class="lb">Srozumitelně</span>${b.x}</div>`;
     case 'table': case 'grid': return grid(b);
-    case 'svg': return `<figure class="vz fig${wide(b.x)}"><div class="dg">${b.x}</div>${figcap(b.title, b.cap)}</figure>`;
+    case 'svg': return figure(b.x, b.title, b.cap, no);
+    case 'how': return `<div class="how"><span class="lb">Jak číst a ovládat</span><ul>${b.items.map(i => `<li>${i}</li>`).join('')}</ul></div>`;
+    case 'sol': return `<div class="box ex sol"><span class="lb">Řešení vzorového příkladu</span>${b.x}</div>`;
     case 'widget': WGB.push(b);
-      return `${b.fig ? `<figure class="vz fig${wide(b.fig)}"><div class="dg">${b.fig}</div>${figcap(b.title, b.figcap)}</figure>` : ''}${b.how ? `<div class="how"><span class="lb">Jak číst a ovládat</span><ul>${b.how.map(i => `<li>${i}</li>`).join('')}</ul></div>` : ''}${b.sol ? `<div class="box ex sol"><span class="lb">Řešení vzorového příkladu</span>${b.sol}</div>` : ''}<div class="vz wgv"><div class="wgl">Vyzkoušej si${!b.fig && b.title ? ': ' + b.title : ''}</div><div class="wg" data-wi="${WGB.length - 1}"></div>${b.cap ? `<p class="cap">${b.cap}</p>` : ''}</div>`;
+      return `<div class="wgl">Vyzkoušej si${!b.fig && b.title ? ': ' + b.title : ''}</div><div class="wg" data-wi="${WGB.length - 1}"></div>${b.cap ? `<p class="cap">${b.cap}</p>` : ''}`;
     case 'def': return `<div class="box def"><span class="lb">${b.term}</span>${boxBody(b)}</div>`;
     case 'law': return `<div class="box law"><span class="lb">${b.ref}</span>${boxBody(b)}</div>`;
-    case 'ex': return `<div class="box ex"><div class="lb"><span class="exn">${LBL.ex}</span>${b.src ? `<span class="exsrc">${b.src}</span>` : ''}</div>${boxBody(b)}</div>`;
-    default: { const m = b.t === 'tip' || b.t === 'warn'; // tip a pozor jdou na okraj stránky (marginálie)
-      return `<${m ? 'aside' : 'div'} class="box ${b.t}${m ? ' mn' : ''}"><span class="lb">${LBL[b.t] || b.t}</span>${boxBody(b)}</${m ? 'aside' : 'div'}>`; }
+    case 'ex': return `<div class="box ex"><div class="lb"><span>${LBL.ex} ${no}</span>${b.src ? `<span class="exsrc">${b.src}</span>` : ''}</div>${boxBody(b)}</div>`;
+    default: return `<aside class="box ${b.t}"><span class="lb">${LBL[b.t] || b.t}</span>${boxBody(b)}</aside>`; // tip, warn
   }
+}
+// Složené bloky se pro sazbu rozpadnou: srovnání + „Srozumitelně“, widget = obrázek + návod + řešení + samotný prvek.
+const parts = b => b.t === 'versus' && b.x ? [b, { t: 'vx', x: b.x }]
+  : b.t === 'widget' ? [b.fig && { t: 'svg', x: b.fig, title: b.title, cap: b.figcap }, b.how && { t: 'how', items: b.how }, b.sol && { t: 'sol', x: b.sol }, b].filter(Boolean) : [b];
+const plen = v => typeof v === 'string' ? v.replace(/<[^>]+>/g, '').length : Array.isArray(v) ? v.reduce((a, x) => a + plen(x), 0) : 0;
+// Sekce k tématu t jako samostatné HTML (používá ho téma i stránky okruhů, které skládají sekce z různých témat).
+// Čísla sekce, obrázků a příkladů patří zdrojovému tématu. Po vložení do stránky zavolej mountSections(kořen).
+function sectionHTML(t, k) {
+  const i = topics.indexOf(t), s = t.sections[k], all = t.sections.slice(0, k).flatMap(x => x.blocks).flatMap(parts);
+  let fig = all.filter(b => b.t === 'svg').length, ex = all.filter(b => b.t === 'ex').length;
+  const one = b => `<div class="bk k-${b.t}${plen(b.x) + plen(b.items) > 620 ? ' long' : ''}" data-k="${b.t === 'tree' && flatTree(b.root) ? 'brs' : b.t}">${block(b, b.t === 'svg' ? `${i}.${++fig}` : b.t === 'ex' ? `${i}.${++ex}` : '')}</div>`;
+  return `<section class="sec" id="${sid(t, k)}"><h3><span class="sn">${i}.${k + 1}</span>${s.title}</h3><div class="sb">${s.blocks.flatMap(parts).map(one).join('')}</div></section>`;
+}
+// Oživí vložené sekce: mezery, vzorce, interaktivní prvky a nakonec rozvržení.
+function mountSections(root) {
+  spaceArticle(root);
+  if (SUBJECT.math && typeof MATH !== 'undefined') MATH.typeset(root);
+  root.querySelectorAll('.wg:empty').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
+  fitSections(root);
+}
+
+// ── sazba sekcí na široké obrazovce ──────────────────────
+// Bloky zůstávají v pořadí zdroje. Sazba je rozdělí do řádků: blok přes celou šířku, nebo dva sloupce (levý se čte první).
+// Poznámky (tip, warn, heslo slovníčku) smějí stát na okraji vedle bloků svého řádku, takže konec sekce nikdy nepřetečou.
+// Výšky se změří pro každou použitelnou šířku sloupce a dynamické programování vybere řádky s nejmenší výškou a prázdnem vpravo.
+const FIT = { min: 760, gap: 40, v: 16, ratios: [0.5, 0.42, 0.58, 0.34] };
+const NOTE = new Set(['tip', 'warn', 'gl']), PROSE = new Set(['p', 'vx', 'def', 'ex', 'sol']);
+const MINW = { ul: 330, ol: 330, law: 330, how: 330, tip: 240, warn: 240, gl: 240, versus: 380, table: 300, grid: 300, icons: 250, nums: 250, flow: 300, timeline: 300, pyramid: 400, brs: 380, tree: 600, widget: 1e9 };
+function fitRows(M, W, sizes) { // M = změřené bloky [{ k, m: { šířka: { h, w, bad } } }] → řádky [{ l: [i…], r: [i…], a, b }]
+  const n = M.length, { v } = FIT, best = Array(n + 1).fill(Infinity), pick = Array(n), A = W * 0.9;
+  best[n] = 0;
+  const tall = e => e > 240 ? (e - 240) * 1.5 : 0;
+  const col = (ix, w) => { let h = -v, hole = 0; for (const i of ix) { const x = M[i].m[w]; if (x.bad) return null; h += x.h + v; hole += x.h * Math.max(0, w - x.w); } return { h, hole }; };
+  for (let i = n - 1; i >= 0; i--) {
+    const put = (k, c, row) => { if (c + best[k] < best[i]) { best[i] = c + best[k]; pick[i] = { ...row, k }; } };
+    { const x = M[i].m[W]; put(i + 1, x.h + 26 + x.h * (W - x.w) / A + (x.w < W * 0.66 ? tall(x.h) : 0) + (NOTE.has(M[i].k) ? 30 : 0) + (x.bad ? 400 : 0), { l: [i], r: [] }); }
+    for (let k = i + 1; k <= n && M[k - 1].k === 'gl' && M[i].k === 'gl'; k++) { // pás hesel přes celou šířku
+      const ix = Array.from({ length: k - i }, (_, j) => i + j), w = sizes.third, rows = Math.ceil(ix.length / 3);
+      if (ix.length > 1) put(k, rows * Math.max(...ix.map(j => M[j].m[w].h)) + 50 + (3 * rows - ix.length) * 25, { l: ix, r: [], strip: 1 });
+    }
+    for (let k = i + 2; k <= Math.min(n, i + 9); k++) {
+      if (M[k - 1].k === 'widget' || M[i].k === 'widget') break;
+      const run = Array.from({ length: k - i }, (_, j) => i + j), tries = [];
+      for (let c = 1; c < run.length; c++) tries.push([run.slice(0, c), run.slice(c)]);
+      const main = run.filter(j => !NOTE.has(M[j].k)), notes = run.filter(j => NOTE.has(M[j].k));
+      if (main.length > 1 && notes.length && !NOTE.has(M[i].k) && main.at(-1) > notes[0]) tries.push([main, notes, 1]);
+      for (const [l, r, pulled] of tries) for (const [a, b] of sizes.pairs) {
+        if (l.length > 5 || r.length > 7) continue;
+        const L = col(l, a), R = L && col(r, b); if (!R) continue;
+        const H = Math.max(L.h, R.h);
+        let c = H + 26 + ((H - R.h) * b + R.hole) / A + tall(H - R.h) + 0.35 * ((H - L.h) * a + L.hole) / A + 0.6 * tall(H - L.h);
+        if (run.length > 2) c += Math.max(0, H - 480) * 0.6 + (run.length - 2) * 10; // krátké řádky: oko se nemá vracet o celou obrazovku
+        if (NOTE.has(M[i].k)) c += 60;
+        if (M[i].k === 'vx') c += 25;
+        if (pulled) { let y = 0; for (const j of r) { let top = -v; for (const q of l) if (q < j) top += M[q].m[a].h + v; c += Math.max(0, Math.abs(top - y) - 90) * 0.25; y += M[j].m[b].h + v; } }
+        put(k, c, { l, r, a, b });
+      }
+    }
+  }
+  const out = []; for (let i = 0; i < n; i = pick[i].k) out.push(pick[i]);
+  return out;
+}
+function fitSections(root = $('#main')) {
+  const sbs = [...root.querySelectorAll('.sb')].filter(x => x.offsetParent); if (!sbs.length) return;
+  const act = document.activeElement, keep = [...root.querySelectorAll('.sec>h3,.bk')].find(e => e.getBoundingClientRect().bottom > 60), y0 = keep?.getBoundingClientRect().top;
+  for (const sb of sbs) sb.replaceChildren(...(sb._bks ||= [...sb.children]));
+  const W = Math.floor(sbs[0].clientWidth), fs = parseFloat(getComputedStyle(sbs[0]).fontSize) || 16;
+  const bks = sbs.flatMap(sb => sb._bks);
+  // nejmenší písmo v kresbě má mít aspoň 11 px: odtud nejmenší šířka obrázku
+  for (const bk of bks) if (bk.dataset.k === 'svg' && bk._need == null) {
+    const svg = bk.querySelector('svg'), vb = svg?.viewBox.baseVal.width || 0, ts = [...bk.querySelectorAll('text')], f = Math.min(...ts.map(x => parseFloat(getComputedStyle(x).fontSize)));
+    bk._need = ts.length && vb ? Math.ceil(11.1 / f * vb) : 0;
+    const mw = parseFloat(svg?.style.maxWidth); if (mw && mw < bk._need) svg.style.maxWidth = bk._need + 'px';
+    if (vb) { const d = svg.parentElement.style; d.setProperty('--ar', vb / svg.viewBox.baseVal.height); d.setProperty('--mx', svg.style.maxWidth || 'none'); } // při měření kresbu zastoupí prázdný rám (rychlejší)
+  }
+  if (W >= FIT.min) {
+    const g = FIT.gap, side = Math.round(Math.max(260, W * 0.26)), pairs = FIT.ratios.flatMap(r => { const a = Math.round((W - g) * r); return r === 0.34 ? [[a, W - g - a], [W - g - a, a]] : [[a, W - g - a]]; });
+    pairs.push([W - g - side, side]);
+    const third = Math.floor((W - 2 * 32) / 3), ws = [...new Set([W, third, ...pairs.flat()])];
+    root.classList.add('measuring');
+    for (const w of ws) {
+      root.style.setProperty('--bw', w + 'px');
+      for (const bk of bks) {
+        const k = bk.dataset.k, el = bk.querySelector(':scope>:is(.tbl,figure)') || bk.lastElementChild, r = bk.getBoundingClientRect().height;
+        let cw = el.getBoundingClientRect().width;
+        if (k === 'svg') { const d = el.firstElementChild, x = d.getBoundingClientRect(), x0 = bk.getBoundingClientRect().left; cw = Math.max(x.left + Math.min(x.width, parseFloat(d.style.getPropertyValue('--mx')) || 1e4), el.lastElementChild.getBoundingClientRect().right) - x0; }
+        let need = MINW[k] || 0; if (PROSE.has(k)) need = Math.min(W, 25 * fs);
+        const scroller = bk.querySelector('.tbl,.dg,.mdisp');
+        (bk._m ||= {})[w] = { h: r, w: Math.min(cw, w), bad: w < need && w < W || k === 'svg' && w < Math.min(W, bk._need) || !!scroller && scroller.scrollWidth > scroller.clientWidth + 1 };
+      }
+    }
+    root.classList.remove('measuring'); root.style.removeProperty('--bw');
+    for (const sb of sbs) {
+      const M = sb._bks.map(bk => ({ k: bk.dataset.k, m: bk._m }));
+      if (!M.length) continue;
+      sb.replaceChildren(...fitRows(M, W, { pairs, third }).map(row => {
+        const el = (c, ix, w) => { const d = document.createElement('div'); d.className = c; for (const i of ix) { const bk = sb._bks[i]; bk.classList.toggle('st', bk._m[w].w > w * 0.68); d.append(bk); } return d; };
+        if (row.strip) return el('strip', row.l, third);
+        if (!row.r.length) return el('full', row.l, W);
+        const d = document.createElement('div'); d.className = 'rw'; d.style.gridTemplateColumns = `minmax(0,${row.a}fr) minmax(0,${row.b}fr)`;
+        d.append(el('cl', row.l, row.a), el('cl', row.r, row.b)); return d;
+      }));
+      for (const bk of sb._bks) delete bk._m;
+    }
+  }
+  if (keep && y0 < 60 && scrollY) { const d = keep.getBoundingClientRect().top - y0; if (Math.abs(d) > 1) scrollBy({ top: d, behavior: 'instant' }); }
+  if (act !== document.activeElement && act?.isConnected) act.focus({ preventScroll: true });
 }
 // štítky přednášek (t.lec): odstín podle čísla, světlost podle motivu (CSS .lec.p)
 const lecPills = (t, long) => semPills(t) + (t.lec || []).map(n => `<span class="lec p" title="Přednáška ${n}" style="--lh:${Math.round(n * 137.5 % 360)}">${long ? 'Přednáška ' : 'P'}${n}</span>`).join('');
 const sid = (t, i) => `${t.id}-s${i}`;
 // Nezalomitelné mezery patří jen do zobrazeného textu. Zdroj pro hledání a Anki zůstává beze změny.
 function czechSpacing(text) {
-  return text.replace(/\$\$[^$]+\$\$|\$[^$]+\$|(?<![^\s(„«])[kKsSvVzZoOuU] (?=\S|$)|\d (?=(?:%|‰|°C|Kč|EUR|€|USD|[kMGT]?i?B|[kMGT]?bit|[kMGT]?Hz|[mun]?s|min|h|[cmk]?m[²³]?|[mk]?g|[mk]?l|[kmM]?W|[km]?V)(?![\p{L}\d]))/gu,
+  return text.replace(/\$\$[^$]+\$\$|\$[^$]+\$|(?<![^\s(„«])[kKsSvVzZoOuU] (?=\S|$)|§ (?=\d)|\d (?=(?:%|‰|°C|Kč|EUR|€|USD|[kMGT]?i?B|[kMGT]?bit|[kMGT]?Hz|[mun]?s|min|h|[cmk]?m[²³]?|[mk]?g|[mk]?l|[kmM]?W|[km]?V)(?![\p{L}\d]))/gu,
     match => match.startsWith('$') ? match : match.slice(0, -1) + '\u00a0');
 }
 function spaceArticle(root) {
@@ -138,20 +246,21 @@ function readMin(t) {
   return min;
 }
 const fmtMin = m => m < 60 ? `${m}\u00a0min` : `${Math.floor(m / 60)}\u00a0h${m % 60 ? `\u00a0${m % 60}\u00a0min` : ''}`;
+const half = a => a.length > 3 ? [a.slice(0, Math.ceil(a.length / 2)), a.slice(Math.ceil(a.length / 2))] : [a];
 function topicHTML(t, i) {
   const src = t.src === 'doplneno' ? '<span class="badge sup" title="K tématu nebyly podklady – ověř v zákoně">doplněno mimo podklady</span>' : '<span class="badge src">z podkladů</span>';
   const sameG = x => !GROUPS || !x.group || !t.group || x.group === t.group, prev = topics.slice(0, i).reverse().find(x => !locked(x) && sameG(x)), next = topics.slice(i + 1).find(x => !locked(x) && sameG(x));
-  return `<article style="--tn:'${i}'">
+  return `<article>
   <header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> <span>§ ${i}</span></div><h2>${t.title}</h2>${t.summary ? `<p>${t.summary}</p>` : ''}
     <div class="meta">${semPills(t)}${t.where ? `<span class="badge where">${t.where}</span>` : ''}<span>${t.sections.length} sekcí · ${(t.qa || []).length} otázek · <span title="Odhad doby čtení (200 slov/min + 15 s na diagram, bez otázek)">~${readMin(t)}\u00a0min čtení</span></span>${src}<button class="lnk${done.has(t.id) ? ' on' : ''}" data-done aria-pressed="${done.has(t.id)}">${done.has(t.id) ? '☑ naučeno' : '☐ označit jako naučené'}</button></div></header>
   ${t.key?.length ? `<section class="key" id="${t.id}-key"><h3>Rychlý přehled</h3><ul>${t.key.map(x => `<li>${x}</li>`).join('')}</ul></section>` : ''}
   ${t.vocab?.length ? `<aside class="mn vocab" id="${t.id}-vocab"><div class="mh">Slovníček</div><dl>${t.vocab.map(v => `<div><dt>${v.w}</dt><dd>${v.x}</dd></div>`).join('')}</dl></aside>` : ''}
-  ${t.sections.map((s, k) => `<section id="${sid(t, k)}"><h3><span class="sn">${i}.${k + 1}</span>${s.title}</h3>${s.blocks.map(block).join('')}</section>`).join('')}
+  ${t.sections.map((s, k) => sectionHTML(t, k)).join('')}
   ${t.mistakes?.length ? `<section class="mist" id="${t.id}-mist"><h3><span class="sn">${i}.!</span>Časté chyby</h3><ul>${t.mistakes.map(m => `<li>${m}</li>`).join('')}</ul></section>` : ''}
   <div class="qa-card" id="${t.id}-qa"><h3><span class="sn">${i}.Q</span>Otázky k procvičení</h3>
     <div class="row"><button data-fc="start" class="on">Zkoušet kartičkami</button><button data-qa="open">Zobrazit odpovědi</button><button data-qa="close">Skrýt</button></div>
     <div id="fc"></div>
-    ${(t.qa || []).map(q => `<details class="qa"><summary>${q.q}</summary><div class="a">${q.a}</div></details>`).join('')}</div>
+    <div class="qas">${half(t.qa || []).map(c => `<div>${c.map(q => `<details class="qa"><summary>${q.q}</summary><div class="a">${q.a}</div></details>`).join('')}</div>`).join('')}</div></div>
   <nav class="pager">${prev ? `<a href="#/${prev.id}"><span>← předchozí</span>${prev.title}</a>` : '<span></span>'}${next ? `<a class="nx" href="#/${next.id}"><span>další →</span>${next.title}</a>` : ''}</nav>
   </article>`;
 }
@@ -175,7 +284,7 @@ function semExamples() {
   collect(true);
   if (!list.length) collect(false);
   if (!list.length) return '';
-  return `<div class="gh">Příklady ze cvičení ${curS}: ${semObj.h} (${list.length})</div><div class="sem-exs">${list.map(({ t, ti, s, si, b, en }) => `<div class="box ex"><div class="lb"><span class="exn-s">${LBL.ex} ${ti}.${en}</span>${b.src ? `<span class="exsrc">${b.src}</span>` : ''}<a class="exgo" href="#/${t.id}" data-sec="${sid(t, si)}">${ti}.${si + 1} ${s.title} →</a></div>${boxBody(b)}</div>`).join('')}</div>`;
+  return `<div class="gh">Příklady ze cvičení ${curS}: ${semObj.h} (${list.length})</div><div class="sem-exs">${list.map(({ t, ti, s, si, b, en }) => `<div class="box ex"><div class="lb"><span class="exn">${LBL.ex} ${ti}.${en}</span>${b.src ? `<span class="exsrc">${b.src}</span>` : ''}<a class="exgo" href="#/${t.id}" data-sec="${sid(t, si)}">${ti}.${si + 1} ${s.title} →</a></div>${boxBody(b)}</div>`).join('')}</div>`;
 }
 function home() {
   const ok = topics.filter(t => !locked(t) && inG(t) && inS(t)), wip = topics.filter(t => locked(t) && inG(t) && inS(t)), cnt = ok.filter(t => !GROUPS || t.group), nd = cnt.filter(t => done.has(t.id)).length;
@@ -309,8 +418,7 @@ function route() {
   if (isAnki) h === 'anki' ? ankiList() : ankiDeck(h.slice(5)); else
   if (isQz) { qu ? (qz = { qu, queue: [] }, qzRender()) : qzList(); } else
   m.innerHTML = q ? search(h.slice(3)) : i >= 0 ? topicHTML(topics[i], i) : home();
-  if (i >= 0) spaceArticle(m);
-  $$('.wg').forEach(el => { const b = WGB[+el.dataset.wi]; window.WIDGETS?.[b.name]?.(el, b); });
+  if (i >= 0) mountSections(m);
   document.title = (i >= 0 ? topics[i].title + ' – ' : '') + SUBJECT.name;
   if (!q && document.activeElement !== $('#q')) window._q = '';
   nav(); if (q) window._q = h.slice(3); if (document.activeElement !== $('#q')) $('#q').value = q ? window._q : ''; // při psaní pole nepřepisovat
@@ -358,3 +466,7 @@ addEventListener('DOMContentLoaded', () => {
   route();
 });
 addEventListener('hashchange', route);
+// nové rozvržení po změně šířky, nastavení čtení a po načtení písma
+{ let w = 0, q = 0; const refit = () => { cancelAnimationFrame(q); q = requestAnimationFrame(() => fitSections()); };
+  addEventListener('DOMContentLoaded', () => new ResizeObserver(([e]) => { const x = Math.round(e.contentRect.width); if (w && x !== w) refit(); w = x; }).observe($('#main')));
+  addEventListener('reading', refit); document.fonts.addEventListener('loadingdone', refit); }
