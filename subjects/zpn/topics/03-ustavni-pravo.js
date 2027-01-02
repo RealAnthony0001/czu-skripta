@@ -59,7 +59,7 @@ registerTopic({
         'Čl. 9: Ústavu lze měnit jen ústavními zákony. Čl. 11: území je nedílný celek, hranice lze měnit jen ústavním zákonem.',
         'Čl. 12: nikdo nemůže být proti své vůli zbaven státního občanství. Čl. 13: hlavní město Praha.'
       ] },
-      { t: 'svg', title: 'Tripartita – dělba státní moci', x: ZPN.powersDiagram(), cap: 'Lid vykonává moc prostřednictvím tří složek – zákonodárné, výkonné a soudní; šipky dole ukazují brzdy a protiváhy mezi nimi.' },
+      { t: 'svg', title: 'Tripartita – dělba státní moci', x: ZPN.powersDiagram(), cap: 'Nahoře: moc pochází od lidu a dělí se na tři složky. Dole vede od každé složky svislá čára a šipky ukazují, kdo do čí moci zasahuje. Například třetí šipka: prezident jmenuje soudce. Žádná složka tak nemá moc úplně bez kontroly.' },
       { t: 'icons', title: 'Státní symboly (čl. 14)', items: [
         { i: '🛡️', h: 'Velký státní znak', x: 'čtyřpolný štít: 1. a 4. pole stříbrný dvouocasý lev se zlatou korunou (Čechy); 2. pole červeno-stříbrně šachovaná orlice se zlatou korunou na modrém pozadí (Morava); 3. pole černá orlice s červenou zbrojí a zlatou korunou, stříbrný půlměsíc zakončený jetelovými lístky s křížkem na zlatém pozadí (Slezsko)' },
         { i: '🦁', h: 'Malý státní znak', x: 'stříbrný dvouocasý lev ve skoku, zlatá koruna, červené pozadí' },

@@ -60,13 +60,17 @@ const ZPN = (() => {
 
   // 5) dělba státní moci a brzdy a protiváhy
   const powersDiagram = () => {
-    const col = [[30, 'fD', 'ZÁKONODÁRNÁ', 'Parlament', 'Poslanecká sněmovna · Senát'], [280, 'fE', 'VÝKONNÁ', 'Prezident · vláda', 'státní zastupitelství'], [530, 'fA', 'SOUDNÍ', 'Ústavní soud · soudy', 'nezávislé, vázané zákonem']];
-    let o = box(290, 8, 180, 46, 'b', 'Lid', 'vykonává státní moc (čl. 2)');
-    for (const [x, c, h, a, b] of col) o += line(380, 54, x + 100, 86, 'ln ds', 'end') + text(x + 100, 104, h, 'c sm mu') + box(x, 110, 200, 64, c, a, b);
-    const checks = ['vláda odpovídá Poslanecké sněmovně (čl. 68)', 'prezident jmenuje vládu a může rozpustit Sněmovnu', 'soudce Ústavního soudu jmenuje prezident se souhlasem Senátu', 'Ústavní soud ruší zákony v rozporu s ústavním pořádkem'];
-    o += text(30, 212, 'BRZDY A PROTIVÁHY', 'sm bd tW');
-    checks.forEach((s, i) => { o += text(30 + (i % 2) * 365, 238 + Math.floor(i / 2) * 24, '→ ' + s, 'sm'); });
-    return svg(760, 290, o);
+    const X = [130, 380, 630], col = [['fD', 'ZÁKONODÁRNÁ', 'Parlament', 'Sněmovna · Senát'], ['fE', 'VÝKONNÁ', 'Prezident · vláda', 'úřady, státní zastupitelství'], ['fA', 'SOUDNÍ', 'Soudy · Ústavní soud', 'nezávislé, vázané zákonem']];
+    let o = box(280, 8, 200, 46, 'b', 'Lid', 'zdroj veškeré státní moci (čl. 2)');
+    col.forEach(([c, h, a, b], i) => { o += (i === 1 ? line(380, 54, 380, 84, 'ln ds', 'end') : path(`M${i ? 480 : 280},31 H${X[i]} V84`, 'ln ds', 'end')) + text(X[i] + 8, 76, h, 'sm mu') + box(X[i] - 105, 88, 210, 50, c, a, b) + line(X[i], 138, X[i], 400, 'ln ds'); });
+    // [z, do, třída, popisek]; popisek stojí nad šipkou mezi sloupci
+    const A = [[0, 1, 'lD', 'Sněmovna vyslovuje vládě důvěru'], [1, 0, 'ln', 'prezident vrací zákony Sněmovně'], [1, 2, 'ln', 'prezident jmenuje soudce'], [0, 2, 'lD', 'Senát schvaluje ústavní soudce'], [2, 0, 'lA', 'Ústavní soud ruší protiústavní zákony'], [2, 1, 'lA', 'soudy ruší nezákonná rozhodnutí']];
+    o += text(255, 164, 'BRZDY A PROTIVÁHY', 'c sm bd tW');
+    A.forEach(([a, b, c, s], i) => {
+      const y = 196 + i * 38, d = b > a ? 1 : -1, far = Math.abs(a - b) === 2, m = far ? 505 : (X[a] + X[b]) / 2;
+      o += line(X[a] + 3 * d, y, X[b] - 3 * d, y, c, 'end') + text(m, y - 7, s, 'c sm');
+    });
+    return svg(760, 408, o);
   };
 
   // 6) právní vztah: předpoklady (norma, skutečnost) + prvky (subjekty, objekt, obsah) na kupní smlouvě
