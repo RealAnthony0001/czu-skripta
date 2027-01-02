@@ -16,7 +16,7 @@ registerTopic({
     '<b>4 druhy právních skutečností:</b> právní jednání, protiprávní jednání (závislé na vůli) × právní událost, protiprávní stav (nezávislé na vůli). K tomu <b>konstitutivní rozhodnutí</b> orgánu.',
     '<b>Právní osobnost</b> (§ 15) = od narození do smrti, nelze se jí vzdát. <b>Svéprávnost</b> = způsobilost právně jednat; plná od <b>18 let</b> (dříve přiznáním soudem od 16 let nebo sňatkem). <b>Omezit</b> ji lze jen soudem, nejdéle na 3 roky; úplně zbavit nelze.',
     '<b>Nezvěstnost</b> (§ 66) → <b>domněnka smrti</b> (§ 67): prohlášení za mrtvého nejdříve 5 let od konce roku prohlášení za nezvěstného, resp. 7 let od poslední zprávy.',
-    '<b>Právnická osoba</b> vzniká zápisem do veřejného rejstříku; typy: <b>korporace, fundace, ústavy</b>. Za PO jedná statutární orgán.',
+    '<b>Právnická osoba</b> vzniká zápisem do veřejného rejstříku; typy: <b>korporace, fundace, ústavy</b>. Za PO jedná statutární orgán. Změnit se může <b>přeměnou</b>: fúzí, rozdělením nebo změnou právní formy; dluhy přitom nezaniknou.',
     '<b>Zastoupení:</b> smluvní (plná moc, <b>prokura</b> – jen podnikatel, nikdy PO), zákonné (rodiče, poručník) a opatrovnictví (jmenuje soud).',
     '<b>Věc (§ 489)</b> = vše, co je rozdílné od osoby a slouží potřebě lidí. <b>Živé zvíře a lidské tělo nejsou věc.</b> Součást věci ≠ příslušenství.',
     'Obsah právního vztahu = práva a povinnosti (dát, konat, zdržet se, strpět); jsou vzájemně podmíněné.'
@@ -137,7 +137,8 @@ registerTopic({
         { h: 'Ustavení', x: 'zakladatelské jednání (písemně), zákon, rozhodnutí OVM' },
         { h: 'Vznik', x: 'zápis do veřejného rejstříku (některé ze zákona)' },
         { h: 'Činnost', x: 'jedná statutární orgán' },
-        { h: 'Zrušení', x: 'zpravidla likvidace' },
+        { h: 'Případná změna', x: 'přeměna: fúze, rozdělení, změna právní formy' },
+        { h: 'Zrušení', x: 'zpravidla likvidace; při fúzi a rozštěpení bez ní, vše převezme nástupce' },
         { h: 'Zánik', x: 'výmaz z rejstříku' }
       ] },
       { t: 'ul', items: [
@@ -148,6 +149,25 @@ registerTopic({
         '<b>Ochrana třetích osob</b> (§ 166): rozhoduje, jak se věc jeví veřejnosti; omezení vnitřním předpisem působí vůči třetí osobě jen tehdy, musela-li o něm vědět.',
         '<b>Zrušení:</b> právním jednáním, uplynutím doby, rozhodnutím orgánu veřejné moci, dosažením účelu, ze zákonných důvodů. Zpravidla následuje <b>likvidace</b> (ledaže celé jmění přechází na právního nástupce); neplyne-li z rozhodnutí, jak se ruší, platí, že <b>s likvidací</b>. Zánik vymazáním z rejstříku.'
       ] }
+    ] },
+    { title: 'Změna osoby: člověk a právnická osoba (doplněno)', blocks: [
+      { t: 'p', x: 'Osoba nemusí mezi svým vznikem a zánikem zůstat stejná. Člověk se ožení, dospěje nebo změní jméno, firma se spojí s jinou nebo přejde na jinou právní formu. U každé změny se ptej na dvě věci: <b>je to pořád tatáž osoba</b> a <b>co se stane s jejími právy a dluhy</b>? Na tom záleží hlavně věřitelům, protože nikdo se nesmí zbavit dluhu jen tím, že se přejmenuje nebo přemění.' },
+      { t: 'p', x: '<b>Člověk</b> je od narození do smrti stále tatáž osoba a jeho právní osobnost se nemění. Měnit se může jeho <b>svéprávnost</b> (dosáhne 18 let, soud mu ji dříve přizná, nebo ji dospělému omezí), <b>osobní stav</b> (sňatek, rozvod, osvojení), <b>jméno</b> a <b>bydliště</b>, případně úřední údaj o pohlaví. Dluhy i majetek mu přitom zůstávají: kdo si půjčil jako Nováková a po svatbě se jmenuje Dvořáková, musí peníze vrátit stejně.' },
+      { t: 'def', term: 'Přeměna právnické osoby (§ 174 OZ)', x: 'Změna uspořádání právnické osoby, při které její práva a povinnosti nezmizí, ale pokračují dál.', items: ['<b>fúze</b>: nejméně dvě osoby se spojí v jednu', '<b>rozdělení</b>: jedna osoba se rozdělí nebo se z ní část oddělí', '<b>změna právní formy</b>: osoba zůstává, mění se jen její typ'] },
+      { t: 'tree', title: 'Druhy přeměny', root: { h: 'Přeměna', kids: [
+        { h: 'Fúze (§ 178)', kids: [
+          { h: 'Sloučení', x: 'A + B → A; B zanikne a její práva i dluhy převezme A' },
+          { h: 'Splynutí', x: 'A + B → C; obě zaniknou a nahradí je nová osoba C' }
+        ] },
+        { h: 'Rozdělení (§ 179)', kids: [
+          { h: 'Rozštěpení', x: 'A → B + C; původní osoba zanikne' },
+          { h: 'Odštěpení', x: 'A → A + B; původní osoba trvá a část majetku a dluhů přejde na jinou' }
+        ] },
+        { h: 'Změna právní formy (§ 183)', x: 'např. s.r.o. → a.s.; nikdo nezaniká, jde o tutéž osobu' }
+      ] } },
+      { t: 'p', x: 'Přeměna se liší od běžného zrušení firmy. Při <b>likvidaci</b> se majetek rozprodá, zaplatí se dluhy a firma skončí bez pokračovatele. Při <b>přeměně</b> žádná likvidace neprobíhá, protože všechno převezme nástupce, případně pokračuje tatáž osoba. Změnit právní formu jde jen tehdy, když to zákon dovoluje. Podrobná pravidla pro obchodní společnosti obsahuje zákon č. 125/2008 Sb., o přeměnách obchodních společností a družstev.' },
+      { t: 'ex', x: 'Pekárna Klas s.r.o. dluží dodavateli mouky 200 000 Kč. Kdo bude platit?', items: ['<b>Sloučí se</b> s firmou Chléb a.s., která jako jediná zůstane: dluh přejde na Chléb a.s.', '<b>Splyne</b> s Chlebem a.s. v novou společnost Pečivo a.s.: dluh má Pečivo a.s.', '<b>Změní právní formu</b> na akciovou společnost: dlužníkem je stále Klas, jen jako a.s.', 'Dodavatel tedy o pohledávku v žádném z těchto případů nepřijde.'] },
+      { t: 'warn', x: 'Změna společníka, jednatele, sídla nebo názvu <b>není přeměna</b>. Prodá-li majitel svůj podíl v s.r.o., společnost je pořád tatáž osoba se stejnými smlouvami i dluhy.' }
     ] },
     { title: 'Zastoupení a opatrovnictví', blocks: [
       { t: 'p', x: 'Ne všechno můžeme nebo chceme vyřídit sami. Zástupce jedná místo zastoupeného a následky jeho jednání dopadají přímo na zastoupeného, jako by jednal sám. Proto je důležité, odkud oprávnění pochází a jak daleko sahá: může ho dát zastoupený sám plnou mocí, zákon (rodiče za dítě), nebo soud. Kdo se zástupcem jedná, měl by si rozsah oprávnění ověřit, protože jeho překročení vyvolává otázku, kdo je vlastně vázán.' },
@@ -225,6 +245,8 @@ registerTopic({
     { q: 'Za jakých podmínek lze omezit svéprávnost?', a: 'Jen rozhodnutím <b>soudu</b>, v zájmu člověka, po jeho zhlédnutí, při vážné nepřechodné duševní poruše, hrozí-li závažná újma a nestačí mírnější opatření (např. nápomoc při rozhodování). Rozsah soud vymezí; doba nejdéle <b>3 roky</b> (lze prodloužit). Úplné zbavení svéprávnosti není možné.' },
     { q: 'Kdy lze prohlásit člověka za mrtvého?', a: 'Soud na návrh osoby s právním zájmem a určí den smrti. Po prohlášení za nezvěstného nejdříve po <b>5 letech</b> od konce roku prohlášení; bez prohlášení za nezvěstného nejdříve po <b>7 letech</b> od konce roku poslední zprávy o životě; u osoby nezvěstné před 18. rokem ne před koncem roku, v němž by dovršila 25 let.' },
     { q: 'Jak vzniká právnická osoba a kdo za ni jedná?', a: 'Ustavením zakladatelským právním jednáním (písemně), zákonem nebo rozhodnutím orgánu veřejné moci; vzniká dnem <b>zápisu do veřejného rejstříku</b> (některé přímo ze zákona). Jedná <b>statutární orgán</b>; u kolektivního orgánu každý člen samostatně, neurčí-li zakladatelské jednání jinak. Při podpisu se k názvu PO připojí podpis a funkce.' },
+    { q: 'Jak se může změnit fyzická a právnická osoba?', a: '<b>Člověk</b> je od narození do smrti stále tatáž osoba; mění se jeho svéprávnost (zletilost, přiznání nebo omezení soudem), osobní stav, jméno nebo bydliště. <b>Právnická osoba</b> se mění přeměnou (§ 174 OZ): <b>fúzí</b> (sloučení, splynutí), <b>rozdělením</b> (rozštěpení, odštěpení) nebo <b>změnou právní formy</b>, při které osoba nezaniká. Práva a dluhy přecházejí na nástupce, nebo zůstávají téže osobě.' },
+    { q: 'Kazuistika: Firma A dluží peníze firmě B a pak se sloučí s firmou C, která jako jediná zůstane. Zanikl dluh?', a: 'Ne. Při sloučení zaniká firma A, ale její práva a povinnosti přecházejí na nástupnickou firmu C (§ 178 odst. 2 OZ). Firma B proto požaduje zaplacení po firmě C.' },
     { q: 'Rozlište korporaci, fundaci a ústav.', a: '<b>Korporace</b> – základem členové (spolek, obchodní společnost, družstvo). <b>Fundace</b> – základem majetek určený k účelu (nadace, nadační fond). <b>Ústav</b> – spojení osobní a majetkové složky, nemá členy, ale zaměstnance.' },
     { q: 'Co je prokura a komu ji lze udělit?', a: 'Zvláštní druh zmocnění: <b>podnikatel zapsaný v obchodním rejstříku</b> zmocní prokuristu k jednáním při provozu závodu či pobočky (i k těm, pro něž je jinak třeba zvláštní plná moc). Musí být výslovně označena jako prokura; nelze ji udělit právnické osobě, přenést ani substituovat; zcizení či zatížení nemovitosti jen je-li výslovně uvedeno.' },
     { q: 'Pepa, zástupce bez plné moci pro koupi auta, koupil auto za firmu Novák. Zavazuje to Nováka?', a: 'Pepa překročil (resp. neměl) zástupčí oprávnění. Zastoupeného jednání zavazuje, jen pokud je <b>bez zbytečného odkladu schválí</b>. Jinak je zavázán sám Pepa; třetí osoba v dobré víře může požadovat splnění či náhradu škody. Pozor také na domněnku zmocnění, vyvolal-li Novák vlastní vinou u třetí osoby dojem, že Pepu zmocnil.' },
