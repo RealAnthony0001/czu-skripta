@@ -322,11 +322,13 @@ function okruhList() {
   <div class="grid tlist idx">${O.map(o => `<a href="#/${o.id}" class="tcard${done.has(o.id) ? ' done' : ''}"><div class="n">${o.n}</div><b>${o.title}</b><span class="s">${o.parts.filter(p => p.from.length).map(p => p.h).join(' · ')}</span><div class="f"><span>${nSec(o.secs.length)}</span><span>${nQa(o.qa.length)}</span><span title="Odhad doby čtení">~${fmtMin(o.min)}</span><span class="okm">${done.has(o.id) ? '✔' : ''}</span></div></a>`).join('')}</div>
   ${rest.length ? `<div class="gh">Témata bez vlastního okruhu</div><p class="okr-rest">V seznamu okruhů nejsou, ale patří k látce předmětu: ${rest.map(t => `<a href="#/${t.id}">${t.title}</a>`).join(', ')}.</p>` : ''}`;
 }
+const soloPart = p => p.from.length === 1 && p.from[0].t.sections[p.from[0].k].title === p.h;
 function okruhHTML(o) {
   const O = okruhy(), i = O.indexOf(o), prev = O[i - 1], next = O[i + 1], gs = new Map();
   for (const { t } of o.secs) if (!gs.has(t)) gs.set(t, glosses(t, o.secs.filter(x => x.t === t).map(x => x.k)));
   // zdroj se uvede jednou nad souvislou řadou sekcí ze stejného tématu
-  const part = (p, n) => `<div class="okp" id="okr-${n + 1}"><div class="okh"><span>${n + 1}. část okruhu</span><h3>${p.h}</h3></div>
+  // jediná sekce se stejným názvem jako část svůj nadpis neopakuje
+  const part = (p, n) => `<div class="okp${soloPart(p) ? ' solo' : ''}" id="okr-${n + 1}"><div class="okh"><span>${n + 1}. část okruhu</span><h3>${p.h}</h3></div>
     ${p.from.map((x, m) => (p.from[m - 1]?.t === x.t ? '' : `<p class="oks">Ze skript: ${secLink(x, `${num(topics.indexOf(x.t))} ${x.t.title}`)}</p>`) + sectionHTML(x.t, x.k, gs.get(x.t))).join('')}
     ${p.see.length ? `<p class="oks">${p.from.length ? 'Souvisí' : 'Navazuje'}: ${p.see.map(x => secLink(x)).join(' · ')}</p>` : ''}</div>`;
   return `<article class="okr"><header class="hero"><div class="bc"><a href="#/">${SUBJECT.name}</a> / <a href="#/okruhy">Okruhy ke zkoušce</a> <span>${o.n} / ${O.length}</span></div><h2>${o.n}. ${o.title}</h2>
@@ -336,7 +338,7 @@ function okruhHTML(o) {
   ${qaCard(o.qa, 'okr-qa', '')}
   ${pager(prev, next)}</article>`;
 }
-const okruhToc = o => `<div class="toc"><a href="#" data-go="okr-plan"><span>▸</span>Osnova odpovědi</a>${o.parts.map((p, n) => `<a href="#" class="tp" data-go="okr-${n + 1}"><span>${n + 1}</span>${p.h}</a>${p.from.map(({ t, k }) => `<a href="#" data-go="${sid(t, k)}"><span></span>${t.sections[k].title}</a>`).join('')}`).join('')}<a href="#" data-go="okr-qa"><span>?</span>Otázky</a></div>`;
+const okruhToc = o => `<div class="toc"><a href="#" data-go="okr-plan"><span>▸</span>Osnova odpovědi</a>${o.parts.map((p, n) => `<a href="#" class="tp" data-go="okr-${n + 1}"><span>${n + 1}</span>${p.h}</a>${soloPart(p) ? '' : p.from.map(({ t, k }) => `<a href="#" data-go="${sid(t, k)}"><span></span>${t.sections[k].title}</a>`).join('')}`).join('')}<a href="#" data-go="okr-qa"><span>?</span>Otázky</a></div>`;
 function semExamples() {
   if (!curS) return '';
   const semObj = SEMS.find(x => x.n === curS), re = semObj?.all ? /\bcvičení\s+\d+/i : new RegExp(`\\bcvičení\\s+${curS}\\b`, 'i'), list = [];
