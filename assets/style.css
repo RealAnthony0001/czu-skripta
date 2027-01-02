@@ -190,8 +190,8 @@ td{border-bottom:1px solid var(--line)}tr:last-child td{border-bottom:0}td:first
 
 /* ── obrázky: kresba a popisek vedle ní, v úzkém sloupci pod ní ─ */
 figure.fig{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:flex-start;margin:0;font:14px/1.5 var(--sans)}
-figure.fig>.dg{flex:1 1 560px;max-width:100%;min-width:0}
-figure.fig:has(svg[style*=max-width])>.dg{flex:0 1 auto;width:100%}
+figure.fig>.dg{flex:0 0 min(100%,var(--mx,100%));min-width:0}
+.fig svg{min-width:var(--mn,0)} /* na mobilu písmo kresby aspoň 9 px, širší kresba se posouvá do strany */
 figcaption,.cap{font:14px/1.5 var(--sans);color:var(--muted);margin:0}
 figcaption{flex:1 1 230px;max-width:80ch;text-wrap:pretty}figcaption b{color:var(--text)}
 .fn{font:600 12.5px var(--mono);color:var(--accent);margin-right:8px;white-space:nowrap}

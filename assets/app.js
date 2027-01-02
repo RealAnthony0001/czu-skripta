@@ -190,7 +190,7 @@ function fitSections(root = $('#main')) {
     const svg = bk.querySelector('svg'), vb = svg?.viewBox.baseVal.width || 0, ts = [...bk.querySelectorAll('text')], f = Math.min(...ts.map(x => parseFloat(getComputedStyle(x).fontSize)));
     bk._need = ts.length && vb ? Math.ceil(11.1 / f * vb) : 0;
     const mw = parseFloat(svg?.style.maxWidth); if (mw && mw < bk._need) svg.style.maxWidth = bk._need + 'px';
-    if (vb) { const d = svg.parentElement.style; d.setProperty('--ar', vb / svg.viewBox.baseVal.height); d.setProperty('--mx', svg.style.maxWidth || 'none'); } // při měření kresbu zastoupí prázdný rám (rychlejší)
+    if (vb) { const d = svg.parentElement.style; d.setProperty('--ar', vb / svg.viewBox.baseVal.height); d.setProperty('--mx', svg.style.maxWidth || '9999px'); if (bk._need) d.setProperty('--mn', Math.round(bk._need * 9 / 11.1) + 'px'); } // při měření kresbu zastoupí prázdný rám (rychlejší)
   }
   if (W >= FIT.min) {
     const g = FIT.gap, side = Math.round(Math.max(260, W * 0.26)), pairs = FIT.ratios.flatMap(r => { const a = Math.round((W - g) * r); return r === 0.34 ? [[a, W - g - a], [W - g - a, a]] : [[a, W - g - a]]; });
