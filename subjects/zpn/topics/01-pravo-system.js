@@ -1,6 +1,6 @@
 registerTopic({
   id: 'pravo-system', order: 1, sem: [1], icon: '⚖️', title: 'Právo, právní systémy a prameny práva', src: 'podklady', lec: [1], where: 'Přednáška 1',
-  summary: 'Pojem a historie práva, velké právní systémy, dualismus práva (objektivní × subjektivní, hmotné × procesní, soukromé × veřejné, absolutní × relativní), prameny práva, hierarchie předpisů v ČR a právo EU.',
+  summary: 'Význam práva ve společnosti, pojem a historie práva, velké právní systémy, dualismus práva (objektivní × subjektivní, hmotné × procesní, soukromé × veřejné, absolutní × relativní), prameny práva, hierarchie předpisů v ČR a právo EU.',
   vocab: [
     { w: 'Sb. (Sbírka zákonů)', x: 'Oficiální sbírka, kde se vyhlašují zákony; „zákon č. 89/2012 Sb.“ = zákon číslo 89 z roku 2012.' },
     { w: 'Právní norma', x: 'Pravidlo chování závazné pro všechny adresáty, jehož dodržení vynucuje stát; skládá se z ustanovení předpisů.' },
@@ -12,6 +12,7 @@ registerTopic({
     { w: 'Parlament (Poslanecká sněmovna a Senát)', x: 'Zákonodárný sbor se dvěma komorami, který schvaluje zákony.' }
   ],
   key: [
+    '<b>K čemu je právo</b>: dává předem známá pravidla, řeší spory bez násilí, chrání slabší a společné hodnoty, omezuje moc státu a dává jistotu, že se dohody dají vymoct.',
     '<b>Objektivní právo</b> = souhrn platných právních norem (právní řád státu); <b>subjektivní právo</b> = oprávnění konkrétního subjektu vyplývající z objektivního práva.',
     '<b>Tři velké právní systémy</b>: kontinentální (psané právo, pramen = předpis), angloamerické (precedent, soudy právo dotvářejí), islámské (šaría). ČR = kontinentální.',
     '<b>Soukromé právo</b> = rovnost a autonomie vůle, převážně dispozitivní normy („co není zakázáno, je dovoleno“); <b>veřejné právo</b> = nadřazenost veřejné moci, převážně kogentní normy („státní orgán jen to, co zákon dovolí“).',
@@ -22,24 +23,36 @@ registerTopic({
     'Právo EU: primární (zakládací smlouvy) a sekundární (nařízení, směrnice, rozhodnutí); vyhlašuje se v Úředním věstníku EU.'
   ],
   sections: [
+    { title: 'Co je právo a jaký má význam ve společnosti (doplněno)', blocks: [
+      { t: 'p', x: 'Představ si, že si pronajmeš byt a složíš kauci. Spoléháš na to, že tě pronajímatel druhý den nevyhodí a že ti kauci po skončení nájmu vrátí. Neznáš ho, a přesto mu peníze dáš, protože oba víte, že existují pravidla a že je lze vynutit u soudu. Právě v tom je hlavní význam práva: lidé, kteří se neznají a mají odlišné zájmy, díky němu mohou vedle sebe žít, obchodovat a plánovat. Bez něj by rozhodovalo, kdo je silnější.' },
+      { t: 'def', term: 'Právo', x: 'Soubor pravidel chování, která stanoví nebo uznává stát a jejichž dodržení může vynutit.', items: ['platí pro všechny, kterých se týkají, ať s nimi souhlasí, nebo ne', 'od morálky, náboženství a zdvořilosti se liší právě vynutitelností'] },
+      { t: 'p', x: 'V definici jsou dvě důležité části. Pravidlo <b>pochází od státu</b> nebo ho stát aspoň přijal za své, takže nestačí, že se něco „sluší“. A za pravidlem <b>stojí státní moc</b>: když dlužník nezaplatí dobrovolně, věřitel získá rozsudek a dluh vymůže exekutor. Kdo nepozdraví souseda, poruší jen slušnost a soud se tím zabývat nebude. Právo a morálka se ale často překrývají, krádež je špatná podle obou.' },
+      { t: 'icons', title: 'K čemu právo ve společnosti slouží', items: [
+        { i: '🚦', h: 'Dává pravidla předem', x: 'víš, že se jezdí vpravo a dokdy se platí daně; podle toho se můžeš zařídit' },
+        { i: '⚖️', h: 'Řeší spory', x: 'o nezaplacený dluh se lidé neperou, rozhodne nezávislý soud' },
+        { i: '🛡️', h: 'Chrání slabší a společné hodnoty', x: 'život, majetek, děti, zaměstnance, spotřebitele, životní prostředí' },
+        { i: '🏛️', h: 'Omezuje moc státu', x: 'úřad smí jen to, co mu zákon dovolí, a jeho rozhodnutí může zkontrolovat soud' },
+        { i: '🤝', h: 'Dává jistotu', x: 'na smlouvu se dá spolehnout, protože její splnění lze vymoct' },
+        { i: '🧭', h: 'Ovlivňuje chování', x: 'hrozba pokuty nebo trestu odrazuje, daňová úleva naopak motivuje' }
+      ] },
+      { t: 'ex', x: 'Koupíš notebook a po měsíci přestane fungovat. Právo tu plní několik úkolů najednou: <b>předem</b> určuje, jaká práva z vadného zboží máš, <b>chrání</b> tě jako spotřebitele proti zkušenějšímu prodejci, a když se nedohodnete, nabízí <b>řešení sporu</b>. Prodejce zase ví, co po něm můžeš chtít a co už ne.' },
+      { t: 'p', x: 'Právo má také meze. Neupravuje všechno: přátelství ani zdvořilost zákon nenařizuje. Samo nezaručí spravedlivý výsledek, protože i zákon může být špatný, a funguje jen tehdy, když ho většina lidí dodržuje dobrovolně a stát ho opravdu vymáhá. Na právo se proto dá dívat ze tří stran: co je psáno v zákoně, jak se to používá v praxi a zda to lidé pokládají za spravedlivé.' }
+    ] },
     { title: 'Pojem a historie práva', blocks: [
       { t: 'p', x: 'Kde žije víc lidí pohromadě, vznikají spory a s nimi potřeba pravidel. Pravidla dává i morálka, náboženství nebo slušné chování, právo se od nich ale liší tím, že jeho dodržení může vynutit stát. Z historie je vidět, jak se k tomu došlo: nejdřív platilo to, co se dělalo odjakživa, potom se zvyky začaly zapisovat, aby byly pro všechny stejné a předem známé. Právo se přitom nevyčerpává textem zákona – stejně důležité je, jak se používá a zda ho lidé považují za spravedlivé.' },
       { t: 'ul', items: [
         'Právo vzniklo jako <b>historický fenomén</b>, když se společnost začala organizovat a potřebovala vnitřní řád.',
         'Pravidla byla původně <b>nepsaná a zvyková</b>, postupně se z nich staly závazné a státem vynutitelné <b>právní normy</b>; dnes má právo psanou formu.',
-        'Právo je <b>multidimenzionální fenomén</b> – musí se zkoumat ve více rovinách.'
+        'Právníci říkají, že je právo <b>multidimenzionální</b>, tedy že má víc stránek: text zákona, jeho používání v praxi a otázku, zda je spravedlivý.'
       ] },
       { t: 'timeline', title: 'Vývoj práva', items: [
         { when: 'Předstátní', h: 'Zvykové právo', x: 'právní systémy existovaly už před vznikem států' },
-        { when: '1800–1700 př. n. l.', h: 'Chamurappiho zákoník', x: 'nejstarší právní památka, Babylonie' },
+        { when: '1800–1700 př. n. l.', h: 'Chammurapiho zákoník', x: 'Babylonie; jedna z nejznámějších starověkých právních památek (dochovaly se i části starších zákoníků)' },
         { when: 'Starověký Řím', h: 'Největší rozkvět práva', x: 'základ moderních (kontinentálních) systémů' },
         { when: 'Novověk', h: 'Kodifikace', x: 'nepsané obyčeje → psané zákony vydávané státem' }
       ] },
-      { t: 'versus', title: 'Latinské dvojice z římského práva', x: 'Už římští právníci třídili právo podle toho, čeho se týká. Prvním dělením bylo <i>ius civile</i>, tedy světské civilní právo, a <i>ius canonicum</i>, právo církevní. Pro dnešek je důležitější druhé dělení: <i>ius privatum</i> upravuje vztahy mezi soukromými osobami, <i>ius publicum</i> vztahy, ve kterých vystupuje stát a veřejná moc. Z římského práva vycházejí kontinentální právní systémy včetně českého, a proto se s dělením na soukromé a veřejné právo potkáš v celém předmětu.', cols: [
-        { h: 'Členění podle', items: ['<i>ius civile</i> (civilní) × <i>ius canonicum</i> (církevní)', '<i>ius privatum</i> (soukromé) × <i>ius publicum</i> (veřejné)'] },
-        { h: 'Význam', items: ['Římské právo = základ moderních kontinentálních systémů', 'Právě odtud pochází členění na soukromé a veřejné právo'] }
-      ] },
-      { t: 'def', term: 'Přirozené právo', x: 'Soubor principů vycházejících z přirozených práv člověka.', items: ['práv nezávislých na vůli státu', 'jde o filozofickou rovinu'] },
+      { t: 'p', x: 'Už římští právníci třídili právo podle toho, čeho se týká. Prvním dělením bylo <i>ius civile</i>, tedy světské civilní právo, a <i>ius canonicum</i>, právo církevní. Pro dnešek je důležitější druhé dělení: <i>ius privatum</i> upravuje vztahy mezi soukromými osobami, <i>ius publicum</i> vztahy, ve kterých vystupuje stát a veřejná moc. Z římského práva vycházejí kontinentální právní systémy včetně českého, a proto se s dělením na soukromé a veřejné právo potkáš v celém předmětu.' },
+      { t: 'def', term: 'Přirozené právo', x: 'Práva, která má člověk už proto, že je člověkem, například život, svobodu a důstojnost.', items: ['stát je nedává, jen je uznává a chrání', 'jde o filozofickou rovinu: podle přirozeného práva lze posuzovat, zda je zákon spravedlivý'] },
       { t: 'def', term: 'Pozitivní (platné) právo', x: 'Soubor norem vydaných nebo uznaných státem, jejichž dodržování stát vynucuje – praktická rovina.' },
       { t: 'tip', x: 'Vývoj: morální a zvykové normy → státem vynutitelná pravidla. Právní normy se od morálky liší tím, že je <b>vynucuje stát</b> (sankce).' }
     ] },
@@ -166,6 +179,7 @@ registerTopic({
     'Zaměnit právní řád (souhrn platných norem státu) a právní systém (typ právní kultury – kontinentální, angloamerický, islámský).'
   ],
   qa: [
+    { q: 'Jaký význam má právo ve společnosti?', a: 'Právo je soubor pravidel, která stanoví nebo uznává stát a může je vynutit. Dává lidem <b>předem známá pravidla</b>, umožňuje <b>řešit spory</b> u soudu místo násilím, <b>chrání</b> slabší a společné hodnoty, <b>omezuje moc státu</b> (úřad smí jen to, co mu dovolí zákon) a dává <b>jistotu</b>, že se dohody dají vymoct. Od morálky se liší vynutitelností.' },
     { q: 'Vymezte objektivní a subjektivní právo.', a: '<b>Objektivní právo</b> je souhrn (systém) platných právních norem vynutitelných státní mocí, totožný s právním řádem státu. <b>Subjektivní právo</b> je oprávnění adresáta normy vyplývající z objektivního práva – zákonem garantovaná míra možného chování (to, co subjekt může učinit).' },
     { q: 'Jaké jsou velké právní systémy světa a čím se liší?', a: 'Kontinentální (základ v římském právu, pramen = psaný předpis, soudy normy aplikují), angloamerický (pramen = soudní precedent, soudy právo dotvářejí) a islámský (šaría, neměnné právo boží, hlavně rodinné a dědické věci); k tomu tradiční a náboženská práva zejm. v Africe. ČR patří ke kontinentálnímu.' },
     { q: 'Čím se liší soukromé a veřejné právo?', a: 'Soukromé právo upravuje vztahy rovných a nezávislých subjektů, vznikají zpravidla z projevu vůle (smlouva), platí „co není zakázáno, je dovoleno“, převažují dispozitivní normy. Ve veřejném právu stojí na jedné straně nositel veřejné moci, který vnucuje svou vůli (subordinace), je vázán zákonem a normy jsou převážně kogentní.' },
