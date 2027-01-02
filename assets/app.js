@@ -407,6 +407,14 @@ function route() {
   if (isAnki) h === 'anki' ? ankiList() : ankiDeck(h.slice(5)); else
   if (isQz) { qu ? (qz = { qu, queue: [] }, qzRender()) : qzList(); } else
   m.innerHTML = isO ? okr ? okruhHTML(okr) : okruhList() : q ? search(h.slice(3)) : i >= 0 ? topicHTML(topics[i], i) : home();
+  // registrační hmatníky (thumb index) na pravé hraně knihy
+  const tabs = [
+    { href: '#/', label: 'Přehled', on: !h || (!isAnki && !isQz && !isO && !q && i < 0), cls: 't-home' },
+    ...(window.OKRUHY ? [{ href: '#/okruhy', label: 'Okruhy', on: isO, cls: 't-okr' }] : []),
+    { href: '#/anki', label: 'Anki', on: isAnki, cls: 't-anki' },
+    ...(window.QUIZZES?.length ? [{ href: '#/kviz', label: 'Kvízy', on: isQz, cls: 't-qz' }] : [])
+  ];
+  m.insertAdjacentHTML('afterbegin', `<nav class="book-tabs" aria-label="Záložky knihy">${tabs.map(x => `<a href="${x.href}" class="${x.cls}${x.on ? ' on' : ''}">${x.label}</a>`).join('')}</nav>`);
   if (read) mountSections(m);
   document.title = (i >= 0 ? topics[i].title + ' – ' : okr ? `Okruh ${okr.n}: ${okr.title} – ` : isO ? 'Okruhy ke zkoušce – ' : '') + SUBJECT.name;
   if (!q && document.activeElement !== $('#q')) window._q = '';
