@@ -11,14 +11,14 @@ Zdroj pravdy pro vzhled. Když se `assets/style.css` nebo `assets/app.js` rozejd
 - Aesthetic essence: printed, exact, quiet
 - Single-minded proposition: učebnice, ne webová aplikace – text a obrázky pod sebou, žádné krabice
 - References: technická učebnice (Feynman Lectures). Vyhnout se: kartám s barevným pruhem po straně, boxům s tintou, emoji v hlavičkách, rámečkům kolem každého bloku.
-- Mode: both (tmavý je výchozí) | Density: dense
+- Mode: both (`book-dark` tmavá učebnice je výchozí, `book-light` světlá učebnice) | Density: dense
 - Constraints: bez závislostí; fonty self-hostované (`assets/fonts/`); obsah témat (`topics/*.js`) se kvůli vzhledu nemění; informace o předmětu (přednášky, cvičení, zkouška, podklady) zůstávají – mění se jen jejich vzhled
 
 ## Aesthetic
 
-- Direction: tištěná technická učebnice s volnými okraji
-- Defining trait: struktura se vyjadřuje typografií, linkou a polohou na stránce – podbarvená je jen definice a „Pozor“, žádné postranní barevné pruhy ani karty
-- Signature move: **čte se shora dolů jedním sloupcem** – všechny bloky stojí pod sebou v pořadí zdroje a jsou stejně široké, místo po stranách zůstává volné. V levém okraji visí jen čísla sekcí (`15.2`), obrázky a příklady jsou číslované (Obr. 15.3, Příklad 15.1)
+- Direction: skeumorfní tištěná učebnice položená na stole (dva motivy: tmavá a světlá učebnice)
+- Defining trait: text leží na listu papíru s jemnou texturou, ohybem u hřbetu, vrstvou dalších listů a měkkým stínem na podkladu. Struktura uvnitř listu se vyjadřuje typografií, dvojitými a tenkými knižními linkami a polohou na stránce – podbarvená je jen definice, „Pozor“, rychlý přehled a studijní kartičky
+- Signature move: **čte se shora dolů jedním sloupcem** – všechny bloky stojí pod sebou v pořadí zdroje a jsou stejně široké, místo po stranách na listu zůstává volné. V levém okraji listu visí jen čísla sekcí (`15.2`), obrázky a příklady jsou číslované (Obr. 15.3, Příklad 15.1)
 
 ## Typography
 
@@ -35,20 +35,21 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 
 ## Color
 
-- Grafit s nízkou chromou (hue 250) + rumělkový akcent (hue 33), sémantické barvy stejné světlosti (def modrá, warn jantar, ex růžová, law olivová, ok zelená, bad červená). Barva znamená druh informace, nikdy pořadí sekce: nadpisy, tučný text a srovnání jsou neutrální, akcent mají čísla sekcí, obrázků a kroků. Tintu mají jen definice (modrá), „Pozor“ (jantar) a záhlaví tabulek.
-- Dark: bg `oklch(0.095 0.006 250)`, panel `0.135`, panel2 `0.18`, text `0.93`, muted `0.81`, line `0.27`, line2 `0.62`, accent `oklch(0.82 0.105 33)`
-- V tmavém motivu kontroluj kontrast běžného textu včetně štítků a popisků alespoň 7:1 (WCAG 2.2, 1.4.6).
-- Sépie používá krémové pozadí `#f6efdf`, text `#382b20` a světlé diagramy. Tlačítko motivu střídá grafit, světlý motiv a sépii. Volba je společná pro celý web.
-- Light: bg `oklch(0.975 0.003 250)`, panel `0.995`, panel2 `0.95`, text `0.22`, muted `0.47`, line `0.89`, line2 `0.72`, accent `oklch(0.54 0.19 32)`
-- Tinty `--*-s` jsou barva míchaná do `--panel` v prostoru oklab (oklch by odstín stočilo k modré). V diagramech ve světlém motivu a sépii jsou sytější (17–22 %), aby šly rozeznat červená, modrá, oranžová a růžová výplň, na které odkazují popisky; (neprůhledné – v diagramech nesmí prosvítat hrany)
-- Štítky přednášek `P1…` (`.lec.p`): odstín podle čísla přednášky (`--lh`), světlost a chroma podle motivu (`--lcl`: 0.82 tmavý / 0.50 světlý a sépie, chroma 0.12) – čitelné v obou režimech
+- Původní tři motivy (grafit, světlý, sépie) byly nahrazeny dvěma motivy **Učebnice**: **Tmavá učebnice** (`book-dark`, výchozí) a **Světlá učebnice** (`book-light`). Přepínač v nabídce horní lišty střídá jen tyto dva motivy; volba je společná pro celý web (`localStorage.theme`, neznámá stará hodnota spadne na `book-dark`).
+- Textura papíru (`--paper-tex`) i podkladu stolu (`--desk-tex`) jsou malé bezestavové SVG data URI dlaždice bez externích závislostí a bez SVG filtrů na celé obrazovce, aby vše fungovalo i z `file://` a stránka se plynule posouvala.
+- **Tmavá učebnice (`book-dark`)**: hlubší teplý večerní tón (ne tvrdě černá), aby večer nepálila oči a zároveň působila jako vázaná kniha u lampičky. Stůl `--desk #14100d` s dřevěnou texturou a měkkým světlem, list `--panel #28231d`, `--bg #211d18`, `--panel2 #201c17`, `--card #302922`, `--line #443b31`, `--line2 #827360`, kožené desky `--cover #3b261d`, stuha `--ribbon #8f2b25`, inkoust `--text #e6dac4` (~11,3 : 1), tlumený `--muted #bcae98` (~7,2 : 1), terakotový akcent `--accent #e09168`.
+- **Světlá učebnice (`book-light`)**: teplý přírodní knižní papír na teplém dřevěném stole. Stůl `--desk #cfc2ad`, list `--panel #f8f1e2`, `--bg #efe5d0`, `--panel2 #ede3ce`, `--card #fcf7ec`, `--line #d2c3a7`, `--line2 #8d7b60`, plátěné desky `--cover #5c3828`, stuha `--ribbon #9e2a22`, inkoust `--text #291f16` (~13,8 : 1), tlumený `--muted #5a4b3c` (~7,5 : 1), rumělkový akcent `--accent #8c2c16`.
+- Sémantické barvy mají v obou motivech kontrast min. 4,5 : 1 (běžný text přes 7 : 1): definice modrá (`--def`), zákon olivová/staré zlato (`--law`), pozor jantar (`--warn`), chyba karmín (`--bad`), příklad vínová (`--ex`), ok zelená (`--ok`).
+- Tinty `--*-s` jsou barva míchaná do `--panel` v prostoru oklab (oklch by odstín stočilo k modré). V diagramech jsou tinty sytější (17–22 %), aby šly rozeznat výplně, na které odkazují popisky (neprůhledné – nesmí prosvítat hrany).
+- Štítky přednášek `P1…` (`.lec.p`): odstín podle čísla přednášky (`--lh`), světlost podle motivu (`--lcl`: 0.78 tmavá / 0.46 světlá učebnice, chroma 0.105).
 - Názvy proměnných (`--panel`, `--line2`, `--accent-s` …) zůstávají kvůli widgetům a diagramům předmětů.
 
 ## Spacing, radius, shadow
 
 - Základ 4 px; mezi bloky 20, mezi sekcemi 34
-- Radius: 3 px (tlačítka, pole, štítky, rám widgetu), jinak ostré
-- Shadow: žádné. Linky: 1.5 px barvou textu = začátek/konec celku (srovnání, příklad), 1 px `--line` = dělení uvnitř
+- Radius: 2 px (list, tlačítka, pole, štítky, rám widgetu, kartičky), jinak ostré
+- Shadow, vazba a desky: list knihy (`.layout > main`, `.home`) má vlevo plastický ohyb u vazby s hranou protější levé stránky (`::after`), vpravo a dole bohatou vrstvenou ořízku dalších listů, pod nimi přesahující tvrdé kožené/plátěné desky (`--cover`) a měkký stín na dřevěném stole. Vpravo nahoře visí tkaná červená záložková stuha (`::before`) s vykrojeným koncem. Studijní kartičky `.fc` mají linkovaný povrch a červenou svislou linku; karty předmětů na rozcestníku mají plastický hřbet s vazy a jemnou ořízku; pager uprostřed dvojité linky nese ornament `§`. Na mobilu (`<= 860px`) se okraje, stoh vrstev i stuha zmenší a hrana protější stránky se skryje. Linky: dvojité knižní linky (`3px double`) oddělují nadpisy sekcí, shrnutí, tipy a patičku pageru; 1 px `--line` dělí uvnitř.
+- Tisk (`@media print`): čistý bílý papír `#fff`, tmavý inkoust `#111`, bez textur, podkladu stolu, stínů, navigace, horní lišty a ovládacích prvků.
 
 ## Layout and composition
 
@@ -82,7 +83,8 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 ## Diagramy
 
 - Obecné diagramy: `assets/dg.js` (DG) a třídy `.dg` v `style.css`; bez rámu a pozadí, číslovaný popisek pod kresbou. Nejmenší písmo kresby má na obrazovce aspoň 11 px: podle něj `fitFigures` určí nejmenší šířku a případně zvětší `max-width`; na obrazovce od 1300 px smí kresba přesáhnout sloupec do volných okrajů (nejvýš 930 px). Na mobilu se kresba nezmenší pod 9 px písma, ale posouvá se do strany (stín u pravého okraje ukazuje, že kresba pokračuje)
-- Ve všech třech motivech mají popisky SVG kontrast alespoň 7:1 vůči obrysu pod písmem (WCAG 2.2, 1.4.6). U významových čar a obrysů kontroluj alespoň 3:1 vůči sousední ploše (1.4.11). Barvy ukázek RGB a CMY zůstávají pevné.
+- V obou motivech učebnice mají popisky SVG kontrast alespoň 4,5:1 (cíl 7:1) vůči obrysu pod písmem (`stroke: var(--panel)`). U významových čar a obrysů kontroluj alespoň 3:1 vůči sousední ploše (1.4.11). Barvy ukázek RGB a CMY zůstávají pevné.
+- Na obrazovce od 1300 px smí širší kresba využít okraj listu (`calc(100% + 76px)`), ale nevystoupí mimo papír na stůl.
 - `max-width` z `DG.svg(w, h, body, max)` platí – malé diagramy (strukturogramy) se nenafukují na šířku sloupce
 - Abstraktní diagramy mají sjednocené silnější čáry (`.dg svg:not(.nv)`: hrany 2 px barvou `--dvs`, barevné 2.3 px, obrysy 1.4 px, kružnice 2 px)
 - Vzorce: `assets/math.js`, třídy `.mx*` v `style.css`; Latin Modern Roman + Latin Modern Math (velikost 117 % kvůli menší výšce malých písmen), proměnné kurzívou, zlomky a odmocniny kreslené v CSS
@@ -99,6 +101,9 @@ Panel Aa v nabídce horní lišty ukládá do localStorage (`reading`) písmo v�
 
 ## Changelog
 
+- 2027-01-02 – hlubší tmavá učebnice a výraznější skeumorfismus knihy: `book-dark` ztmaven (`--panel #28231d`, stůl `#14100d`, text `11,3 : 1`), přidány přesahující tvrdé desky, bohatá ořízka listů, hrana protější levé stránky, červená tkaná záložková stuha, dřevěná textura stolu, plastické hřbety svazků na rozcestníku, linkované studijní kartičky a ornament `§` na konci kapitoly.
+- 2027-01-02 – sjednocení lineárního sloupce: `.sem-exs` zarovnáno na 765 px, kompaktnější bitové buňky v binárních tabulkách (`.bits i` 17×22 px, mezera 1 px), aby se i 24bitová tabulka v UPP `ciselne-soustavy` vešla bez vodorovného posouvání.
+- 2027-01-02 – motiv Učebnice: původní tři motivy (grafit, světlý, sépie) nahrazeny dvěma skeumorfními motivy tištěné knihy na stole (`book-dark` středně tmavý, výchozí; `book-light` světlý) s lehkou SVG texturou papíru, hřbetem, vrstvenými listy, knižními komponentami a čistým `@media print`.
 - 2027-01-02 – lineární čtení: jeden sloupec uprostřed místo skládání bloků vedle sebe, volné okraje, slovníček jako tichá poznámka v textu.
 - 2027-01-02 – v4: sazba sekcí do řádků podle změřených výšek, rychlý přehled nahoře, srovnání jako tabulka zleva, barvy podle významu místo barev sekcí, tabulky bez plošného strojového písma, výklad 17 px.
 - 2026-12-05 – v3 (z cvut-skripta): hustší sazba (text 15.5 px, menší mezery) a víc barvy – barva sekce v nadpisech a linkách, tintované definice, příklady a marginálie.

@@ -7,10 +7,10 @@
   function save(key, value) {
     try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* soukromé okno */ }
   }
-  const themes = ['dark', 'light', 'sepia'];
-  const names = ['Tmavý', 'Světlý', 'Sépie'];
+  const themes = ['book-dark', 'book-light'];
+  const names = ['Tmavá učebnice', 'Světlá učebnice'];
   const saved = read('theme');
-  root.dataset.theme = themes.includes(saved) ? saved : 'dark';
+  root.dataset.theme = themes.includes(saved) ? saved : 'book-dark';
 
   const defaultWidth = 78; // Poslední poloha za pevnými šířkami 48–76 ch: sloupec podle style.css (45em).
   const defaults = { size: 17, leading: 1.6, layoutWidth: defaultWidth, font: 'serif' };
@@ -43,12 +43,15 @@
     function showTheme() {
       const i = themes.indexOf(root.dataset.theme);
       const next = (i + 1) % themes.length;
-      theme.innerHTML = ['☾', '☀', '◐'][next] + '<span class="thl">Motiv · ' + names[next] + '</span>';
+      theme.innerHTML = ['☾', '☀'][next] + '<span class="thl">' + names[next] + '</span>';
       theme.title = 'Motiv nyní „' + names[i] + '“, přepnout na „' + names[next] + '“';
       theme.setAttribute('aria-label', theme.title);
     }
     theme.onclick = () => {
+      root.classList.add('theme-switching');
       root.dataset.theme = themes[(themes.indexOf(root.dataset.theme) + 1) % themes.length];
+      void root.offsetWidth;
+      root.classList.remove('theme-switching');
       save('theme', root.dataset.theme);
       showTheme();
     };
