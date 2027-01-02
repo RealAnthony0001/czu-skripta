@@ -262,8 +262,8 @@ registerTopic({
       { t: 'tree', title: 'Čtyři věcná práva k věci cizí', root: { h: 'Věcná práva k věci cizí', kids: [
         { h: 'Právo stavby', x: 'mít na cizím pozemku nebo pod ním stavbu, i teprve ji postavit; nejdéle 99 let; samo je nemovitou věcí' },
         { h: 'Věcná břemena', x: 'omezují vlastníka zatížené věci ve prospěch jiného', kids: [
-          { h: 'Služebnost', x: 'vlastník je <b>pasivní</b>: něco strpí nebo se něčeho zdrží (nechá souseda chodit přes pozemek)' },
-          { h: 'Reálné břemeno', x: 'vlastník musí být <b>aktivní</b>: něco dává nebo koná (každý rok dodá dřevo); jen u věci ve veřejném seznamu' }
+          { h: 'Služebnost', x: 'vlastník je pasivní: něco strpí nebo se něčeho zdrží (nechá souseda chodit přes pozemek)' },
+          { h: 'Reálné břemeno', x: 'vlastník musí být aktivní: něco dává nebo koná (každý rok dodá dřevo); jen u věci ve veřejném seznamu' }
         ] },
         { h: 'Zástavní právo', x: 'při nezaplacení se věřitel uspokojí z výtěžku prodeje zástavy' },
         { h: 'Zadržovací právo', x: 'věřitel nevydá cizí movitou věc, dokud nedostane zaplaceno' }
